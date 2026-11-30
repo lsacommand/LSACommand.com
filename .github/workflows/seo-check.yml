@@ -1,0 +1,19 @@
+name: SEO indexing check
+# Runs the indexing guardrail on every push to main that touches pages or the sitemap, so a manual merge
+# cannot ship a post that is missing from sitemap.xml, /blog/, or internal links. A red run emails the repo owner.
+on:
+  push:
+    branches: [main]
+    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**"]
+  pull_request:
+    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Repo checks
+        run: python3 scripts/check_seo.py
