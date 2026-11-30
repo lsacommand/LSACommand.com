@@ -66,7 +66,7 @@
           "name": "Does Google give Local Services Ads accounts a health score?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Google doesn’t publish an account score. It ranks ads on the bid, how likely the ad is to produce a lead and profile quality. This grader is LSA Command’s own checklist built around those factors."
+            "text": "No. Google doesn’t publish an account score. It ranks ads on two factors: the bid, and how likely the ad is to produce a lead (which takes in responsiveness, the search, relevance and profile quality). This grader is LSA Command’s own checklist built around those factors."
           }
         },
         {
@@ -131,15 +131,15 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
-      <nav aria-label="Main navigation"><a href="/#everything">Features</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a class="button" href="https://lsacommand.com/book/" data-cta="header">Book a 30-min call</a></nav>
+      <nav aria-label="Main navigation"><a href="/#everything">Features</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a class="button" href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="header-audit">Get a free LSA audit</a></nav>
     </div>
   </header>
   <main id="main" class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free tools</a></li><li aria-current="page">LSA account health grader</li></ol></nav>
     <header class="article-header">
-      <p class="eyebrow">Free tool for agencies</p>
-      <h1>LSA account health grader</h1>
-      <p class="lede">Answer 16 questions about one client’s Local Services Ads account. You get a score out of 100, a letter grade, a breakdown by area, and the three fixes worth the most points, with the Google rule behind each one.</p>
+      <p class="eyebrow">Free LSA audit, step 1: the 2-minute self-audit</p>
+      <h1>LSA account health grader: your free LSA self-audit</h1>
+      <p class="lede">Answer 16 questions about one client’s Google Local Services Ads account. You get a score out of 100, a letter grade, a breakdown by area, and the three fixes worth the most points, with the Google rule behind each one. Then book the free live LSA audit and the LSA Command team checks those answers against the real account with you.</p>
     </header>
     <div class="tool-layout">
       <form class="calc" id="calc" novalidate aria-label="LSA account health grader inputs">
@@ -187,9 +187,35 @@
         </dl>
         <div class="callout fixes"><p><strong>Top 3 fixes, by points</strong></p><ol id="g-fixes"></ol></div>
         <p class="results-note">LSA Command’s own checklist and weights, not a Google score.</p>
-        <p class="results-cta">Want these numbers from a real client account? <a href="https://lsacommand.com/book/" data-cta="results_panel">Book a 30-min call</a></p>
+        <p class="results-cta">Want this grade checked on the real account? <a href="#get-audit" data-audit-cta="results_panel">Get the free live LSA audit</a></p>
       </section>
     </div>
+    <section class="audit-capture" id="get-audit" aria-labelledby="get-audit-title">
+      <div class="audit-capture-copy">
+        <p class="eyebrow">Free LSA audit, step 2: the live audit</p>
+        <h2 id="get-audit-title">Get your free LSA audit on the real account</h2>
+        <p>The self-audit only knows what you tell it. In 30 minutes on a screen share, the LSA Command team audits the account itself with you. No passwords change hands.</p>
+        <ul class="audit-checks">
+          <li>Calls answered, and where the rest go</li>
+          <li>Missed calls Google still charges for</li>
+          <li>Message lead reply time</li>
+          <li>Leads rated back to Google</li>
+          <li>Reviews and profile vs. nearby competitors</li>
+          <li>Budget, bids and lead volume</li>
+        </ul>
+        <p class="audit-keep">You leave with a score out of 100 and the three fixes worth the most, whether or not you sign up. Then we show how 100% of calls get answered within 30 seconds on that account.</p>
+      </div>
+      <form class="audit-form" id="audit-form" novalidate aria-label="Request your free LSA audit">
+        <div class="field"><label for="af-name">First name</label><input id="af-name" name="af_name" type="text" autocomplete="given-name" required maxlength="60"></div>
+        <div class="field"><label for="af-email">Work email</label><input id="af-email" name="af_email" type="email" autocomplete="email" required maxlength="120"></div>
+        <div class="field"><label for="af-agency">Agency name</label><input id="af-agency" name="af_agency" type="text" autocomplete="organization" required maxlength="80"></div>
+        <div class="field"><label for="af-clients">Google LSA clients you manage</label><select id="af-clients" name="af_clients" required><option value="">Choose one</option><option value="1-4">1 to 4</option><option value="5-9">5 to 9</option><option value="10-24">10 to 24</option><option value="25+">25 or more</option></select></div>
+        <label class="af-include"><input type="checkbox" id="af-include" checked> Send my self-audit score with the request</label>
+        <p class="af-error" id="af-error" role="alert" hidden>Fill in every field with a valid work email.</p>
+        <button type="submit" class="button">Pick a time for my free LSA audit</button>
+        <p class="af-note">Next you pick a time on our calendar. Your details carry over so you don’t type them twice. Agencies only.</p>
+      </form>
+    </section>
     <div class="tool-notes">
       <div class="article-body">
 <h2 id="how-it-works">How the score works</h2>
@@ -212,7 +238,7 @@
 </ul>
 <h2 id="the-rules">The Google rules behind the questions</h2>
 <ul>
-<li><strong>Ranking.</strong> Google ranks Local Services Ads on the bid, how likely the ad is to produce a lead (responsiveness, the search, relevance from services and business bio, and contact options such as message and booking leads) and profile quality (rating, number of reviews, average response time, high-quality images and verification checks). Google says missed calls may hurt responsiveness and recommends Maximize leads. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7527305?hl=en">About ad rankings</a>.</span></li>
+<li><strong>Ranking.</strong> Google ranks Local Services Ads on two factors: the bid, and how likely the ad is to produce a lead. That likelihood takes in responsiveness, the search, relevance from services and business bio, contact options such as message and booking leads, and profile quality (rating, number of reviews, average response time, high-quality images and verification checks). Google says missed calls may hurt responsiveness and recommends Maximize leads. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7527305?hl=en">About ad rankings</a>.</span></li>
 <li><strong>Missed calls.</strong> An unanswered call can be a charged lead when it comes in during the Business Profile hours (and ad schedule, if one is set) and the caller stays on for more than 20 seconds. Voicemail and automated greetings count as connected. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7195435?hl=en">How leads work</a>.</span></li>
 <li><strong>Message reply time.</strong> Google averages message response time over the last 90 days inside business hours (7 AM to 9 PM if none are set), weighted to recent leads, and says a consistently fast response time could improve ranking. <span class="source">Source: <a href="https://support.google.com/localservices/answer/6224859?hl=en">Manage leads and jobs</a>.</span></li>
 <li><strong>Reviews.</strong> Star rating and number of reviews affect ranking, and customers are more likely to leave a review when the request comes from the business directly. Google gives each business a review link to share. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7496631?hl=en">Reviews and ratings</a>.</span></li>
@@ -227,8 +253,8 @@
 <li>Nothing you answer leaves your browser. “Copy link” puts the answers in the part of the link after the #, which isn’t sent to any server.</li>
 </ul>
 <h2 id="faq">Frequently asked questions</h2>
-<div class="faq"><details><summary>Does Google give Local Services Ads accounts a health score?</summary><p>No. Google doesn’t publish an account score. It ranks ads on the bid, how likely the ad is to produce a lead and profile quality. This grader is LSA Command’s own checklist built around those factors.</p></details><details><summary>What affects Local Services Ads ranking?</summary><p>Google lists the bid, responsiveness, the customer’s search, relevance, contact options such as message and booking leads, and profile quality: rating, number of reviews, average response time, high-quality images and verification checks. See Google’s <a href="https://support.google.com/localservices/answer/7527305?hl=en">About ad rankings</a> page.</p></details><details><summary>How often should an agency grade a client’s LSA account?</summary><p>Monthly works for most accounts, after the month’s leads are in and before the client report goes out. Re-grade after any change to hours, call routing or job types.</p></details></div>
-<section class="cta-box" id="book"><h2>Want the grade from the real account?</h2><p>Book a 30-min call and bring one client’s LSA account. We’ll check these answers against the account itself, from charged missed calls to unrated leads and open disputes, then show you how agencies use LSA Command to keep every client’s account in shape.</p><a class="button" href="https://lsacommand.com/book/" data-cta="cta_box">Book a 30-min call</a></section>
+<div class="faq"><details><summary>Does Google give Local Services Ads accounts a health score?</summary><p>No. Google doesn’t publish an account score. It ranks ads on two factors: the bid, and how likely the ad is to produce a lead (which takes in responsiveness, the search, relevance and profile quality). This grader is LSA Command’s own checklist built around those factors.</p></details><details><summary>What affects Local Services Ads ranking?</summary><p>Google lists the bid, responsiveness, the customer’s search, relevance, contact options such as message and booking leads, and profile quality: rating, number of reviews, average response time, high-quality images and verification checks. See Google’s <a href="https://support.google.com/localservices/answer/7527305?hl=en">About ad rankings</a> page.</p></details><details><summary>How often should an agency grade a client’s LSA account?</summary><p>Monthly works for most accounts, after the month’s leads are in and before the client report goes out. Re-grade after any change to hours, call routing or job types.</p></details></div>
+<section class="cta-box" id="book"><h2>Want the grade from the real account?</h2><p>Book the free LSA audit and bring one client’s Local Services Ads account. We check these answers against the account itself, from charged missed calls to unrated leads, then show you how 100% of calls get answered within 30 seconds. $200 per month per client if you go ahead.</p><a class="button" href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="cta_box">Book my free LSA audit</a></section>
 <aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/tools/lsa-missed-call-calculator/">LSA missed-call cost calculator</a></li><li><a href="/tools/lsa-budget-calculator/">LSA budget calculator</a></li><li><a href="/tools/lsa-agency-margin-calculator/">Agency LSA margin calculator</a></li><li><a href="/lsa-lead-disputes/">Lead disputes and credits</a></li><li><a href="/lsa-reviews/">Review generation for LSA</a></li></ul></aside>
       </div>
     </div>
@@ -298,5 +324,55 @@
   });
 })();
   </script>
+
+<script>
+(function () {
+  'use strict';
+  var G = window.LSAGrader, form = document.getElementById('calc'), af = document.getElementById('audit-form');
+  function gtagSafe(name, params) { if (typeof window.gtag === 'function') { params.page_path = window.location.pathname; params.transport_type = 'beacon'; window.gtag('event', name, params); } }
+  function answers() {
+    var out = {};
+    Array.prototype.forEach.call(form.querySelectorAll('input[name]'), function (input) {
+      if (input.type === 'radio') { if (input.checked) out[input.name] = input.value; return; }
+      var v = Number(String(input.value).replace(/[$,%\s]/g, '')); out[input.name] = input.value === '' ? NaN : v;
+    });
+    return G.grade(out);
+  }
+  // audit_complete: once per page view, after the visitor changes answers and the grade is valid.
+  var done = false, timer = null;
+  form.addEventListener('input', function () {
+    if (done) return;
+    clearTimeout(timer);
+    timer = setTimeout(function () { var r = answers(); if (r && !done) { done = true; gtagSafe('audit_complete', { audit_type: 'self_audit', grade_band: r.grade, audit_score: r.score }); } }, 2500);
+  });
+  // audit_form_view: the live audit form scrolled into view (once).
+  if ('IntersectionObserver' in window) {
+    var seen = false, io = new IntersectionObserver(function (e) { if (!seen && e[0].isIntersecting) { seen = true; io.disconnect(); gtagSafe('audit_form_view', { audit_type: 'live_audit' }); } }, { threshold: 0.4 });
+    io.observe(af);
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-audit-cta]');
+    if (a && a.getAttribute('href') === '#get-audit') gtagSafe('audit_start_click', { cta_location: a.getAttribute('data-audit-cta'), audit_type: 'live_audit' });
+  }, true);
+  af.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = af.af_name.value.trim(), email = af.af_email.value.trim(), agency = af.af_agency.value.trim(), clients = af.af_clients.value;
+    var ok = name && agency && clients && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    document.getElementById('af-error').hidden = !!ok;
+    if (!ok) return;
+    var r = answers(), include = document.getElementById('af-include').checked;
+    var notes = 'Free LSA audit request. Agency: ' + agency + '. LSA clients: ' + clients + '.';
+    if (include && r) notes += ' Self-audit score: ' + r.score + ' (' + r.grade + '). Top fixes: ' + r.fixes.map(function (f) { return f.fix; }).join(' / ');
+    try { window.sessionStorage.setItem('lsa-audit-prefill', JSON.stringify({ name: name, email: email, notes: notes.slice(0, 900), ts: Date.now() })); } catch (_) {}
+    var next = 'https://lsacommand.com/book/?offer=lsa-audit&post_slug=tools_lsa-account-health-grader&cta_position=audit_form';
+    if (window.location.hostname !== 'lsacommand.com') next = '/book/?offer=lsa-audit&post_slug=tools_lsa-account-health-grader&cta_position=audit_form';
+    var gone = false; function go() { if (!gone) { gone = true; window.location.assign(next); } }
+    try { window.localStorage.setItem('lsa-book-origin', JSON.stringify({ post_slug: 'tools_lsa-account-health-grader', cta_position: 'audit_form', cta_location: 'audit_form', ts: Date.now() })); } catch (_) {}
+    if (typeof window.gtag !== 'function') { go(); return; }
+    window.gtag('event', 'audit_request', { audit_type: 'live_audit', grade_band: r ? r.grade : 'incomplete', clients_band: clients, score_included: include ? 'yes' : 'no', page_path: window.location.pathname, transport_type: 'beacon', event_callback: go, event_timeout: 1200 });
+    setTimeout(go, 1500);
+  });
+})();
+</script>
 </body>
 </html>

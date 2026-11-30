@@ -108,3 +108,21 @@ button.button{cursor:pointer;font-family:inherit}
 @media(min-width:601px){.tool-grid>:last-child:nth-child(odd){grid-column:1/-1}}
 /* The dispute helper reuses the grader table, but its 2nd column is prose: let it wrap (the grader nowrap pushed it to 980px at 375px). */
 .rules-table td:nth-child(2){white-space:normal;font-weight:400}
+/* Free LSA audit: lead capture under the self-audit (grader page) */
+.audit-capture{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;margin:40px 0 0;padding:32px 36px;border-radius:24px;background:#07243a;color:#e8fbff;border:1px solid #0d3a57}
+.audit-capture .eyebrow{color:#04d9eb}
+.audit-capture h2{color:#fff;margin:0 0 12px;font-size:1.7rem}
+.audit-capture p{color:#b9dbe4}
+.audit-checks{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-weight:700;font-size:.9rem;color:#fff}
+.audit-checks li{padding-left:24px;position:relative}.audit-checks li:before{content:"\2713";position:absolute;left:0;color:#04d9eb;font-weight:900}
+.audit-keep{font-size:.92rem;margin:0}
+.audit-form{background:#fff;color:var(--ink);border-radius:18px;padding:24px;display:grid;gap:14px;align-content:start}
+.audit-form .field{display:grid;gap:6px}
+.audit-form label{font-weight:700;font-size:.88rem}
+.audit-form input[type=text],.audit-form input[type=email],.audit-form select{font:inherit;font-size:1rem;border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fbfeff;color:var(--ink)}
+.audit-form input:focus,.audit-form select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,123,141,.18)}
+.audit-form .af-include{display:flex;gap:8px;align-items:center;font-weight:600;font-size:.84rem;color:var(--muted)}
+.audit-form .button{width:100%;font-size:1rem;padding:14px 22px;cursor:pointer}
+.af-error{color:#b3261e;font-weight:700;font-size:.85rem;margin:0}
+.af-note{font-size:.8rem;color:var(--muted)!important;margin:0}
+@media (max-width:860px){.audit-capture{grid-template-columns:1fr;padding:24px}.audit-checks{grid-template-columns:1fr}}

@@ -92,7 +92,7 @@
             "mainEntity": [
                 {"@type": "Question", "name": "What is LSA Command?", "acceptedAnswer": {"@type": "Answer", "text": "LSA Command is Google Local Services Ads software for marketing agencies. It writes notes on every lead and adds them to Performance Max. For every client it also answers LSA calls within 30 seconds, replies to message leads instantly, sends text and email notifications, rates every lead back to Google, flags bad leads for credit and asks for reviews. Your agency gets one view of every client, and each client gets a dashboard."}},
                 {"@type": "Question", "name": "Does LSA Command work with accounts on Performance Max?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. LSA Command writes notes on every lead and adds them to Performance Max, for accounts on Google's Performance Max version of LSA."}},
-                {"@type": "Question", "name": "What is the LSA account audit?", "acceptedAnswer": {"@type": "Answer", "text": "It is what we do on your walkthrough. You bring one client's Google LSA account to a 30-minute walkthrough with our team, and we pull its response rate, lead quality and lead volume live. You share your screen, so no passwords are needed."}},
+                {"@type": "Question", "name": "What is the free LSA audit?", "acceptedAnswer": {"@type": "Answer", "text": "It is a free 30-minute audit of one client's Google Local Services Ads account, done live with the LSA Command team. You share your screen, so no passwords are needed. We check calls answered, missed calls Google still charges for, message reply time, leads rated back to Google, reviews and profile, and budget and bids. You leave with a score out of 100, a grade and the three fixes worth the most, whether or not you sign up."}},
                 {"@type": "Question", "name": "Who can buy LSA Command?", "acceptedAnswer": {"@type": "Answer", "text": "Marketing agencies only. Agencies run it for their home-service clients, including HVAC companies, plumbers, roofers, electricians and pool contractors. We do not sell directly to businesses. If you own a business, ask your marketing agency about LSA Command."}},
                 {"@type": "Question", "name": "How much does LSA Command cost?", "acceptedAnswer": {"@type": "Answer", "text": "$200 per month per client, with every feature included. Five clients is $1,000 per month and ten clients is $2,000 per month. We confirm setup and billing with your agency before any client goes live."}},
                 {"@type": "Question", "name": "Will the AI answer calls my client's team could have taken?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every call rings the client's team first for 10 to 15 seconds. Only if nobody picks up does the call transfer to the AI, which answers instantly. Either way the call is answered within 30 seconds."}},
@@ -373,7 +373,7 @@ fpr("click");
                 <a href="/case-studies/" class="hidden md:inline whitespace-nowrap hover:text-teal">Case studies</a>
                 <a href="/industries/" class="hidden lg:inline whitespace-nowrap hover:text-teal">Industries</a>
                 <a href="/blog/" class="hidden lg:inline whitespace-nowrap hover:text-teal">Blog</a>
-                <a href="https://lsacommand.com/book/" data-cta="nav-book" class="btn btn-primary !py-2.5 !px-5 whitespace-nowrap">Book an LSA audit</a>
+                <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="nav-audit" class="btn btn-primary !py-2.5 !px-4 sm:!px-5 whitespace-nowrap"><span class="sm:hidden">Free audit</span><span class="hidden sm:inline">Get a free LSA audit</span></a>
             </nav>
         </div>
     </header>
@@ -392,25 +392,41 @@ fpr("click");
                         view, a dashboard for each client, your brand on all of it.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-3 justify-center mt-8">
-                        <a href="https://lsacommand.com/book/" data-cta="hero-book" class="btn btn-primary text-lg">Book a 30-minute walkthrough</a>
-                        <a href="/pricing/" data-cta="hero-pricing" class="btn btn-ghost text-lg">$200 per month per client</a>
+                        <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="hero-audit-book" class="btn btn-primary text-lg">Get your free LSA audit</a>
+                        <a href="/tools/lsa-account-health-grader/" data-cta="hero-audit-grader" data-audit-cta="hero" class="btn btn-ghost text-lg">Grade one account in 2 minutes</a>
                     </div>
                     <p class="text-sm text-muted mt-5">
-                        Rather talk now? Call or text <a href="sms:+19897124370" data-cta="hero-text" class="font-bold text-teal underline underline-offset-4">989-712-4370</a>.
+                        <a href="/pricing/" data-cta="hero-pricing" class="font-bold text-teal underline underline-offset-4">$200 per month per client</a> if you go ahead. Rather talk now? Call or text <a href="sms:+19897124370" data-cta="hero-text" class="font-bold text-teal underline underline-offset-4">989-712-4370</a>.
                         We work only with marketing agencies. Own a business? Ask your agency about LSA Command.
                     </p>
                 </div>
-                <div id="lsa-audit" class="card !border-2 !border-[#04bdce] max-w-5xl mx-auto mt-10 p-6 sm:p-8 grid md:grid-cols-[minmax(0,1fr)_auto] gap-6 items-center">
-                    <div>
-                        <p class="eyebrow mb-2">LSA account audit on your walkthrough</p>
-                        <h2 class="text-2xl font-black leading-tight">Bring one client's Google LSA account. We pull its numbers live.</h2>
-                        <ul class="check grid sm:grid-cols-3 gap-x-6 gap-y-2 mt-4 text-sm font-bold">
-                            <li>Response rate</li>
-                            <li>Lead quality</li>
-                            <li>Lead volume</li>
-                        </ul>
+                <div id="lsa-audit" class="card !border-2 !border-[#04bdce] max-w-5xl mx-auto mt-10 p-6 sm:p-8 text-left">
+                    <div class="grid md:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-8 items-start">
+                        <div>
+                            <p class="eyebrow mb-2">Free LSA audit for agencies</p>
+                            <h2 class="text-2xl sm:text-3xl font-black leading-tight">Find out what one client's Google LSA account is losing. Free, in 30 minutes.</h2>
+                            <p class="text-muted mt-3">Share one client's Local Services Ads account on screen and the LSA Command team audits it live with you. No passwords change hands.</p>
+                            <ul class="check grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-5 text-sm font-bold">
+                                <li>Calls answered, and where the rest go</li>
+                                <li>Missed calls Google still charges for</li>
+                                <li>Message lead reply time</li>
+                                <li>Leads rated back to Google</li>
+                                <li>Reviews and profile vs. nearby competitors</li>
+                                <li>Budget, bids and lead volume</li>
+                            </ul>
+                        </div>
+                        <div class="rounded-2xl bg-mist p-6">
+                            <p class="font-heading text-lg font-black">What you leave with</p>
+                            <ol class="mt-3 space-y-2 text-sm text-muted list-decimal pl-5">
+                                <li>A score out of 100 and a letter grade for that account</li>
+                                <li>The three fixes worth the most, in order</li>
+                                <li>How 100% of calls get answered within 30 seconds on that account</li>
+                            </ol>
+                            <p class="text-sm text-muted mt-3">Yours to keep, whether or not you sign up.</p>
+                            <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="hero-audit" class="btn btn-primary w-full mt-5">Book my free LSA audit</a>
+                            <p class="text-xs text-muted mt-3 text-center">Not ready for a call? <a href="/tools/lsa-account-health-grader/" data-cta="audit-card-grader" data-audit-cta="audit-card" class="font-bold text-teal underline underline-offset-4">Run the 2-minute self-audit</a></p>
+                        </div>
                     </div>
-                    <a href="https://lsacommand.com/book/" data-cta="hero-audit" class="btn btn-primary">Book your LSA account audit</a>
                 </div>
                 <figure class="max-w-6xl mx-auto mt-12">
                     <img src="/images/google-lsa-software-client-dashboard.svg" class="shot" width="1600" height="528" loading="eager" fetchpriority="high" decoding="async"
@@ -976,8 +992,8 @@ fpr("click");
                         <p class="font-heading text-7xl font-black mt-3">$200</p>
                         <p class="text-muted mt-4">5 clients is $1,000 per month. 10 clients is $2,000 per month.</p>
                         <p class="text-muted mt-3">No setup fee. We confirm your setup and billing together before any client goes live.</p>
-                        <p class="text-muted mt-3">Your walkthrough includes an LSA account audit of one client account.</p>
-                        <a href="https://lsacommand.com/book/" data-cta="pricing-book" class="btn btn-primary text-lg mt-7 w-full sm:w-auto">Book a 30-minute walkthrough</a>
+                        <p class="text-muted mt-3">Start with a free LSA audit of one client account.</p>
+                        <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="pricing-audit" class="btn btn-primary text-lg mt-7 w-full sm:w-auto">Get your free LSA audit</a>
                         <p class="mt-5"><a href="/pricing/" data-cta="home-pricing-page" class="font-bold text-teal underline underline-offset-4">Full pricing details and FAQ</a></p>
                     </div>
                     <div>
@@ -1019,8 +1035,8 @@ fpr("click");
                         <p class="text-muted mt-3">Yes. LSA Command writes notes on every lead and adds them to Performance Max, for accounts on Google's Performance Max version of LSA. <a href="/lsa-notes-and-notifications/" class="text-teal font-bold underline underline-offset-4">Notes and notifications</a></p>
                     </details>
                     <details class="card p-5">
-                        <summary class="text-lg font-bold">What is the LSA account audit?</summary>
-                        <p class="text-muted mt-3">It is what we do on your walkthrough. You bring one client's Google LSA account to a 30-minute walkthrough with our team, and we pull its response rate, lead quality and lead volume live. You share your screen, so no passwords are needed.</p>
+                        <summary class="text-lg font-bold">What is the free LSA audit?</summary>
+                        <p class="text-muted mt-3">It is a free 30-minute audit of one client's Google Local Services Ads account, done live with the LSA Command team. You share your screen, so no passwords are needed. We check calls answered, missed calls Google still charges for, message reply time, leads rated back to Google, reviews and profile, and budget and bids. You leave with a score out of 100, a grade and the three fixes worth the most, whether or not you sign up.</p>
                     </details>
                     <details class="card p-5">
                         <summary class="text-lg font-bold">Who can buy LSA Command?</summary>
@@ -1127,19 +1143,20 @@ fpr("click");
         <section id="book" class="py-20 bg-navy text-white">
             <div class="max-w-6xl mx-auto px-5 sm:px-6 grid lg:grid-cols-2 gap-12 items-center">
                 <div>
-                    <p class="eyebrow !text-aqua mb-4">LSA account audit on your walkthrough</p>
-                    <h2 class="text-3xl lg:text-5xl font-black leading-tight">Bring one client's Google LSA account. We pull its numbers live.</h2>
+                    <p class="eyebrow !text-aqua mb-4">Free LSA audit for agencies</p>
+                    <h2 class="text-3xl lg:text-5xl font-black leading-tight">Get a free LSA audit of one client's account.</h2>
                     <p class="text-lg text-[#b9dbe4] mt-5">The walkthrough is 30 minutes with our team. You share your screen, so no passwords are needed.</p>
                     <ul class="space-y-3 mt-6 text-[#e8fbff]">
-                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">1</span><span>We pull the account's response rate, lead quality and lead volume live.</span></li>
-                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">2</span><span>You see lead notes, notifications and the agency view. <a href="/what-you-get/" class="underline underline-offset-4">Preview them here</a>.</span></li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">1</span><span>We audit the account live: calls answered, charged missed calls, message reply time, leads rated, reviews and profile, budget and bids.</span></li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">2</span><span>You leave with a score out of 100 and the three fixes worth the most. Then you see lead notes, notifications and the agency view. <a href="/what-you-get/" class="underline underline-offset-4">Preview them here</a>.</span></li>
                         <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">3</span><span>We confirm white-label setup and billing at $200 per month per client.</span></li>
                     </ul>
                 </div>
                 <div class="bg-white text-ink rounded-3xl p-8 text-center">
-                    <h3 class="text-2xl font-black">Book your LSA account audit</h3>
-                    <p class="text-muted mt-2 mb-6">Pick a time on our calendar for a 30-minute walkthrough.</p>
-                    <a href="https://lsacommand.com/book/" data-cta="footer-book" class="btn btn-primary text-lg w-full">Pick a time</a>
+                    <h3 class="text-2xl font-black">Book your free LSA audit</h3>
+                    <p class="text-muted mt-2 mb-6">Pick a time for the 30-minute audit. Bring one client's account.</p>
+                    <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="footer-audit" class="btn btn-primary text-lg w-full">Pick a time</a>
+                    <p class="text-sm text-muted mt-3"><a href="/tools/lsa-account-health-grader/" data-cta="footer-audit-grader" data-audit-cta="footer" class="font-bold text-teal underline underline-offset-4">Or run the 2-minute self-audit first</a></p>
                     <p class="text-muted mt-6 mb-2">Rather talk now? Call or text</p>
                     <a href="sms:+19897124370" data-cta="footer-text-number" class="font-heading text-4xl font-black text-teal hover:underline">989-712-4370</a>
                     <div class="grid grid-cols-2 gap-3 mt-6">
@@ -1179,7 +1196,7 @@ fpr("click");
                 <a href="/resources/" class="hover:text-teal hover:underline">Resources</a>
                 <a href="/setup/" class="hover:text-teal hover:underline">Setup guide</a>
                 <a href="/support.html" class="hover:text-teal hover:underline">Support</a>
-                <a href="https://lsacommand.com/book/" data-cta="footer-nav-book" class="hover:text-teal hover:underline">Book an LSA audit</a>
+                <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="footer-nav-audit" class="hover:text-teal hover:underline">Free LSA audit</a>
                 <a href="/privacy-policy.html" class="hover:text-teal hover:underline">Privacy Policy</a>
                 <a href="/terms-of-service.html" class="hover:text-teal hover:underline">Terms of Service</a>
                 <a href="/cookie-policy.html" class="hover:text-teal hover:underline">Cookie Policy</a>
@@ -1195,7 +1212,7 @@ fpr("click");
 
     <!-- Sticky mobile CTA -->
     <div class="fixed bottom-0 left-0 w-full z-50 bg-white/95 backdrop-blur border-t border-line p-3 lg:hidden grid grid-cols-[1fr_auto] gap-3">
-        <a href="https://lsacommand.com/book/" data-cta="sticky-book" class="btn btn-primary !py-3 text-sm">Book your LSA account audit</a>
+        <a href="https://lsacommand.com/book/?offer=lsa-audit" data-cta="sticky-audit" class="btn btn-primary !py-3 text-sm">Get your free LSA audit</a>
         <a href="sms:+19897124370" data-cta="sticky-text" class="btn btn-ghost !py-3 text-sm">Text us</a>
     </div>
 <script>
