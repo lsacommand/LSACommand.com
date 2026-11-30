@@ -12,6 +12,8 @@
  *   book_cta_click : a visitor clicks any booking link.  params: cta_position, cta_location, post_slug
  *   contact_click  : a visitor taps a call (tel:) or text (sms:) link.  params: method, cta_location, post_slug
  *   book_sticky_dismiss : the visitor closed the sticky booking bar.
+ *   audit_start_click : a visitor clicks a free LSA audit self-audit link (data-audit-cta).  params: cta_location, audit_type
+ *   (book_cta_click also carries offer=lsa-audit when the link is a free LSA audit CTA.)
  * Events sent from /book/ and /booked/ (see those pages):
  *   generate_lead + booking_complete : a booking is confirmed (mark generate_lead as a key event).
  *
@@ -97,6 +99,10 @@
     var where = locationOf(link);
     var slug = postSlug();
 
+    // Free LSA audit: links into the self-audit (grader) carry data-audit-cta.
+    if (link.dataset && link.dataset.auditCta && href.indexOf('#') !== 0) {
+      send('audit_start_click', { cta_location: where, audit_type: 'self_audit', post_slug: slug });
+    }
     if (href.indexOf('sms:') === 0) {
       send('contact_click', { method: 'sms', cta_location: where, post_slug: slug });
     } else if (href.indexOf('tel:') === 0) {
@@ -104,8 +110,10 @@
     } else if (BOOKING_PATTERN.test(href) && !/^\/book(ed)?\//.test(window.location.pathname)) {
       var position = positionOf(link, where);
       writeJSON(ORIGIN_KEY, { post_slug: slug, cta_position: position, cta_location: where, ts: Date.now() });
+      var offer = '';
+      try { offer = new URL(link.href, window.location.href).searchParams.get('offer') || ''; } catch (_) {}
       decorate(link, slug, position);
-      send('book_cta_click', { cta_position: position, cta_location: where, post_slug: slug });
+      send('book_cta_click', { cta_position: position, cta_location: where, post_slug: slug, offer: offer || 'none' });
       try { window.sessionStorage.setItem('lsa-sticky-clicked', '1'); } catch (_) {}
     }
   }, true);

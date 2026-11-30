@@ -41,6 +41,12 @@
                 post_slug: here.get('post_slug') || (origin && origin.post_slug) || (document.referrer ? 'unknown_referrer' : 'direct'),
                 cta_position: here.get('cta_position') || (origin && origin.cta_position) || 'direct'
             };
+            // Offer the visitor came for (lsa-audit = the free LSA audit CTA). Rides into Cal.com metadata and generate_lead.
+            if (here.get('offer')) attr.offer = String(here.get('offer')).replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+            // Free LSA audit form (grader page): name, email and notes saved in sessionStorage, never in this page's URL or GA4.
+            var prefill = null;
+            try { prefill = JSON.parse(window.sessionStorage.getItem('lsa-audit-prefill') || 'null'); } catch (_) {}
+            if (prefill && (!prefill.ts || Date.now() - prefill.ts > 2 * 3600 * 1000)) prefill = null;
             UTM.forEach(function (k) { var v = here.get(k) || (first && first[k]); if (v) attr[k] = String(v).slice(0, 100); });
             window.lsaBookingAttribution = attr;
 
@@ -56,6 +62,13 @@
                 url.searchParams.set('metadata[post_slug]', attr.post_slug);
                 url.searchParams.set('metadata[cta_position]', attr.cta_position);
                 UTM.forEach(function (k) { if (attr[k]) { url.searchParams.set(k, attr[k]); url.searchParams.set('metadata[' + k + ']', attr[k]); } });
+                if (attr.offer) url.searchParams.set('metadata[offer]', attr.offer);
+                // Cal.com prefill: name, email and notes from the free LSA audit form.
+                if (prefill) {
+                    if (prefill.name) url.searchParams.set('name', String(prefill.name).slice(0, 60));
+                    if (prefill.email) url.searchParams.set('email', String(prefill.email).slice(0, 120));
+                    if (prefill.notes) url.searchParams.set('notes', String(prefill.notes).slice(0, 900));
+                }
                 return url.toString();
             }
 
