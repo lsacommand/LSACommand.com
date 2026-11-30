@@ -2,7 +2,8 @@
 """Publish scheduled posts. Run from the repo root (every 15 minutes by .github/workflows/scheduled-publish.yml).
 _scheduled/schedule.json lists posts: {"publish_at": ISO time with offset, "from": "_scheduled/<slug>", "to": "blog/<slug>",
 "sitemap": "/blog/<slug>/", "card": "<article class=post-card ...>...</article>" (optional blog index card)}.
-A due post is moved into place, added to sitemap.xml and blog/index.html, and removed from the schedule.
+A due post is moved into place, added to sitemap.xml and blog/index.html (and /blog/ lastmod bumped), and removed from the schedule.
+The workflow then runs scripts/seo_links.py (related links, homepage latest guides, lastmod) and scripts/check_seo.py (fails the run on any gap).
 A post that still contains VIDEO_ID_PENDING is HELD (not published) and reported. Any <file>.b64 in a post folder is decoded to <file> on publish.
 Also removes <!-- BLACK-FRIDAY-OFFER-START ... END --> blocks once the offer has ended (Dec 16, 2026 00:00 ET)."""
 import json, re, shutil, sys
@@ -38,7 +39,11 @@ for it in items:
     if it.get("card") and bi.exists() and it["sitemap"] not in bi.read_text():
         anchor = '<section class="post-grid" aria-label="All guides">\n'
         t = bi.read_text()
-        if anchor in t: bi.write_text(t.replace(anchor, anchor + it["card"] + "\n", 1))
+        if anchor in t:
+            bi.write_text(t.replace(anchor, anchor + it["card"] + "\n", 1))
+            if sm.exists():  # /blog/ changed today, so its sitemap lastmod must say so
+                sm.write_text(re.sub(r"(<loc>https://lsacommand.com/blog/</loc><lastmod>)[^<]*", r"\g<1>" + NOW.strftime("%Y-%m-%d"), sm.read_text()))
+        else: print("BLOG INDEX ANCHOR MISSING, card not added", it["to"])
 SCHED.parent.mkdir(exist_ok=True); SCHED.write_text(json.dumps(keep, indent=2) + "\n")
 if NOW >= BF_END:
     pat = re.compile(r"[ \t]*<!-- BLACK-FRIDAY-OFFER[- ]START.*?BLACK-FRIDAY-OFFER[- ]END -->\n?"
