@@ -24,7 +24,12 @@ jobs:
           ref: main
       - name: Publish anything that is due
         run: python3 scripts/scheduled_publish.py
+      - name: Internal links, homepage latest guides, sitemap lastmod (keeps every post discoverable by Google)
+        run: python3 scripts/seo_links.py
+      - name: Indexing guardrail (fails the run if any live post is missing from sitemap, /blog/, or internal links)
+        run: python3 scripts/check_seo.py
       - name: Commit and push to main (Vercel deploys on push)
+        id: push
         run: |
           git config user.name "LSA Command scheduled publish"
           git config user.email "actions@users.noreply.github.com"
@@ -32,4 +37,8 @@ jobs:
             git add -A
             git commit -m "Scheduled publish $(date -u +%Y-%m-%dT%H:%MZ)"
             git push origin HEAD:main
+            echo "pushed=1" >> "$GITHUB_OUTPUT"
           fi
+      - name: Live check after deploy (newest post is 200, in the live sitemap, linked from /blog/ and the homepage)
+        if: steps.push.outputs.pushed == '1'
+        run: sleep 90 && python3 scripts/check_seo.py --live
