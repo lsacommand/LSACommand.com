@@ -179,6 +179,16 @@
       "permanent": true
     },
     {
+      "source": "/lsa-lead-disputes/",
+      "destination": "/lsa-notes-and-notifications/",
+      "permanent": true
+    },
+    {
+      "source": "/lsa-lead-disputes/:path*",
+      "destination": "/lsa-notes-and-notifications/",
+      "permanent": true
+    },
+    {
       "source": "/lsa-reviews/",
       "destination": "/blog/how-to-rank-higher-google-local-services-ads/",
       "permanent": true
