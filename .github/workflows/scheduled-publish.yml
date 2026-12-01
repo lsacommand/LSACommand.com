@@ -26,8 +26,8 @@ jobs:
         run: python3 scripts/scheduled_publish.py
       - name: Internal links, homepage latest guides, sitemap lastmod (keeps every post discoverable by Google)
         run: python3 scripts/seo_links.py
-      - name: Indexing guardrail (fails the run if any live post is missing from sitemap, /blog/, or internal links)
-        run: python3 scripts/check_seo.py
+      - name: Indexing guardrail (fails the run if any live post is missing from sitemap, /blog/, or internal links, or has bad JSON-LD)
+        run: python3 scripts/check_seo.py --publish
       - name: Commit and push to main (Vercel deploys on push)
         id: push
         run: |
