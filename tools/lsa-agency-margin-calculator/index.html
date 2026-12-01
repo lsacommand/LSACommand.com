@@ -17,7 +17,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Agency LSA Margin Calculator: Manual vs. Automated | LSA Command</title>
-  <meta name="description" content="Free calculator for agencies: what managing Google Local Services Ads earns per client once lead review, disputes and reporting hours are counted, with and without automation.">
+  <meta name="description" content="Free calculator for agencies: what managing Google Local Services Ads earns per client once lead review, credit checks and reporting hours are counted, with and without automation.">
   <link rel="canonical" href="https://lsacommand.com/tools/lsa-agency-margin-calculator/">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="website">
@@ -43,7 +43,7 @@
       "@id": "https://lsacommand.com/tools/lsa-agency-margin-calculator/#tool",
       "name": "Agency LSA margin calculator",
       "url": "https://lsacommand.com/tools/lsa-agency-margin-calculator/",
-      "description": "Free calculator for agencies: what managing Google Local Services Ads earns per client once lead review, disputes and reporting hours are counted, with and without automation.",
+      "description": "Free calculator for agencies: what managing Google Local Services Ads earns per client once lead review, credit checks and reporting hours are counted, with and without automation.",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Any",
       "isAccessibleForFree": true,
@@ -66,7 +66,7 @@
           "name": "How many hours does LSA management take per client?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It depends mostly on lead volume. Reviewing and rating leads by hand scales with every call and message, while disputes and reporting are closer to a fixed monthly cost."
+            "text": "It depends mostly on lead volume. Reviewing and rating leads by hand scales with every call and message, while credit checks and reporting are closer to a fixed monthly cost."
           }
         },
         {
@@ -113,7 +113,7 @@
   ]
 }</script>
   <meta property="og:title" content="Agency LSA Margin Calculator: Manual vs. Automated">
-  <meta property="og:description" content="See what managing Google LSA really earns per client once lead review, disputes and reporting hours are counted, with and without automation.">
+  <meta property="og:description" content="See what managing Google LSA really earns per client once lead review, credit checks and reporting hours are counted, with and without automation.">
   <meta property="og:image" content="https://lsacommand.com/images/og/tools-lsa-agency-margin-calculator.png">
   <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/tools-lsa-agency-margin-calculator.png">
   <meta property="og:image:type" content="image/png">
@@ -122,7 +122,7 @@
   <meta property="og:image:alt" content="Share image: What does each LSA client really earn? Count the hours, compare manual vs. automated. Button: Run the calculator.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Agency LSA Margin Calculator: Manual vs. Automated">
-  <meta name="twitter:description" content="See what managing Google LSA really earns per client once lead review, disputes and reporting hours are counted, with and without automation.">
+  <meta name="twitter:description" content="See what managing Google LSA really earns per client once lead review, credit checks and reporting hours are counted, with and without automation.">
   <meta name="twitter:image" content="https://lsacommand.com/images/og/tools-lsa-agency-margin-calculator.png">
   <meta name="twitter:image:alt" content="Share image: What does each LSA client really earn? Count the hours, compare manual vs. automated. Button: Run the calculator.">
 </head>
@@ -152,12 +152,12 @@
 </div></fieldset>
 <fieldset><legend>Time per client today <small>Done by hand.</small></legend><div class="fields">
 <div class="field"><label for="minPerLeadManual">Review and rate each lead <span class="sr-only">(min/lead)</span></label><div class="input-wrap"><input id="minPerLeadManual" name="minPerLeadManual" type="number" inputmode="decimal" min="0" step="any" value="8" aria-describedby="minPerLeadManual-hint"><span class="unit post" aria-hidden="true">min/lead</span></div><p class="hint" id="minPerLeadManual-hint">Listening to the call and filling in Google’s lead feedback survey. Our own hours-saved model uses about 3 minutes per call plus 5 per survey.</p></div>
-<div class="field"><label for="disputeHrsManual">Disputes and credits <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="disputeHrsManual" name="disputeHrsManual" type="number" inputmode="decimal" min="0" step="any" value="1" aria-describedby="disputeHrsManual-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="disputeHrsManual-hint">Finding invalid leads and tracking credits.</p></div>
+<div class="field"><label for="disputeHrsManual">Credit checks <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="disputeHrsManual" name="disputeHrsManual" type="number" inputmode="decimal" min="0" step="any" value="1" aria-describedby="disputeHrsManual-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="disputeHrsManual-hint">Checking charge status and following up on credits.</p></div>
 <div class="field"><label for="reportHrsManual">Client reporting <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="reportHrsManual" name="reportHrsManual" type="number" inputmode="decimal" min="0" step="any" value="2" aria-describedby="reportHrsManual-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="reportHrsManual-hint">Pulling numbers and building the monthly report.</p></div>
 </div></fieldset>
 <fieldset><legend>Time per client with LSA Command <small>Placeholders, not measured results. Change them to what you’d expect.</small></legend><div class="fields">
 <div class="field"><label for="minPerLeadAuto">Spot-check each lead <span class="sr-only">(min/lead)</span></label><div class="input-wrap"><input id="minPerLeadAuto" name="minPerLeadAuto" type="number" inputmode="decimal" min="0" step="any" value="1" aria-describedby="minPerLeadAuto-hint"><span class="unit post" aria-hidden="true">min/lead</span></div><p class="hint" id="minPerLeadAuto-hint">Leads arrive already noted and rated.</p></div>
-<div class="field"><label for="disputeHrsAuto">Disputes and credits <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="disputeHrsAuto" name="disputeHrsAuto" type="number" inputmode="decimal" min="0" step="any" value="0.25" aria-describedby="disputeHrsAuto-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="disputeHrsAuto-hint">Reviewing flagged leads.</p></div>
+<div class="field"><label for="disputeHrsAuto">Credit checks <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="disputeHrsAuto" name="disputeHrsAuto" type="number" inputmode="decimal" min="0" step="any" value="1" aria-describedby="disputeHrsAuto-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="disputeHrsAuto-hint">The same as by hand. LSA Command does not handle credits.</p></div>
 <div class="field"><label for="reportHrsAuto">Client reporting <span class="sr-only">(hrs/mo)</span></label><div class="input-wrap"><input id="reportHrsAuto" name="reportHrsAuto" type="number" inputmode="decimal" min="0" step="any" value="0.5" aria-describedby="reportHrsAuto-hint"><span class="unit post" aria-hidden="true">hrs/mo</span></div><p class="hint" id="reportHrsAuto-hint">Reviewing and sending the monthly report.</p></div>
 </div>
 <p class="fixed-cost" style="margin-top:16px"><strong>LSA Command:</strong> $200 per month per client, our published agency price. Every feature included, no setup fee.</p></fieldset>
@@ -167,18 +167,18 @@
       <section class="results" aria-labelledby="results-title" aria-live="polite">
         <h2 id="results-title">Your LSA margin</h2>
         <p class="headline-label">Monthly margin change with LSA Command</p>
-        <p class="headline" id="am-net">+$421</p>
-        <p class="headline-sub"><span id="am-net-year">+$5,050</span> a year, labor and tools only</p>
+        <p class="headline" id="am-net">+$158</p>
+        <p class="headline-sub"><span id="am-net-year">+$1,900</span> a year, labor and tools only</p>
         <table class="compare-table">
           <thead><tr><th scope="col"><span class="sr-only">Line</span></th><th scope="col">Manual</th><th scope="col">With LSA Command</th></tr></thead>
           <tbody>
             <tr><td>Fee revenue</td><td id="am-rev-m">$5,000</td><td id="am-rev-a">$5,000</td></tr>
-            <tr><td>LSA hours a month</td><td id="am-hrs-m">83.3</td><td id="am-hrs-a">14.2</td></tr>
-            <tr><td>Labor cost</td><td id="am-lab-m">$2,917</td><td id="am-lab-a">$496</td></tr>
+            <tr><td>LSA hours a month</td><td id="am-hrs-m">83.3</td><td id="am-hrs-a">21.7</td></tr>
+            <tr><td>Labor cost</td><td id="am-lab-m">$2,917</td><td id="am-lab-a">$758</td></tr>
             <tr><td>LSA Command</td><td>-</td><td id="am-tool">$2,000</td></tr>
-            <tr><td>Margin</td><td id="am-mar-m">$2,083</td><td id="am-mar-a">$2,504</td></tr>
-            <tr><td>Margin %</td><td id="am-pct-m">41.7%</td><td id="am-pct-a">50.1%</td></tr>
-            <tr><td>Minimum fee per client</td><td id="am-floor-m">$583</td><td id="am-floor-a">$499</td></tr>
+            <tr><td>Margin</td><td id="am-mar-m">$2,083</td><td id="am-mar-a">$2,242</td></tr>
+            <tr><td>Margin %</td><td id="am-pct-m">41.7%</td><td id="am-pct-a">44.8%</td></tr>
+            <tr><td>Minimum fee per client</td><td id="am-floor-m">$583</td><td id="am-floor-a">$552</td></tr>
           </tbody>
         </table>
         <p class="callout" id="am-verdict"></p>
@@ -190,14 +190,14 @@
       <div class="article-body">
 <h2 id="how-to-read">How to read this</h2>
 <ul>
-<li><strong>Margin here is narrow on purpose.</strong> It’s your management fee minus the LSA work this page counts: lead review and rating, disputes and credits, and reporting, plus LSA Command where it applies. Ad spend, onboarding, client calls and your other overhead aren’t in it.</li>
+<li><strong>Margin here is narrow on purpose.</strong> It’s your management fee minus the LSA work this page counts: lead review and rating, credit checks, and reporting, plus LSA Command where it applies. Ad spend, onboarding, client calls and your other overhead aren’t in it.</li>
 <li><strong>Break-even is the honest test.</strong> LSA Command costs $200 per month per client, so on labor alone it pays for itself only when it saves at least $200 ÷ your hourly cost in hours per client each month. Below that, your manual process is cheaper, and the calculator says so.</li>
 <li><strong>Lead volume drives almost everything.</strong> Review time scales with leads, so low-volume clients rarely justify automation on labor alone, and high-volume clients usually do.</li>
 <li><strong>Freed hours are only worth money if you use them</strong>, for more clients on the same team or fewer contractor hours.</li>
 <li><strong>The minimum fee line</strong> is the floor from our pricing method: (hours × loaded hourly cost + tools per client) ÷ (1 − target margin). Pricing below it loses money at your real hours.</li>
 </ul>
 <h2 id="not-counted">What the labor math leaves out</h2>
-<p>Some of what clients pay an agency for doesn’t fit in an hour count: calls answered when the client’s team doesn’t pick up, instant lead notifications, notes on every lead, and blocked robocalls. Missed calls also cost the client money directly; the <a href="/tools/lsa-missed-call-calculator/">missed-call cost calculator</a> puts a number on that. If your result is close to break-even, those are what decide it, and they’re worth weighing against client churn.</p>
+<p>Some of what clients pay an agency for doesn’t fit in an hour count: calls answered when the client’s team doesn’t pick up, instant lead notifications, notes on every lead, and most robocalls blocked. Missed calls also cost the client money directly; the <a href="/tools/lsa-missed-call-calculator/">missed-call cost calculator</a> puts a number on that. If your result is close to break-even, those are what decide it, and they’re worth weighing against client churn.</p>
 <h2 id="assumptions">Assumptions</h2>
 <ul>
 <li>Every client has the same lead count and the same time per task. Use averages across your book.</li>
@@ -206,7 +206,7 @@
 <li>Nothing you type leaves your browser. “Copy link” puts the numbers in the part of the link after the #, which isn’t sent to any server.</li>
 </ul>
 <h2 id="faq">Frequently asked questions</h2>
-<div class="faq"><details><summary>How many hours does LSA management take per client?</summary><p>It depends mostly on lead volume. Reviewing and rating leads by hand scales with every call and message, while disputes and reporting are closer to a fixed monthly cost. Enter your own times above to see the total for your book.</p></details><details><summary>What should an agency charge for LSA management?</summary><p>Start from your cost to serve. A simple floor is (hours per month × loaded hourly cost + tools per client) ÷ (1 − target margin). The calculator shows that floor for both the manual and the automated setup.</p></details><details><summary>What does LSA Command cost agencies?</summary><p>$200 per month per client, with every feature included and no setup fee. LSA Command is sold only through marketing agencies.</p></details></div>
+<div class="faq"><details><summary>How many hours does LSA management take per client?</summary><p>It depends mostly on lead volume. Reviewing and rating leads by hand scales with every call and message, while credit checks and reporting are closer to a fixed monthly cost. Enter your own times above to see the total for your book.</p></details><details><summary>What should an agency charge for LSA management?</summary><p>Start from your cost to serve. A simple floor is (hours per month × loaded hourly cost + tools per client) ÷ (1 − target margin). The calculator shows that floor for both the manual and the automated setup.</p></details><details><summary>What does LSA Command cost agencies?</summary><p>$200 per month per client, with every feature included and no setup fee. LSA Command is sold only through marketing agencies.</p></details></div>
 <section class="cta-box" id="book"><h2>Check the math on your own client book.</h2><p>Book a 30-min call with our team. Bring your client count and how your team handles lead review today, and we’ll walk through what LSA Command automates for each client at $200 a month, and what it doesn’t.</p><a class="button" href="https://lsacommand.com/book/" data-cta="cta_box">Book a 30-min call</a></section>
 <aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/tools/lsa-missed-call-calculator/">LSA missed-call cost calculator</a></li><li><a href="/tools/lsa-budget-calculator/">LSA budget calculator</a></li><li><a href="/blog/lsa-reporting-software-agencies/">LSA reporting software for agencies</a></li><li><a href="/blog/multi-account-lsa-software-agencies/">Managing LSA across many client accounts</a></li></ul></aside>
       </div>
@@ -214,7 +214,7 @@
   </main>
   <footer class="site-footer"><div class="container">
     <nav aria-label="Free tools"><a href="/tools/lsa-missed-call-calculator/">Missed-call cost calculator</a><a href="/tools/lsa-agency-margin-calculator/">Agency LSA margin calculator</a><a href="/tools/lsa-budget-calculator/">LSA budget calculator</a><a href="/tools/lsa-account-health-grader/">LSA account health grader</a><a href="/tools/lsa-lead-dispute-helper/">LSA lead dispute helper</a></nav>
-    <nav aria-label="Features"><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/lsa-lead-disputes/">Lead disputes &amp; credits</a><a href="/lsa-service-area/">Service area targeting</a></nav>
+    <nav aria-label="Features"><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/lsa-service-area/">Service area targeting</a></nav>
     <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a href="/resources/">Resources</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
     <p>© 2026 LSA Command. All rights reserved. Google and Google Local Service Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
   </div></footer>
