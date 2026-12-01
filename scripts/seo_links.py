@@ -5,9 +5,12 @@
 2. Rewrites the "Latest guides" row (between AUTO-LATEST markers) in the homepage footer: the 6 newest posts
    from blog/index.html plus the /local-service-ads/ guide. The homepage is the page Google crawls most.
 3. Adds any live page missing from sitemap.xml and sets <lastmod> to today (ET) for every page this run changed.
+4. Pins from scripts/link_pins.json: extra links from chosen (already indexed) pages to posts that need a push.
+   Posts get them first in their More LSA guides block; other pages get a "Popular LSA guides" block
+   (between LINK-PINS markers); pins on index.html join the homepage footer row.
 Titles and order come from the cards in blog/index.html (newest first). Idempotent: a second run changes nothing.
 Usage: python3 scripts/seo_links.py [YYYY-MM-DD]   (date override for tests)"""
-import html, re, sys
+import html, json, re, sys
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -18,6 +21,7 @@ STOP = set("a an and the for to of in on with how what why your you is are it it
            "google local service services ads ad lsa guide agencies agency 2026 which should get lead leads client clients every "
            "here when where who will our their them they need want more most into than also just".split())
 R_START, R_END = "<!-- AUTO-RELATED START (scripts/seo_links.py) -->", "<!-- AUTO-RELATED END -->"
+P_START, P_END = "<!-- LINK-PINS START (scripts/seo_links.py, scripts/link_pins.json) -->", "<!-- LINK-PINS END -->"
 L_START, L_END = "<!-- AUTO-LATEST START (scripts/seo_links.py) -->", "<!-- AUTO-LATEST END -->"
 
 def cards():
@@ -73,20 +77,34 @@ def block(slugs, by):
     return (f'{R_START}\n          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p>'
             f'<ul>{li}</ul><p><a href="/blog/">All Google LSA guides</a></p></aside>\n          {R_END}')
 
-def put_related(f, blk):
+def put_related(f, blk, start=R_START, end=R_END):
     t = f.read_text()
-    if R_START in t:
-        new = re.sub(re.escape(R_START) + r".*?" + re.escape(R_END), lambda m: blk, t, flags=re.S)
+    if start in t:
+        new = re.sub(re.escape(start) + r".*?" + re.escape(end), lambda m: blk, t, flags=re.S)
     else:
         ms = list(re.finditer(r"\n(\s*)</div>\s*</div>\s*</article>", t))
-        if not ms: print("NO INSERT POINT", f); return False
-        i = ms[-1].start(); new = t[:i] + "\n          " + blk + t[i:]
+        if ms: i = ms[-1].start()
+        else:  # pages without the article layout: after the last aside in <main>, else just before </main>
+            mi = t.rfind("</main>")
+            if mi < 0: print("NO INSERT POINT", f); return False
+            ai = t.rfind("</aside>", 0, mi); i = ai + len("</aside>") if ai >= 0 else mi
+        new = t[:i] + "\n          " + blk + t[i:]
     if new != t: f.write_text(new); return True
     return False
 
-def put_latest(posts, by):
+def pins():
+    f = ROOT/"scripts/link_pins.json"
+    return json.loads(f.read_text()).get("pins", {}) if f.exists() else {}
+
+def pin_block(slugs, by):
+    li = "".join(f'<li><a href="/blog/{s}/">{by[s]["title"]}</a></li>' for s in slugs)
+    return (f'{P_START}\n          <aside class="related" aria-label="Popular LSA guides"><p class="eyebrow">Popular LSA guides</p>'
+            f'<ul>{li}</ul></aside>\n          {P_END}')
+
+def put_latest(posts, by, extra=()):
     f = ROOT/"index.html"; t = f.read_text()
-    links = "".join(f'\n                <a href="/blog/{p["slug"]}/" class="hover:text-teal hover:underline">{p["title"].split(":")[0]}</a>' for p in posts[:LATEST])
+    show = posts[:LATEST] + [by[s] for s in extra if s in by and by[s] not in posts[:LATEST]]
+    links = "".join(f'\n                <a href="/blog/{p["slug"]}/" class="hover:text-teal hover:underline">{p["title"].split(":")[0]}</a>' for p in show)
     blk = (f'{L_START}\n            <nav aria-label="Latest guides" class="flex flex-wrap justify-center gap-x-6 gap-y-2 mb-4">'
            f'\n                <a href="/local-service-ads/" class="hover:text-teal hover:underline">Local Service Ads guide</a>{links}'
            f'\n            </nav>\n            {L_END}')
@@ -115,7 +133,17 @@ def sitemap(changed_urls, posts):
 if __name__ == "__main__":
     posts = cards()
     rel, by = related(posts)
+    P = {k: [s for s in v if s in by] for k, v in pins().items()}
+    for k, v in pins().items():
+        for s in v:
+            if s not in by: print("PIN TARGET NOT LIVE (skipped)", k, s)
     changed = []
+    for src, slugs in P.items():
+        m = re.fullmatch(r"blog/([^/]+)/index\.html", src)
+        if m and m.group(1) in rel:  # pinned links go first in the post's own block
+            rel[m.group(1)] = [s for s in slugs if s != m.group(1)] + [s for s in rel[m.group(1)] if s not in slugs]
+        elif src != "index.html" and (ROOT/src).exists() and slugs:
+            if put_related(ROOT/src, pin_block(slugs, by), P_START, P_END): changed.append(url_of(ROOT/src))
     for p in posts:
         f = ROOT/"blog"/p["slug"]/"index.html"
         if put_related(f, block(rel[p["slug"]], by)): changed.append(url_of(f))
@@ -123,6 +151,6 @@ if __name__ == "__main__":
     if hub.exists():
         hub_slugs = [p["slug"] for p in posts if p["cat"] != "Agency guides"][:3] + [p["slug"] for p in posts if p["cat"] == "Agency guides"][:2]
         if put_related(hub, block(hub_slugs, by)): changed.append(url_of(hub))
-    if put_latest(posts, by): changed.append(SITE + "/")
+    if put_latest(posts, by, P.get("index.html", [])): changed.append(SITE + "/")
     sitemap(changed, posts)
     print(f"seo_links: {len(posts)} posts, {len(changed)} pages changed, lastmod {TODAY}")

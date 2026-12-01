@@ -2,9 +2,10 @@
 """Indexing guardrail. Exits 1 (fails the GitHub run, which emails the repo owner) if any live post could be missed by Google.
 Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blog/, has the AUTO-RELATED block,
   gets >= 3 internal links from other pages, has a self canonical and no noindex; every sitemap URL exists;
-  robots.txt allows crawling and lists the sitemap; vercel.json sets no X-Robots-Tag; the homepage footer lists the newest post.
+  robots.txt allows crawling and lists the sitemap; vercel.json sets no X-Robots-Tag; the homepage footer lists the newest post;
+  every JSON-LD block parses and VideoObject/Article fields and dates pass (see structured_data).
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
-  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--live [slug ...]]"""
+  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--live [slug ...]]"""
 import json, re, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path.cwd(); SITE = "https://lsacommand.com"; errs = []
@@ -35,6 +36,36 @@ def repo():
         f = ROOT/(rel + "index.html" if rel == "" or rel.endswith("/") else rel)
         if not f.exists(): err(f"sitemap lists {l} but {f.relative_to(ROOT)} does not exist")
     if len(set(locs)) != len(locs): err("sitemap.xml has duplicate URLs")
+    # Every internal page link on a live page must resolve (catches links to unpublished, scheduled or removed pages).
+    redirects = [r["source"] for r in json.loads((ROOT/"vercel.json").read_text()).get("redirects", []) if "has" not in r]
+    def resolves(path):
+        if any(path == r or (r.endswith("/:path*") and path.startswith(r[:-len(":path*")])) for r in redirects): return True
+        f = ROOT/path.lstrip("/")
+        return f.is_file() or (f/"index.html").is_file()
+    for pg, t in pages.items():
+        for l in links(t):
+            if l.startswith("/") and not l.startswith("//") and not resolves(l.split("#")[0]):
+                err(f"{pg.relative_to(ROOT)} links to {l}, which is not a live page (unpublished, removed or typo)")
+    # Scheduled posts: each link must be live already or go to a post scheduled no later than this one,
+    # so a publish never ships a link to a page that is not out yet.
+    serr = (lambda m: print("WARN", m)) if "--publish" in sys.argv else err  # never block today's publish over a future post
+    sp = ROOT/"_scheduled/schedule.json"
+    if sp.exists():
+        sched = json.loads(sp.read_text()); when = {i["to"].strip("/").split("/")[-1]: i["publish_at"] for i in sched}
+        for i in sched:
+            f = ROOT/i["from"]/"index.html"
+            if not f.exists(): continue
+            for l in links(f.read_text()):
+                l = l.split("#")[0]
+                if not l.startswith("/") or l.startswith("//") or resolves(l): continue
+                m = re.match(r"/blog/([^/]+)/(.*)$", l)
+                if m and m.group(1) in when:  # a scheduled post (itself or another): file must exist in its folder
+                    src = next(x["from"] for x in sched if x["to"].strip("/").split("/")[-1] == m.group(1))
+                    g = ROOT/src/m.group(2)  # images may sit as <name>.b64 until publish decodes them
+                    if not (g.is_file() or g.with_name(g.name + ".b64").is_file() or (g/"index.html").is_file()): sserr(f"{i['from']} links to {l}, which does not exist in {src}")
+                    elif when[m.group(1)] > i["publish_at"]:
+                        sserr(f"{i['from']} ({i['publish_at'][:10]}) links to {l}, which publishes later ({when[m.group(1)][:10]})")
+                else: sserr(f"{i['from']} links to {l}, which is neither live nor scheduled")
     rb = (ROOT/"robots.txt").read_text()
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt has no Sitemap line")
     if re.search(r"(?im)^Disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site")
@@ -44,6 +75,45 @@ def repo():
     if not m: err("homepage has no AUTO-LATEST block")
     elif newest and newest.group(1) not in m.group(0): err(f"homepage latest guides do not include {newest.group(1)}")
     print(f"check_seo repo: {len(posts)} posts, {len(locs)} sitemap URLs, {len(errs)} problems")
+
+TZ_RE = re.compile(r"^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d+)?)?(Z|[+-]\d\d:\d\d)$")
+ARTICLE_TYPES = {"Article", "BlogPosting", "NewsArticle", "TechArticle"}
+def _nodes(o):
+    if isinstance(o, dict):
+        yield o
+        for v in o.values(): yield from _nodes(v)
+    elif isinstance(o, list):
+        for v in o: yield from _nodes(v)
+def _types(n):
+    t = n.get("@type", []); return set(t if isinstance(t, list) else [t])
+
+def structured_data():
+    """JSON-LD guardrail: every block parses; VideoObject has name, description, thumbnailUrl, uploadDate with
+    timezone, and embedUrl or contentUrl; Article/BlogPosting has datePublished, and every date has a timezone.
+    Checks live pages and _scheduled/ posts (so a post is fixed before it publishes)."""
+    files = [p for p in ROOT.rglob("*.html") if not ({".git", "node_modules"} & set(p.parts))]
+    blocks = 0
+    for f in sorted(files):
+        rel = f.relative_to(ROOT).as_posix()
+        # In the publish run (--publish), a future post's problem warns instead of blocking today's publish;
+        # the push/PR check (no flag) still fails on it, and the post is checked again once it is live.
+        e = (lambda m: print("WARN", m)) if ("--publish" in sys.argv and rel.startswith("_scheduled/")) else err
+        for m in re.finditer(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", f.read_text(), re.S):
+            blocks += 1
+            try: data = json.loads(m.group(1))
+            except Exception as e: e(f"{rel}: JSON-LD does not parse ({e})"); continue
+            roots = data if isinstance(data, list) else [data]
+            top = {id(r) for r in roots} | {id(g) for r in roots if isinstance(r, dict) for g in r.get("@graph", []) if isinstance(g, dict)}
+            for n in _nodes(data):  # top = page-level nodes; nested references (hasPart, itemListElement) only need valid dates
+                ty = _types(n)
+                for k in ("uploadDate", "datePublished", "dateModified"):
+                    if k in n and not TZ_RE.match(str(n[k])): e(f"{rel}: {'/'.join(sorted(ty)) or 'node'} {k} '{n[k]}' needs full ISO 8601 with timezone")
+                if "VideoObject" in ty:
+                    for k in ("name", "description", "thumbnailUrl", "uploadDate"):
+                        if not n.get(k): e(f"{rel}: VideoObject missing {k}")
+                    if not (n.get("embedUrl") or n.get("contentUrl")): e(f"{rel}: VideoObject needs embedUrl or contentUrl")
+                if ty & ARTICLE_TYPES and id(n) in top and not n.get("datePublished"): e(f"{rel}: {'/'.join(sorted(ty & ARTICLE_TYPES))} missing datePublished")
+    print(f"check_seo structured data: {blocks} JSON-LD blocks in {len(files)} files")
 
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
@@ -74,5 +144,5 @@ def live(slugs):
 
 if __name__ == "__main__":
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo()
+    else: repo(); structured_data()
     sys.exit(1 if errs else 0)

@@ -1,0 +1,16 @@
+{
+  "_why": "Extra internal links from pages Google already indexes and shows (Search Console, Dec 1, 2026) to posts it has not indexed yet. seo_links.py adds them: to the More LSA guides block on posts, a Popular LSA guides block on other pages, and the homepage footer Latest guides row. Remove a slug once Search Console shows it indexed and ranking.",
+  "pins": {
+    "index.html": ["how-to-rank-higher-google-local-services-ads", "local-services-ads-not-eligible-verification", "local-services-ads-api", "google-local-services-ads-real-estate-agents", "lsa-vs-google-ads-for-agencies"],
+    "industries/hvac/index.html": ["how-to-rank-higher-google-local-services-ads", "local-services-ads-not-eligible-verification"],
+    "industries/plumbers/index.html": ["how-to-rank-higher-google-local-services-ads", "local-services-ads-not-eligible-verification"],
+    "industries/electricians/index.html": ["how-to-rank-higher-google-local-services-ads", "local-services-ads-not-eligible-verification"],
+    "tools/lsa-budget-calculator/index.html": ["lsa-vs-google-ads-for-agencies", "local-services-ads-api"],
+    "blog/google-local-services-ads-cost/index.html": ["how-to-rank-higher-google-local-services-ads", "lsa-vs-google-ads-for-agencies", "google-local-services-ads-real-estate-agents"],
+    "blog/local-services-ads-background-check-verification/index.html": ["local-services-ads-not-eligible-verification", "how-to-rank-higher-google-local-services-ads"],
+    "blog/local-services-ads-manager-account/index.html": ["local-services-ads-api", "lsa-vs-google-ads-for-agencies", "local-services-ads-not-eligible-verification"],
+    "blog/lsa-missed-call-charges/index.html": ["local-services-ads-not-eligible-verification", "how-to-rank-higher-google-local-services-ads"],
+    "blog/white-label-local-services-ads-agencies/index.html": ["local-services-ads-api", "lsa-vs-google-ads-for-agencies", "google-local-services-ads-real-estate-agents"],
+    "blog/local-services-ads-not-showing/index.html": ["google-local-services-ads-real-estate-agents", "how-to-rank-higher-google-local-services-ads"]
+  }
+}
