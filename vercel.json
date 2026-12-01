@@ -179,6 +179,11 @@
       "permanent": true
     },
     {
+      "source": "/lsa-reviews/",
+      "destination": "/blog/how-to-rank-higher-google-local-services-ads/",
+      "permanent": true
+    },
+    {
       "source": "/lsa-reviews/:path*",
       "destination": "/blog/how-to-rank-higher-google-local-services-ads/",
       "permanent": true
