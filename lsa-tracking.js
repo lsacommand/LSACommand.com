@@ -15,11 +15,9 @@
  * Events sent from /book/ and /booked/ (see those pages):
  *   generate_lead + booking_complete : a booking is confirmed (mark generate_lead as a key event).
  *
- * Attribution carried to /book/ (and from there into the calendar's booking record):
- *   - First-touch UTMs (utm_source, utm_medium, utm_campaign, utm_content, utm_term) are kept in
- *     localStorage for 90 days, across pages and visits. We never invent UTMs for untagged visits.
- *   - post_slug (the blog post or page the CTA was on) and cta_position are added to the /book/ link
- *     on click and saved in localStorage, so a completed booking is credited to the originating post.
+ * First and last campaign touches are kept for 90 days in localStorage, with sessionStorage
+ * as a fallback. Untagged traffic from YouTube and X uses a source derived from the referrer host.
+ * CTA location and post slug are carried separately to the booking page.
  */
 (function () {
   'use strict';
@@ -27,12 +25,25 @@
   var BOOKING_PATTERN = /^(https?:\/\/(www\.)?lsacommand\.com)?\/(book|discovery)\/?(\?|#|$)/;
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
   var FIRST_TOUCH_KEY = 'lsa-first-touch-v2';
+  var LAST_TOUCH_KEY = 'lsa-last-touch-v1';
   var ORIGIN_KEY = 'lsa-book-origin';
   var NINETY_DAYS = 90 * 24 * 60 * 60 * 1000;
 
-  function store() { try { return window.localStorage; } catch (_) { return null; } }
-  function readJSON(key) { var s = store(); if (!s) return null; try { return JSON.parse(s.getItem(key) || 'null'); } catch (_) { return null; } }
-  function writeJSON(key, value) { var s = store(); if (!s) return; try { s.setItem(key, JSON.stringify(value)); } catch (_) {} }
+  function readJSON(key) {
+    for (var name of ['localStorage', 'sessionStorage']) {
+      try {
+        var value = window[name].getItem(key);
+        if (value !== null) return JSON.parse(value);
+      } catch (_) {}
+    }
+    return null;
+  }
+
+  function writeJSON(key, value) {
+    for (var name of ['localStorage', 'sessionStorage']) {
+      try { window[name].setItem(key, JSON.stringify(value)); return; } catch (_) {}
+    }
+  }
 
   // post_slug: the blog slug on /blog/<slug>/, otherwise a short page key (home, pricing, agencies...).
   function postSlug(pathname) {
@@ -44,24 +55,88 @@
   }
   window.lsaPostSlug = postSlug;
 
-  // First-touch UTMs: saved once, kept 90 days, never overwritten by a later untagged visit.
-  var firstTouch = readJSON(FIRST_TOUCH_KEY);
-  if (firstTouch && (!firstTouch.ts || Date.now() - firstTouch.ts > NINETY_DAYS)) firstTouch = null;
-  try {
-    var here = new URLSearchParams(window.location.search);
-    if (!firstTouch && here.get('utm_source')) {
-      firstTouch = { ts: Date.now(), landing: postSlug() };
-      UTM_KEYS.forEach(function (k) { var v = here.get(k); if (v) firstTouch[k] = v.slice(0, 100); });
+  function campaignValue(value) {
+    // Accept campaign labels and omit values shaped like email addresses, URLs or phone numbers.
+    if (typeof value !== 'string') return '';
+    value = value.trim();
+    if (!/^[a-z0-9][a-z0-9 _-]{0,99}$/i.test(value) || /^\d[\d _-]{6,}$/.test(value)) return '';
+    return value;
+  }
+
+  function campaignSource(value) {
+    var source = value.toLowerCase();
+    if (/^(youtube|(?:www\.|m\.)?youtube\.com|youtu\.be)$/.test(source)) return 'youtube';
+    if (/^(x|(?:www\.|mobile\.)?(?:x\.com|twitter(?:\.com)?)|t\.co)$/.test(source)) return 'x';
+    return campaignValue(value);
+  }
+
+  function utms(params) {
+    var values = {};
+    UTM_KEYS.forEach(function (key) {
+      var raw = params[key] || '';
+      var value = key === 'utm_source' && typeof raw === 'string' ? campaignSource(raw.trim()) : campaignValue(raw);
+      if (value) values[key] = value;
+    });
+    return values;
+  }
+
+  function referrerSource() {
+    try {
+      var host = new URL(document.referrer).hostname;
+      if (/(^|\.)(youtube\.com|youtu\.be)$/.test(host)) return 'youtube';
+      if (/(^|\.)(x\.com|t\.co|twitter\.com)$/.test(host)) return 'x';
+    } catch (_) {}
+    return '';
+  }
+
+  function recentTouch(key) {
+    var touch = readJSON(key);
+    return touch && touch.ts && Date.now() - touch.ts <= NINETY_DAYS ? touch : null;
+  }
+
+  var here = new URLSearchParams(window.location.search);
+  var firstTouch = recentTouch(FIRST_TOUCH_KEY);
+  var lastTouch = recentTouch(LAST_TOUCH_KEY) || firstTouch;
+  var incoming = utms(Object.fromEntries(UTM_KEYS.map(function (key) { return [key, here.get(key)]; })));
+  if (!UTM_KEYS.some(function (key) { return here.has(key); })) {
+    var source = referrerSource();
+    if (source) incoming.utm_source = source;
+  }
+  if (Object.keys(incoming).length) {
+    lastTouch = Object.assign({ ts: Date.now(), landing: postSlug() }, incoming);
+    writeJSON(LAST_TOUCH_KEY, lastTouch);
+    if (!firstTouch) {
+      firstTouch = lastTouch;
       writeJSON(FIRST_TOUCH_KEY, firstTouch);
     }
-  } catch (_) {}
+  }
+
+  function attribution() {
+    var first = utms(firstTouch || {});
+    var last = utms(lastTouch || {});
+    var params = Object.assign({}, last);
+    UTM_KEYS.forEach(function (key) {
+      if (first[key]) params['first_' + key] = first[key];
+      if (last[key]) params['last_' + key] = last[key];
+    });
+    return params;
+  }
+
+  window.lsaGetBookingAttribution = function () {
+    var origin = readJSON(ORIGIN_KEY);
+    if (origin && Date.now() - origin.ts > 864e5) origin = null;
+    return Object.assign(attribution(), {
+      post_slug: campaignValue(here.get('post_slug') || (origin && origin.post_slug)) || (document.referrer ? 'unknown_referrer' : 'direct'),
+      cta_position: campaignValue(here.get('cta_position') || (origin && origin.cta_position)) || 'direct'
+    });
+  };
 
   function send(name, params) {
     params.post_slug = params.post_slug || postSlug();
     params.page_path = window.location.pathname;
     params.link_location = params.cta_location;
     params.transport_type = 'beacon';
-    if (firstTouch) UTM_KEYS.forEach(function (k) { if (firstTouch[k]) params['first_' + k] = firstTouch[k]; });
+    Object.assign(params, attribution());
     if (typeof window.gtag === 'function') window.gtag('event', name, params);
   }
 
@@ -80,13 +155,12 @@
     return 'inline';
   }
 
-  // Booking link: add post_slug + cta_position (and first-touch UTMs) so /book/ and the calendar get them.
+  // Keep CTA context separate from UTMs so internal navigation never creates a campaign touch.
   function decorate(link, slug, position) {
     var url;
     try { url = new URL(link.href, window.location.href); } catch (_) { return; }
     url.searchParams.set('post_slug', slug);
     url.searchParams.set('cta_position', position);
-    if (firstTouch && !url.searchParams.get('utm_source')) UTM_KEYS.forEach(function (k) { if (firstTouch[k]) url.searchParams.set(k, firstTouch[k]); });
     link.href = url.toString();
   }
 

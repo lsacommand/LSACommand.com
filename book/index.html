@@ -27,40 +27,22 @@
         window.LSA_CALENDAR_READY = true;
         // ===========================================================================================
         (function () {
-            var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
             var SENT_KEY = 'lsa-booking-sent';
+            var attr;
             function readJSON(k) { try { return JSON.parse(window.localStorage.getItem(k) || 'null'); } catch (_) { return null; } }
 
-            // 1. Attribution for this booking: URL params first, then what lsa-tracking.js saved.
-            var here = new URLSearchParams(window.location.search);
-            var first = readJSON('lsa-first-touch-v2');
-            if (first && first.ts && Date.now() - first.ts > 90 * 864e5) first = null;
-            var origin = readJSON('lsa-book-origin');
-            if (origin && origin.ts && Date.now() - origin.ts > 864e5) origin = null;
-            var attr = {
-                post_slug: here.get('post_slug') || (origin && origin.post_slug) || (document.referrer ? 'unknown_referrer' : 'direct'),
-                cta_position: here.get('cta_position') || (origin && origin.cta_position) || 'direct'
-            };
-            UTM.forEach(function (k) { var v = here.get(k) || (first && first[k]); if (v) attr[k] = String(v).slice(0, 100); });
-            window.lsaBookingAttribution = attr;
-
-            // 2. Put them on this page's URL, and on the Cal.com iframe src (see frameSrc below).
-            try {
-                var u = new URL(window.location.href);
-                Object.keys(attr).forEach(function (k) { u.searchParams.set(k, attr[k]); });
-                window.history.replaceState(null, '', u.pathname + '?' + u.searchParams.toString() + u.hash);
-            } catch (_) {}
             function frameSrc() {
                 var url = new URL(window.LSA_BOOKING_EMBED_URL);
-                // Cal.com: attribution rides along as booking metadata, UTMs pass through as utm_* params.
-                url.searchParams.set('metadata[post_slug]', attr.post_slug);
-                url.searchParams.set('metadata[cta_position]', attr.cta_position);
-                UTM.forEach(function (k) { if (attr[k]) { url.searchParams.set(k, attr[k]); url.searchParams.set('metadata[' + k + ']', attr[k]); } });
+                Object.keys(attr).forEach(function (key) {
+                    if (key.indexOf('utm_') === 0) url.searchParams.set(key, attr[key]);
+                    url.searchParams.set('metadata[' + key + ']', attr[key]);
+                });
                 return url.toString();
             }
 
             // 3. Confirmed booking: fire booking_complete + generate_lead once, then go to /booked/.
             window.lsaBookingConfirmed = function (source) {
+                if (!attr) return;
                 var last = readJSON(SENT_KEY);
                 var dup = last && Date.now() - last < 30 * 60 * 1000;
                 var params = { method: 'walkthrough_booking', booking_source: source };
@@ -76,7 +58,8 @@
             };
             window.addEventListener('message', function (event) {
                 var host = (event.origin || '').replace(/^https?:\/\//, '');
-                if (!/(^|\.)cal\.com$/.test(host)) return;
+                var frame = document.getElementById('lsa-booking-frame');
+                if (!frame || event.source !== frame.contentWindow || !/(^|\.)cal\.com$/.test(host)) return;
                 var d = event.data;
                 var t = d && d.detail && d.detail.type || d && d.type;
                 if (d && d.originator === 'CAL' && (t === 'bookingSuccessful' || t === 'bookingSuccessfulV2')) window.lsaBookingConfirmed('calendar_postmessage');
@@ -90,7 +73,12 @@
                 if (!wrap || !frame) return;
                 if (!window.LSA_CALENDAR_READY) { wrap.hidden = true; if (fallback) fallback.hidden = false; return; }
                 if (frame.getAttribute('src')) return;
+                attr = window.lsaGetBookingAttribution ? window.lsaGetBookingAttribution() : {};
+                attr.post_slug = attr.post_slug || 'direct';
+                attr.cta_position = attr.cta_position || 'direct';
+                window.lsaBookingAttribution = attr;
                 frame.setAttribute('src', frameSrc());
+                if (typeof window.gtag === 'function') window.gtag('event', 'book_start', attr);
             }
             if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
         })();
