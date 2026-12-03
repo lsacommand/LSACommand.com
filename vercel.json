@@ -1,6 +1,18 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "buildCommand": "node decode-b64.mjs",
+  "headers": [
+    {
+      "source": "/guides/negative-keywords/how-to-add-negative-keywords.pdf",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
   "redirects": [
     {
       "source": "/:path(.*)",

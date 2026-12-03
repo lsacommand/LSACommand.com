@@ -2,7 +2,7 @@
 """Indexing guardrail. Exits 1 (fails the GitHub run, which emails the repo owner) if any live post could be missed by Google.
 Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blog/, has the AUTO-RELATED block,
   gets >= 3 internal links from other pages, has a self canonical and no noindex; every sitemap URL exists;
-  robots.txt allows crawling and lists the sitemap; vercel.json sets no X-Robots-Tag; the homepage footer lists the newest post;
+  robots.txt allows crawling and lists the sitemap; vercel.json may set X-Robots-Tag only on the noindex SOP PDF under /guides/negative-keywords/; the homepage footer lists the newest post;
   every JSON-LD block parses and VideoObject/Article fields and dates pass (see structured_data).
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
   With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--live [slug ...]]"""
@@ -41,7 +41,7 @@ def repo():
     def resolves(path):
         if any(path == r or (r.endswith("/:path*") and path.startswith(r[:-len(":path*")])) for r in redirects): return True
         f = ROOT/path.lstrip("/")
-        return f.is_file() or (f/"index.html").is_file()
+        return f.is_file() or (f/"index.html").is_file() or f.with_name(f.name + ".b64").is_file()
     for pg, t in pages.items():
         for l in links(t):
             if l.startswith("/") and not l.startswith("//") and not resolves(l.split("#")[0]):
@@ -69,7 +69,11 @@ def repo():
     rb = (ROOT/"robots.txt").read_text()
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt has no Sitemap line")
     if re.search(r"(?im)^Disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site")
-    if "x-robots-tag" in (ROOT/"vercel.json").read_text().lower(): err("vercel.json sets an X-Robots-Tag header")
+    allowed_xrobots = {"/guides/negative-keywords/how-to-add-negative-keywords.pdf"}
+    for rule in json.loads((ROOT/"vercel.json").read_text()).get("headers") or []:
+        keys = [h.get("key", "").lower() for h in rule.get("headers") or []]
+        if any(k == "x-robots-tag" for k in keys) and rule.get("source") not in allowed_xrobots:
+            err(f"vercel.json sets an X-Robots-Tag header on unexpected path {rule.get('source')}")
     newest = re.search(r'<section class="post-grid"[^>]*>\s*<article class="post-card"[^>]*>.*?href="(/blog/[^"]+)"', blog, re.S)
     m = re.search(r"AUTO-LATEST START.*?AUTO-LATEST END", home, re.S)
     if not m: err("homepage has no AUTO-LATEST block")
