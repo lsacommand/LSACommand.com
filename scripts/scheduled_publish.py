@@ -5,7 +5,8 @@ _scheduled/schedule.json lists posts: {"publish_at": ISO time with offset, "from
 A due post is moved into place, added to sitemap.xml and blog/index.html (and /blog/ lastmod bumped), and removed from the schedule.
 The workflow then runs scripts/seo_links.py (related links, homepage latest guides, lastmod) and scripts/check_seo.py (fails the run on any gap).
 A post that still contains VIDEO_ID_PENDING is HELD (not published) and reported. Any <file>.b64 in a post folder is decoded to <file> on publish.
-Also removes <!-- BLACK-FRIDAY-OFFER-START ... END --> blocks once the offer has ended (Dec 16, 2026 00:00 ET)."""
+Also removes <!-- BLACK-FRIDAY-OFFER-START ... END --> blocks once the offer has ended (Dec 16, 2026 00:00 ET).
+When a post in _scheduled/share-previews.json publishes, its /p/<token>/<slug>/ copy is removed and a 301 to the live URL is added to vercel.json."""
 import json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
@@ -52,4 +53,39 @@ if NOW >= BF_END:
         if ".git" in f.parts: continue
         t = f.read_text()
         if "BLACK-FRIDAY" in t and pat.search(t): f.write_text(pat.sub("", t)); changed.append(str(f.relative_to(ROOT)))
+
+# Retire shareable /p/<token>/<slug>/ previews once the matching post is live.
+# Mapping lives in _scheduled/ so it is not deployed (see .vercelignore).
+PREVIEW_MAP = ROOT/"_scheduled"/"share-previews.json"
+if changed and PREVIEW_MAP.exists():
+    published = {Path(c).name for c in changed if isinstance(c, str) and str(c).startswith("blog/")}
+    previews = json.loads(PREVIEW_MAP.read_text())
+    remain = []
+    vj_path = ROOT/"vercel.json"
+    vj = json.loads(vj_path.read_text()) if vj_path.exists() else {}
+    redirects = vj.setdefault("redirects", [])
+    vj_changed = False
+    for pr in previews:
+        if pr.get("slug") not in published:
+            remain.append(pr)
+            continue
+        dest_dir = ROOT/"p"/pr["token"]/pr["slug"]
+        if dest_dir.exists():
+            shutil.rmtree(dest_dir)
+        parent = dest_dir.parent
+        if parent.exists() and parent != ROOT/"p" and not any(parent.iterdir()):
+            parent.rmdir()
+        live = pr.get("live") or f"/blog/{pr['slug']}/"
+        src = pr.get("path") or f"/p/{pr['token']}/{pr['slug']}/"
+        sources = [src, src.rstrip("/")]
+        for source in sources:
+            if not any(r.get("source") == source for r in redirects):
+                redirects.insert(1, {"source": source, "destination": live, "permanent": True})
+                vj_changed = True
+        print("PREVIEW RETIRED", src, "->", live)
+        changed.append(f"preview:{pr['slug']}")
+    PREVIEW_MAP.write_text(json.dumps(remain, indent=2) + "\n")
+    if vj_changed:
+        vj_path.write_text(json.dumps(vj, indent=2) + "\n")
+
 print("changed:", changed if changed else "nothing due")

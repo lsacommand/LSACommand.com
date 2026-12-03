@@ -30,7 +30,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path.cwd()
-SKIP_DIRS = {".git", "_scheduled", "node_modules"}
+SKIP_DIRS = {".git", "_scheduled", "node_modules", "p"}
 ID_RE = re.compile(
     r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=)|youtu\.be/|data-(?:video|youtube)-id=\")([A-Za-z0-9_-]{11})"
 )
@@ -51,6 +51,8 @@ def live_html_files():
     for p in ROOT.rglob("*.html"):
         if SKIP_DIRS & set(p.parts):
             continue
+        # Shareable /p/<token>/... previews are noindex copies; skip so a still-private
+        # video in JSON-LD or a leftover URL cannot fail the live YouTube check.
         files.append(p)
     return files
 

@@ -2,7 +2,7 @@
 """Indexing guardrail. Exits 1 (fails the GitHub run, which emails the repo owner) if any live post could be missed by Google.
 Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blog/, has the AUTO-RELATED block,
   gets >= 3 internal links from other pages, has a self canonical and no noindex; every sitemap URL exists;
-  robots.txt allows crawling and lists the sitemap; vercel.json may set X-Robots-Tag only on the noindex SOP PDF under /guides/negative-keywords/; the homepage footer lists the newest post;
+  robots.txt allows crawling and lists the sitemap; vercel.json may set X-Robots-Tag only on the noindex SOP PDF under /guides/negative-keywords/ and on /p/:path* shareable preview copies; the homepage footer lists the newest post;
   every JSON-LD block parses and VideoObject/Article fields and dates pass (see structured_data).
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
   With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--live [slug ...]]"""
@@ -15,7 +15,7 @@ def links(html): return set(re.findall(r'<a\s[^>]*href="(?:https://lsacommand\.c
 def repo():
     sm = (ROOT/"sitemap.xml").read_text(); locs = re.findall(r"<loc>([^<]+)</loc>", sm)
     blog = (ROOT/"blog/index.html").read_text(); home = (ROOT/"index.html").read_text()
-    pages = {p: p.read_text() for p in ROOT.rglob("*.html") if not ({".git", "_scheduled", "node_modules"} & set(p.parts))}
+    pages = {p: p.read_text() for p in ROOT.rglob("*.html") if not ({".git", "_scheduled", "node_modules"} & set(p.parts)) and "p" not in p.parts}
     inbound = {}
     for p, t in pages.items():
         for l in links(t): inbound.setdefault(l, set()).add(p)
@@ -69,7 +69,7 @@ def repo():
     rb = (ROOT/"robots.txt").read_text()
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt has no Sitemap line")
     if re.search(r"(?im)^Disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site")
-    allowed_xrobots = {"/guides/negative-keywords/how-to-add-negative-keywords.pdf"}
+    allowed_xrobots = {"/guides/negative-keywords/how-to-add-negative-keywords.pdf", "/p/:path*"}
     for rule in json.loads((ROOT/"vercel.json").read_text()).get("headers") or []:
         keys = [h.get("key", "").lower() for h in rule.get("headers") or []]
         if any(k == "x-robots-tag" for k in keys) and rule.get("source") not in allowed_xrobots:
@@ -95,7 +95,7 @@ def structured_data():
     """JSON-LD guardrail: every block parses; VideoObject has name, description, thumbnailUrl, uploadDate with
     timezone, and embedUrl or contentUrl; Article/BlogPosting has datePublished, and every date has a timezone.
     Checks live pages and _scheduled/ posts (so a post is fixed before it publishes)."""
-    files = [p for p in ROOT.rglob("*.html") if not ({".git", "node_modules"} & set(p.parts))]
+    files = [p for p in ROOT.rglob("*.html") if not ({".git", "node_modules"} & set(p.parts)) and "p" not in p.parts]
     blocks = 0
     for f in sorted(files):
         rel = f.relative_to(ROOT).as_posix()
