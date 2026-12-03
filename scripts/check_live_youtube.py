@@ -3,12 +3,21 @@
 
 Skips _scheduled/ so a post can sit with a still-private video until publish day.
 Network errors, timeouts, and 429/5xx are printed as warnings and do not fail
-the check. HTTP 401, 403, and 404 (private or unavailable) fail the run.
+the check. HTTP 401, 403, and 404 (private or unavailable) fail the run, except
+during a narrow grace: if the page's publish time (article:published_time or
+JSON-LD datePublished, which matches schedule.json publish_at) is no more than
+90 minutes before or after now, a private oEmbed is a warning, not a failure.
+That covers a post that goes live a few minutes either side of 11:30 AM ET
+while YouTube still has the video private until the scheduled public time.
+Once 90 minutes have passed after publish time, a private embed fails again.
 
-Run from the repo root. Exit 0 when every live embed is 200 or was skipped for
-a network error; exit 1 when any embed is private or unavailable.
+This script is used by the SEO check and the publish watchdog. It is not called
+by scripts/scheduled_publish.py; the publisher must not hold a post over an
+oEmbed check.
 
-Used by the SEO check (fails loudly on push) and the publish watchdog.
+Run from the repo root. Exit 0 when every live embed is 200, was skipped for a
+network error, or is inside the publish grace window; exit 1 when any embed is
+private or unavailable outside that window.
 """
 import json
 import re
@@ -16,7 +25,9 @@ import ssl
 import sys
 import urllib.error
 import urllib.request
+from datetime import datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path.cwd()
 SKIP_DIRS = {".git", "_scheduled", "node_modules"}
@@ -28,6 +39,11 @@ UA = "LSACommand-seo-check/1.0 (+https://lsacommand.com/)"
 TIMEOUT = 20
 # Private or deleted. Anything else (429, 5xx, transport errors) is a warning.
 FAIL_STATUSES = {401, 403, 404}
+GRACE = timedelta(minutes=90)
+ET = ZoneInfo("America/New_York")
+PUBLISHED_RE = re.compile(
+    r'property="article:published_time"\s+content="([^"]+)"|"datePublished"\s*:\s*"([^"]+)"'
+)
 
 
 def live_html_files():
@@ -39,18 +55,47 @@ def live_html_files():
     return files
 
 
+def publish_time(html):
+    """Return the page's publish timestamp, or None if it has no dated timezone."""
+    m = PUBLISHED_RE.search(html)
+    if not m:
+        return None
+    raw = m.group(1) or m.group(2)
+    try:
+        dt = datetime.fromisoformat(raw)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=ET)
+    return dt
+
+
+def in_publish_grace(published, now):
+    """True when now is within 90 minutes of the page's publish time.
+
+    A negative delta (now still before publish_at) covers backup crons that can
+    publish a few minutes early. A positive delta covers YouTube flipping the
+    video to public at publish_at a few minutes late. After 90 minutes past
+    publish_at, return False so a still-private embed fails.
+    """
+    if published is None:
+        return False
+    return abs(now - published) <= GRACE
+
+
 def embeds():
     found = []
     seen = set()
     for p in live_html_files():
         text = p.read_text(errors="replace")
         rel = p.as_posix()
+        pub = publish_time(text)
         for vid in dict.fromkeys(ID_RE.findall(text)):
             key = (rel, vid)
             if key in seen:
                 continue
             seen.add(key)
-            found.append({"page": rel, "id": vid})
+            found.append({"page": rel, "id": vid, "publish_at": pub})
     return found
 
 
@@ -67,7 +112,13 @@ def oembed_status(vid):
         return None, f"{type(e).__name__}: {e}"
 
 
-def main():
+def _iso(dt):
+    return None if dt is None else dt.isoformat()
+
+
+def main(now=None):
+    if now is None:
+        now = datetime.now(ET)
     items = embeds()
     if not items:
         print("check_live_youtube: no YouTube embeds on live pages")
@@ -86,17 +137,26 @@ def main():
             warned.append(it)
         elif status == 200:
             ok += 1
+        elif status in FAIL_STATUSES and in_publish_grace(it["publish_at"], now):
+            it = dict(it, grace=True)
+            warned.append(it)
         elif status in FAIL_STATUSES:
             failed.append(it)
         else:
             warned.append(it)
     if "--json" in sys.argv:
-        print(json.dumps({"ok": ok, "failed": failed, "warned": warned}, indent=2))
+        def public(it):
+            out = {k: v for k, v in it.items() if k != "publish_at"}
+            out["publish_at"] = _iso(it.get("publish_at"))
+            return out
+        print(json.dumps({"ok": ok, "failed": [public(x) for x in failed], "warned": [public(x) for x in warned]}, indent=2))
     else:
         print(f"check_live_youtube: {ok} live embed(s) returned oEmbed 200")
         for it in warned:
             if it["error"]:
                 print(f"  WARN  /{it['page']}  id={it['id']}  network error ({it['error']})")
+            elif it.get("grace"):
+                print(f"  WARN  /{it['page']}  id={it['id']}  oEmbed HTTP {it['status']} (publish grace, within 90 minutes of {it['publish_at'].isoformat()})")
             else:
                 print(f"  WARN  /{it['page']}  id={it['id']}  oEmbed HTTP {it['status']} (not treated as private)")
         if failed:
