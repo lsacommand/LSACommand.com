@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07243A"/><stop offset="1" stop-color="#0b3a57"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<text x="70" y="150" font-family="Arial" font-size="30" font-weight="700" fill="#00AFC6" letter-spacing="2">LSA COMMAND</text>
+<text x="70" y="260" font-family="Arial" font-size="50" font-weight="800" fill="#ffffff">Send LSA Leads to GoHighLevel</text>
+<text x="70" y="330" font-family="Arial" font-size="50" font-weight="800" fill="#ffffff">Without Retyping</text>
+<text x="70" y="430" font-family="Arial" font-size="26" fill="#c9e7ee">Name, email, phone and address, when the caller gives them.</text>
+<text x="70" y="540" font-family="Arial" font-size="24" fill="#00AFC6">100% of calls answered within 30 seconds</text>
+</svg>
