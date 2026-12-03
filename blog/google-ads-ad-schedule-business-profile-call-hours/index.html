@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Ads Ad Schedule vs Call Hours: Why Match</title>
+  <meta name="description" content="Compare your Google Ads ad schedule with Business Profile hours and call flow hours. Find gaps that can lead to missed Local Services Ads calls.">
+  <link rel="canonical" href="https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Google Ads Ad Schedule vs Call Hours: Why Match">
+  <meta property="og:description" content="Compare your Google Ads ad schedule with Business Profile hours and call flow hours. Find gaps that can lead to missed Local Services Ads calls.">
+  <meta property="og:url" content="https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/">
+  <meta property="og:image" content="https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:alt" content="Google Ads ad schedule, Google Business Profile hours and call flow hours must match for Local Services Ads; schedule match flags mismatches (illustrative example)">
+  <meta property="article:published_time" content="2027-01-25T11:30:00-05:00">
+  <meta property="article:modified_time" content="2027-01-25T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google Ads Ad Schedule vs Call Hours: Why Match">
+  <meta name="twitter:description" content="Compare your Google Ads ad schedule with Business Profile hours and call flow hours. Find gaps that can lead to missed Local Services Ads calls.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-og.svg">
+  <meta name="twitter:image:alt" content="Google Ads ad schedule, Google Business Profile hours and call flow hours must match for Local Services Ads; schedule match flags mismatches (illustrative example)">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .table-wrap{overflow-x:auto;margin:1.25rem 0}
+    .table-wrap .compare{margin:0}
+    ol.chapters, ul.chapters{margin:0 0 1.5rem 1.2rem}
+    ol.chapters li, ul.chapters li{margin:.35rem 0}
+
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-with-infographic{margin:0 0 32px}
+    .video-with-infographic .video{margin:0 0 16px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem 0}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+
+    .callout{margin:1.5rem 0;padding:22px 24px;border:1px solid var(--line);border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .callout .callout-title{margin:0 0 12px;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.2rem;line-height:1.3;color:#07243A}
+    .callout ul{margin:0 0 0 1.2rem}
+    .callout li{margin:.35rem 0}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/#main",
+      "url": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/",
+      "name": "Why Your Google Ads Ad Schedule, Business Profile, and Call Hours Must Match",
+      "headline": "Why Your Google Ads Ad Schedule, Business Profile, and Call Hours Must Match",
+      "description": "Compare your Google Ads ad schedule with Business Profile hours and call flow hours. Find gaps that can lead to missed Local Services Ads calls.",
+      "inLanguage": "en",
+      "image": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-og.svg",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2027-01-25T11:30:00-05:00",
+      "dateModified": "2027-01-25T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/"
+      },
+      "keywords": "ad schedule google ads, google ads ad scheduling",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my Google Ads ad schedule have to match my business hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Your ad schedule can be shorter than your business hours, and that is fine if it is deliberate. Keep your Business Profile hours accurate and choose advertising hours when someone can answer. If the two differ, Google applies its unanswered call charge only during the hours they overlap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do Google Local Services Ads get business hours from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google defines business hours as the hours you set in your Google Business Profile. You can update them at any time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can wrong hours hurt my Local Services Ads ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google ranks Local Services Ads on two factors, your bid and how likely your ad is to result in a lead. It says missed calls may negatively affect responsiveness. There is no guaranteed ranking gain from changing hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does LSA Command schedule match do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It compares the Google Ads ad schedule, the Google Business Profile hours and the call flow hours for each client and flags mismatches so you can fix them."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does schedule match change my hours automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It flags the mismatch. You decide which hours are correct and update that setting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LSA Command cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command is $200 per month per client. Book a 30 minute walkthrough and bring one client account."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Why Your Google Ads Ad Schedule, Business Profile, and Call Hours Must Match",
+          "item": "https://lsacommand.com/blog/google-ads-ad-schedule-business-profile-call-hours/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" href="https://lsacommand.com/book/" data-cta="nav-book">Book an LSA audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Why Your Google Ads Ad Schedule, Business Profile, and Call Hours Must Match</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA account health</p>
+        <h1>Why Your Google Ads Ad Schedule, Business Profile, and Call Hours Must Match</h1>
+        <p class="lede">Three clocks control a Google Local Services Ads account: the ad schedule, the Business Profile hours and the call flow hours. Compare them to find hours when ads can run after phone coverage ends.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-01-25">January 25, 2027</time> <span aria-hidden="true">·</span> 7 min read</p>
+      </header>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Book a walkthrough, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging replies instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Bring one client account and the LSA Command team walks you through it live in 30 minutes. No passwords change hands. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-ad-schedule-business-profile-call-hours&amp;cta_position=top" data-cta="post-top-book" data-cta-position="top">Book my 30-minute walkthrough</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#watch">Watch the video</a></li>
+<li><a href="#three-hours">The three sets of hours</a></li>
+<li><a href="#why-it-costs">When a missed call can be charged</a></li>
+<li><a href="#mismatches">Four differences to check</a></li>
+<li><a href="#ranking">How missed calls affect ranking</a></li>
+<li><a href="#schedule-match">How schedule match flags mismatches</a></li>
+<li><a href="#audit">How to audit a client’s hours</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#book">See it on your own client account</a></li></ol></nav></aside>
+        <div class="article-body">
+          <p id="answer">A Google Ads ad schedule can stop earlier than the business is open, and that is sometimes intentional. What matters is that it lines up on purpose with the Google Business Profile hours and your call flow hours. This guide explains each difference, how it affects LSA leads and billing, and how LSA Command schedule match flags it.</p>
+          <p class="disclosure"><strong>Note:</strong> every example number in this guide is an illustration, not client data. Google facts link to their source.</p>
+          <div class="video-with-infographic">
+          <figure class="video" id="watch">
+            <div class="yt-facade" data-video-id="VIDEO_ID_PENDING">
+              <img src="/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-video-thumbnail.svg" alt="Google Ads ad schedule video thumbnail: why Business Profile hours and call hours must match for Google Local Services Ads" title="Google Ads Ad Schedule: Why Your Business Profile and Call Hours Must Match" width="1280" height="720" decoding="async" fetchpriority="high" data-no-zoom>
+              <button type="button" class="yt-play" aria-label="Play video: Google Ads Ad Schedule: Why Your Business Profile and Call Hours Must Match"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.2 34 .2 34 .2S12.8.2 7.5 1.7a8.5 8.5 0 0 0-6 6C0 13 0 24 0 24s0 11 1.5 16.3a8.5 8.5 0 0 0 6 6C12.8 47.8 34 47.8 34 47.8s21.2 0 26.5-1.5a8.5 8.5 0 0 0 6-6C68 35 68 24 68 24s0-11-1.5-16.3z" fill="#07243A"/><path d="M45 24 27 14v20" fill="#FFD60A"/></svg></button>
+            </div>
+            <figcaption>Watch: Google Ads Ad Schedule: Why Your Business Profile and Call Hours Must Match.<noscript> <a href="https://www.youtube.com/watch?v=VIDEO_ID_PENDING">Watch on YouTube</a>.</noscript></figcaption>
+          </figure>
+          <figure class="infographic">
+            <a href="/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-schedule-match-flowchart.svg"><img src="/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-schedule-match-flowchart.svg" width="1200" height="1390" loading="lazy" decoding="async" alt="Google Ads ad schedule flowchart: LSA Command compares the ad schedule, Business Profile hours and call flow hours, then flags differences for agency review" title="Google Ads ad schedule and call hours flowchart: how schedule match flags mismatches"></a>
+            <figcaption>Google Ads ad schedule flowchart: what LSA Command schedule match does behind the scenes to find hours that disagree. Illustrative process. <a href="/blog/google-ads-ad-schedule-business-profile-call-hours/google-ads-ad-schedule-business-profile-call-hours-schedule-match-flowchart.svg">Open the full-size image</a>.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="three-hours">The three sets of hours: Google Ads ad schedule, Business Profile and call flow</h2>
+<p>Every Google Local Services Ads account has three clocks, and they live in three different places:</p>
+<ul>
+<li><strong>Google Ads ad scheduling</strong> decides when your ads are allowed to show. The ad schedule is set for the campaign.</li>
+<li><strong>The Google Business Profile hours</strong> are the hours the business tells Google it is open. Google uses them for the business hours rule on missed calls.</li>
+<li><strong>The call flow hours</strong> decide how calls are handled and when. They live in the call setup, not in Google.</li>
+</ul>
+<p>After a seasonal change, check whether the ad schedule and phone coverage still reflect the client's intended hours.</p>
+          <h2 id="why-it-costs">When can a missed LSA call be charged?</h2>
+<p>Google defines business hours as the hours on your Google Business Profile. A missed call during those hours is a charged lead if the customer stays on the line for more than 20 seconds (<a href="https://support.google.com/localservices/answer/7195435?hl=en" rel="noopener">Google Local Services Help: How leads work</a>). If your ad schedule differs from the business hours, the rule narrows. Google charges an unanswered call only when it lands inside both.</p>
+<p>To check a missed call, first confirm it came inside both the active ad schedule and the published business hours. Then apply Google's 20-second rule, and use Google's separate rules if a phone menu or voicemail answered. Ads that run past your phone coverage can buy calls that go nowhere. Profile hours longer than the real hours make evening calls count as business hours calls. Our guide to <a href="/blog/lsa-missed-call-charges/">LSA missed call charges</a> walks through finding the charges on an invoice.</p>
+          <h2 id="mismatches">Four Google Ads ad schedule differences to check</h2>
+<div class="table-wrap"><table class="compare"><thead><tr><th>Illustrative example</th><th>What to check</th><th>Agency action</th></tr></thead><tbody>
+<tr><td>The ad schedule runs until 9 PM, the call flow stops at 6 PM</td><td>The campaign can show ads for three hours after call coverage ends</td><td>End the ad schedule when coverage ends, or extend coverage</td></tr>
+<tr><td>The profile says open until 7 PM, the office closes at 5 PM</td><td>Google treats 5 to 7 PM as business hours, so an unanswered call can be charged</td><td>Correct the profile if the office closes at 5 PM, or cover those hours</td></tr>
+<tr><td>The ad schedule stops at 5 PM, the call flow runs until 8 PM</td><td>The schedule excludes 5 to 8 PM from ad delivery</td><td>Extend the schedule if the client wants paid calls in those hours</td></tr>
+<tr><td>The owner changes hours on the profile, nobody updates the rest</td><td>The new profile hours may differ from the intended ad schedule or coverage</td><td>Check each setting and change the ones that are wrong</td></tr>
+</tbody></table></div>
+<p><strong>The times in the table are an example, not a real account.</strong> Some differences are intentional, such as skipping a weekend. The point is to make each one a choice.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Book a walkthrough, middle of article"><p class="book-cta-title">Put this on every client’s Google LSA account: 100% of calls answered within 30 seconds, and schedule match flagging hours that disagree.</p><p><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-ad-schedule-business-profile-call-hours&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book my 30-minute walkthrough</a> <span class="book-cta-alt">Prefer the phone? <a href="tel:+19897124370" data-cta="post-mid-call">Call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+          <h2 id="ranking">How missed calls can affect Local Services Ads ranking</h2>
+<p>Google says Local Services Ads are ranked on two factors, your bid and how likely your ad is to result in a lead (<a href="https://support.google.com/localservices/answer/7527305?hl=en" rel="noopener">Google Local Services Help: About ad rankings</a>). One input to the second factor is responsiveness. Google states that missed calls may negatively affect it. Nobody outside Google can promise a ranking change.</p>
+<p>Keeping the ad schedule, the profile hours and the call flow in step removes one cause of missed calls that you control. Our guide on <a href="/blog/how-to-rank-higher-google-local-services-ads/">how to rank higher in Google Local Services Ads</a> covers the rest of what you can influence.</p>
+          <h2 id="schedule-match">How LSA Command schedule match flags hours mismatches</h2>
+<p>Schedule match compares the three sets of hours for each client: the Google Ads ad schedule, the Google Business Profile hours and the call flow hours. When they disagree, it flags the mismatch for your agency to look at. A flag tells you which hours disagree.</p>
+<p>Confirm the intended hours with the client, then update any incorrect setting. LSA Command's call answering commitment is 100% of calls answered within 30 seconds. See <a href="/lsa-ai-call-answering/">AI call answering</a> for the call flow itself.</p>
+          <h2 id="audit">How to audit a client’s hours for Google LSA</h2>
+<ol>
+<li><strong>Write down the Google Business Profile hours.</strong> Those are the hours Google uses for the missed call rule.</li>
+<li><strong>Open the Google Ads ad schedule.</strong> Check each day against the profile.</li>
+<li><strong>Check the call flow hours.</strong> They should cover every hour the ad schedule runs.</li>
+<li><strong>Mark every disagreement.</strong> Confirm the open hours, the advertising hours and the phone coverage with the client. Fix what is wrong and note what is intentional.</li>
+<li><strong>After a Business Profile hours edit, recheck the ad schedule.</strong> Google says updated business hours sync to Google Ads within a day for migrated accounts, but the campaign has a separate ad schedule that may need a change (<a href="https://support.google.com/google-ads/answer/17213585?hl=en" rel="noopener">Google Ads Help: Local Services Ads transition to Performance Max campaigns</a>).</li>
+</ol>
+<p>If your client book is large, the <a href="/blog/lsa-performance-max-migration-agencies/">Performance Max migration playbook for agencies</a> shows how to run checks like this at scale.</p>
+
+          <h2 id="sources">Sources for this Google Ads ad schedule guide</h2>
+          <ul class="sources"><li><a href="https://support.google.com/localservices/answer/7195435?hl=en" rel="noopener">Google Local Services Help: How leads work</a> (business hours are the hours on your Google Business Profile; unanswered calls are charged only inside both the ad schedule and business hours)</li><li><a href="https://support.google.com/localservices/answer/7527305?hl=en" rel="noopener">Google Local Services Help: About ad rankings</a> (two ranking factors; missed calls may negatively affect responsiveness)</li><li><a href="https://support.google.com/google-ads/answer/17213585?hl=en" rel="noopener">Google Ads Help: Local Services Ads transition to Performance Max campaigns</a> (Business Profile hours changes sync to Google Ads for moved accounts)</li></ul>
+
+          <h2 id="faq">Frequently asked questions about the Google Ads ad schedule and Local Services Ads hours</h2>
+          <div class="faq">
+            <details><summary>Does my Google Ads ad schedule have to match my business hours?</summary><p>No. Your ad schedule can be shorter than your business hours, and that is fine if it is deliberate. Keep your Business Profile hours accurate and choose advertising hours when someone can answer. If the two differ, Google applies its unanswered call charge only during the hours they overlap.</p></details><details><summary>Where do Google Local Services Ads get business hours from?</summary><p>Google defines business hours as the hours you set in your Google Business Profile. You can update them at any time.</p></details><details><summary>Can wrong hours hurt my Local Services Ads ranking?</summary><p>Google ranks Local Services Ads on two factors, your bid and how likely your ad is to result in a lead. It says missed calls may negatively affect responsiveness. There is no guaranteed ranking gain from changing hours.</p></details><details><summary>What does LSA Command schedule match do?</summary><p>It compares the Google Ads ad schedule, the Google Business Profile hours and the call flow hours for each client and flags mismatches so you can fix them.</p></details><details><summary>Does schedule match change my hours automatically?</summary><p>No. It flags the mismatch. You decide which hours are correct and update that setting.</p></details><details><summary>How much does LSA Command cost?</summary><p>LSA Command is $200 per month per client. <a href="/book/">Book a 30 minute walkthrough</a> and bring one client account.</p></details>
+          </div>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <div class="cta-box" id="book">
+            <h2 id="price-and-next-step">See schedule match on your own client account</h2>
+            <p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+            <p>Bring one client account. We will show how schedule match flags differences, and our commitment of 100% of calls answered within 30 seconds. $200 per month per client. The walkthrough takes 30 minutes.</p>
+            <p><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-ad-schedule-business-profile-call-hours&amp;cta_position=end" data-cta-position="end" data-cta="article-footer-book">Book my 30-minute walkthrough</a> <a class="button button-secondary" href="/pricing/" data-cta="article-footer-pricing">See pricing</a></p>
+          </div>
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/lsa-missed-call-charges/">Google now bills for missed calls: how to find LSA missed call charges</a></li><li><a href="/blog/how-to-rank-higher-google-local-services-ads/">How to rank higher in Google Local Services Ads</a></li><li><a href="/blog/local-services-ads-not-showing/">Why your Local Services Ads are not showing</a></li><li><a href="/blog/lsa-performance-max-migration-agencies/">The LSA Performance Max migration: what agencies must do now</a></li></ul></aside>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar"><p class="book-sticky-text"><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-ad-schedule-business-profile-call-hours&amp;cta_position=sticky" data-cta="post-sticky-book" data-cta-position="sticky">Book my walkthrough</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="https://lsacommand.com/book/" data-cta="footer-book">Book an LSA audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+<script>
+(function(){document.querySelectorAll('.yt-facade').forEach(function(f){var b=f.querySelector('.yt-play');if(!b)return;b.addEventListener('click',function(){var id=f.getAttribute('data-video-id');if(!id||id==='VIDEO_ID_PENDING')return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';i.title="Google Ads Ad Schedule: Why Your Business Profile and Call Hours Must Match";i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.setAttribute('allowfullscreen','');i.referrerPolicy='strict-origin-when-cross-origin';f.appendChild(i);b.remove();i.focus();});});})();
+</script>
+</body>
+</html>
