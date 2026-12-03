@@ -35,10 +35,19 @@
   <meta property="article:modified_time" content="2026-12-17T11:30:00-05:00">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/blog/blog.css">
   <style>
     .article-body h3{margin:1.6rem 0 .4rem;font-size:1.15rem}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .yt-play svg{width:96px;height:68px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    figure.video{margin:1.5rem 0}
+    figure.video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
     .cta-box .button{display:inline-block;margin:12px 12px 0 0}
     .table-wrap{overflow-x:auto;margin:1.25rem 0}
     .table-wrap .compare{margin:0}
@@ -123,7 +132,25 @@
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://lsacommand.com/blog/hvac-local-services-ads-management/"
+      },
+      "video": {
+        "@id": "https://lsacommand.com/blog/hvac-local-services-ads-management/#video"
       }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://lsacommand.com/blog/hvac-local-services-ads-management/#video",
+      "name": "Google Local Services Ads for HVAC Companies (2026 Agency Guide)",
+      "description": "Google Local Services Ads for HVAC companies, explained for agencies: the 15 HVAC job types, Google's urgent category screening, cost per lead, the October 2026 missed call rule, and how to get 100% of HVAC calls answered within 30 seconds.",
+      "thumbnailUrl": [
+        "https://lsacommand.com/blog/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.webp",
+        "https://lsacommand.com/blog/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.jpg"
+      ],
+      "uploadDate": "2026-12-17T11:30:00-05:00",
+      "url": "https://www.youtube.com/watch?v=jngiiLQ1pGo",
+      "contentUrl": "https://www.youtube.com/watch?v=jngiiLQ1pGo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/jngiiLQ1pGo",
+      "publisher": {"@id": "https://lsacommand.com/#organization"}
     },
     {
       "@type": "ImageObject",
@@ -214,11 +241,18 @@ fpr("click");
         <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2026-12-17">December 17, 2026</time> <span aria-hidden="true">·</span> 9 min read</p>
       </header>
       <div class="article-layout">
-        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#summary">The 10 mistakes at a glance</a></li><li><a href="#m1">1. Every HVAC job type left on</a></li><li><a href="#m2">2. Verification started too late</a></li><li><a href="#m3">3. Insurance certificate lapses</a></li><li><a href="#m4">4. Profile hours nobody covers</a></li><li><a href="#m5">5. Calls sent to menus and voicemail</a></li><li><a href="#m6">6. Message leads left waiting</a></li><li><a href="#m7">7. One budget all year</a></li><li><a href="#m8">8. Leads never rated</a></li><li><a href="#m9">9. Reporting cost per lead</a></li><li><a href="#m10">10. No plan for the Google Ads move</a></li><li><a href="#lsa-command">Where LSA Command fits</a></li><li><a href="#faq">FAQ</a></li></ol></nav></aside>
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#watch">Watch the video</a></li><li><a href="#summary">The 10 mistakes at a glance</a></li><li><a href="#m1">1. Every HVAC job type left on</a></li><li><a href="#m2">2. Verification started too late</a></li><li><a href="#m3">3. Insurance certificate lapses</a></li><li><a href="#m4">4. Profile hours nobody covers</a></li><li><a href="#m5">5. Calls sent to menus and voicemail</a></li><li><a href="#m6">6. Message leads left waiting</a></li><li><a href="#m7">7. One budget all year</a></li><li><a href="#m8">8. Leads never rated</a></li><li><a href="#m9">9. Reporting cost per lead</a></li><li><a href="#m10">10. No plan for the Google Ads move</a></li><li><a href="#lsa-command">Where LSA Command fits</a></li><li><a href="#faq">FAQ</a></li></ol></nav></aside>
         <div class="article-body">
 
           <p id="answer"><strong>HVAC Local Services Ads management goes wrong in the same 10 places: job types, verification, insurance, hours, missed calls, message leads, seasonal budgets, lead ratings, reporting and the move into Google Ads. Each one either costs the HVAC client paid leads that never become jobs, or pushes their ad down. Here is each mistake and the fix.</strong></p>
           <p>This HVAC Local Services Ads management list is for agencies that run LSA marketing for HVAC companies. For the full picture of how the ads work for heating and cooling companies, start with our guide to <a href="/industries/hvac/">Google Local Services Ads for HVAC companies</a>.</p>
+          <figure class="video" id="watch">
+            <div class="yt-facade" data-video-id="jngiiLQ1pGo">
+              <img src="/blog/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.webp" alt="Google Local Services Ads for HVAC companies video thumbnail: HVAC Local Services Ads management, 100% of calls answered within 30 seconds" title="Google Local Services Ads for HVAC Companies (2026 Agency Guide)" width="1280" height="720" decoding="async" fetchpriority="high">
+              <button type="button" class="yt-play" aria-label="Play video: Google Local Services Ads for HVAC Companies (2026 Agency Guide)"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.2 34 .2 34 .2S12.8.2 7.5 1.7a8.5 8.5 0 0 0-6 6C0 13 0 24 0 24s0 11 1.5 16.3a8.5 8.5 0 0 0 6 6C12.8 47.8 34 47.8 34 47.8s21.2 0 26.5-1.5a8.5 8.5 0 0 0 6-6C68 35 68 24 68 24s0-11-1.5-16.3z" fill="#00AFC6"/><path d="M45 24 27 14v20" fill="#fff"/></svg></button>
+            </div>
+            <figcaption>Watch: Google Local Services Ads for HVAC Companies (2026 Agency Guide). <a href="https://www.youtube.com/watch?v=jngiiLQ1pGo" rel="noopener" target="_blank">Watch on YouTube</a>.</figcaption>
+          </figure>
           <h2 id="summary">The 10 HVAC Local Services Ads management mistakes at a glance</h2>
           <div class="table-wrap"><table class="compare"><thead><tr><th scope="col">#</th><th scope="col">HVAC LSA management mistake</th><th scope="col">The fix</th></tr></thead><tbody><tr><td>1</td><td>Every HVAC job type left on</td><td>Turn off jobs the client turns down</td></tr><tr><td>2</td><td>Verification started too late</td><td>Start 3 to 4 weeks before the season</td></tr><tr><td>3</td><td>Insurance certificate lapses</td><td>Check expiry and name each season</td></tr><tr><td>4</td><td>Profile hours nobody covers</td><td>Make hours honest and cover every one</td></tr><tr><td>5</td><td>Calls sent to menus and voicemail</td><td>Answer every call within 30 seconds</td></tr><tr><td>6</td><td>Message leads left waiting</td><td>AI messaging responds instantly</td></tr><tr><td>7</td><td>One budget all year</td><td>Follow the heat waves and cold snaps</td></tr><tr><td>8</td><td>Leads never rated</td><td>Rate every lead back to Google</td></tr><tr><td>9</td><td>Reporting cost per lead</td><td>Report cost per booked job</td></tr><tr><td>10</td><td>No plan for the Google Ads move</td><td>Learn the new Leads page early</td></tr></tbody></table></div>
           <figure class="infographic" id="checklist"><a href="/blog/hvac-local-services-ads-management/hvac-local-services-ads-management-mistakes-checklist.svg"><img src="/blog/hvac-local-services-ads-management/hvac-local-services-ads-management-mistakes-checklist.svg" width="1200" height="1300" loading="lazy" decoding="async" alt="HVAC Local Services Ads management checklist: 10 mistakes agencies make, from leaving every HVAC job type on and starting verification late to reporting cost per lead instead of cost per booked job, each with its fix" title="HVAC Local Services Ads management: 10 mistakes agencies make and the fix for each"></a><figcaption>The 10 HVAC Local Services Ads management mistakes on one page, with the fix for each. Save it for your next HVAC client review.</figcaption></figure>
@@ -287,5 +321,6 @@ fpr("click");
     <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
     <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
   </div></footer>
+  <script>(function(){document.querySelectorAll('.yt-facade').forEach(function(f){var b=f.querySelector('.yt-play');if(!b)return;b.addEventListener('click',function(){var id=f.getAttribute('data-video-id');if(!id||id.indexOf('PENDING')>-1)return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';i.title="Google Local Services Ads for HVAC Companies (2026 Agency Guide)";i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.setAttribute('allowfullscreen','');i.referrerPolicy='strict-origin-when-cross-origin';f.appendChild(i);b.remove();i.focus();});});})();</script>
 </body>
 </html>
