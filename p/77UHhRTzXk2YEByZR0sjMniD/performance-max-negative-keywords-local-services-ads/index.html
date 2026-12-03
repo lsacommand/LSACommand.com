@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Performance Max Negative Keywords: Let Bad Leads Pick</title>
+  <meta name="description" content="Use Google Local Services Ads leads to evaluate Performance Max negative keywords. Review the 0 to 100 score, then send approved keywords to the campaign.">
+  <link rel="canonical" href="https://lsacommand.com/blog/performance-max-negative-keywords-local-services-ads/">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Performance Max Negative Keywords: Let Bad Leads Pick">
+  <meta property="og:description" content="Use Google Local Services Ads leads to evaluate Performance Max negative keywords. Review the 0 to 100 score, then send approved keywords to the campaign.">
+  <meta property="og:url" content="https://lsacommand.com/blog/performance-max-negative-keywords-local-services-ads/">
+  <meta property="og:image" content="https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-og.svg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/svg+xml">
+  <meta property="og:image:alt" content="Performance Max negative keywords picked by real bad leads: scored 0 to 100, then Identify, Approve and Send to Performance Max (illustrative example)">
+  <meta property="article:published_time" content="2026-12-07T11:30:00-05:00">
+  <meta property="article:modified_time" content="2026-12-07T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Performance Max Negative Keywords: Let Bad Leads Pick">
+  <meta name="twitter:description" content="Use Google Local Services Ads leads to evaluate Performance Max negative keywords. Review the 0 to 100 score, then send approved keywords to the campaign.">
+  <meta name="twitter:image" content="https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-og.svg">
+  <meta name="twitter:image:alt" content="Performance Max negative keywords picked by real bad leads: scored 0 to 100, then Identify, Approve and Send to Performance Max (illustrative example)">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .table-wrap{overflow-x:auto;margin:1.25rem 0}
+    .table-wrap .compare{margin:0}
+    ol.chapters, ul.chapters{margin:0 0 1.5rem 1.2rem}
+    ol.chapters li, ul.chapters li{margin:.35rem 0}
+
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-with-infographic{margin:0 0 32px}
+    .video-with-infographic .video{margin:0 0 16px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem 0}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    ol.howto-steps figure.shot{margin:.9rem 0 .4rem}
+
+    .callout{margin:1.5rem 0;padding:22px 24px;border:1px solid var(--line);border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .callout .callout-title{margin:0 0 12px;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.2rem;line-height:1.3;color:#07243A}
+    .callout ul{margin:0 0 0 1.2rem}
+    .callout li{margin:.35rem 0}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "#main",
+      "url": "https://lsacommand.com/blog/performance-max-negative-keywords-local-services-ads/",
+      "name": "Negative Keywords for Performance Max: Let Real Bad Leads Pick Them",
+      "headline": "Negative Keywords for Performance Max: Let Real Bad Leads Pick Them",
+      "description": "Use Google Local Services Ads leads to evaluate Performance Max negative keywords. Review the 0 to 100 score, then send approved keywords to the campaign.",
+      "inLanguage": "en",
+      "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-og.svg",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-12-07T11:30:00-05:00",
+      "dateModified": "2026-12-07T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/"
+      },
+      "keywords": "performance max negative keywords, google ads negative keywords",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/performance-max-negative-keywords-local-services-ads/"
+      },
+      "video": {
+        "@id": "#video"
+      },
+      "hasPart": {"@id": "#howto"}
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "#video",
+      "name": "Google LSA Negative Keywords: One Bad Lead, Whole Trade (2026)",
+      "description": "Google LSA negative keywords: how one bad lead can shape exclusions for a whole trade in 2026, and how agencies review Performance Max negative keywords from real bad leads.",
+      "thumbnailUrl": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-video-thumbnail.svg",
+      "uploadDate": "2026-12-07T11:30:00-05:00",
+      "duration": "PT2M39S",
+      "url": "https://www.youtube.com/watch?v=U78Vq9k--A4",
+      "contentUrl": "https://www.youtube.com/watch?v=U78Vq9k--A4",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/U78Vq9k--A4",
+      "publisher": {"@id": "https://lsacommand.com/#organization"}
+    },
+    {
+      "@type": "HowTo",
+      "@id": "#howto",
+      "name": "How to add Performance Max negative keywords in LSA Command",
+      "description": "Seven clicks in LSA Command: Settings, Negative Keywords, describe what the business does not do, Generate, tick, Approve selected, then Send to Performance Max (LSA) and confirm.",
+      "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-how-to-screen.webp",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Open Settings, then Negative Keywords",
+          "text": "Pick the business in the search bar first if you are not already inside one.",
+          "url": "#step-1",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Describe what the business does not do",
+          "text": "In the Identify box, type the jobs or callers the business does not want.",
+          "url": "#step-2",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-how-to-screen.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Click Generate negative keywords",
+          "text": "The AI reviews this account's unwanted lead conversations and suggests scored keywords. Nothing goes to Google yet.",
+          "url": "#step-3",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 4,
+          "name": "Tick the keywords you want to block",
+          "text": "The strongest are at the top. Skip any keyword that matches a job the client wants.",
+          "url": "#step-4",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 5,
+          "name": "Click Approve selected",
+          "text": "Approved keywords move down to the Approve box.",
+          "url": "#step-5",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 6,
+          "name": "Click Send to Performance Max (LSA)",
+          "text": "The button in the Send to Performance Max panel opens a confirmation box.",
+          "url": "#step-6",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-to-performance-max-button.webp"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 7,
+          "name": "Check the numbers, then confirm",
+          "text": "The box shows how many approved keywords will be added and how many rejected keywords will be removed. Click Send to Performance Max (LSA) to confirm.",
+          "url": "#step-7",
+          "image": "https://lsacommand.com/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-confirmation-box.webp"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you add negative keywords to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command sends approved negative keywords to your Performance Max setup. Google documents a limit of 10,000 negative keywords per Performance Max campaign. Google says Performance Max negatives apply to Search and Shopping inventory."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Local Services Ads move into Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google says Local Services Ads are moving into Google Ads as Performance Max campaigns with pay-per-lead goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does LSA Command score negative keywords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The score runs from 0 to 100. Half is an AI strength rating of how clearly the job is one the business does not want. The other half is how many of that account's unwanted leads mentioned it. Candidates come from those bad-lead conversations, not from Google search terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I send a negative keyword to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Three steps: Identify, Approve, and Send to Performance Max. A confirmation dialog asks \"Send to Performance Max (LSA)?\" before anything is sent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an approved keyword go to my other accounts automatically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Another business in the same trade can see a suggestion in the Identify step, with a Same trade badge. The other business is never named. The owner must approve it and send it. Nothing is applied automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can negative keywords hurt my leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Google advises using negative keywords judiciously because a keyword that blocks good searches can reduce leads. Check results after each batch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LSA Command cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command is $200 per month per client. Book a 30-minute walkthrough and bring one client account."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Negative Keywords for Performance Max: Let Real Bad Leads Pick Them",
+          "item": "https://lsacommand.com/blog/performance-max-negative-keywords-local-services-ads/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+</head>
+<body>
+<aside class="preview-banner" role="status"><p>Preview: publishes Monday, December 7, 2026. Suggestions welcome.</p></aside>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" href="https://lsacommand.com/book/" data-cta="nav-book">Book an LSA audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Negative Keywords for Performance Max: Let Real Bad Leads Pick Them</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA in Performance Max</p>
+        <h1>Negative Keywords for Performance Max: Let Real Bad Leads Pick Them</h1>
+        <p class="lede">As Google moves Local Services Ads into Performance Max, use the bad leads your client actually received to decide which negative keywords to approve.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2026-12-07">December 7, 2026</time> <span aria-hidden="true">·</span> 9 min read</p>
+      </header>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Book a walkthrough, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging replies instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Bring one client account and the LSA Command team walks you through it live in 30 minutes. No passwords change hands. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/book/?post_slug=performance-max-negative-keywords-local-services-ads&amp;cta_position=top" data-cta="post-top-book" data-cta-position="top">Book my 30-minute walkthrough</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#watch">Watch the video</a></li>
+<li><a href="#what-they-do">What they can and cannot do</a></li>
+<li><a href="#why-bad-leads">Why bad leads should pick them</a></li>
+<li><a href="#scoring">How AI scores negative keywords</a></li>
+<li><a href="#three-steps">Send them in 3 steps</a></li>
+<li><a href="#how-to">How to add them, step by step</a></li>
+<li><a href="#same-trade">Learning across accounts</a></li>
+<li><a href="#public-data">What Google Ads studies report</a></li>
+<li><a href="#guardrails">Guardrails for negative keywords</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#book">See it on your own client account</a></li></ol></nav></aside>
+        <div class="article-body">
+          <p id="answer">Before you approve Performance Max negative keywords for a Google Local Services Ads client, check which leads support each exclusion. LSA Command scores each candidate from 0 to 100, half on how clearly it is a job the business does not want and half on how many unwanted leads mentioned it. You decide which keywords to Identify, Approve, and Send to Performance Max.</p>
+          <p class="disclosure"><strong>Note:</strong> every example number in this guide is an illustration, not client data. Google facts link to their source.</p>
+          <div class="video-with-infographic">
+          <figure class="video" id="watch">
+            <div class="yt-facade">
+              <img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-video-thumbnail.svg" alt="Performance Max negative keywords video thumbnail: let real bad leads pick negative keywords for Google Local Services Ads in Performance Max" title="Google LSA Negative Keywords: One Bad Lead, Whole Trade (2026)" width="1280" height="720" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>This video arrives Monday, December 7, 2026.</figcaption>
+          </figure>
+          <figure class="infographic">
+            <a href="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-flowchart.svg"><img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-flowchart.svg" width="1200" height="1390" loading="lazy" decoding="async" alt="Performance Max negative keywords flowchart: bad-lead conversations, AI scores from 0 to 100, then Identify, Approve and Send to Performance Max" title="Performance Max negative keywords flowchart: from a bad lead to Send to Performance Max"></a>
+            <figcaption>Performance Max negative keywords flowchart: what LSA Command does behind the scenes from a bad lead to Identify, Approve and Send to Performance Max. Illustrative process. <a href="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-flowchart.svg">Open the full-size image</a>.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="what-they-do">What Performance Max negative keywords can and cannot do</h2>
+<p>Google is moving Local Services Ads into Google Ads. There they run as Performance Max campaigns with pay-per-lead goals (<a href="https://support.google.com/google-ads/answer/17213585?hl=en" rel="noopener">Google Ads Help: Local Services Ads transition to Performance Max campaigns</a>). That makes negative keywords a tool LSA agencies need to understand. A negative keyword can block a search when the query matches the exclusion under its match type. Across Performance Max, negatives apply only to Search and Shopping inventory (<a href="https://support.google.com/google-ads/answer/15726455?hl=en" rel="noopener">Google Ads Help: Negative keywords in Performance Max campaigns</a>).</p>
+<p>Google documents a limit of 10,000 negative keywords per Performance Max campaign (<a href="https://support.google.com/google-ads/answer/16127398?hl=en" rel="noopener">Google Ads Help: More goals and image controls coming to Performance Max</a>). An account-level exclusion applies across the account’s Search and Shopping inventory, so use it only if the term is unwanted across those campaigns. Google adds a caution. Use negatives judiciously and watch how they change reach and performance, because one that blocks good searches costs you leads. Google also says that campaigns with pay-per-lead goals serve only on Google Search and Google Maps, and that certain standard Performance Max features are not supported there.</p>
+<p>LSA Command sends approved negative keywords to your Performance Max setup. After you send them, check the result in Google Ads. Our <a href="/blog/lsa-performance-max-migration-agencies/">LSA Performance Max migration playbook</a> covers the rest of the move.</p>
+          <h2 id="why-bad-leads">Why real bad leads should pick your negative keywords</h2>
+<p>Excluding a word like "free" or "jobs" on a hunch can block good searches. The leads you already received are better evidence. Suppose a caller wants free repairs, but the client offers free estimates. Both inquiries use the word "free," so check whether it also describes work the client wants before you exclude it.</p>
+<p>LSA Command finds candidates in the conversations from this account's unwanted leads: the job type, the reason, and a short summary. It does not pull Google search terms. An agency can also add instructions, import negatives already in Google Ads, or type a keyword in by hand. That is the idea behind letting bad leads pick the negative keywords. Our guide to <a href="/blog/bad-google-lsa-leads/">why you are getting bad Google LSA leads</a> lists the common causes.</p>
+          <h2 id="scoring">How AI scores negative keywords from 0 to 100, with the bad leads behind each</h2>
+<p>Each suggested negative keyword gets a score from 0 to 100. Half of the score is an AI strength rating: how clearly this is a job the business does not want. The other half is how many of that account's unwanted leads mentioned it. The strongest ones appear first. Use the score to decide what to review first, and the leads to decide whether the term belongs on this client's exclusion list.</p>
+<p>Before approving one, check that the term does not also describe a service the client sells. A middling score with one odd lead behind it can wait.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Book a walkthrough, middle of article"><p class="book-cta-title">Put this on every client’s Google LSA account: 100% of calls answered within 30 seconds, and negative keywords picked by real bad leads.</p><p><a class="button" href="https://lsacommand.com/book/?post_slug=performance-max-negative-keywords-local-services-ads&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book my 30-minute walkthrough</a> <span class="book-cta-alt">Prefer the phone? <a href="tel:+19897124370" data-cta="post-mid-call">Call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+          <h2 id="three-steps">Send Performance Max negative keywords in 3 steps</h2>
+<ol>
+<li><strong>Identify.</strong> Find the searches you don't want. The strongest keywords are at the top. Check the ones you want and approve them.</li>
+<li><strong>Approve.</strong> These are approved keywords that are not in Performance Max yet. Nothing is sent without this step.</li>
+<li><strong>Send to Performance Max.</strong> A confirmation dialog asks "Send to Performance Max (LSA)?" before the keywords are sent.</li>
+</ol>
+          <h2 id="how-to">How to add Performance Max negative keywords in LSA Command, step by step</h2>
+<p>This walkthrough uses a sample plumbing account with made-up data. Open the business you want, then follow the numbers on the screen below. You decide which keywords go to Google. Nothing is sent until you confirm in step 7.</p>
+<figure class="shot"><img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-how-to-screen.webp" width="1100" height="1169" loading="lazy" decoding="async" alt="LSA Command Negative Keywords screen with every click numbered 1 to 6 to generate, approve and send Performance Max negative keywords, shown on a sample account" title="Performance Max negative keywords: the LSA Command screen with clicks 1 to 6"><figcaption>The sample account shows where to review and send Performance Max negative keywords. Follow clicks 1 to 6 here, then check the confirmation box in step 7 (made-up data).</figcaption></figure>
+<p><strong>Why add them:</strong> a plumber that does not do septic work should not pay for septic leads. Fewer calls that go nowhere can save your team time and keep more budget for people who book jobs. LSA Command suggests keywords from the unwanted leads you already received, so you do not have to guess.</p>
+<ol class="howto-steps">
+<li id="step-1"><strong>Open Settings, then Negative Keywords (click 1).</strong> Pick the business in the search bar at the top first if you are not already inside one.</li>
+<li id="step-2"><strong>Describe what the business does not do (click 2).</strong> In the Identify box, type the jobs or callers you do not want. For example: "We don't do septic tanks, commercial jobs, or pool plumbing."</li>
+<li id="step-3"><strong>Click Generate negative keywords (click 3).</strong> The AI reviews this account's unwanted lead conversations and suggests keywords. Nothing goes to Google yet. Each suggestion has a score from 0 to 100, and the Details column says why it was suggested. A Same trade badge means another business in the same trade approved it.
+<figure class="shot"><img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp" width="1100" height="407" loading="lazy" decoding="async" alt="LSA Command Identify step for Performance Max negative keywords: Settings, Negative Keywords, the describe box, Generate, tick keywords and Approve selected" title="Identify and approve Performance Max negative keywords, clicks 1 to 5"><figcaption>The Identify step: describe the business, generate suggestions, tick the ones to block and approve them (sample account, clicks 1 to 5).</figcaption></figure></li>
+<li id="step-4"><strong>Tick the keywords you want to block (click 4).</strong> The strongest are at the top. Skip any keyword that matches a job the client does want.</li>
+<li id="step-5"><strong>Click Approve selected (click 5).</strong> Approved keywords move down to the Approve box. If you change your mind, use Move back to review or Reject selected there.</li>
+<li id="step-6"><strong>Click Send to Performance Max (LSA) (click 6).</strong> In the Send to Performance Max panel, the number in parentheses counts approved keywords waiting to be added plus rejected keywords that are still live and need to be removed. A confirmation box opens.
+<figure class="shot"><img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-to-performance-max-button.webp" width="800" height="308" loading="lazy" decoding="async" alt="Send button for Performance Max negative keywords in the LSA Command sample account, marked as click 6" title="Send to Performance Max (LSA) button, click 6"><figcaption>Click 6 opens the confirmation box for Performance Max negative keywords. In this example, the button shows (3) because 3 keywords will be added and 0 will be removed.</figcaption></figure></li>
+<li id="step-7"><strong>Check the numbers, then confirm (click 7).</strong> The box shows the counts for approved and rejected keywords. Check them, then click Send to Performance Max (LSA) in the box to send your approved negatives to your Performance Max setup, or Cancel to go back.
+<figure class="shot"><img src="/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-confirmation-box.webp" width="1100" height="718" loading="lazy" decoding="async" alt="LSA Command confirmation box asking Send to Performance Max (LSA), click 7, with the number of negative keywords to add and remove" title="Confirm the Performance Max negative keywords, click 7"><figcaption>The confirmation box that asks Send to Performance Max (LSA), click 7 (sample account).</figcaption></figure></li>
+</ol>
+<p><strong>Tips:</strong></p>
+<ul>
+<li>Start with the top three or four keywords by score, then add more as you see how it goes.</li>
+<li>To add a keyword yourself, type it in the Add box, choose a match type, then click Add. The keyword is approved right away.</li>
+<li>Phrase is the default match type. Before you tick a keyword, check whether a customer might use that phrase to ask for work the client does want.</li>
+<li>Run Generate again every few weeks so new bad-lead patterns are caught. Blocking only affects new searches, so past leads do not change.</li>
+</ul>
+<p>Want to see these steps on a live client account? <a href="https://lsacommand.com/book/?post_slug=performance-max-negative-keywords-local-services-ads&amp;cta_position=howto" data-cta="post-howto-book" data-cta-position="howto">Book a 30-minute walkthrough</a>.</p>
+          <h2 id="same-trade">Learning across accounts: one approved keyword helps other accounts in the same trade</h2>
+<p>Clients in the same trade, such as plumbing, HVAC or electrical, often attract similar bad leads. When one business approves a negative keyword, another business in the same trade can see it as a suggestion in the Identify step, with a Same trade badge. The badge reads: "Approved as a negative keyword by another business in the same trade." The other business is never named. The owner must still approve it and send it. Nothing is applied automatically.</p>
+<p>Every account owner decides for themselves. A plumber who only installs water heaters might approve drain cleaning as a negative keyword. A plumber who specializes in drain cleaning would decline the same suggestion. Agencies running many clients in one trade can read more in <a href="/blog/lsa-multiple-clients-performance-max-agencies/">Performance Max for agencies with multiple LSA clients</a>.</p>
+          <h2 id="public-data">What Google Ads studies report about negative keywords and lead costs</h2>
+<p>We have not found a published case study that isolates results from adding negative keywords to Google's pay-per-lead Local Services campaign inside Performance Max. Google describes that campaign type as keywordless. The studies below cover Google Ads accounts, Search campaigns, and standard Performance Max. None isolates the effect of negative keywords in pay-per-lead Local Services Ads, so read them as context, not as a promise for your clients.</p>
+<ul>
+<li><strong>WordStream.</strong> In WordStream's article on <a href="https://www.wordstream.com/blog/google-ads-performance">Google Ads performance</a>, Susie Marino reports that "accounts with at least one negative keyword have an average monthly conversion rate of 13%, while accounts with no negative keywords have an average conversion rate of 4.6%." The same article says "25% of businesses haven’t added a single negative keyword." This is a correlation across Google Ads accounts. Accounts that add negatives may also be managed better in other ways.</li>
+<li><strong>Below Zero Media.</strong> Describing its work on one <a href="https://belowzeromedia.com/case-studies/hvac-company-google-ads/">HVAC company Google Ads</a> account, Below Zero Media says "we added 244 negative keywords blocking every non-buyer search pattern visible in the 6-month search term report." Its results table shows the share of wasted clicks falling from 71% to 8% on Search campaigns, with ad spend unchanged at $1,034 a month. The agency made other changes in the same 90 days.</li>
+<li><strong>Upward Engine.</strong> In Upward Engine's article on <a href="https://upwardengine.com/case-study/truck-service-repair-company/">truck service and repair</a>, the agency writes, "That last change, adding negative keywords to PMax, was a game changer." Cost per conversion dropped to $4.95 from $16.15. The team also refined its keyword strategy and overhauled conversion tracking, and the conversions include store visits and direction requests, so negatives were one change among several.</li>
+<li><strong>LocaliQ.</strong> In LocaliQ's <a href="https://localiq.com/blog/home-services-search-advertising-benchmarks/">home services search advertising benchmarks</a>, Rob Glover reports, "The average CPL for home services in 2025 is $90.92." That figure is a Search ads benchmark. It measures neither LSA lead costs nor the effect of adding negative keywords.</li>
+</ul>
+<h2 id="guardrails">Guardrails: how to keep Performance Max negative keywords from blocking good leads</h2>
+<ul>
+<li><strong>Start with strong evidence.</strong> Several bad leads behind a keyword beat one.</li>
+<li><strong>Mind the match type.</strong> A broad negative keyword can block more searches than you expect. Google tells advertisers to keep match type behavior in mind.</li>
+<li><strong>Add a little at a time.</strong> After each batch, monitor reach and lead volume. If either falls, check the exclusions for terms that also describe services the client sells.</li>
+<li><strong>Keep the trade in mind.</strong> A word that signals a bad lead for one trade can be a good lead for another.</li>
+</ul>
+
+          <h2 id="sources">Sources and further reading</h2>
+          <ul class="sources"><li><a href="https://support.google.com/google-ads/answer/17213585?hl=en" rel="noopener">Google Ads Help: Local Services Ads transition to Performance Max campaigns</a> (LSA moving to Performance Max with pay-per-lead goals)</li><li><a href="https://support.google.com/google-ads/answer/15726455?hl=en" rel="noopener">Google Ads Help: Negative keywords in Performance Max campaigns</a> (apply to Search and Shopping inventory only; account level negatives)</li><li><a href="https://support.google.com/google-ads/answer/16127398?hl=en" rel="noopener">Google Ads Help: More goals and image controls coming to Performance Max</a> (10,000 negative keywords per Performance Max campaign; monitor the impact)</li><li><a href="https://www.wordstream.com/blog/google-ads-performance">Google Ads benchmarks</a> (WordStream, Susie Marino; conversion rate with and without negative keywords; correlation)</li><li><a href="https://belowzeromedia.com/case-studies/hvac-company-google-ads/">Google Ads for an HVAC company</a> (Below Zero Media; 244 negative keywords on Search; bundled changes)</li><li><a href="https://upwardengine.com/case-study/truck-service-repair-company/">Google Ads for truck repair</a> (Upward Engine; negative keywords in PMax; bundled changes)</li><li><a href="https://localiq.com/blog/home-services-search-advertising-benchmarks/">search ad benchmarks for home services</a> (LocaliQ, Rob Glover; cost per lead; search ads)</li></ul>
+
+          <h2 id="faq">Frequently asked questions about negative keywords and LSA</h2>
+          <div class="faq">
+            <details><summary>Can you add negative keywords to Performance Max?</summary><p>LSA Command sends approved negative keywords to your Performance Max setup. Google documents a limit of 10,000 negative keywords per Performance Max campaign. Google says Performance Max negatives apply to Search and Shopping inventory.</p></details><details><summary>Do Local Services Ads move into Performance Max?</summary><p>Google says Local Services Ads are moving into Google Ads as Performance Max campaigns with pay-per-lead goals.</p></details><details><summary>How does LSA Command score negative keywords?</summary><p>The score runs from 0 to 100. Half is an AI strength rating of how clearly the job is one the business does not want. The other half is how many of that account's unwanted leads mentioned it. Candidates come from those bad-lead conversations, not from Google search terms.</p></details><details><summary>How do I send a negative keyword to Performance Max?</summary><p>Three steps: Identify, Approve, and Send to Performance Max. A confirmation dialog asks "Send to Performance Max (LSA)?" before anything is sent.</p></details><details><summary>Does an approved keyword go to my other accounts automatically?</summary><p>No. Another business in the same trade can see a suggestion in the Identify step, with a Same trade badge. The other business is never named. The owner must approve it and send it. Nothing is applied automatically.</p></details><details><summary>Can negative keywords hurt my leads?</summary><p>Yes. Google advises using negative keywords judiciously because a keyword that blocks good searches can reduce leads. Check results after each batch.</p></details><details><summary>How much does LSA Command cost?</summary><p>LSA Command is $200 per month per client. <a href="/book/">Book a 30-minute walkthrough</a> and bring one client account.</p></details>
+          </div>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <div class="cta-box" id="book">
+            <h2 id="price-and-next-step">See scored negative keywords on your own client account</h2>
+            <p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+            <p>Bring one client account. See the call flow behind our promise of 100% of calls answered within 30 seconds. Then review the scored keywords and the bad leads behind each one. $200 per month per client. The walkthrough takes 30 minutes.</p>
+            <p><a class="button" href="https://lsacommand.com/book/?post_slug=performance-max-negative-keywords-local-services-ads&amp;cta_position=end" data-cta-position="end" data-cta="article-footer-book">Book my 30-minute walkthrough</a> <a class="button button-secondary" href="/pricing/" data-cta="article-footer-pricing">See pricing</a></p>
+          </div>
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/lsa-performance-max-migration-agencies/">The LSA Performance Max migration: what agencies must do now</a></li><li><a href="/blog/google-local-services-ads-performance-max/">Google Local Services Ads and Performance Max</a></li><li><a href="/blog/bad-google-lsa-leads/">Why you are getting bad Google LSA leads</a></li><li><a href="/blog/lsa-multiple-clients-performance-max-agencies/">Performance Max for agencies with multiple LSA clients</a></li></ul></aside>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar"><p class="book-sticky-text"><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/book/?post_slug=performance-max-negative-keywords-local-services-ads&amp;cta_position=sticky" data-cta="post-sticky-book" data-cta-position="sticky">Book my walkthrough</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="https://lsacommand.com/book/" data-cta="footer-book">Book an LSA audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+<script>
+</script>
+</body>
+</html>
