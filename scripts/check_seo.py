@@ -196,5 +196,5 @@ def live(slugs):
 
 if __name__ == "__main__":
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data()  # retired-claims check enabled in the final sweep commit
+    else: repo(); structured_data(); retired_claims()
     sys.exit(1 if errs else 0)
