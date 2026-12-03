@@ -28,6 +28,7 @@ on:
       - "_scheduled/**"
       - "scripts/scheduled_publish.py"
       - "scripts/check_overdue_scheduled.py"
+      - "scripts/check_live_youtube.py"
 permissions:
   contents: write
   issues: write
@@ -94,3 +95,14 @@ jobs:
             fi
             exit 1
           fi
+
+  # Always-on, separate from overdue publish so a private embed does not block
+  # a due post, and so the daily cron still checks when nothing is overdue.
+  youtube:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fail if a live page embeds a private or unavailable YouTube video
+        run: python3 scripts/check_live_youtube.py
