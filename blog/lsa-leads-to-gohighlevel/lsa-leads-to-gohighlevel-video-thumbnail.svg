@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="t">
+<title id="t">Stop Retyping Leads: LSA lead to GoHighLevel, filled in</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#04d9eb"/>
+    <stop offset="1" stop-color="#38D9A9"/>
+  </linearGradient>
+  <linearGradient id="ea" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#7A5CFF"/>
+    <stop offset="1" stop-color="#4F7BFF"/>
+  </linearGradient>
+  <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#07243A" flood-opacity="0.28"/>
+  </filter>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<!-- left panel -->
+<rect x="36" y="36" width="640" height="648" rx="30" fill="#fff" filter="url(#s)"/>
+<text x="82" y="118" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="800" fill="#007C91">LSA COMMAND</text>
+<text x="82" y="360" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="900" fill="#07243A">STOP</text>
+<text x="82" y="452" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="900" fill="#00AFC6">RETYPING</text>
+<text x="82" y="544" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="900" fill="#07243A">LEADS</text>
+<rect x="82" y="580" width="520" height="58" rx="29" fill="#E0F7FA" stroke="rgba(0,175,198,0.4)" stroke-width="2"/>
+<text x="342" y="618" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="800" fill="#007C91">LSA lead to GoHighLevel, filled in</text>
+<!-- Google LSA card -->
+<rect x="712" y="36" width="532" height="200" rx="26" fill="#fff" filter="url(#s)"/>
+<text x="738" y="76" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="800" fill="#5B7183" letter-spacing="1">GOOGLE LSA LEAD</text>
+<rect x="1088" y="52" width="132" height="32" rx="16" fill="#FFF6DF" stroke="#F5B83D" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1154" y="74" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800" fill="#7A5200">Fake details</text>
+<text x="738" y="128" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="800" fill="#07243A">Caller name</text>
+<text x="738" y="172" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" fill="#0B1F33">Caller phone  ·  123 Sample St, Example City</text>
+<!-- arrow -->
+<path d="M978 248 v40" stroke="#07243A" stroke-width="12" stroke-linecap="round"/>
+<path d="M954 282 l24 26 24-26z" fill="#07243A"/>
+<!-- GHL card -->
+<rect x="712" y="328" width="532" height="356" rx="26" fill="#fff" filter="url(#s)"/>
+<rect x="738" y="350" width="34" height="34" rx="9" fill="url(#ea)"/>
+<text x="755" y="374" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="800" fill="#fff">EA</text>
+<text x="782" y="374" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="800" fill="#07243A">Example Agency</text>
+<rect x="930" y="352" width="118" height="28" rx="14" fill="#fff" stroke="#00AFC6" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="989" y="371" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="800" fill="#007C91">Your logo here</text>
+<text x="1190" y="374" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" fill="#5B7183">GOHIGHLEVEL</text>
+<!-- fields -->
+<text x="738" y="430" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#5B7183">NAME</text>
+<rect x="848" y="406" width="368" height="40" rx="10" fill="#F6FBFF" stroke="#00AFC6" stroke-width="2"/>
+<text x="862" y="434" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#07243A">Caller name</text>
+<text x="738" y="492" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#5B7183">PHONE</text>
+<rect x="848" y="468" width="368" height="40" rx="10" fill="#F6FBFF" stroke="#00AFC6" stroke-width="2"/>
+<text x="862" y="496" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#07243A">Caller phone</text>
+<text x="738" y="554" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="800" fill="#5B7183">ADDRESS</text>
+<rect x="848" y="530" width="368" height="40" rx="10" fill="#F6FBFF" stroke="#00AFC6" stroke-width="2"/>
+<text x="862" y="558" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="700" fill="#07243A">123 Sample St, Example City</text>
+<rect x="738" y="590" width="110" height="34" rx="17" fill="#E0F7FA" stroke="rgba(0,175,198,0.4)" stroke-width="2"/>
+<text x="793" y="613" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" fill="#007C91">lsa lead</text>
+<rect x="858" y="590" width="120" height="34" rx="17" fill="#DDF8EE" stroke="rgba(56,217,169,0.6)" stroke-width="2"/>
+<text x="918" y="613" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" fill="#0B6B4F">high value</text>
+</svg>
