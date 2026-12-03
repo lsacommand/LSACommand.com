@@ -50,8 +50,7 @@ def top_block(slug):
     return ("<!-- LSA-BOOK-CTA top START -->\n"
             '<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Book a walkthrough, top of article">'
             '<div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p>'
-            "<p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> Their team gets "
-            "the first 10 to 15 seconds, then AI answers. AI messaging replies instantly.</p>"
+            "<p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging replies instantly.</p>"
             '<p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p>'
             "<p>Bring one client account and the LSA Command team audits it live in 30 minutes. No passwords "
             "change hands, and you keep what the audit finds whether or not you go ahead. $200 per month per client.</p></div>"
@@ -66,8 +65,7 @@ def contact(pos):
 
 def mid_block(slug, short=False):
     body = ("" if short else
-            "<p>100% of calls answered within 30 seconds: your client's team gets the first 10 to 15 seconds, then "
-            "AI answers. AI messaging replies instantly.</p>"
+            "<p>100% of calls answered within 30 seconds. AI messaging replies instantly.</p>"
             f"<p>Proof: {PROOF}</p>"
             "<p>When the AI books a job on a call, LSA Command fills the Lead Summary inside Google's LSA platform: "
             "Lead Status Booked, customer name, location, and appointment.</p>"
@@ -86,8 +84,7 @@ def end_block(slug, headline, with_bf):
     return ("<!-- LSA-BOOK-CTA end START -->\n"
             f'<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="{html.escape(h, quote=True)}">'
             f"<h2>{h}</h2>"
-            "<p>100% of calls answered within 30 seconds. Your client's team gets the first 10 to 15 seconds, then AI "
-            "answers. AI messaging replies instantly. Every lead gets notes and notifications, with High-value "
+            "<p>100% of calls answered within 30 seconds. AI messaging replies instantly. Every lead gets notes and notifications, with High-value "
             "leads identified.</p>"
             "<p>Bring one client's Google LSA account to a 30-minute walkthrough and the LSA Command team audits it "
             "live. No passwords change hands, and you keep what the audit finds whether or not you go ahead.</p>"

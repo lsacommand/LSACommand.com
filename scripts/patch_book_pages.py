@@ -91,7 +91,7 @@ BOOK_MAIN = '''<main id="main" class="container">
     <section class="book" id="book">
       <p class="eyebrow">30-minute walkthrough · built for agencies only</p>
       <h1>100% of your clients' Google LSA calls answered within 30 seconds. See how in 30 minutes.</h1>
-      <p class="lede">Each client's team gets the first 10 to 15 seconds, then AI answers, and AI messaging replies instantly. Open one client's Google Local Services Ads account on a screen share and the LSA Command team audits it live, so no passwords change hands.</p>
+      <p class="lede">100% of calls answered within 30 seconds. AI messaging responds instantly. Open one client's Google Local Services Ads account on a screen share and the LSA Command team audits it live, so no passwords change hands.</p>
       <!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->
       <p class="book-offer"><strong>Black Friday offer:</strong> get 5 client locations live on LSA Command by December 15, 2026, and the first month is free on every location you add before December 15.</p>
       <!-- BLACK-FRIDAY-OFFER END -->

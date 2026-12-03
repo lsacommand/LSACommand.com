@@ -19,14 +19,17 @@ def repo():
     inbound = {}
     for p, t in pages.items():
         for l in links(t): inbound.setdefault(l, set()).add(p)
+    # Retired dispute-help posts stay live, indexable and in the sitemap, but are deliberately delinked
+    # (Ryan, Dec 3, 2026): they need no /blog/ card and no inbound internal links.
+    DELINKED = {"how-to-dispute-google-lsa-leads", "lsa-lead-disputes-agencies"}
     posts = sorted(d.parent.name for d in (ROOT/"blog").glob("*/index.html"))
     for s in posts:
         u = f"/blog/{s}/"; t = pages[ROOT/"blog"/s/"index.html"]
         if f"<loc>{SITE}{u}</loc>" not in sm: err(f"{u} missing from sitemap.xml")
-        if f'href="{u}"' not in blog: err(f"{u} has no link on /blog/")
+        if s not in DELINKED and f'href="{u}"' not in blog: err(f"{u} has no link on /blog/")
         if "AUTO-RELATED START" not in t: err(f"{u} has no AUTO-RELATED block (run scripts/seo_links.py)")
         n = len({p for p in inbound.get(u, set()) if p != ROOT/"blog"/s/"index.html"})
-        if n < 3: err(f"{u} has only {n} internal links pointing to it (need 3+)")
+        if s not in DELINKED and n < 3: err(f"{u} has only {n} internal links pointing to it (need 3+)")
         c = re.search(r'<link rel="canonical" href="([^"]+)"', t)
         if not c or c.group(1) != SITE + u: err(f"{u} canonical is {c.group(1) if c else 'missing'}")
         if re.search(r'<meta[^>]+name="robots"[^>]+noindex', t, re.I): err(f"{u} has noindex")
@@ -119,6 +122,51 @@ def structured_data():
                 if ty & ARTICLE_TYPES and id(n) in top and not n.get("datePublished"): e(f"{rel}: {'/'.join(sorted(ty & ARTICLE_TYPES))} missing datePublished")
     print(f"check_seo structured data: {blocks} JSON-LD blocks in {len(files)} files")
 
+# Retired claims and dispute-help links (Ryan, Dec 3, 2026). Scans every HTML, SVG, JS, JSON, TXT and XML file,
+# including _scheduled/ posts and the /p/ shareable previews. The dispute pages themselves may still link to each other.
+RETIRED_CLAIMS = [
+    (r"\brings?\s+(?:(?:your|their|the|its)\s+)?(?:(?:client|team|business)(?:'s|’s)\s+)?(?:(?:own\s+)?team|phones?)\s+first\b|\b(?:your|their|the|client(?:'s|’s)|business(?:'s|’s))\s+team\s+rings?\s+first\b|\bteam\s+rings?\s+first\b", "team rings first"),
+    (r"(?<!from the )\bfirst\s+rings?\b(?!\s+to\b)|\bgets?\s+the\s+first\s+ring\b", "team gets the first ring"),
+    (r"\b(?:10|ten)\s*(?:to|-|–)\s*(?:15|fifteen)\s*sec", "first 10 to 15 seconds"),
+    (r"\bteam\s+first\b", "team first"),
+    (r"\b(?:calls?|phones?|lines?)\s+rings?\s+(?:(?:the|your|their|its)\s+)?(?:client|business|office|firm|team|owner|staff|intake)(?:'s|’s)?\s*(?:(?:own\s+)?team\s+|phones?\s+)?first\b", "calls ring the client first"),
+    (r"\brings?\s+(?:(?:the|your|their|its)\s+)?(?:client|business|office|firm|owner|staff|intake)(?:'s|’s)?\s+(?:own\s+)?team\b", "call rings the client's team"),
+    (r"\bno\s+pickup,?\s+so\s+(?:the\s+)?AI\b", "no pickup so the AI answers"),
+    (r"\bhumans?\s+first\b|\bhuman-first\b", "humans first"),
+    (r"\bfirst\s+shot\b|\bgets\s+(?:its|their)\s+shot\b", "team gets first shot"),
+    (r"\bfirst\s+chance\s+at\b", "first chance at the call"),
+    (r"\bpeople\s+get\s+priority\b", "people get priority"),
+    (r"\bweekly\s+(?:lead\s+)?summary\b|\bweekly\s+report\b", "weekly lead summary"),
+    (r"\bbuilds?\s+the\s+reviews\b|\bmore\s+of\s+the\s+reviews\s+homeowners\s+compare\b", "builds the reviews"),
+]
+DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
+DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
+INTERNAL_NOTES = re.compile(r"(?i)internal note|pending alex|basecamp|INTERNAL PLACEHOLDER")
+
+def retired_claims():
+    files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
+             and p.suffix in (".html", ".svg", ".js", ".json", ".txt", ".xml", ".py")
+             and not p.relative_to(ROOT).as_posix().startswith("scripts/check_seo")]
+    hits = 0
+    pats = [(re.compile(rx, re.I), label) for rx, label in RETIRED_CLAIMS]
+    for f in sorted(files):
+        rel = f.relative_to(ROOT).as_posix()
+        t = f.read_text(errors="replace")
+        for pat, label in pats:
+            for m in pat.finditer(t):
+                hits += 1
+                err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} retired claim ({label}): {m.group(0)!r}")
+        if not rel.startswith(DISPUTE_OWN):
+            for tg in DISPUTE_TARGETS:
+                for m in re.finditer(r'(?:href|url|item)="(?:https://lsacommand\.com)?' + re.escape(tg), t):
+                    hits += 1
+                    err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} link to dispute-help page {tg}")
+        if rel.startswith("p/"):
+            for m in INTERNAL_NOTES.finditer(t):
+                hits += 1
+                err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} internal note in a public preview: {m.group(0)!r}")
+    print(f"check_seo retired claims: {len(files)} files scanned, {hits} problems")
+
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
     return r.status, dict((k.lower(), v) for k, v in r.headers.items()), r.read().decode("utf-8", "replace")
@@ -148,5 +196,5 @@ def live(slugs):
 
 if __name__ == "__main__":
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data()
+    else: repo(); structured_data()  # retired-claims check enabled in the final sweep commit
     sys.exit(1 if errs else 0)
