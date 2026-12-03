@@ -69,7 +69,7 @@ def repo():
     rb = (ROOT/"robots.txt").read_text()
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt has no Sitemap line")
     if re.search(r"(?im)^Disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site")
-    allowed_xrobots = {"/guides/negative-keywords/how-to-add-negative-keywords.pdf", "/p/:path*"}
+    allowed_xrobots = {"/guides/negative-keywords/how-to-add-negative-keywords.pdf", "/p/(.*)"}
     for rule in json.loads((ROOT/"vercel.json").read_text()).get("headers") or []:
         keys = [h.get("key", "").lower() for h in rule.get("headers") or []]
         if any(k == "x-robots-tag" for k in keys) and rule.get("source") not in allowed_xrobots:

@@ -14,7 +14,7 @@
       ]
     },
     {
-      "source": "/p/:path*",
+      "source": "/p/(.*)",
       "headers": [
         {
           "key": "X-Robots-Tag",
