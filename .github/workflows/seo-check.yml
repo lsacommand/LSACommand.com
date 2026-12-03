@@ -1,12 +1,14 @@
 name: SEO indexing check
 # Runs the indexing guardrail on every push to main that touches pages or the sitemap, so a manual merge
 # cannot ship a post that is missing from sitemap.xml, /blog/, or internal links. A red run emails the repo owner.
+# Also fails if a publishable post is still in _scheduled/ after its publish_at (GitHub often skips scheduled
+# workflows; see publish-watchdog.yml).
 on:
   push:
     branches: [main]
-    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**"]
+    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**", "_scheduled/**", ".github/workflows/**"]
   pull_request:
-    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**"]
+    paths: ["**/*.html", "sitemap.xml", "robots.txt", "vercel.json", "scripts/**", "_scheduled/**", ".github/workflows/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,3 +19,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Repo checks
         run: python3 scripts/check_seo.py
+      - name: Fail if a scheduled post is past publish_at and still unpublished
+        run: python3 scripts/check_overdue_scheduled.py

@@ -5,6 +5,10 @@ on:
     # GitHub often delays or drops */15 runs for hours (Nov 24 to Nov 30, 2026: runs only every 4 to 9 hours,
     # so the Nov 30 post missed its slot). Extra runs at off-peak minutes right after the 11:30 AM ET Mon/Thu slots.
     # UTC times: 16:xx = 11:xx AM EST (Nov to early Mar); 15:xx = 11:xx AM EDT (Mar to Nov). The script is idempotent.
+    # Those same-workflow backup crons also failed to fire on Dec 1 and Dec 3 (the Dec 3 lawyers post missed
+    # its 11:30 AM ET slot until a manual workflow_dispatch). Do not rely on more crons here; publish-watchdog.yml
+    # is a separate workflow (own schedule, push trigger, repository_dispatch) that publishes overdue posts and
+    # opens an issue if they stay unpublished. scripts/check_overdue_scheduled.py fails the SEO check on push.
     - cron: "37 15,16 * * 1,4"
     - cron: "53 15,16 * * 1,4"
     - cron: "19 16,17 * * 1,4"

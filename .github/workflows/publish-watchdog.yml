@@ -1,0 +1,96 @@
+name: Publish watchdog
+# Separate workflow from scheduled-publish.yml so GitHub's scheduler treats it independently.
+# GitHub delays or drops schedule events: this repo's */15 cron has never run every 15 minutes
+# (typical gaps 4 to 11 hours, later 16 to 26 hours). Same-workflow backup crons added Nov 30
+# after the Nov 30 post was missed also failed to fire on Mon Dec 1 and Thu Dec 3, so the
+# Dec 3 11:30 AM ET lawyers post stayed unpublished until a manual workflow_dispatch.
+# This watchdog:
+#   - uses its own crons at different minutes
+#   - also runs when _scheduled/ changes on main (a push after a missed slot can still publish)
+#   - accepts workflow_dispatch and repository_dispatch (type: publish-watchdog) so an external
+#     cron can trigger it with a PAT if GitHub's scheduler stalls again
+# If a due, publishable post is still in _scheduled/, it runs the same publisher (same concurrency
+# group as scheduled-publish), then opens a GitHub issue and fails if the post is still unpublished.
+on:
+  schedule:
+    # 11:48 AM and 12:22 PM ET Mon/Thu. UTC: 16:xx = 11:xx AM EST (Nov to early Mar);
+    # 15:xx = 11:xx AM EDT (Mar to Nov). Add an hour in summer: these 16/17 times are EST.
+    - cron: "48 16 * * 1,4"
+    - cron: "22 17 * * 1,4"
+    # Daily backup at 1:07 PM ET (18:07 UTC in EST).
+    - cron: "7 18 * * *"
+  workflow_dispatch:
+  repository_dispatch:
+    types: [publish-watchdog]
+  push:
+    branches: [main]
+    paths:
+      - "_scheduled/**"
+      - "scripts/scheduled_publish.py"
+      - "scripts/check_overdue_scheduled.py"
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: scheduled-publish
+  cancel-in-progress: false
+jobs:
+  watchdog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Find overdue publishable posts
+        id: overdue
+        run: |
+          if python3 scripts/check_overdue_scheduled.py; then
+            echo "overdue=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "overdue=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish anything that is due
+        if: steps.overdue.outputs.overdue == '1'
+        run: python3 scripts/scheduled_publish.py
+      - name: Internal links, homepage latest guides, sitemap lastmod
+        if: steps.overdue.outputs.overdue == '1'
+        run: python3 scripts/seo_links.py
+      - name: Indexing guardrail
+        if: steps.overdue.outputs.overdue == '1'
+        run: python3 scripts/check_seo.py --publish
+      - name: Commit and push to main
+        if: steps.overdue.outputs.overdue == '1'
+        id: push
+        run: |
+          git config user.name "LSA Command scheduled publish"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "Scheduled publish $(date -u +%Y-%m-%dT%H:%MZ) (watchdog)"
+            git push origin HEAD:main
+            echo "pushed=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Live check after deploy
+        if: steps.push.outputs.pushed == '1'
+        run: sleep 90 && python3 scripts/check_seo.py --live
+      - name: Recheck and open or close the overdue issue
+        if: always() && steps.overdue.outputs.overdue == '1'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TITLE="Overdue scheduled post still unpublished"
+          if python3 scripts/check_overdue_scheduled.py > /tmp/overdue.txt; then
+            NUM=$(gh issue list --state open --search "in:title Overdue scheduled post still unpublished" --json number --jq '.[0].number' || true)
+            if [ -n "$NUM" ]; then
+              gh issue close "$NUM" --comment "Resolved: no publishable scheduled post is past its publish_at."
+            fi
+          else
+            BODY=$(printf 'A publishable post in `_scheduled/schedule.json` is past `publish_at` and is still unpublished.\n\n```\n%s\n```\n\nGitHub delayed or skipped the Scheduled publish cron. The watchdog tried to publish in this run. If this issue is still open, trigger the Scheduled publish workflow manually.\n' "$(cat /tmp/overdue.txt)")
+            NUM=$(gh issue list --state open --search "in:title Overdue scheduled post still unpublished" --json number --jq '.[0].number' || true)
+            if [ -n "$NUM" ]; then
+              gh issue comment "$NUM" --body "$BODY"
+            else
+              gh issue create --title "$TITLE" --body "$BODY"
+            fi
+            exit 1
+          fi
