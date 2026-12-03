@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1390" width="1200" height="1390" role="img" aria-labelledby="t d"><title id="t">LSA leads to GoHighLevel: how a lead lands filled in</title><desc id="d">LSA leads to GoHighLevel flowchart. LSA Command writes notes in Google LSA, sends text and email notifications, and sends the tagged lead to GoHighLevel.</desc>
+<rect width="1200" height="1390" fill="#fff"/>
+<text x="600" y="58" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#07243A">LSA Leads to GoHighLevel: How a Lead Lands Filled In</text>
+<text x="600" y="96" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#4b5d6b">How Google LSA calls and messages reach GoHighLevel. Illustrative process.</text>
+<rect x="100" y="140" width="1000" height="130" rx="20" fill="#07243A" stroke="#07243A" stroke-width="4"/>
+<text x="600" y="195" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">A Local Services Ads lead comes in</text>
+<text x="600" y="231" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#fff">Call or message lead</text>
+<rect x="100" y="340" width="1000" height="130" rx="20" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<text x="600" y="395" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#07243A">100% of calls answered within 30 seconds</text>
+<text x="600" y="431" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#07243A">AI messaging responds instantly</text>
+<rect x="100" y="540" width="1000" height="130" rx="20" fill="#FFF8E1" stroke="#F2A900" stroke-width="4"/>
+<text x="600" y="595" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#07243A">For phone leads</text>
+<text x="600" y="631" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">Address from the caller when given. Callback number from call tracking.</text>
+<rect x="100" y="740" width="1000" height="130" rx="20" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<text x="600" y="795" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#07243A">Notes on the Google LSA lead</text>
+<text x="600" y="831" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#07243A">Agency-branded notifications sent by text and email. High-value leads identified.</text>
+<rect x="100" y="940" width="1000" height="130" rx="20" fill="#07243A" stroke="#07243A" stroke-width="4"/>
+<text x="600" y="995" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#fff">Lead pushed to GoHighLevel, already filled in</text>
+<text x="600" y="1031" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">Tagged lead with name, email, phone and address when the caller gives them</text>
+<rect x="100" y="1140" width="1000" height="130" rx="20" fill="#E8F9EC" stroke="#2E9E57" stroke-width="4"/>
+<text x="600" y="1195" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="700" fill="#07243A">Optional: save an LSA leads smart list</text>
+<text x="600" y="1231" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#07243A">Filter by the LSA lead tag, add the full address column</text>
+<path d="M600 270V330" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 322L600 338L612 322" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M600 470V530" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 522L600 538L612 522" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M600 670V730" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 722L600 738L612 722" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M600 870V930" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 922L600 938L612 922" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M600 1070V1130" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 1122L600 1138L612 1122" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<text x="600" y="1340" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">Illustrative process. Fields land in GoHighLevel when the caller gives them. No real customer data.</text>
+</svg>
