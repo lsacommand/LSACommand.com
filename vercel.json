@@ -3,6 +3,7 @@
   "trailingSlash": true,
   "buildCommand": "node decode-b64.mjs",
   "outputDirectory": ".",
+  "ignoreCommand": "bash -c 'git log -1 --pretty=%B | grep -q \"\\[skip-deploy\\]\"'",
   "headers": [
     {
       "source": "/guides/negative-keywords/how-to-add-negative-keywords.pdf",
@@ -33,6 +34,166 @@
         }
       ],
       "destination": "https://lsacommand.com/:path",
+      "permanent": true
+    },
+    {
+      "source": "/p/56tPGMFZ6vBNWh7O0hqjCNZB/lsa-vs-google-ads-for-agencies/",
+      "destination": "/blog/lsa-vs-google-ads-for-agencies/",
+      "permanent": true
+    },
+    {
+      "source": "/p/56tPGMFZ6vBNWh7O0hqjCNZB/lsa-vs-google-ads-for-agencies",
+      "destination": "/blog/lsa-vs-google-ads-for-agencies/",
+      "permanent": true
+    },
+    {
+      "source": "/p/hHMyGTomd-ocLWtWWxeSwSWa/lsa-performance-max-migration-agencies/",
+      "destination": "/blog/lsa-performance-max-migration-agencies/",
+      "permanent": true
+    },
+    {
+      "source": "/p/hHMyGTomd-ocLWtWWxeSwSWa/lsa-performance-max-migration-agencies",
+      "destination": "/blog/lsa-performance-max-migration-agencies/",
+      "permanent": true
+    },
+    {
+      "source": "/p/489M1TdEJd0ZZEySdWXQjU-m/are-google-local-services-ads-worth-it/",
+      "destination": "/blog/are-google-local-services-ads-worth-it/",
+      "permanent": true
+    },
+    {
+      "source": "/p/489M1TdEJd0ZZEySdWXQjU-m/are-google-local-services-ads-worth-it",
+      "destination": "/blog/are-google-local-services-ads-worth-it/",
+      "permanent": true
+    },
+    {
+      "source": "/p/gzliUaLbdnTCnq8Bwg1ZoVw1/how-to-set-up-google-local-services-ads/",
+      "destination": "/blog/how-to-set-up-google-local-services-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/gzliUaLbdnTCnq8Bwg1ZoVw1/how-to-set-up-google-local-services-ads",
+      "destination": "/blog/how-to-set-up-google-local-services-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/jenc2smSKWQNOYDzH6WuOUee/local-service-ads-lead-calls-nobody-answers/",
+      "destination": "/blog/local-service-ads-lead-calls-nobody-answers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/jenc2smSKWQNOYDzH6WuOUee/local-service-ads-lead-calls-nobody-answers",
+      "destination": "/blog/local-service-ads-lead-calls-nobody-answers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/lsBO2wTfeZsjPclpFFr11S4w/plumbers/",
+      "destination": "/industries/plumbers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/lsBO2wTfeZsjPclpFFr11S4w/plumbers",
+      "destination": "/industries/plumbers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/7FUogAVkLFwMQGLoPtj4dOZM/google-local-services-ads-for-lawyers/",
+      "destination": "/blog/google-local-services-ads-for-lawyers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/7FUogAVkLFwMQGLoPtj4dOZM/google-local-services-ads-for-lawyers",
+      "destination": "/blog/google-local-services-ads-for-lawyers/",
+      "permanent": true
+    },
+    {
+      "source": "/p/f_Wy2M4gq1--bq-q_VeqfqOJ/google-verified-badge/",
+      "destination": "/blog/google-verified-badge/",
+      "permanent": true
+    },
+    {
+      "source": "/p/f_Wy2M4gq1--bq-q_VeqfqOJ/google-verified-badge",
+      "destination": "/blog/google-verified-badge/",
+      "permanent": true
+    },
+    {
+      "source": "/p/5coMK9LZH4OIKISTSfklFWIK/local-services-ads-vs-google-ads/",
+      "destination": "/blog/local-services-ads-vs-google-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/5coMK9LZH4OIKISTSfklFWIK/local-services-ads-vs-google-ads",
+      "destination": "/blog/local-services-ads-vs-google-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/BBuexvvQwi6SYaXR16rgSbqp/google-local-services-ads-for-lawyers-case-study/",
+      "destination": "/blog/google-local-services-ads-for-lawyers-case-study/",
+      "permanent": true
+    },
+    {
+      "source": "/p/BBuexvvQwi6SYaXR16rgSbqp/google-local-services-ads-for-lawyers-case-study",
+      "destination": "/blog/google-local-services-ads-for-lawyers-case-study/",
+      "permanent": true
+    },
+    {
+      "source": "/p/qjlljTVVIiuoz168UrnW64xF/electricians/",
+      "destination": "/industries/electricians/",
+      "permanent": true
+    },
+    {
+      "source": "/p/qjlljTVVIiuoz168UrnW64xF/electricians",
+      "destination": "/industries/electricians/",
+      "permanent": true
+    },
+    {
+      "source": "/p/cvD65MBvdx53s_pIMvgibP9B/lsa-missed-call-charges/",
+      "destination": "/blog/lsa-missed-call-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/p/cvD65MBvdx53s_pIMvgibP9B/lsa-missed-call-charges",
+      "destination": "/blog/lsa-missed-call-charges/",
+      "permanent": true
+    },
+    {
+      "source": "/p/W3Cwt-Dc28X9nHLREZJrdY87/how-to-rank-higher-google-local-services-ads/",
+      "destination": "/blog/how-to-rank-higher-google-local-services-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/W3Cwt-Dc28X9nHLREZJrdY87/how-to-rank-higher-google-local-services-ads",
+      "destination": "/blog/how-to-rank-higher-google-local-services-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/p/Wpyk9CdtmF6c4QGaRP0hlZeN/hvac/",
+      "destination": "/industries/hvac/",
+      "permanent": true
+    },
+    {
+      "source": "/p/Wpyk9CdtmF6c4QGaRP0hlZeN/hvac",
+      "destination": "/industries/hvac/",
+      "permanent": true
+    },
+    {
+      "source": "/p/ueBCgvUQjIqiHqji8JU0S6qI/local-services-ads-optimization-checklist/",
+      "destination": "/blog/local-services-ads-optimization-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/p/ueBCgvUQjIqiHqji8JU0S6qI/local-services-ads-optimization-checklist",
+      "destination": "/blog/local-services-ads-optimization-checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/p/5g_yLvUEGhzXm9ZXNjr6it3v/local-services-ads-not-showing/",
+      "destination": "/blog/local-services-ads-not-showing/",
+      "permanent": true
+    },
+    {
+      "source": "/p/5g_yLvUEGhzXm9ZXNjr6it3v/local-services-ads-not-showing",
+      "destination": "/blog/local-services-ads-not-showing/",
       "permanent": true
     },
     {

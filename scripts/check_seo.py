@@ -122,7 +122,8 @@ def structured_data():
                 if ty & ARTICLE_TYPES and id(n) in top and not n.get("datePublished"): e(f"{rel}: {'/'.join(sorted(ty & ARTICLE_TYPES))} missing datePublished")
     print(f"check_seo structured data: {blocks} JSON-LD blocks in {len(files)} files")
 
-# Retired claims and dispute-help links (Ryan, Dec 3, 2026). Scans every HTML, SVG, JS, JSON, TXT and XML file,
+# Retired claims and dispute-help links (Ryan, Dec 3, 2026). Weekly lead summary and 24/7 are APPROVED claims
+# (Ryan, Dec 4, 2026, 11:42 AM ET) and must never be listed here. Scans every HTML, SVG, JS, JSON, TXT and XML file,
 # including _scheduled/ posts and the /p/ shareable previews. The dispute pages themselves may still link to each other.
 RETIRED_CLAIMS = [
     (r"\brings?\s+(?:(?:your|their|the|its)\s+)?(?:(?:client|team|business)(?:'s|’s)\s+)?(?:(?:own\s+)?team|phones?)\s+first\b|\b(?:your|their|the|client(?:'s|’s)|business(?:'s|’s))\s+team\s+rings?\s+first\b|\bteam\s+rings?\s+first\b", "team rings first"),
@@ -136,7 +137,6 @@ RETIRED_CLAIMS = [
     (r"\bfirst\s+shot\b|\bgets\s+(?:its|their)\s+shot\b", "team gets first shot"),
     (r"\bfirst\s+chance\s+at\b", "first chance at the call"),
     (r"\bpeople\s+get\s+priority\b", "people get priority"),
-    (r"\bweekly\s+(?:lead\s+)?summary\b|\bweekly\s+report\b", "weekly lead summary"),
     (r"\bbuilds?\s+the\s+reviews\b|\bmore\s+of\s+the\s+reviews\s+homeowners\s+compare\b", "builds the reviews"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
