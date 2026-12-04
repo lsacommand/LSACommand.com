@@ -19,13 +19,15 @@ def repo():
     inbound = {}
     for p, t in pages.items():
         for l in links(t): inbound.setdefault(l, set()).add(p)
-    # Retired dispute-help posts stay live, indexable and in the sitemap, but are deliberately delinked
-    # (Ryan, Dec 3, 2026): they need no /blog/ card and no inbound internal links.
+    # Retired dispute-help posts are 301-redirected (vercel.json) to live pages that do not imply dispute work
+    # (Ryan, Dec 3, 2026, 5:44 PM), so they are out of the sitemap, need no /blog/ card and no inbound internal links.
     DELINKED = {"how-to-dispute-google-lsa-leads", "lsa-lead-disputes-agencies"}
+    redirects_now = [r["source"] for r in json.loads((ROOT/"vercel.json").read_text()).get("redirects", []) if "has" not in r]
     posts = sorted(d.parent.name for d in (ROOT/"blog").glob("*/index.html"))
     for s in posts:
         u = f"/blog/{s}/"; t = pages[ROOT/"blog"/s/"index.html"]
-        if f"<loc>{SITE}{u}</loc>" not in sm: err(f"{u} missing from sitemap.xml")
+        if f"<loc>{SITE}{u}</loc>" not in sm and not (s in DELINKED and u in redirects_now): err(f"{u} missing from sitemap.xml")
+        if s in DELINKED and u in redirects_now and f"<loc>{SITE}{u}</loc>" in sm: err(f"{u} is redirected but still in sitemap.xml")
         if s not in DELINKED and f'href="{u}"' not in blog: err(f"{u} has no link on /blog/")
         if "AUTO-RELATED START" not in t: err(f"{u} has no AUTO-RELATED block (run scripts/seo_links.py)")
         n = len({p for p in inbound.get(u, set()) if p != ROOT/"blog"/s/"index.html"})
@@ -138,10 +140,16 @@ RETIRED_CLAIMS = [
     (r"\bfirst\s+chance\s+at\b", "first chance at the call"),
     (r"\bpeople\s+get\s+priority\b", "people get priority"),
     (r"\bbuilds?\s+the\s+reviews\b|\bmore\s+of\s+the\s+reviews\s+homeowners\s+compare\b", "builds the reviews"),
+    # Retired Nov 21, 2026: daily and monthly summaries, review request after the job. Weekly lead summary and "24/7" are approved (Ryan, Dec 4, 2026, 11:42 AM ET).
+    (r"\bdaily\s+(?:lead\s+)?summar(?:y|ies)\b", "daily summary (retired Nov 21)"),
+    (r"\bmonthly\s+(?:lead\s+)?summar(?:y|ies)\b", "monthly summary (retired Nov 21)"),
+    (r"\breview\s+requests?\s+after\s+(?:the\s+)?job", "review request after the job (retired Nov 21)"),
+    # Approved wording is "AI messaging responds instantly" (Dec 3, 2026).
+    (r"\bmessaging\s+repl(?:y|ies)\b", "AI messaging replies (use: AI messaging responds instantly)"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
-INTERNAL_NOTES = re.compile(r"(?i)internal note|pending alex|basecamp|INTERNAL PLACEHOLDER")
+INTERNAL_NOTES = re.compile(r"(?i)internal note|pending alex|basecamp|INTERNAL PLACEHOLDER|pending from the report owner|product comment|\[PLACEHOLDER|Social Bot")
 
 def retired_claims():
     files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
