@@ -27,7 +27,7 @@ L_START, L_END = "<!-- AUTO-LATEST START (scripts/seo_links.py) -->", "<!-- AUTO
 def cards():
     t = (ROOT/"blog/index.html").read_text()
     out = []
-    # Retired dispute-help posts stay live but are deliberately delinked (Ryan, Dec 3, 2026): never link them
+    # Retired dispute-help posts are 301-redirected (vercel.json) and deliberately delinked (Ryan, Dec 3, 2026): never link them
     # from "More LSA guides", "Popular LSA guides" or the homepage Latest guides row.
     DELINKED = {"how-to-dispute-google-lsa-leads", "lsa-lead-disputes-agencies"}
     for m in re.finditer(r'<article class="post-card" data-cat="([^"]+)">.*?<h3><a href="/blog/([^/"]+)/">(.*?)</a></h3>', t, re.S):

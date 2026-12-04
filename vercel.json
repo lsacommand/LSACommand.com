@@ -362,6 +362,36 @@
       "permanent": true
     },
     {
+      "source": "/blog/how-to-dispute-google-lsa-leads/",
+      "destination": "/local-service-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-dispute-google-lsa-leads/index.html",
+      "destination": "/local-service-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lsa-lead-disputes-agencies/",
+      "destination": "/blog/bad-google-lsa-leads/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/lsa-lead-disputes-agencies/index.html",
+      "destination": "/blog/bad-google-lsa-leads/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/lsa-lead-dispute-helper/",
+      "destination": "/blog/bad-google-lsa-leads/",
+      "permanent": true
+    },
+    {
+      "source": "/tools/lsa-lead-dispute-helper/index.html",
+      "destination": "/blog/bad-google-lsa-leads/",
+      "permanent": true
+    },
+    {
       "source": "/lsa-lead-disputes/",
       "destination": "/lsa-notes-and-notifications/",
       "permanent": true

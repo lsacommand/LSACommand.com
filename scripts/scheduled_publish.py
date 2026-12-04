@@ -6,7 +6,10 @@ A due post is moved into place, added to sitemap.xml and blog/index.html (and /b
 The workflow then runs scripts/seo_links.py (related links, homepage latest guides, lastmod) and scripts/check_seo.py (fails the run on any gap).
 A post that still contains VIDEO_ID_PENDING is HELD (not published) and reported. Any <file>.b64 in a post folder is decoded to <file> on publish.
 Also removes <!-- BLACK-FRIDAY-OFFER-START ... END --> blocks once the offer has ended (Dec 16, 2026 00:00 ET).
-When a post in _scheduled/share-previews.json publishes, its /p/<token>/<slug>/ copy is removed and a 301 to the live URL is added to vercel.json."""
+When a post in _scheduled/share-previews.json publishes, its /p/<token>/<slug>/ copy is removed and a 301 to the live URL is added to vercel.json.
+MANUAL STEP when the credit approval rate study publishes (/blog/google-local-services-ads-credit-approval-rate/): repoint the dispute redirects in
+vercel.json (/blog/how-to-dispute-google-lsa-leads/, /blog/lsa-lead-disputes-agencies/, /tools/lsa-lead-dispute-helper/, with and without index.html)
+to the study URL, in the same commit. See _scheduled/DISPUTE-REDIRECTS-README.md."""
 import json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
