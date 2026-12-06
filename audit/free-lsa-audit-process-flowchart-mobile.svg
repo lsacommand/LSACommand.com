@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1170" role="img" aria-labelledby="t d">
+<title id="t">Free LSA audit process flowchart</title>
+<desc id="d">How the free LSA audit works: request it with your name, mobile and agency; our team reaches out by call or text to set a time; on a 30-minute walkthrough you share your screen with no passwords; we pull response rate, lead quality and lead volume for one client's Google Local Services Ads account; you keep the findings.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#007b8d"/></marker><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052536"/><stop offset="1" stop-color="#0a3a52"/></linearGradient></defs>
+<rect width="600" height="1170" rx="28" fill="#f4fbfd"/>
+<text x="300" y="66" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="38" font-weight="800" fill="#052536">How the free LSA audit works</text>
+<text x="300" y="106" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#365362">One client's LSA account, checked live</text>
+<g font-family="Inter,Arial,sans-serif">
+<g transform="translate(40,150)"><rect width="520" height="170" rx="22" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="52" cy="52" r="28" fill="#04d9eb"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#052536">1</text>
+<text x="100" y="64" font-size="30" font-weight="800" fill="#052536">Request the audit</text>
+<text x="100" y="108" font-size="24" fill="#365362">Name, mobile, email and</text>
+<text x="100" y="140" font-size="24" fill="#365362">agency. About one minute.</text>
+</g>
+<path d="M300 324V364" stroke="#007b8d" stroke-width="5" marker-end="url(#a)"/>
+<g transform="translate(40,370)"><rect width="520" height="170" rx="22" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="52" cy="52" r="28" fill="#04d9eb"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#052536">2</text>
+<text x="100" y="64" font-size="30" font-weight="800" fill="#052536">We reach out</text>
+<text x="100" y="108" font-size="24" fill="#365362">A call or text to the number</text>
+<text x="100" y="140" font-size="24" fill="#365362">you gave, to set up a time.</text>
+</g>
+<path d="M300 544V584" stroke="#007b8d" stroke-width="5" marker-end="url(#a)"/>
+<g transform="translate(40,590)"><rect width="520" height="170" rx="22" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="52" cy="52" r="28" fill="#04d9eb"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#052536">3</text>
+<text x="100" y="64" font-size="30" font-weight="800" fill="#052536">Walkthrough</text>
+<text x="100" y="108" font-size="24" fill="#365362">30 minutes, one LSA account.</text>
+<text x="100" y="140" font-size="24" fill="#365362">Screen share. No passwords.</text>
+</g>
+<path d="M300 764V804" stroke="#007b8d" stroke-width="5" marker-end="url(#a)"/>
+<g transform="translate(40,810)"><rect width="520" height="170" rx="22" fill="url(#g)" />
+<circle cx="52" cy="52" r="28" fill="#04d9eb"/><text x="52" y="62" text-anchor="middle" font-size="28" font-weight="800" fill="#052536">4</text>
+<text x="100" y="64" font-size="30" font-weight="800" fill="#fff">Pulled live</text>
+<text x="100" y="106" font-size="24" font-weight="700" fill="#04d9eb">Response rate</text>
+<text x="100" y="132" font-size="24" font-weight="700" fill="#04d9eb">Lead quality</text>
+<text x="100" y="158" font-size="24" font-weight="700" fill="#04d9eb">Lead volume</text>
+</g>
+<path d="M300 984V1020" stroke="#007b8d" stroke-width="5" marker-end="url(#a)"/>
+<rect x="40" y="1028" width="520" height="110" rx="55" fill="#04d9eb"/><text x="300" y="1076" text-anchor="middle" font-size="30" font-weight="800" fill="#052536">You keep the findings</text><text x="300" y="1112" text-anchor="middle" font-size="21" fill="#052536">Free, whether or not you sign up</text>
+</g></svg>

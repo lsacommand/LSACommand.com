@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d">
+<title id="t">Free LSA audit process flowchart</title>
+<desc id="d">How the free LSA audit works: request it with your name, mobile and agency; our team reaches out by call or text to set a time; on a 30-minute walkthrough you share your screen with no passwords; we pull response rate, lead quality and lead volume for one client's Google Local Services Ads account; you keep the findings.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#007b8d"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052536"/><stop offset="1" stop-color="#0a3a52"/></linearGradient>
+</defs>
+<rect width="1200" height="560" rx="28" fill="#f4fbfd"/>
+<text x="600" y="62" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="34" font-weight="800" fill="#052536">How the free LSA audit works</text>
+<text x="600" y="98" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#365362">One client's Google Local Services Ads account, checked live with our team</text>
+<g font-family="Inter,Arial,sans-serif">
+<g transform="translate(40,150)">
+<rect width="250" height="200" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="40" cy="42" r="22" fill="#04d9eb"/><text x="40" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#052536">1</text>
+<text x="20" y="102" font-size="21" font-weight="800" fill="#052536">Request the audit</text>
+<text x="20" y="134" font-size="16" fill="#365362">Name, mobile, email</text>
+<text x="20" y="158" font-size="16" fill="#365362">and agency. About</text>
+<text x="20" y="182" font-size="16" fill="#365362">one minute.</text>
+</g>
+<g transform="translate(330,150)">
+<rect width="250" height="200" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="40" cy="42" r="22" fill="#04d9eb"/><text x="40" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#052536">2</text>
+<text x="20" y="102" font-size="21" font-weight="800" fill="#052536">We reach out</text>
+<text x="20" y="134" font-size="16" fill="#365362">A call or text to the</text>
+<text x="20" y="158" font-size="16" fill="#365362">number you gave, to set</text>
+<text x="20" y="182" font-size="16" fill="#365362">up your walkthrough.</text>
+</g>
+<g transform="translate(620,150)">
+<rect width="250" height="200" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="40" cy="42" r="22" fill="#04d9eb"/><text x="40" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#052536">3</text>
+<text x="20" y="102" font-size="21" font-weight="800" fill="#052536">Walkthrough</text>
+<text x="20" y="134" font-size="16" fill="#365362">30 minutes, one client's</text>
+<text x="20" y="158" font-size="16" fill="#365362">LSA account. Share your</text>
+<text x="20" y="182" font-size="16" fill="#365362">screen. No passwords.</text>
+</g>
+<g transform="translate(910,150)">
+<rect width="250" height="200" rx="20" fill="url(#g)"/>
+<circle cx="40" cy="42" r="22" fill="#04d9eb"/><text x="40" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#052536">4</text>
+<text x="20" y="102" font-size="21" font-weight="800" fill="#fff">Pulled live</text>
+<text x="20" y="136" font-size="17" font-weight="700" fill="#04d9eb">Response rate</text>
+<text x="20" y="162" font-size="17" font-weight="700" fill="#04d9eb">Lead quality</text>
+<text x="20" y="188" font-size="17" font-weight="700" fill="#04d9eb">Lead volume</text>
+</g>
+<path d="M294 250H324" stroke="#007b8d" stroke-width="4" marker-end="url(#a)"/>
+<path d="M584 250H614" stroke="#007b8d" stroke-width="4" marker-end="url(#a)"/>
+<path d="M874 250H904" stroke="#007b8d" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1035 354V410H600V430" stroke="#007b8d" stroke-width="4" fill="none" marker-end="url(#a)"/>
+<rect x="330" y="436" width="540" height="76" rx="38" fill="#04d9eb"/>
+<text x="600" y="470" text-anchor="middle" font-size="22" font-weight="800" fill="#052536">You keep the findings</text>
+<text x="600" y="496" text-anchor="middle" font-size="16" fill="#052536">Free, whether or not you sign up at $200 per month per client</text>
+</g>
+</svg>
