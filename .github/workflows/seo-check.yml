@@ -17,6 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Install OCR so check_seo can read text inside new images (if the install fails, any new image without a manifest reading fails the check)
+        continue-on-error: true
+        run: pip install --quiet rapidocr-onnxruntime pillow numpy
       - name: Repo checks
         run: python3 scripts/check_seo.py
       - name: Fail if a scheduled post is past publish_at and still unpublished

@@ -1,0 +1,902 @@
+{
+"_scheduled/download-local-services-ads-historical-reports/blog-download-local-services-ads-historical-reports.png": {
+"sha256": "e6eea57c20e98ac795dbbbd33b619d2f1be9b01e8a60efcfa1f5826ce6a5d343",
+"text": "LSA Command LSA history GOOGLELOCAL SERVICES ADSREPORTS Download Download Local Services Total lead spend Charged leads Ads historical reports Phone,message,booking Impressions What the file holds, what it skips, and how to Clicks backupeveryclient 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Back up my reports →"
+},
+"_scheduled/download-local-services-ads-historical-reports/download-local-services-ads-historical-reports-agency-backup-tracker.webp": {
+"sha256": "7f91a3615a67e4a400d3bfa588867d3610b7150d4e521d96cab56aea84e1e328",
+"text": "ONEOWNER.ONETRACKER. NAMEEACHFILE client-name_Isa-history_YYYY-MM-DD LSACommand Illustrativeexample,fictionaldata Agencytracker:download Local Services Ads historical reports for every client LSAhistorybackuptracker(samplesheet) Owner Client Migration date Filename Reportdownloaded Screenshots Checked Roofing client1 Checkaccount Done Saved roofing-client-1_lsa-history_2026-12-01 Yes HVAC client 2 Checkaccount vDone hvac-client-2_lsa-history_2026-12-01 Saved Yes Not yet Plumbingclient3 Checkaccount plumbing-client-3_isa-history. Checkaccount Done electrical-client-4_lsa-history_2026-12-02 Electricalclient4 Todo No Aiready moved Poolclient5 pool-client-5_leads-export_2026-12-02 Leadspageonly n/a Note lllustrativeexample,fictionaldata"
+},
+"_scheduled/download-local-services-ads-historical-reports/download-local-services-ads-historical-reports-backup-flowchart-part-a.webp": {
+"sha256": "e092be2311147f2202829ec8fc37907c9b068de274f9feae369803237821bcd5",
+"text": "LSA Command Illustrativeprocess Download Local Services Ads historical reports: the backuproutine PartAof 2.Run it for every client account beforeGoogle moves it into GoogleAds. Back uptheGoogleLocal ServicesAdsreports,per clientaccount RECHECKWEEKLY Migrationdateknown Watchtheaccountand No for this client? the helppage Yes STEP1 Signin,opentheredirectionpageGooglelinks fromitshelp article ScreenshottheReports Downloadoptionon pagenow,thencheck No the page? again Yes STEP2 Downloadthe historical report:leadtotalsfor this account INPARALLEL PARALLEL PARALLEL PARALLEL Screenshot what it skips: Savethefilewithclient Log it in the tracker: date, impressions,clicks,weekly nameanddownloaddate saved,checked by spend Whatthedownloadholds Inthefile(perGoogle): Everyclientaccount Total leadspend No Nextclientaccount backed up? : Charged leads: phone, message, booking Not in the file: Impressions,clicks,other report data Yes Migration: lead history movesto Leads (Goals menu) in Google Ads. Old dashboardaccessends. 100%ofcallsansweredwithin30seconds. Source:GoogleAdsHelp,answer17213585(Nov2026) $200 per month per client. Isacommand.com/blog/"
+},
+"_scheduled/download-local-services-ads-historical-reports/download-local-services-ads-historical-reports-inbox-menu-reports-screenshot.webp": {
+"sha256": "454052777e6752229b16997eba8215c21d446d66f0b59199db8c7da40efdabd0",
+"text": "YourLSAaccount Inbox > Menu > Reports Screenshot whatthe fileleaves out Illustrative,check your ownpage"
+},
+"_scheduled/download-local-services-ads-historical-reports/download-local-services-ads-historical-reports-redirection-page-help-text.webp": {
+"sha256": "85ae849703d166e2515ad2d8bf13f6f2e1d66e5c1e689b11df55ba6c89156dd6",
+"text": "EARLIERGUIDANCE LocalServicesAdstransitiontoPerformanceMax campaigns with pay-per-lead goals Earlier guidance: take Keepinmind:Youcandownloadyourhistorical Local ServicesAdsreportsontheredirectionpage.The screenshotsbefore downloadincludesyourleadtotals(total leadspendandnumberofchargedleads,splitbyphone,message, andbooking)anddoes not include impressions,clicks,orotherreportdata. migrating \"Youcandownloadyourhistorical Local ServicesAdsreportson theredirectionpage.\" Source:SearchEngineRoundtable,Nov17,2026"
+},
+"_scheduled/download-local-services-ads-historical-reports/download-local-services-ads-historical-reports-video-thumbnail.webp": {
+"sha256": "3190fac5a3d64cfa943690ec2f09aa9e5db39983677a894e267f9787060d008e",
+"text": "LSACommand Historical report Download LSA your Lead spend LSA history Charged leads Phone, message, What theLocal Services Ads fileholds, what it booking skips,andthebackuproutine Impressions BeforeyourGoogleAdsmove Clicks"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-after-migration-goals-leads.webp": {
+"sha256": "87b78824aa32451cff0432a5f421746d27854710fb5fb3763d887850d9f68ebf",
+"text": "AFTERMIGRATION Moves to Google Ads Doesn'tmove LEADHISTORYMOVESTO Reports Goals>Leads Goals>Conversions Some accounts Olddashboardaccess Contactdetails Messages Older call recordings Source: Google Ads Help"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-booked-lead-notes-notifications.webp": {
+"sha256": "c445eaead892de6a73a512c9f470a039e1e91763d11c3ac4ebab52f43faa0e0f",
+"text": "LSA Command Illustrativeexamplefictionaldata Google Local Services Ads reports show spend. Notes and Booked status show what happened. NewGoogleLSAlead:Roofingclient1 ★ High value GOOGLELSALEADRECORD Lead Status Booked Caller Customer A, (...).. CustomerName CustomerA Answered Alansweredato:13,aftertheteamrangfirst Location Rating High-value leads identified:yes (hidden) AdditionalDetails Outcome Booked Thursdaymorning inspection Roofinspectionbooked Sentas Textandemailnotifications Marked insideGoogle's LsAplatform,sotherecord stays on the lead. Notes: Roof leak over the kitchen after last storm. Wants an inspection this week.Addressonfile(hidden). .Illustrativeexample,fictionaldata"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-cost-per-charged-lead.webp": {
+"sha256": "e8f73bf3e43607cc1ac04145a622dbb6adacdcf8898b32138fea4040c2a83598",
+"text": "LSA Command Illustrativeexample,fictionaldata Google Local Services Ads reports: cost per charged lead from the download Roofingclient1,leadtotals(fictionalnumbers) Leadtype Charged leads Shareof leads Totalleadspend(fromthefile) $2,960 Phone 42 75% Message 11 20% Booking 5% Averagecostperchargedlead=spend/chargedleads $52.86 Total 56 100% Formula:total leadspenddividedbytotal charged leads.Addaspend columnbytypeonlyif yourownfileshows spendsplitthatway."
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-download-included-vs-excluded.webp": {
+"sha256": "d9b0689787ff313fabd598a5c6edc065b8d114fb40b723dbd049e594bbe34829",
+"text": "WHAT'SINTHEFILE LSA Command Illustrativeexample,fictionaldata Download Local ServicesAdshistorical reports:whatthe fileholds Inthedownload Notinthe download PerGoogleAdsHelp,November2o26:\"leadtotals\" Total lead spend Impressions Numberofchargedleads Clicks Splitby phone,messageand booking Otherreportdata Phoneleads,messageleads,booking leads Screenshotwhatyouneedfromthe Reportspagebeforemigration Phone Message Booking Source:GoogleAds Help,Nov2026 Illustrativeexample,fictionaldata"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-lead-flowchart-part-b.webp": {
+"sha256": "dd6291466d5f68e9f062b48f58beab2fb64000919d14716422af9b79265101b0",
+"text": "LSA Command Illustrativeprocess Beyond Google Local Services Ads reports: what LSA Commanddoesonevery lead Part B of 2.The download showslead totals.This is the proof of what each lead became. After the move: behind the scenes on every Google LSA lead START Google LSA lead comes in: call or Message message Call INSTANT Messagelead:Al Blocked, kept out of messaging responds Yes Robocall orspam? notifications instantly No WITHIN3OSECONDS 100%ofcallsansweredwithin30seconds BY3OSECONDS Alanswers:100%ofcalls Theteamtakesthe Yes Team picked up? No answered within 30 call seconds Every lead notated and rated:notes on every lead High-valueleads High-value lead? Yes identified,workedfirst IN PARALLEL No PARALLEL PARALLEL Emailnotificationtoagency Textnotificationto theteam and owner GoogleLsAleadupdated: Appointment Noteskept forfollow-up Yes No LeadStatusBooked, booked? summary filled in Weekly lead summary: your record of what leads became 100%ofcallsansweredwithin30seconds. LsACommandprocess,illustrative Al messaging responds instantly.$2oo per month per client. Isacommand.com/blog/"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-not-included-wont-migrate.webp": {
+"sha256": "45f82c4ffb611b06404432b09aa0da1a3de4457e362073368f7a37124bdba978",
+"text": "FILEFORMAT?DATERANGE? Won't migrate LSA history (GoogleAds Help) Format? download Pastimpressions Clicks ? Daterange? Weeklyspend Ad-levelreports Fileformat and daterange: CHECKYOUROWN FILE Source:GoogleAds Help"
+},
+"_scheduled/download-local-services-ads-historical-reports/google-local-services-ads-reports-text-email-notifications.webp": {
+"sha256": "344eb46993616db67167bf82c960c2386133aa496575cdb14d4ace87cc1d93a5",
+"text": "INSTANTBRANDEDTEXT+EMAILNOTIFICATIONS Instant NewGoogleLSAlead:Roofingclient1 ★Highvalue Yourlogohere ExampleAgency Caller Customer A, (...) ...- TEXTNOTIFICATION Answered Alansweredato:13,aftertheteamrangfirst NewGoogleLSA lead:CustomerA,roof Rating High-value leads identified:yes leak. Call (...) .... outcome Booked Thursdaymorninginspection Your logo here Sent as Textandemailnotifications ExampleAgency EMAILNOTIFICATION Notes:Roof leak over thekitchen after last storm.Wants an inspectionthis week.Addressonfile(hidden). New lead for Roofing client 1: call summaryinside Call recording Transcript +,Illustrativeexample,fictionaldata"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/blog-google-local-services-ads-pay-per-lead.png": {
+"sha256": "6644af13d919dd1394e7ded8a346a5733c2f8e34b5d965797dbce5184c576ab2",
+"text": "LSA Command LOCALSERVICESADS2026 Lead charges 2026 Google LSA pay per lead: Answeredcall Charged Missedcall,over2os what you're charged for Charged Repeat within 15 days Not charged The Google Local Services Ads payment model, Spamorrobocall Not charged the 20-second missed call rule and a terms checklist 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See what counts →"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-15-day-rule.webp": {
+"sha256": "4f1a9f279bb3b00f5d67c50cd349bba32a911a9fcf48b4f6997bccc86d2d7f57",
+"text": "Same number or email within 15 days: not charged again 15-DAYWINDOW Day1 Day3 Day2 Day4 Day5 (..0) .00- Charged Day8 Day6 Day7 Day9 Day10 Notcharged Samecaller,day9 Day 11 Day12 Day13 Day15 Source:GoogleLocalServicesHelp,Howleadswork"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-calls-answered-within-30-seconds.webp": {
+"sha256": "9779979bb32a1ca0f005dc14818a20b7ebd025c277c52a9ae5c344a95986b7cc",
+"text": "Calls answered within 30 seconds Al answers from the first ring EVERYGOOGLELSACALL Fromthe first ring Alanswers os 10s 15s 20s 30s Within30s Al messaging responds instantly Hi,cansomeonefixmywaterheater this week? InstantAlmessaging Yes, we can.What day works for you?  Googlesetseverycharge"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-charge-status.webp": {
+"sha256": "829db8515381cd8f8644c3ac74e76bd9d2c1a0ccd3246a1469ed626d26471c9e",
+"text": "Charged TYPE WHATHAPPENED CHARGESTATUS LSACOMMANDNOTES Charged Phonecall Answeredbyteamat8s Waterheaterleak,today.Highvalue Phonecall AnsweredbyAlat15s Charged Booked:drainclearing,Thu9AM Message Al responded instantly Charged Quoterequest:bathroomremodel Phonecall Repeat call,day3 Notcharged Samecallerwithin15days Phone call Robocall Not charged Blocked,nonotificationsent Phone call In review AnsweredbyAlat15s Wrong servicearea noted Phone call Credited Answeredbyteamat11s Solicitation call noted Illustrativeexample,fictionaldata"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-flowchart.webp": {
+"sha256": "60113b123d77cb9ac18d9b00b490bb58155e903f1d4cf39aa926be2de50904e4",
+"text": "GoogleLocal ServicesAdspayperlead:whathappens LSA Command on every lead BehindthesceneswithLSACommand,andwhat Googlechargesfor.Illustrativeflowchart. Acustomercalls,messagesorbooksfromtheLSAad MESSAGE BOOKING Al messaging responds Booking Booking request Message Lead type? instantly Usand Canadaonly,per Jobdetailscaptured Google Phone Robocall or Blocked Yes spam? Kept out of notifications No iWithin30s 100%ofcallsansweredwithin30seconds Message notes Teampicks By 30 s: Alanswers No idn Andcanbookthe job Yes Teamtalkstothe customer Booking 100%ofcallsansweredwithin30seconds Every call notated INPARALLEL Lead rated Text and email Notes on every lead High-value leads notifications Job,place,urgency identified To agency and owner Appointment No Yes booked? Follow-up fagged inthe Marked Booked in Google notes LSA Sotheteam callsback Lead summaryfilled in Googledecides:isthisavalid,chargeablelead? Charged Not charged InrevieworCredited Answeredcallorcallback. Spamor duplicates.Same Googlereassessesqualityover numberoremailwithin15days Missedcall over20sin 30days.Googledecidesevery business hours.Message, of activity. credit. voicemail or booking. ONGOOGLE'SSIDE:THEPAYPERLEADCHARGE.PERGOOGLE'SHOWLEADSWORKPAGE Weeklylead summary.Googlesurveyfilledinoneverylead.s2oopermonthperclient. Sources:Google Local Services Help (How leads work),Google Ads Help (Lead quality and budgets),checked Nov2o26. Ilustrative.No credits promised."
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-phone-menu-20-second-timer.webp": {
+"sha256": "99d81c804cfd472b84b1d2c91121ec1d5fb16f25d38c50d4a29374e4feb1dc5e",
+"text": "Phone menu:timer resets atthefirst key press How does the 2O-second rule work with an automated phone menu (IvR) or voicemail? If your automated phone system asks the caller to press a key to select an option and they PHONEMENUTIMER hang up without pressing a key, you aren't charged (even if the menu played for more than 20 seconds).Once the caller pressestheirfirst key,the2O-second timerresets.You're charged if the call continues for more than 2o seconds after that first key press. Additional key presses in multi-level menus don't reset the timer again. seconds Voicemail or greeting without a key press: If a call goes to voicemail or an automated greeting during your business hours, it's treated as a connected call and is charged if the caller stays on the line for more than 2o seconds, whether or not they leave a message.  Key 1  Key 2 How are\"business hours\"defined, and what ifI use an ad schedule? No second reset \"Business hours\" are the hours you set in your Google Business Profile, which you can update at any time. If you've set an ad schedule that differs from your business hours, Source:GoogleLocalServicesHelp,Howleadswork Since Oct1,2026 日Source:SearchEngineRoundtable,Aug25,2026"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-terms-checklist.webp": {
+"sha256": "c9ee9a42507c4f7df0f48b43f50ba047415464dee872d4d9bd9b2240042649bb",
+"text": "Checkbefore a clientaccepts Whoacceptstheterms Providerrequirements Agencyorbusinessowner.Googlesaysthetermsapplytothe MeetGoogle'sMinimumProviderRequirements.Termsallowa advertiser either way. recertificationrequest;Googlesayslicenseandinsurance reverificationis nolongerrequired afterthe move. Calland messagerecording Customerdisputes Googlemayrecordcallsandmessages.Getthepermissions Resolvingdisputeswithcustomersistheprovider'sjob,not local lawrequiresandtelltheteam. Google's. Businesshoursandadschedule Phone menu Missedcallsinbusinesshourscanbechargedafter20 With a press-a-key menu, the 20-second timer resets at the seconds.Hoursmust beright. first key press. Later key presses do not reset it again. Budget and bidding Leadfeedbackowner Dailybudget,Maximize Conversions orTargetCPA.Nomanual WhofillsinRatethisleadoneachlead,andhowfast. maxperlead. .lllustrativeexample,fictionaldata  Source:GoogleUAdditional Terms,lastmodifiedAug24,2026"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-video-thumbnail.webp": {
+"sha256": "d384e469bdecd1ddafae29453053113bcd046fc13057d2e81bed9cc6445c847d",
+"text": "LSACommand Lead charge status Answeredcall Charged Pay per lead: Missed,over20s Charged what gets Repeat, 15 days Not charged Spam call Not charged charged? Low quality Inreview Callsansweredwithin30s Google Local Services Ads, 2026 rules 20-second missed call rule"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-what-counts-as-a-charged-lead.webp": {
+"sha256": "b0f5f2a59b5db7b9bf4220490f7b8b478d380a2f011a0e0c57e22f2d480dff4b",
+"text": "What Google counts asa charged lead Valid leads are related to your business and can occur when customers find your ads on CANBECHARGED Google. Google's automated systems proactively filter out invalid activity (such as spam or Answeredcall or duplicate contacts) and machine learning models automatically credit low-quality leads. Valid callback leads can be generated in the following scenarios: Missed call, 20 . You answer a phone call or you call the customer back and speak with the customer. 20 s+, business hours .Youmissed a phone call during your business hours and the customer stays on the line for morethan2oseconds. Voicemail : If your call-receiving setup requires customers to press a key to route them to the relevant Voicemail:charged after 20 seconds inbusiness department, then the 2o second-timer will start once customers press the key.You won't hours be charged if customers don't press a keyto get routed. Textoremail . You receive a text message or email from the customer. . You receive a voicemail from the customer.. Bookingrequest(USand You receive a booking request from a customer (United States and Canada only). Canadaonly) Note:Call recordings andlead creditsaren'tavailablefortax specialistsorforhealthcareverticalslocated within the United States. Call recordings and lead credits aren't available for any verticals in Europe. 日Source:GoogleLocalServicesHelp,Howleadswork"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-payment-model-before-after.webp": {
+"sha256": "954dc8201a0d7b1b4cad840ce77539947a057beed20e97731cb7e413ebb41d9b",
+"text": "Google Local Services Ads payment model: before and after the move Illustrativeexample OldLSAdashboard GoogleAdswithpay-per-lead goals What you pay for Validleads,notclicks Valid leads, not clicks (unchanged) Daily budget = old weekly budget - 7. Monthly cap: daily Budget Averageweeklybudget × 30.4 Maximize Conversions (default) or one campaign-level Bidding Manual maxperlead,orTarget CPA bycategory Target CPA Conversions = charged leads. Cost / conv. = average Reporting LSAdashboard reports cost per lead Manual disputes no longer supported. Rate this lead Leadproblems Feedback and dispute options in thedashboard starts an automated review Whereyou work Local ServicesAdsdashboard Google Ads, Performance Max with pay-per-lead goals SummarizedfromGoogleAdsHelp17213585and17326057,checkedNovember2026. LSACommand"
+},
+"_scheduled/google-local-services-ads-pay-per-lead/google-local-services-ads-payment-model-rate-this-lead.webp": {
+"sha256": "5c7ff43a3b9ceeb3e304355ff05f555934371b56cef7af6b85f6e00eae11ce44",
+"text": "Rate thislead:automated evaluation OLDWAY Leads Manualdisputes SampleCustomer SC Inreview Ratethislead Phonecall. (...) ...- No longersupported Automatedevaluation Done Source:Go0gleAdsHelp17326057 Google reviews the lead.No manual dispute form. Inmostcases,within30days Job type not serviced No longer credited Source:GoogleLocalServicesHelp15100654"
+},
+"_scheduled/google-lsa-login/blog-google-lsa-login.png": {
+"sha256": "125baee6b035f920d21fb16212f6c2afb6997fe5fa3d1898b586d7668e728e5f",
+"text": "LSA Command SIGN-IN GUIDE LSA sign in 2026 Google LSA login: Right Google account Accesslevel granted where to sign in now Redirect to Google Ads Goals > Leads Local service ads login after the Google Ads move, plus fixes 100%of callsanswered within30 seconds Isacommand.com/blog/ Fix my login →"
+},
+"_scheduled/google-lsa-login/google-lsa-login-call-answered-booked-lead.webp": {
+"sha256": "401c99f8e656331a650cd9424c523561495d5f1f6f0ca673c491a52d9d571807",
+"text": "After the Google LSA login: every call answered, booked in Google WhatanagencyseesfromLsACommandononeLsAlead LSAcallcomesin os NewLSAlead:Roofingclient1 From the first ring ★High-valuelead CustomerA·(...)...-....Phone lead ·Answered by Alat O:16 Nobody picks up 15s CALLNOTES Thecall movestotheAl Activeroof leakoverthekitchenafterlastnight'sstorm.Wantssomeoneout Alanswers by30s 100%ofcallsansweredwithin30seconds Notes,rating,notifications LEADRATING NOTIFICATIONSSENT After ★★★★★ Textand emailnotificationstoagencyandowner TextEmail Marked inside Google Booked LeadStatusBooked,leadsummaryfilledin INGOOGLE'SLSAPLATFORM LeadStatus Booked Customername,locationand appointmentfilled in lustrativeexample.Fictionaldata"
+},
+"_scheduled/google-lsa-login/google-lsa-login-dashboard-redirects-to-google-ads.webp": {
+"sha256": "067946373a0a446287eb605a280bcee39f6f1d0732e207a2b7c662fd2df2a674",
+"text": "OlddashboardredirectstoGoogleAds 目Google Ads Help . Local services Ads dashboard: After your account is migrated, you'll no longer be able to access your original Local Services Ads dashboard. Attempting to log into your dashboard on or after your migration performance reports will no longer be accessible. Refer to the FAQ section below for instructions on how to save your reports. CARRIESOVER LI DOES NOTCARRYOVER NOTIFICATIONSETTINGS Leads Oldperformance ※ Admin >Notifications reports Messages 业 Lead totals:redirection page Olderrecordings"
+},
+"_scheduled/google-lsa-login/google-lsa-login-flowchart-local-service-ads-login.webp": {
+"sha256": "81eac386b789aacca3151b3e16652fc817e9289678f791415a7826451bcce5ee",
+"text": "Google LSA login flowchart: sign in, then every lead handled The local service ads login paths in late 2026, and what LsA Command runs behind the scenes once you are in. Local service ads login: which door opens? Per Google help pages (access, LSA move into Google Ads), checked Nov 2026 Sign in with your Google account Sign-up page: No \"It doesn't look like you Right Google account have an account yet\" for this business? Profile image > Switch account, sign in with the invited email Yes try again An admin invites you: No Admin > Access and security > + Does this login have Email-only, Billing-only, Read-only, access to the account? Standard or Administrative Accept the invitation email, then sign in again Yes Yes Has the account moved Automatic redirect to your into Google Ads yet? campaign overview in Google Ads Not yet Goals > Leads Redirection page: (replaces the download your Standalone LSA dashboard: lead inbox) lead totals lead inbox under Leads, Profile & budget, Billing Google: allow up to two weeks to finish Signed in, leads visible Behind the scenes on every lead: LSA Command Same Google LsA leads you just signed in to see, migrated or not New LSA lead Message Phone call or Al messaging message lead? responds instantly Call Blocked, kept Yes Robocall or out of known spam? notifications No 100% of calls answered within 30 seconds Within 30 s Yes No Team picks up in time? Client's team Al answers the call, takes the call can book the job by 30 s 100% answered within 30 s IN PARALLELONEVERY CALL ANDMESSAGE Notes on every lead Lead rated: High-value (call notated) leads identified Text and email Weekly lead notifications summary No Yes Appointment booked? Notes give the team the next step, Lead Status: Booked, lead summary Google survey filled in on every lead filled in inside Google's LSA platform Illustrative process diagram. Sign-in steps per Google help pages; LsA Command steps describe the product.Isacommand.com"
+},
+"_scheduled/google-lsa-login/google-lsa-login-migration-timeline-google-ads.webp": {
+"sha256": "2449ba8025484668bf1f18cd412f42726d435b14700707fde17c1d4b1771d3f6",
+"text": "The move into Google Ads Aug2026 Late2026 2027 PHASE1 PHASE2 PHASE3 First:selectUShomeandstorefront Broadergroups Non-USandremaining categories services"
+},
+"_scheduled/google-lsa-login/google-lsa-login-problems-and-fixes.webp": {
+"sha256": "ad781329ce927958e9014584194cc7b4a7817d4002b6679bbaadfe3d77bdf541",
+"text": "GoogleLSAloginproblemsandfixes PROBLEM FIX Wrong Googleaccount Switchaccount Accountmissing Ask an admintore-invite Accountaccessrequestform,proofof Previousownerleft ownership Possiblyaverificationreview,notalogin Adpausedafteraprofileedit issue Sources:Googlehelppages and industry coverage, linked inthefull guide"
+},
+"_scheduled/google-lsa-login/google-lsa-login-video-thumbnail.jpg": {
+"sha256": "f2f0e7f2e88ce8dfbbdca51f7516b93625391fc98297a8552d72149e1a537ee5",
+"text": "LSACommand BEFORE Google LSA LSAdashboard login AFTERMIGRATION GoogleAds Whereto sign in now (2026) Goals> Leads Local serviceadslogin,stepbystep"
+},
+"_scheduled/google-lsa-login/google-lsa-login-video-thumbnail.webp": {
+"sha256": "b79e62b9738088c93ada5456ea16f642bb825d2da3588ff71e565e3fa22cc385",
+"text": "LSA Command BEFORE Google LSA LSAdashboard login AFTERMIGRATION Google Ads Whereto sign in now(2026) Goals > Leads Local service ads login,step by step"
+},
+"_scheduled/google-lsa-login/google-lsa-login-where-to-sign-in-before-after-migration.webp": {
+"sha256": "60fe6c7cc477a832347349fffa722667c37a051edaa764479b2bfa68a8b98b21",
+"text": "Google LSA login: where you land in 2026 Same Google account,twopossibledestinations foryourlocal service adslogin NOTMIGRATEDYET:STANDALONELSADASHBOARD MIGRATED:INSIDEGOOGLEADS ads.google.com/localservices/inbox ads.google.com/aw/...Goals>Leads Lead inbox Leads Overview Leads TYPE CUSTOMER STATUS LEAD Campaigns TYPE Reports STATUS CustomerA Profile&budget Goals>Leads CustomerA Phone Booked Phone Booked (000) (000) Billing automatic Customer B Admin redirecton Customer B Message Active Message Active (000) migration day (000) Accountaccess Notifications CustomerC Customer C Phone Booked Phone Booked (000) 000 (000) . Pastleads,messagesandoldercallrecordingscarry over Illustrativeexample.Fictionaldata,notGoogle'sinterface"
+},
+"_scheduled/google-lsa-login/google-lsa-login-wrong-google-account-sign-up-page.webp": {
+"sha256": "cc96a8a7b08cff7250c67d617209bd24e02e71a6faa76f5aad8f4a541e6d0917",
+"text": "Sign-up page? Wrong Google account Illustrative example Signup \"Itdoesn'tlooklikeyou have an account yet\" Exampleaccount =Switchaccount +Addanotheraccount Sign-up page = wrong Google account Sign out Illustrativeexample"
+},
+"_scheduled/google-lsa-login/local-service-ads-login-access-levels-send-invitation.webp": {
+"sha256": "e14b3cd703955254098f7359025e9969048573191c51e08afd2f29378a23a83c",
+"text": "Agencies:one Google accountperperson Admin Access andsecurity Send invitation Billing- Email- Read- Account access level Standard Administrative Many clients? only only only Use a manager account Can receive reports and notification emails Canviewleads,business Google Ads manager profile,and settings account Can view users,managers Can view and edit billing information Roofing Roofing Can edit business profile client1 client2 Can reply to leads in Local Services Ads account Roofing Roofing Can reply to lead notification client3 client4 emails and messages Can add email-only users Can edit bidding and budget Source: Google Local Services Help"
+},
+"_scheduled/google-lsa-login/local-service-ads-login-notes-notifications-high-value-leads.webp": {
+"sha256": "3b3451b5cf542c1df7939ec6d45c5d1e28dcaed0afc1cc4c7534db3ea2102e3e",
+"text": "ExampleAgency LSA Command, under your agency's logo Your logo here Your logo here CustomerA Customer A ExampleAgency CA Roof leak Google LSA lead TEXT Service CustomerB Roof leakrepair NewleadforExample CB Gutter question Roofing Co. NOTES Instant Customer A, roof leak, CustomerC CC Your logo here Roof replacement address onfile ExampleAgency Note saved EMAIL New lead for Example Roofing Co. Instantagency-branded Notesontheleadin High-valueleads text and email Google LSA identified notifications"
+},
+"_scheduled/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.jpg": {
+"sha256": "b1c795f2db8abbbbcd2883c1ab54a55bb00cda58482e5f069a339a491a51e652",
+"text": "LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent categoryscreening Costperlead October2026missedcallrule 100%ofcallsansweredwithin30seconds"
+},
+"_scheduled/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.webp": {
+"sha256": "cb06d52de7914a3938fbca3f4515055e529903b4b40c47a33af321c94d127e69",
+"text": "LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent category screening Costper lead October2026missedcallrule 100%ofcallsansweredwithin30seconds"
+},
+"_scheduled/local-service-ads-eligibility/blog-local-service-ads-eligibility.png": {
+"sha256": "5d97bd63a3f99eb6b1cb22a222a753323d85de6911ded052468aec97916e7d8a",
+"text": "LSA Command Does it qualify? GOOGLE LSA REQUIREMENTS 1min Country Local Service Ads Category and state Eligibility Check VerifiedBusinessProfile Screening and license Does your client meet Google LsA requirements?Find Calls,messages,bookings out in 1 minute. 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Take the 1-minute self-check →"
+},
+"_scheduled/local-service-ads-eligibility/google-lsa-requirements-business-opportunity-audit.webp": {
+"sha256": "9eda951e06c412d1b5cbb060469c90c0384e22e0cb7a140e922f527e48377644",
+"text": "Pasteligibility:theBusinessopportunityauditfor ILLUSTRATIVEEXAMPLE clients already running LSA FICTIONAL DATA STEP1 STEP2 STEP3 Connect GoogleAds Which McC do you want to Start the audit check? EVERYBUSINESSINTHEMCC·LAST9ODAYSOFLSALEADS·MOSTTOFIXFIRST BUSINESS CALLSNOTANSWERED MESSAGEREPLYSPEED SCOREOUTOF1O0 Roofing client1 Plumbing client 2 HVACclient3 Electricalclient4 How to read it: closer to 1oo means more to fix.Bars are illustrative; no real scores are shown. Listed separately:businesses with no leads in thelast 9o days (Pest control client 5) After local service ads eligibility:audit of live accounts. Illustrative example,fictional data. Isacommand.com"
+},
+"_scheduled/local-service-ads-eligibility/google-lsa-requirements-by-category-and-state.webp": {
+"sha256": "1225d6a29c2790a78f67e1e2f54b44cff6479d53fb140f1ff3c28db28d7847d5",
+"text": "GoogleLSArequirementschangebycategoryand ILLUSTRATIVEEXAMPLE state GOOGLE'SU.S.PAGES CATEGORY WHATGOOGLE'SU.S.PAGESSAY FLAG Plumbing,HVAC, \"Urgent\" categories: an additional level of screening Extrascreening electrician that includes service professional background checks Garagedoor,locksmith Urgent categories that also go through Google's Advanced Advanced Verification. No pre-badge ads Verification Roofing,pest control Background, business registration,insuranceand Standard checks state license checks, for select users Sevenstate-limited Marked \"California and Florida only\" on Google's 2 states only categories U.S. category list Healthcareverticals Booking leads are not available. No pre-badge ads Lead type limits Auto, beauty, dining Google Verified badge currently unavailable for No badge these verticals Local service ads eligibility by category.Illustrative example from Google help pages checked November 24,2026. Isacommand.com"
+},
+"_scheduled/local-service-ads-eligibility/local-service-ads-eligibility-1-minute-self-check.webp": {
+"sha256": "30ccce3051cea263087428960b005fdab1d8d0a1f2375d9f8d1a06de0fcbcad5",
+"text": "Local service ads eligibility: ILLUSTRATIVEEXAMPLE the1-minuteself-check FICTIONAL DATA PROSPECT:ANYTOWNPLUMBINGCO.·5QUESTIONSFROMGOOGLE'SPUBLICPAGES Country Is the business in a country on Google's Local Services country selector? Category (and state) Is the trade on Google's category list? Some categories are limited to certain states. BusinessProfile Is therea public,verified Google Business Profile forthe business? Screening and licensing Can the owner pass the checks Google lists for this category: license, insurance, background? Leadtypes Calls, messages, bookings. Bookings are U.S. and Canada only, and not for health care. 5yesanswers:theclient likelymeets Google LSA Any no: fix that item first, before sign-up requirements. Confirm with Google's own check. Isacommand.com"
+},
+"_scheduled/local-service-ads-eligibility/local-service-ads-eligibility-check-result.webp": {
+"sha256": "021ff6f80be311443afcdd6e498e27d496385d39d0a4b74fc78217b330ddb56b",
+"text": "Local serviceadseligibility:Google'sanswerfor ILLUSTRATIVEEXAMPLE eachconnectedaccount FICTIONAL DATA Anytown Plumbing Co. Eligible AnytownGarage Doors Not eligible Business Profile listing found automatically Business Profile listing found automatically ELIGIBLELEADTYPESANDCATEGORIES GOOGLE'SREASONS,INGOOGLE'SOWNWORDS Calls Plumber ShorttextfromGoogle(forexample,alicensing JOBTYPES issue) Drain cleaning Install faucet CALLOUTS Family owned 24/7 service LongtextfromGoogleappearshere,unedited Messages Plumber THESIXPOSSIBLERESULTS Drain cleaning Install faucet Eligible Not eligible No listing found Choose a listing Invalid listing Check failed Runs: once a day and on Source: Google Ads APl, Read-only on CheckLocalServicesEligibility demand Google Google LsA requirements check for connected Google Ads accounts. Illustrative example,fictional data. Isacommand.com"
+},
+"_scheduled/local-service-ads-eligibility/local-service-ads-eligibility-process-flowchart.webp": {
+"sha256": "9908b0a77967a493a32c37b7fd7f0206260752286b940cd8dcddd8ca7d3b8cb4",
+"text": "ILLUSTRATIVE PROCESS LSA Command Local service ads eligibility: from Google's check to an answered call What LSA Command does behind the scenes: Google LSA requirements checked, accounts audited, every call answered Eligibility pre-check (Google's own answer) Once a day + on demand Google Ads No check runs. Use the 1-minute self-check from Google's public account NO pages, then connect Google Ads connected? YES LSA COMMAND LOOKS FOR THE BUSINESS PROFILE LISTING IN TWO PLACES An existing Local Services campaign The account's Business Profile location asset How many listings found? NONE ONE MORE THAN ONE Listing used automatically Status: No listing found. The Status: Choose a listing. The check stops here agency picks it Google Ads APl: CheckLocalServicesEligibility Account + Business Profile listing sent to Google. Read-only on Google What comes back? ELIGIBLE NOT ELIGIBLE PROBLEM Eligible Not eligible Invalid listing or Check Google's reasons shown in Each eligible lead type, with its failed categories, job types and callouts Google's own words (short and long text) Business opportunity audit (clients already running LSA) Setup: about 2 minutes Step 1 Step 2 Step 3 Connect Google Ads Pick the MCC to check Start the audit Every business in the McC is checked: last 9O days of LSA leads Any leads in 90 NO Businesses with no leads are listed separately days? YES SCORED IN PARALLEL Call recordings listened to: calls not answered Message leads: reply speed One overall score out of 100 Closer to 1oo means more to fix. Businesses with the most to fix are listed first Once the ads run: every lead handled Answered within 30 s CALL LEAD MESSAGELEAD Within 30 s Message lead arrives 100% of calls answered within 30 seconds Al messaging responds instantly Team takes the call. Notes still Team picks up? YES added Notes added to the lead NO by 30 s Al answers: 100% of calls answered within 30 seconds Most robocalls and spam Robocall or YES blocked, kept out of spam? notifications Lead Status set to Booked in Appointment YES - Google LSA, lead summary booked? filled in Every lead notated and rated. High-value leads identified. Notes written onto the lead in Google LSA. Google's lead survey filled in SENT IN PARALLEL Text notification Email notification GoHighLevel, if connected Weekly lead summary Why the order matters: Google LSA requirements decide whether the ad can run at all. After that, Google says missed calls may negatively affect responsiveness, which is part of how Local Services Ads rank (Google, \"About ad rankings\"). Local service ads eligibility flowchart. lllustrative process, not a screenshot. Isacommand.com/blog/local-service-ads-eligibilityl"
+},
+"_scheduled/local-service-ads-eligibility/local-service-ads-eligibility-video-thumbnail.webp": {
+"sha256": "4ed3372b5ee8eadf996105b892ce747bff5c4ce4332f6772fb29952143ec50f9",
+"text": "LSACommand AnytownPlumbingCo. GOOGLELSAREQUIREMENTS Country LocalService Ads Category and state Verified BusinessProfile Eligibility Screeningand license Calls, messages, bookings Checkyourclientin1minute Does your client qualify? Illustrative example,fictionaldata"
+},
+"_scheduled/local-service-ads-examples/blog-local-service-ads-examples.png": {
+"sha256": "e7ee787001df480644ac720a43637fec6173a4168d06dae40483b7dfbeedf510",
+"text": "ILLUSTRATIVEEXAMPLE LSA Command 5 ADS BY TRADE Sponsored Anytown Plumbing Co. Photo Local service ads 4.9 ★★★★★ (212) Google Verified Serves Anytown examples, annotated Open24/7 . (..) .. Freeestimates Plumber, HVAC, roofer, lawyer, agent: what the top  Call Message ads share 100%of callsansweredwithin30 seconds Isacommand.com/blog/ See the examples →"
+},
+"_scheduled/local-service-ads-examples/local-service-ads-examples-5-ads-by-trade.webp": {
+"sha256": "16d935f8436d9debb2d1981a9c7bc784e121540abf7d30d9b4839c2a015121d9",
+"text": "5LOCALSERVICEADSEXAMPLES ALMOSTIDENTICAL Sponsored Sponsored Sponsored Photo Photo AnytownPlumbingCo. AnytownHeatingandAir AnytownRoofingCo. Photo 4.9★★★★★（212) (96) 4.8★ 4.7★★★★★（58) Google Verified Google Verified Google Verified ServesAnytown ServesAnytownandnearby ServesAnytown Open·Closes7PM-(...) Open24/7·(..) Open·Closes6PM·(..) Freeestimates Locally owned Emergencyservice Freeestimates Locallyowned Freeestimates Call Message Message Call Call Message Sponsored Sponsored Attorney Anytown Home Realty AnytownFamilyLaw Agent (74) 4.9★ (41) Google Verified Google Verified ServesAnytown ServesAnytown Open·Closes5PM·(...).. Open·Closes8PM-(...) Freeconsultatlon Featured attorney Locallyowned Buyers and sellers Call Book Message LCall Message Illustrativeexample,fictionalbusiness"
+},
+"_scheduled/local-service-ads-examples/local-service-ads-examples-lead-handling-flowchart.webp": {
+"sha256": "dee93174692c77ec88f72ea9752691069cc80ae5ec70d145e5f3348c9da896bc",
+"text": "ILLUSTRATIVEPROCESS LSACommand Local service ads examples: what happens after a customer taps your ad How LsA Command handles every call, message and booking lead behind the scenes Customer searches\"plumbernear me\"and seeslocalservicesads exampleslikeyours:badge,rating,hours,servicearea Whichbuttondo they tap? CALL MESSAGE BOOK Message lead Booking arrives Google forwards the call from the ad's tracking reguest arrives in the LSA numbertothebusiness account Al messaging responds Within30s instantly Notes added 100%ofcallsansweredwithin30seconds to the booking Notes added Team takes the to the lead Teampicks up? YES call. Notes still added NO by30s Alanswers:100%ofcallsansweredwithin30 seconds Mostrobocalls Robocall or andspamblocked YES spam? kept out of notifications Al gathers the job, the area and how urgent it is, and writesnotesonthelead Lead Status set to Appointment Booked in Google YES booked? LSA, lead summary filled in Nobooking:notesrecord whatthe callerneeds sothe team can call back fast Everylead notated and rated.High-valueleads identified. Yourteam seeswhichleadstoworkfirst SENTIN PARALLEL Email notification Text notification GoHighLevel,ifconnected Weeklyleadsummary,plusnoteswrittenontotheleadinGoogleLsA Ifnobodyanswers:sinceOctober1,2026,Googlecanchargeamissedcallduringbusinesshourswhen the caller stays on the line more than 20 seconds (Google,\"How leads work\"). Google also says missed calls may negatively affect responsiveness,which ispart of how Local Services Ads rank (Google,\"About ad rankings\"). Local serviceadsexamplesflowchart.Illustrative process,nota screenshot. Isacommand.com/blog/local-service-ads-examples/"
+},
+"_scheduled/local-service-ads-examples/local-service-ads-examples-lead-notes-notifications.webp": {
+"sha256": "69c018f7c4fa533e1d57947afdc0311300462e180c9356103524413aa57ef8a8",
+"text": "ILLUSTRATIVEEXAMPLE Local service adsexamples:whatthebusinessgets LSACommand After the customer taps Call or Message: notes, a rating and notifications on every lead Lead notes High-value lead LSACommand·now Source GoogleLocalServicesAds,call NewGoogleLSAcall,AnytownPlumbing Co. Answered byAl,within30seconds AnsweredbyAlatO:18.High-value lead. Water heater leak,homeowner,wants Job someonetoday.AppointmentbookedTue Water heater leak, same day 9:00AM.Caller: (..).. Customer CustomerA,Anytown Newmessagelead,AnytownHeatingand Rating Highvalue Air Alresponded instantly.Noheat,askingfora GoogleLSAstatus Booked, lead summaryfilled in quote this week.Notes added. Sent to Textand email notifications Illustrative example.Fictional businesses and customer.No real lead data. Isacommand.com/blog/local-service-ads-examples/"
+},
+"_scheduled/local-service-ads-examples/local-service-ads-examples-ranking-factors.webp": {
+"sha256": "edf33667ffe36e2a47614530c911046a1a31306427b712f981a46251a00f1bff",
+"text": "WHATTHETOPADSSHARE Your responsiveness to customer inquiries and requests: Missed calls may negatively affect GOOGLE'SRANKINGPAGE:TWOFACTORS your responsiveness. Learn how to Receive and respond to leads. What a customer is searching for: Your bid Thecontextofacustomer'ssearch,forexample,theserviceorjobacustomeris searching for, time of the search, location, and other characteristics. : How relevant your business is for the customer's search, for example, services you Howlikelyyouradisto provide and your business bio. result in a lead :Enablingmessageand/orbookingleadsmeansthereare more ways for customers to andweekendswhenyoucan'tanswerthephone,orwhenconsumerswanttoreachout O Responsiveness toyou but don't expect to hear back immediately. Profile quality (Your rating, number of reviews, average response time, use of high-quality images, the verification checks you have completed, and any other information about your t.Whatthecustomerissearchingfor business that may influence user preferences factor into profile quality. Higher quality profiles, including those with images, may rank higher and may also pay lower costs per ★ Profile quality lead. Source: Google Local Services Help, About ad rankings"
+},
+"_scheduled/local-service-ads-examples/local-service-ads-examples-video-thumbnail.webp": {
+"sha256": "a92cc1d1b2ef1e2a12346272c0c34208ebda1db9d8cbc1dee18840b79be8d1ac",
+"text": "LSA 2026 Command SPEED-TO-LEAD AI Local Service Anytown Plumbing Co 4.9 ★★★★★ (212) GoogleVerified Ads Examples Open24/7·Plumber·Anytown Book Call Message 5TRADESANNOTATED Who answersthe call? WhatthetopLsA adsshare Illustrative example,fictionalbusiness"
+},
+"_scheduled/local-service-ads-examples/local-services-ads-examples-anatomy-of-an-ad.webp": {
+"sha256": "52414f69067cbdc0ef1bf0a5adb65a26ee8edd82fa76d31c24559bfbe2f482bd",
+"text": "ANATOMYOFANLSAAD Qemergencyplumber Businessname fromtheproviderprofile Sponsored Averagestarratingandreviewcount AnytownPlumbingCo. Photo reviewscomefromtheGoogleBusinessProfile 4.9 (212) Google Verified badge Google Verified replaced GoogleGuaranteed and Screened inOctober 2025 Serves Anytown Open24/7 Serviceareaorcity Locally-owned andoperated 24/7emergencyservice Googlemayshowthecitiesyou serve Call Message 白Book Businesshours thehoursyourbusinessisopen Tracking number Tapthead:theproviderprofileopenswithphotos,services,areas served, callsforwardtoyourbusinessphone hours,reviews andtheverification checksthebusinesspassed. Business biohighlights upto6,suchaslocally-ownedandoperated  Illustrativeexample,fictionalbusiness"
+},
+"_scheduled/local-service-ads-examples/local-services-ads-examples-law-firm-book-button.webp": {
+"sha256": "094799779da007cbd613bd3f468eebe805058afd5f243e3b15e33e1c1fcbe4ae",
+"text": "LAWFIRM:BOOKBUTTONANDTIMESLOTS LAWYER REAL ESTATEAGENT Qfamilylawyernearme Qrealestateagentnearme Sponsored Sponsored AnytownFamilyLaw Attorney AnytownHomeRealty (74) 5.0★★★★ 4.9★ (41) Google Verified Google Verified Serves Anytown ServesAnytown Open·Closes5PM·(..) Open·Closes8PM·(.) Freeconsultation Featuredattorney Locallyowned Buyersandsellers Book Call Message Call Message Bookatime Profiledetails Provider profiles show qualifications, services, areas served, hours, reviews  Tue10:00AM Tue1:30PM Wed9:00AM checkscompleted. BookingleadsareavailableintheUSandCanada Clientsschedulethroughthead Illustrativeexample.Fictionalbusinesses,ratingsanddetails. Isacommand.com/blog/local-s lllustrativeexample,fictionalbusiness"
+},
+"_scheduled/local-service-ads-examples/local-services-ads-examples-missed-call-rule.webp": {
+"sha256": "ed5a23e9cc4c81170cbe1c7e832203a95b40e3e5f1ba123b402621dbed5277a2",
+"text": "WHOANSWERSWHENTHEPHONERINGS? MISSEDCALLRULE SinceOctober1,2026,Google can Sponsored Photo charge a missed call AnytownPlumbingCo. 4.9★ (212) Duringbusinesshours,calleronthe lineover20 GoogleVerified seconds ServesAnytown Open24/7.(.) Freeestimates Locally owned 20 Duringbusinesshours Call Message seconds Callerstaysonthe line Phonerings:whoanswers? Source:GoogleLocalServicesHelp,Howleadswork Date:SearchEngineRoundtable,reportingGoogle'semail MIllustrativeexample,fictionalbusiness"
+},
+"_scheduled/local-service-ads-phone-number/blog-local-service-ads-phone-number.png": {
+"sha256": "8191348f33c2715fb18a8282fb52d97997e66f0b182dc873865c48b58067fc1e",
+"text": "LSA Command CALLER NUMBER New LSA lead ★ High value GOOGLETRACKINGNUMBER Local service ads ext phone number: REAL CALLER NUMBER () skip the extension Sent in every notification Why your local service ads number has one 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Get the real number →"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-number-api-v25-extension-field.webp": {
+"sha256": "f538e9691826fb1d9946a40b94744dbb9e33485fd5401a99771379a603cd1963",
+"text": "GoogleAdsAPlv25,releasedJuly22,2026:extensionfieldadded REALNUMBERORTRACKINGNUMBER+EXT tracking number. The phone number is returned in E.164 format. See https://support.google.com/google-ads/answer/16355235tolearnmore. string Output only. The extension number to be used with the phone number. This field is populated only when the 'phone_number' is a tracking number. it is typically 3 or 4 digits. Example: 013, 0129. When populated, this extension number is required to reach out to the right consumer. Source:GoogleAdsAPlv25,ContactDetails"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-number-google-forwarding-number.webp": {
+"sha256": "433d7111a67cb8b8a890a40ab76fc14ffb35bc033c3f4555c859c1b93c0e0f61",
+"text": "THENUMBER ON YOURADIS A GOOGLEFORWARDINGNUMBER The numberdisplayed onyourad is a Googleforwarding number.whenpotential customerscall thisnumber,thecall will beforwardedtoyouractual businessnumber.The Dynamic,changes often num sear \"Google forwarding numbers ...are trac property of Google,they can change orbe Whe No wayto choose it reassigned.\" you Source:GoogleAdsHelp2382961 phone number on yourLocal Services account. Forwardstothebusiness's realnumber Notethat intheUsandCanada,all inbound callsfromcustomersviatheGoogle forwardingnumberare recorded by Google to improve quality and support policies and research (and customers are notified of this by a pre-recorded message immediately before you hear the \"Call from Google\" notification). Learn more About Local Services data. Source:GoogleLocal Services Help,Manageleadsand jobs"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-number-vs-real-caller-number.webp": {
+"sha256": "603c50a20f8d41d959909f72b09787c9b5b647b2feb1b817729433b9d366ca23",
+"text": "Illustrativeexample,fictionaldata LOCALSERVICEADSNUMBERVSREALNUMBER Trackingnumberwithanextensionvsthecaller'sreal number TRACKINGNUMBER+EXTENSION REALCALLERNUMBER Dialthenumber,thentheextension Call backfromaphonenotification Onetap Not to an extension Textthecustomerback Yes,ifthelinetakestexts MatchthecustomerinaCRM Number belongs to Google Customer'sownnumber Spot a repeatcaller Harderto see Samenumbereverytime Googlesaysforwardingnumberscan Still works later Itisthecaller'snumber changeor bereassigned Can'ttextanextension Won'tmatchaCRMrecord Repeatcallershardertospot"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-callback-extension-steps.webp": {
+"sha256": "4cec232946407c75a398da75e9963a694445a90cf42e5db41e63e5ac9b98e85a",
+"text": "DIAL,WAIT,PUNCHIN THE EXTENSION ...-...ext... THEOWNER INTHETRUCK Enteringextension Dial the tracking number Wait Enterext..."
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-flowchart.webp": {
+"sha256": "8d499a3e36394dd5fe48061cddbf6b01d7adfd44541a17a360f407434ab1ea43",
+"text": "Local service ads phone number: how the real caller number reaches the owner CustomertapsCallontheLocalServicesAd Googleforwarding number Dynamicnumber,setbyGoogle.\"CallfromGoogle\"plays.Recordedin the Us and Canada. Googleforwardsthecalltothebusinessphonenumber ontheLsA account Lead logged inGoogleLsA CallerIDcaptured 0100%ofcallsanswered Number onthelead canbea The caller's real number, no within 30 seconds trackingnumberplusa3or4 extension digit extension Yes Theteam handles Team picks up No Al answersthecall the call in10to15s? 1o0%ofcallsansweredwithin30seconds Yes Spam or Blocked,keptoutof robocall? notifications ON Call transcribed,notes written on every lead High-valueleads Booked onthe Lead rated identified call? Yes No LeadStatusBooked inGoogleLSA Notes ready for follow-up Leadsummaryfilledinon bookedcalls Notes on the lead Text notification Email notification in Google LSA Realcallernumber,noextension Realcallernumber,noextension Call details and what they need Ownertapstherealnumberandcallsback Weekly lead summary for theagency and owner Decision Realcallernumbertravelshere  Google sideorfiltered Al step - CallerIDcarriedtothetextand emailnotifications (therealcallernumbergoesonlythere) Illustrativeprocess.Some steps runin parallel. Isacommand.com/blog/local-service-ads-phone-numberl"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-lead-tracking-number-extension.webp": {
+"sha256": "f9e08a489ab9a78df534537d1b234eabe487b4cdf4fc48200650c82665c83489",
+"text": "THELOCALSERVICEADSPHONENUMBERPROBLEM Leadtype Phonecall Job type Roofrepair Location AExtension,typically3or4digits Phone ext. Numbertype Trackingnumberplusextension Googletrackingnumber Call recording Play Illustrativeleadrecord,fictionaldata"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-not-google-support.webp": {
+"sha256": "73ba7b0a0a8f5a58bc3a9e08ce265012cad912737d8c7e841f1db43a2e121c6e",
+"text": "WEARENOTGOOGLE This is not Google's support line Google'ssupportoptions Newadvertisers,USandCanada Phone line LiveGoogleVerifiedaccounts Form Consumers Formonly Source:GoogleAdsHelp,Contact Local ServicesAdssupport Google's supportoptions are linked in the blog post Isacommand.com/blog/local-service-ads-phone-number/"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-real-caller-notification.webp": {
+"sha256": "a7e5b59da33ff68c3f6c233c0d67c935fc519834f39b41da51571d76f42f4f9a",
+"text": "NewLsAlead:CustomerA YourAgency YourAgency now (000)000-0000 Callernumber ★High-value lead identified (no extension) NewGoogleLSAcallforRoofing Lead rating High value client 1. Answered by Caller:CustomerA Al,within30seconds Job (000)  Roof leakrepair Address Realcallernumber,noextension [hidden] Needs:roofleakrepair,thisweek Notes Address: [hidden] Callerhasanactiveleakoverthekitchen,wantsan Taptocall back inspectionthisweek.Ownsthehome.Askedforacallback before5PM. Noextension Email:realnumber,no extension ★ High-value leadsidentified ExampleAgency Your logo here AIllustrativeexample,fictionaldata"
+},
+"_scheduled/local-service-ads-phone-number/local-service-ads-phone-number-video-thumbnail.webp": {
+"sha256": "7b07b07c65d20d63bb401656e41f08c298bf3f2dc7a7e2ec9e3f95462c31ad96",
+"text": "LSA Command SPEED-TO-LEADAI LOCALSERVICEADSPHONENUMBER GOOGLETRACKINGNUMBER () ..-... ext Google sends an extension.Get REALCALLERNUMBER the real number. Inthetextandemailnotification 100%ofcallsansweredwithin30seconds"
+},
+"_scheduled/local-services-ads-credits/google-local-services-ads-credits-flowchart.webp": {
+"sha256": "d1c06934ec925e0096938c0acbf72bf6f889e30b50898dfd7329cacdbf17b934",
+"text": "ILLUSTRATIVE PROCESS LSA Command Google local services ads credits: how one lead's credit status gets decided and tracked What LSA Command does behind the scenes, from the first ring to Google's credit decision The lead is answered A new Google LSA lead comes in for a client CALL Call or MESSAGE message? Within 30 s 100% of calls answered within 30 seconds Message lead arrives Al messaging responds YES Team takes the call. Notes instantly Team picks up? are still added NO by 30 s TEAM Al answers: 100% of calls answered ANSWERED within 30 seconds Most robocalls and spam Robocall or YES are blocked and kept out of Spam? notifications Every lead notated and rated. High-value leads identified. The rating is based on the call recording or the message thread SENT IN PARALLEL Text notification Email notification Notes written onto Booked calls: Lead the lead in Google Status Booked LSA The lead is rated to Google Google's lead survey (\"Rate this lead\") is filled in on every lead Satisfied or dissatisfied, with a reason Two credit tracks run at the same time (Google decides both) Bonus credit track Automated credit track Starts from the rating you send Google's models, no action needed Satisfied Lead assessed at first contact Rated rating: no No - dissatisfied? credit outcome Invalid or low YES YES Not charged quality? Google answers with a bonus credit decision No Issued Issued Charged cap not reached cap now reached 30-day period Not issued Not issued Google keeps assessing lead quality. Leads it over the bonus credit lead not eligible does not flag stay Charged cap some leads In review Google is reviewing the lead Bonus credits have a cap. Once the cap is reached, another dissatisfied rating does not earn one Not a good Stays NO - match? Charged YES about 2 months Credited before an issued bonus credit is available for use (Google Ads APl reference) in most cases within 30 days LSA Command shows Google's answer on the lead LSA Command reads each lead's credit state from Google and shows one badge in the Charge column Credited Charged Credit in review Not charged On every lead reported as bad, a line under the badge shows Google's answer, for example \"Google denied credit: not eligible\" Keep it in its own Count it as credited in Status says column. Check again YES - INO the monthly client Credited? next month report on its lead reports (Not charged, Charged, In review, Credited), and says credits are applied within 30 days in most cases. Google makes every credit decision. LSA Command shows it. Google local services ads credits flowchart. llustrative process, not a screenshot. lsacommand.com/blog/local-services-ads-credits/"
+},
+"_scheduled/local-services-ads-credits/google-local-services-ads-credits-four-charge-statuses.webp": {
+"sha256": "e1e025a8e29d96da5c034d35dbecc62772725f14cd83023857fb61e3a81ff721",
+"text": "Googlelocal services ads credits:thefour charge statuses GOOGLE'SOWN WORDING What Google says each lead report status means (About Automated Local Services Ads lead credits), and how to count each local services ads credit status in a client report. Not charged Charged \"Uncharged leads appear if Google sent you \"Charged leads appear if Google sent you leads that weren't charged from the onset.\" leads that were charged from the onset.\" HOWTOCOUNTIT HOWTOCOUNTIT Neverbilled.Notacredit. Billed.No credit so far. Inreview Credited \"This lead is being reviewed. If the lead isn't \"Credited leads appear if you were charged a good match for your business, a credit will and then credited.\" be applied\" HOWTOCOUNTIT HOWTO COUNTIT The only status to count as a credit. Pending. Do not count it as credited yet. Google local services ads credits: quotes from Google's help page, checked Nov 24, 2026. Isacommand.com"
+},
+"_scheduled/local-services-ads-credits/google-local-services-ads-credits-monthly-reconciliation-in-review.webp": {
+"sha256": "68b87e7912dc99749556d271875aba55454468233f55a59f4bcbbdbeef70334e",
+"text": "Google local services ads credits: the monthly ILLUSTRATIVEEXAMPLE,FICTIONALDATA reconciliation Same fictional month for Anytown Plumbing Co., reported two ways. Nine leads were reported to Google as bad. An \"In review\" lead is not a credit yet. OVERCOUNTED ACCURATE \"ln review\"added to credited One lineperGoogleanswer Credited Leadsreportedasbad Credited (includes 2 in review) Credit in review Denied: credit limit reached Everything else Theclient istold about5credits.Googlehas Denied: not eligible issued 3.If the 2 in review stay charged, next month's report has to walk it back. No credit decision yet Addsupto9.Onlythe3marked Creditedare reported as credits.The 2 in review get checked again next month. Google local services ads credits reconciliation: count a credit only when the status is Credited.Fictional numbers. Isacommand.com"
+},
+"_scheduled/local-services-ads-credits/google-local-services-ads-credits-og.png": {
+"sha256": "83c9258665e75c5320469a123d14a37d87b93acd6e36e54c8c05b8a3c6e838ec",
+"text": "LSA Command Reported Google's answer leads LSA CREDIT STATUS TRACKING Customer A Credited Google local services ads Customer B Credit in review credits: credited or denied? Customerc Denied: not eligible CustomerD Read the local services ads credit status on Denied: limit reached every lead: issued, denied or in review. Customer E Not charged 100%of callsansweredwithin30seconds Illustrative,fictional data Isacommand.com/blog/ See what Google decided →"
+},
+"_scheduled/local-services-ads-credits/google-local-services-ads-credits-video-thumbnail.webp": {
+"sha256": "e39dea2aa7df289a5c12b4e1e5c3bd3fbfadc2bcb8928b3562fff518288c4c27",
+"text": "LSA Command Google LSA SPEED-TO-LEAD AI Reported leads Google Local Credited Customer A Credit in review Customer B Services Ads Denied: not eligible Customer C Customer D Denied: limit reached Credits Not charged Customer E CREDITEDORDENIED? Inreviewisnotcredited Track the credit status of every lead lustrativeexample,fictionaldata"
+},
+"_scheduled/local-services-ads-credits/local-services-ads-credit-status-bonus-credit-decisions.webp": {
+"sha256": "72c98e2c4e7a8825d03ccee5ad6626d7c7409d613274f7af43ea66dbcc3c0810",
+"text": "Localservicesadscreditstatus:Google'sfourbonuscredit ILLUSTRATIVEEXAMPLE decisions Lead rated dissatisfied in Google returnsonebonus LSACommandshowsit \"Rate this lead\" credit decision under the lead's badge ISSUED ISSUED Cap not reached Cap now reached \"Bonuscreditisissuedsuccessfullyandbonus \"Bonuscreditisissuedsuccessfullyandbonus credit cap has not reached the threshold after credit cap has reached the threshold after issuing issuing this bonus credit.\" this bonus credit.\" SHOWNINLSA COMMAND SHOWNINLSACOMMAND Google approved a credit Googleapprovedacredit NOTISSUED NOTISSUED Over the cap Lead not eligible \"Bonus credit is not issued because the provider \"Bonus credit is not issued because this lead is has reached the bonus credit cap.\" not eligible for bonus credit.\" SHOWNINLSACOMMAND SHOWNINLSACOMMAND Google denied credit: credit limit reached Google denied credit: not eligible Google's APl reference: \"lf a bonus credit is issued, it will be available for About2months use in about two months.\" Google local services ads credits.Quotes: Google Ads APl reference, checked Nov 24,2026. Isacommand.com"
+},
+"_scheduled/local-services-ads-credits/local-services-ads-credit-status-on-every-reported-lead.webp": {
+"sha256": "285fb5d9c42dedae08046ac42404347978b2a8963c61051f1d3fb2ca535cfbf5",
+"text": "Localservicesadscreditstatusoneveryreported ILLUSTRATIVEEXAMPLE,FICTIONALDATA lead Anytown Plumbing Co. Bad Leads Reported to Google Leads,managedbyExampleAgency.Googlelocalservices Bad-fit leads are reported to Google with call ads credits shown in the Charge column. evidence. See Google's credit decision on each one. CUSTOMER LEAD CHARGE Customer A Call Charged Waterheater repair Ratedvery satisfied High-value lead identified CustomerB Call Credited Sales call, not a customer Google credited this lead Ratedvery dissatisfied Customer C Call Credit in review Wrong number Google is reviewing a credit Ratedvery dissatisfied CustomerD Message Charged Message lead Job the business does not do Google denied credit: not eligible Rated dissatisfied Customer E Call Charged Caller selling a service Google denied credit: credit limit reached Rated dissatisfied Customer F Call Not charged (..)...-.... No one onthe line ReportedtoGoogle;notcharged Rated very dissatisfied Customer G Message Charged Messagelead Job seeker Googleapprovedacredit Rated dissatisfied Customer H Call Charged Wrong business Reportedto Google; no credit decisionyet Rated dissatisfied Local services ads credit status in LsA Command.Illustrative example, fictional data.Not a screenshot. Isacommand.com"
+},
+"_scheduled/local-services-ads-missed-calls/blog-local-services-ads-missed-calls.png": {
+"sha256": "3564172ba90da03cd6e026de5d999bea5d269968eee1b515658b92c0ee74db4b",
+"text": "LSA Command Where calls get 5places missed LOCALSERVICESADS On hold LSA missed calls: Voicemail why callers hang up During a transfer Full voicemail box The 5 places local services ads missed calls Phonemenu(IVR) happen, what Google counts, and the fix. Fix:answeredwithin30s 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See where calls drop →"
+},
+"_scheduled/local-services-ads-missed-calls/local-services-ads-missed-calls-drop-off-audit-checklist.webp": {
+"sha256": "26d8c13e50209f0a1425e34a505f06905132654ebc07e3ca03e0b61cf1ee27ff",
+"text": "FREECHECKLIST·PERCLIENT LSAmissed calls drop-off audit Six checks thatfind wherelocal services ads missedcalls happenon each client'sphone setup. CHECK WHATTOTEST ROOFINGCLIENT1 HVACCLIENT2 Hold queue Call eachclient lineatabusyhour.Does it everqueueorplayhold music? X Fix Pass Voicemail Let it ring out during business hours.Does it go tovoicemail? × Fix × Fix Mailboxspace If voicemail answers,cana caller still leaveamessage? vPass × Fix Transfers DoesthefirstpersontransferLsAcallerstosomeoneelse? vPass vPass Phone menu Isthereapress-1menuinfrontoftheLsAline? × Fix vPass DotheGoogleBusinessProfilehoursandadschedulematchwhoisreally Hours match Pass × Fix onthephones? Illustrativeexample:fictional clientsandresults Bring one client to a walkthrough"
+},
+"_scheduled/local-services-ads-missed-calls/local-services-ads-missed-calls-video-thumbnail.webp": {
+"sha256": "a97b2af15f69148ee2063af5f7e0ba5d64c8b301209f42ce864b83cb0e214bb1",
+"text": "LSACommand LSAMISSEDCALLS Why LSA Wherecallsgetmissed On hold callers hang Up Voicemail During a transfer places LSAcalls Fullvoicemailbox get missed Phone menu (IVR) Thefix:100%answeredwithin30seconds"
+},
+"_scheduled/local-services-ads-missed-calls/lsa-missed-calls-answered-within-30-seconds-flowchart.webp": {
+"sha256": "59ddcc747bd4a929f8ce8a72e78fc4e27e532fc32652b08c2d0cdbb4a254b4a8",
+"text": "Local servicesads missedcalls:thefix HowLSACommandanswerseveryLSAcall within3Oseconds CallertapsCall orMessage onaGoogleLocalServicesAd Call or Message message? Call Almessaging Yes Robocall Blocked,keptout responds instantly or spam? of notifications instant No 100% of calls answered within30seconds Within30seconds Team Whoanswersthecall Client's team takes the call within30seconds? Al Alanswersthe call and can book the job answeredwithin3oseconds Everylead notatedandrated (transcript, notes, rating) in parallel Notes on High-value leads Textand email identified every lead notifications Yes MarkedBookedin No Kept in notes and Appointment Google'sLSAplatform, the weekly lead booked? lead summaryfilled in summary Call timer Answeredwithin30seconds Alanswers 30s Illustrativeprocess,simplified.Times are LsA Command's routingtargetsforGoogleLsAcalls Isacommand.com/blog/local-services-ads-missed-calls/"
+},
+"_scheduled/local-services-ads-missed-calls/lsa-missed-calls-five-places-calls-get-missed.webp": {
+"sha256": "2566aac64509606be2b7749afddf4a3155cde19f1de3379b571b0980098da725",
+"text": "On hold:can wait and give up Voicemail: can hear a greeting, move on Transfer:drops between lines Fullmailbox:no messagetaken Phone menu: lost at the first key press Illustrative"
+},
+"_scheduled/local-services-ads-missed-calls/lsa-missed-calls-google-more-than-20-seconds-rule.webp": {
+"sha256": "ae444b946e85433e127249d29110a8ec84231e70c8ef5d554343a56a9a5f51b1",
+"text": "Missedinbusinesshours+callerstaysonmorethan2Oseconds=validlead Google. Google's automated systems proactively filter out invalid activity (such as spam or duplicate contacts)and machinelearning models automatically credit low-quality leads. Valid 22 leads can be generated in the following scenarios: . You answer a phone call or you call the customer back and speak with the customer. sec : You missed a phone call during your business hours and the customer stays on the line for more than20 seconds. Callerontheline If your call-receiving setup requires customers to press a key to route them to the relevant department, then the 2o second-timer will start once customers press the key. You won't Phonemenu:press1 be charged if customers don't press a key to get routed. . You receive a text message or email from the customer. . You receive a voicemail from the customer.. : You receive a booking request from a customer (United States and Canada only). Note:Call recordings andlead creditsaren'tavailablefortax specialistsorforhealthcareverticalslocated aiithinthoIlnitodCtata 目Source:GoogleLocalServicesHelp,Howleadswork"
+},
+"_scheduled/local-services-ads-missed-calls/lsa-missed-calls-lead-list-notes.webp": {
+"sha256": "89b29e7aacf7a8ede9750e5a16f91ac1a03ead1f2ddb91daa7dbfb9f90f400e6",
+"text": "High-value leads identified ExampleAgency Yourlogohere Roofingclient1·GoogleLSAleads LEAD TYPE NOTES ANSWEREDBY RATING LEADSTATUS CustomerA Roofleak,wantsaninspectionthisweek.Insuranceclaim Phone call ★★★★ Team,8s Booked (000) open High value CustomerB Asked for a full roof replacement quote,two story home. Phone call Al, 17 s ★★★★★ Booked (000) 00 High value CustomerC Message Al, instant Gutterrepairquestion.Askedforacallbacktomorrow. ★★★★★ Active (000) 600-0000 CustomerD Phone call Team, 11s Missingshinglesafterastorm.Wantsapricerangefirst. ★★命★★ Active CustomerE Wrong service:asked about window cleaning.Not a fit. Phone call Al, 16 s ★★★★★ Active (000)  llustrativeexample,fictionaldata"
+},
+"_scheduled/local-services-ads-updates/blog-local-services-ads-updates.png": {
+"sha256": "7b4651eafbc4fe23d48f2f0a737b8bdda921e64045770b1e7a889a60f2969212",
+"text": "LSA Command LSA NEWS 2026 2026 LSAchanges Dated Local services ads Jul Into GoogleAds OctMissed-callcharges updates, all in one list OctCharge statuses Local servicesads news,dated and sourced Nov Reports download plus what to do 100%of callsanswered within30seconds Isacommand.com/blog/ See every change →"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-news-agency-migration-checklist.webp": {
+"sha256": "3c7bdf4374081c096b6aa3997e852ddc65926e2ca1b685b3064f64a709378cae",
+"text": "LSACommand Local services adsupdates Roofing client1·migration prep changethe dashboard. Local services ads news: the migration checklist They do not change the job: 10o% of callsansweredwithin3oseconds,team One copy per client, done before the move into Google Ads firstfor10to15seconds,thenAl. Download the historical report from the redirection page Screenshot impressions and clicks (not inthedownload) 4of8done Writedown bids,weekly budget and per-category Target CPA Items5to8arenextforthisclient. Confirm who gets the 14-day migration email (account admin) Check Business Profile name,address, hours and category Turn lead notifications on for the right users in Google Ads Pickat least 6 callouts (BBB callouts aregone) Test the call path: business hours,ad schedule, no voicemail Illustrativeexample.Fictional client."
+},
+"_scheduled/local-services-ads-updates/local-services-ads-news-charge-status.webp": {
+"sha256": "4be03c69b74b53014b332aee842eb53b3df6eef803ba51610dbe1abdcab3905d",
+"text": "HOWLEADS WORK,EXPANDED A Googledecideseverycredit Charge Status  Manual leaddisputes:notsupported inGoogleAds (GoogleAds Help) TYPE JOB CHARGESTATUS LSACOMMAND OCT Howleads work Phone Roof leak repair Charged expanded ★ High value Message Gutter cleaning quote Source: Search Engine Roundtable, Oct 8, 2026 Not charged CHARGE STATUS Phone Furnace not heating In review ★High value Charged Not charged Phone Duplicate call In review Inreview Credited Booking Drain cleaning Charged Checkiteveryweek  lllustrativeexample,fictionaldata"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-news-historical-report-downloads.webp": {
+"sha256": "c5e14b71de822aede4bfe607360efb077d465d455d4b39e4f56a427d016a0e17",
+"text": "LOCALSERVICESADSNEWSFORREPORTING ExampleAgency Your logo here Historical downloads NOV LSA Command Roofing client 1- migration prep Localservicesadsupdates change the dashboard. Local services ads news: the migration checklist They do not change the job: 100%of callsansweredwithin30seconds. One copy per cllent, done befote the move into Google Ads Download the historical reportfrom the redirectionpage Source:SearchEngineRoundtableNov17,2026 Screenshot impressions and clicks (not:in the download) 4of8done Write down bids, weekly budget and per-category Target CPA items 5.to 8 are next for this client. Nov17:downloadhistorical Confirm who gets the 14-day:migration email (account admin) reports Check Business Profilename,address,hours and Notesonevery lead inGoogleLSA Leadtotalsonly,no Turn lead notifications on for the right users in Google Ads Pickat least6callouts (BBBcallouts aregone) Instanttextand email notifications impressionsorclicks Testthecall path:business hours, ad schedule,no voicemail Download oneper client ★ High-value leads identified Ilustrative example,Fictional client  Illustrativeexample,fictionaldata"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-news-lsa-moves-into-google-ads.webp": {
+"sha256": "90542f07f70cd734e9efa74fffbc2f0588cdf02ad48b8add225738ea260e7bf5",
+"text": "LOCALSERVICESADSNEWS#1 LSA moves into Google Ads JUL AnnouncedJul21,2026 21 Source:Search Engine Roundtable,Jul 21, 2026 GOOGLEADS Performance Max LocalServicesAds withpay-per-leadgoals"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-news-verification-grace-period.webp": {
+"sha256": "2189d218eb591aa6ad2f9bc8730d37208c6f3b98812963dde8e7d395bb8ea60e",
+"text": "LOCALSERVICESADSNEWS Verification and badges 30-daygrace period,then Not Eligible JUL 31 D-U-N-S 12 13 10 14 15 Source:SearchEngineRoundtable,Jul31,2026 26 27 19 25 28 29 17 18 20 21 22 23 24 30 Jul31:D-U-N-Sforsome verticals Unverifiedprofile Not Eligible Source:GoogleAds Help Locksmiths Nograceperiod Garage door Nograceperiod Check verification:everyclient"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-2026-timeline.webp": {
+"sha256": "9b1ef68ddc3ce6187349b41c80e4b46f5c955fae60051649cfc03aefca4fa1e2",
+"text": "LSA Command 2026timeline Localservicesadsupdates:the2026timeline Everydatedchangefromthelocal servicesadsnews,verifiedagainstGooglehelppagesandSearchEngineRoundtable LsA moving into GoogleAds as PerformanceMax with Jun12 HomelistingsinLsAforrealestateagents,all5ostates Jul21 pay-per-lead goals PlatformpoliciesrenamedLocalServicesAds Jul 31 D-U-N-S number required for some verticals and users Aug 5 requirements Pre-badgeads,more eligible categories,badge Bookingpartnersexpandedfromabout2otomorethan Aug 21 Aug 26 exclusionswidened 500 Business-hoursmissedcallsover2osecondscanbe How leads workpage expanded:charge statuses,15- Oct1 Oct8 charged day rule Oct19 Nov17 Featuredprofessionalsremoved,headshotsoptional Historical reports download on the redirection page Sources:Google Ads Help, Google Local Services Help,Search Engine Roundtable.Checked November 20,2026."
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-bookings-headshots-home-listings.webp": {
+"sha256": "99928ba48373a3feac5dde057102466beb9a8793189df11eb7545e3323716386",
+"text": "LOCALSERVICESADSUPDATESTOTHEAD Bookings, headshots, home listings JUN AUG OCT 12 26 Home listings BOOKINGPARTNERS ADPREVIEW forreal estate agents 500+ ExamplePlumbingCo. Featuredprofessionals Bookingpartners(upfrom2O) Sample listing,3bd,2ba Bookings=paid leads Agent:ExampleRealty Source:SearchEngineRoundtable,Jun12,2026 Source:SearchEngineRoundtable,Aug26,2026 Source:SearchEngineRoundtable,Oct19,2026"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-lsa-lead-process-flowchart.webp": {
+"sha256": "6bd326eb7c7d0d801cd5f9dad7cca86d4e3efe251656b6aeb74ee87bd9c61e07",
+"text": "LSA Command Local services ads updates2o26:whathappensbehindthescenes onevery LSAlead Process flowchart: how each lead is handled while the local services ads news keeps changing New LSA lead arrives Phone, message or booking, in the LsA inbox or the GoogleAds Leads page Blocked Robocall or Yes Kept out of notes and spam? notifications No Message Call or Call message? Al messaging responds 100%of callsanswered instantly Why this mattersin within30seconds The message lead gets an 2026 Within30s answerrightaway SinceOct1,2026,Google INSTANT says a call missed during Yes businesshours(within Team No theadschedule)canbea picks up? charged lead ifthe caller Nopickupafter stays on the line more 10to15s than20 seconds. Teamtakesthe Voicemail countsthe Alanswers call the call sameway.Fastanswers make every paid lead count.Source:Google Howleads work 100%of callsanswered within30 (checked Nov20,2026). seconds INPARALLELONEVERYANSWEREDLEAD Everycall notated Every lead rated High-value leads identified Yes Appointment No booked? Marked Booked inside Google LSA LeadStatussettoBookedandthelead Notes kept for follow-up summary filled in Googlesurveyfilled inoneverylead BOOKED THEN,AUTOMATICALLY Notes written ontothe Text notification Email notification Weekly lead summary lead inGoogleLSA Agency and owner see every lead and its outcome $20o per month per client, voice Al included Illustrativeprocessflow.Norealclientdata. lsacommand.com/blog/local-services-ads-updatesl"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-migration-day-budget-bidding-leads.webp": {
+"sha256": "c2aaf3f4b4f6ab303c354be05863bd15dddba54e619c37d4c73decec2b3af593",
+"text": "LOCALSERVICESADSNEWS#1,CONTINUED ExampleAgency Yourlogo here Migration day REMOVED BUDGET GOOGLEADSMENU Goneonmigrationday Weeklybudget Leads move becomesdaily Overview Daily budget Campaigns $100/day Industry TargetOPA Goals  DBB callouts Leads +.Monthlycap:dailyavgx30.4 Tools"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-missed-calls-20-seconds.webp": {
+"sha256": "eac3078bb6dd4e8641989550bdb3de2d4c1071b087d2d98c96b0f593a43adcbd",
+"text": "LOCALSERVICESADSUPDATESTOBILLING Missed calls and Charge Status What are valid leads? OCT 20 Valid leads are related to your business and can occur when customers find your ads on sec Google. Google's automated systems proactively filter out invalid activity (such as spam or duplicate contacts)and machinelearning models automatically credit low-quality leads.Valid  Source: Search Engine Roundtable, Aug 25, 2026 leads can be generated in the following scenarios: .You answeraphone call oryou call the customerback and speakwiththecustomer. Since0ct1,2026:missed .You missed a phone call during your business hours and the customer stays on the line for business-hours callscan be more than 20 seconds. charged : If your call-receiving setup requires customers to press a key to route them to the relevant department, thenthe2o second-timer will start once customers press thekey.You won't Calleron the linemorethan 20 be charged if customers don't press a key to get routed. seconds Youreceiveatextmessageoremailfromthecustomer. Phonemenu:timer starts at You receive a voicemail from the customer.. firstkeypress You receive a booking request from a customer (United States and Canada only). Note:Call recordingsandleadcredits aren't availablefortaxspecialistsorforhealthcareverticals located within the United States. Call recordings and lead credits aren't available for any verticals in Europe. 目Source:GoogleLocalServicesHelp,Howleadswork A Googledecides every credit"
+},
+"_scheduled/local-services-ads-updates/local-services-ads-updates-video-thumbnail.webp": {
+"sha256": "e3064fc61cb81205f177f8a04e2e942a86529f6a719197d3b35840a5edafd411",
+"text": "Jul21 LSA Command IntoGoogle Ads 2026LSANEWS Oct1 Missed-call rule Local Oct8 Services Ads Charge Status Oct19 Updates Headshots optional Every change, and what Nov17 agencies should do Reports download"
+},
+"_scheduled/lsa-lead-rating/ai-lead-scoring-google-local-services-ads-lead-rating-review-transcript.webp": {
+"sha256": "758f5c28b33938ee31b742a7a9861829ac67dcd907f87615aaab6367301408e7",
+"text": "LSACommand Lead Ratings Dashboard Control how Al ratings are sent to Google for your LsA leads. Approve held ratings here and see who approved each one. Leads Business Anytown Plumbing Co. Lead Ratings To review Approval log CustomerA(..) ..-.... Heldbystrictness Phone call .Water heater repair·Jan 5,2027 Al rating Dissatisfied Reason Job type mismatch install,whichthisbusinessdoesnotoffer. TRANSCRIPT(CALL) CustomerA: Hi, do you install new gas lines fora range? Al: Thanks for calling Anytown Plumbing Co. We do not install gas lines. Is there any plumbing work I can help you with today? Customer A: No, that was all. Thanks. Reject Edit Approve&sendtoGoogle CustomerB..)...-.... Heldbystrictness Message·Drain cleaning:Jan5,2027 Al rating Dissatisfied Reason Not ready to book Showtranscript Reject Edit Approve&sendtoGoogle Illustrativeexample,fictionaldata Al lead scoring held for review, with the transcript"
+},
+"_scheduled/lsa-lead-rating/google-local-services-ads-lead-rating-ai-lead-scoring-flowchart.webp": {
+"sha256": "311aaeee46399c87adaf8d97de84c34f038f9c0f7f8023bf1b11a98b49111388",
+"text": "ILLUSTRATIVE PROCESS LSA Command Google Local Services Ads lead rating: how Al lead scoring reaches Google, and where you stay in control What LsA Command does behind the scenes on every call and message lead New Google LSA lead Call or message? CALL MESSAGE Within 30 s Message lead arrives in 100% of calls answered within 30 seconds the LSA account YES Team takes the call. Al messaging responds Team picks up? Notes still added instantly NO by 30 s Al answers: 100% of calls answered within 30 seconds Most robocalls and YES Robocall or spam? spam blocked, kept out of notifications NO Notes on every lead. High-value leads identified. Booked calls: Lead Status set to Booked in Google LSA, lead summary filled in SENTINPARALLEL Text notification Email notification GoHighLevel, if connected LEAD RATING Al rates the lead from the call or message thread: Google's 5-step rating, a reason and an optional comment OFF Send Al ratings to Google automatically? ON STRICTNESS (WHEN AUTOMATIC SENDING IS ON) Review first Relaxed Balanced Strict Send every Al rating Hold dissatisfied ratings Send only satisfied for review ratings automatically YES Held by strictness? Held by strictness NO Held in the \"To review\" tab Sent to Google automatically Customer, lead type, job type, date, the Al's Logged as: Automatic (Al) rating, reason and comment. Show transcript: the call or message thread beside the rating Your decision? Edit Reject Google receives the lead rating Approve & Rating, reason, Never sent Lead Feedback Survey (\"Rate send to Google to Google comment this lead\") Google answers with its bonus credit decision: issued, cap reached or not eligible. Google decides. No credit is promised. Approval log: who decided, and when Lead · Rating sent (or \"Not sent\") · Decision · By (a person, or Automatic (Al)) . When Google Local Services Ads lead rating and Al lead scoring flowchart. llustrative process. Isacommand.com/blog/lsa-lead-rating/"
+},
+"_scheduled/lsa-lead-rating/google-local-services-ads-lead-rating-approval-log.webp": {
+"sha256": "7273fa990f19d3a6870e342e861c166bf1dd066c12b2a226a7210b31103eb438",
+"text": "LSACommand Lead Ratings Dashboard Control how Al ratings are sent to Google for your LsA leads. Approve held ratings here and see whoapprovedeachone. Leads BusinessAnytownPlumbingCo.v Lead Ratings To review Approval log LEAD RATINGSENT DECISION BY WHEN CustomerC Sent Automatic Jan 6, 2027, Phonecall·Leak Very satisfied (AI) automatically 9:14 AM repair Customer D Team Jan 5, 2027, Dissatisfied Phone call·Water Approved member 1 4:02 PM heaterrepair Customer E Team Jan 5, 2027, Not sent Message·Drain Rejected member 2 11:37 AM cleaning Customer F Team Edited and Jan 4, 2027, Phone call .Toilet Satisfied member 1 approved 2:48 PM repair CustomerG Sent Automatic Jan 4, 2027, Message·Faucet Satisfied automatically (AI) 10:05 AM install Illustrativeexample,fictionaldata GoogleLocal ServicesAdslead ratingapproval log"
+},
+"_scheduled/lsa-lead-rating/google-local-services-ads-lead-rating-og.png": {
+"sha256": "5504517d9c17e81f3322db3d09e9f1f6aa84a18d6f87d16a4a96fdf5d42219ed",
+"text": "LSA Command AILEAD SCORING FORLSA To review Held by strictness Google Local Services CustomerA Dissatisfied Ads lead rating CustomerB Dissatisfied TRANSCRIPTBESIDEEACHRATING Al rates every lead. You approve what Google Edit Reject Approve sees, with a log of who approved it. 100%of callsanswered within30 seconds Isacommand.com/blog/ Seehowitworks→"
+},
+"_scheduled/lsa-lead-rating/google-local-services-ads-lead-rating-settings-review-first-strictness.webp": {
+"sha256": "c46cc187e287255ff2fec18a0200e48321e9b47f4a29a7d24261de5c809d2f1e",
+"text": "LSACommand Lead Ratings Dashboard who approved each one. Leads Business Anytown Plumbing Co. Lead Ratings Rating settings SendAlratingstoGoogleautomatically Turnthisoffforreviewfirst:everyAl ratingwaitsuntil someoneapprovesit. Strictness Applieswhenautomaticsendingison. Relaxed Balanced Strict Send every Al rating. Hold dissatisfied ratings Send only satisfied for review. ratings automatically. SettingsapplytonewAlratingsonly Illustrative example,fictional data"
+},
+"_scheduled/lsa-lead-rating/google-local-services-ads-lead-rating-video-thumbnail.webp": {
+"sha256": "b4aeabc853ddccf0fed518625b72aafa6f2cc384c5d2268de0e05db176dce8a2",
+"text": "You stay in control LSA Command Held by strictness AILEADSCORINGFORLSA Customer A Phonecall·AnytownPlumbing Co. Google Local Al rating Dissatisfied Services Ads Reject Edit Approve Lead Rating Al rates everylead. You approve what Google sees. Illustrativeexample,fictionaldata"
+},
+"_scheduled/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-how-to-screen.webp": {
+"sha256": "2a9b290d5af41c3543ee379c1e3dc546682a63577007eece970e6319f7bb8fb8",
+"text": "OVERVIEW ? Negative Keywords 路Dashboard Search keywords Negative keywords tell Google not to show your ad for searches you don't want. LSA Audit  Rank Tracker Identify Approve Send to Performance Max MANAGE 3 keywords to review 3 approved keywords 2 keywords active Al Agent 回Prompts Identify Settings General. Reviews Generatenegativekeywords:describe jobs or callers this business doesn't want Radius We don't do septic tanks, commercial jobs, or pool plumbing. Negative Keywords Lead Ratings  Generate negative keywords ± Import from Google Ads Add your own, e.g. septic tank Phrase Add @ Video Tutorials 2of 3selected Approve selected Reject selected Score Match type Source Negative keyword Details KIP 64 Phrase dAlGenerated Mentioned in 4 leads. Callers asking how to fix it themselves, not hire a pro. rental 52  Phrase aAl Generated Mentioned in 3 leads. Renters asking for landlord repairs. 41 water heater recall  Same trade Phrase Mentioned in 2leads.Approved as a negativekeywordby another plumber. Approve SendtoPerformanceMax Approved keywords that are not in Performance Max yet. β approved keywords will be added. 0of3selected Move back to review Reject selected SendtoPerformanceMax(LSA)(3) Negative Match Source Score keyword type Details septic tank Phrase a Al Generated Mentioned in9leads.Callers wanted work.This business does not offer it. commercial 88 Phrase a Al Generated Mentioned in 7 leads. Several leads a for large commercial jobs. 81 pool Phrase α Al Generated Mentioned in 6 leads, Pool plumbing plumbing were marked wrong job type. Otherkeywords Active inPerformanceMax (LSA)2 Rejected 0 0 of 2 selected Reject selected Negative keyword Match type Source Details Status free Performance Max (LSA) campaign: Sample Search Campaign GPerformanceMax (LSA) Phrase Active in Performance Max (LSA) jobs Performance Max (LSA) campaign: Sample Search Campaign Phrase G Performance Max (LSA) Active in Performance Max (LSA)"
+},
+"_scheduled/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp": {
+"sha256": "2922dbccf5600665896d3cdf4bf6b2a27929201539120961cce6195c8e002d05",
+"text": "Prompts Identify Settings Find the searches you don't want. The strongest keywords are at the top. Check the ones you want and approve them. General Reviews Generatenegativekeywords:describejobsorcallersthisbusinessdoesn'twant Radius Wedon'tdoseptictanks,commercialjobs,orpoolplumbing Negative Keywords Lead Ratings Add your own, e.g. septic tank Phrase ± Importfrom Google Ads Generatenegativekeywords Add OVideo Tutorials 2of3selected Approveselected Reject selected Score Matchtype Source Negative keyword Details 64 Phrase dbAlGenerated Mentioned in4 leads.Callersasking howtofix itthemselves, nothireapro. rental 52 Phrase b Al Generated Mentioned in3leads.Renters askingforlandlord repairs. waterheaterrecall 41 Phrase Sametrade Mentioned in2leads.Approvedasanegativekeywordbyanotherplumber."
+},
+"_scheduled/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-confirmation-box.webp": {
+"sha256": "9c83d8e08270199e83034248d19a6f44a7fcdd968a6fddccaae0685094124d04",
+"text": " NegativeKeywords 路 Dashboard Search keywords Negativekeywords tell Googlenotto showyour ad forsearches youdon't want. LSAAudit  Rank Tracker Identify Approve Send to Performance Max 3 keywords to review 3 approved keywords 2 keywords active AIAgent 图,Prompts Identify Settings Find the searches you don't want.The strongest keywords are at the top. Check the ones you want and approve them. General Reviews Generate negative keywords: des Radius SendtoPerformanceMax(LSA)? We don't do septic tanks, commerci Negative This updates the live Performance Max (LSA) campaign for Lead Ratings Sample Plumbing Co.:  Generate negativekeywords Addyourown,e.g.septictan Phrasev • 3 approved negative keywords will be added. Add @ Video Tutorials O rejected negative words will be removed. 2 of 3 selected Approveselected Cancel Send to Performance Max (LSA) Negative keyword Score Phrase 64 diy dAl Generated Mentioned in 4leads.Callers asking how to fix it themselves, not hirea pro. rental 52 Phrase  Al Generated Mentioned in 3 leads. Renters asking for landlordrepairs. 41 water heater recall Phrase Sametrade Mentioned in2leads.Approvedas anegativekeywordbyanother plumber. Approve SendtoPerformanceMax Approved keywords that are not in Performance Max yet. 3approved keywords will be added. 0of 3 selected Move backto review Reject selected >SendtoPerformanceMax (LSA)(3) Negative Match Source Score Details"
+},
+"_scheduled/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-to-performance-max-button.webp": {
+"sha256": "bedd5cd9763a326072f21293fbdf078d2897414d775f2b9af8f5f63e93533737",
+"text": "SendtoPerformanceMax approvedkeywords will be added. >SendtoPerformanceMax(LSA)(3)"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-60-day-plan.webp": {
+"sha256": "f9b226a5e02354f7529ab9e2b7fb4d318583f9a1d7f4094145c87203979eb94f",
+"text": "Reported by Google:2022law firmcasestudy THE 6O-DAY PLAN Day0 Day60 Generateandtrack Identifyphone-routing TrackROl leads gaps New lead:call RETURNONINVESTMENT Newlead:message Leadtrackedtoa case Toincreaseresponsiveness GOOGLE'SHEADLINE Previouscost Newworkathalfthe previous cost Newwork Halftheprevious cost Onefirm's results.Yourswill vary."
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-calls-answered-within-30-seconds.webp": {
+"sha256": "1ed9d15226642bdb1e2a832734c1aed61322fe45f09b61a8b24b9a2191d877c4",
+"text": "ROUTINGGAPS,CLOSED EA ExampleAgency Your logo here 100% 0:08 ofo:30 ofcallsanswered Call answered within30seconds Call answered New Example LSAlead Law Group Callanswered DanaR. DR InstantAlmessaging Message lead Hi, I was in a car accident. Can I get a consult this week? Instant Al reply AIREPLY Hi Dana,this is Example Law Group.Yes,we can help.What day works best for you?"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-challenge-high-cost-per-case.webp": {
+"sha256": "b4bb5c9c5ef8509349aeba663f67a2220f379b07eec1b698b4b3c7a6f776c524",
+"text": "ReportedbyGoogle:2022lawfirmcasestudy THECHALLENGE:HIGHCOSTPERCASE As Google described it ILLUSTRATION,NOTTOSCALE AUnsustainable Substantialspendingpercase Every newcase costalottowin Whatthe budget supports Limited monthly budget Onlysomuchtospendeachmonth High costper acquisition Proving unsustainable Monthlybudget Costperacquisition (CPA) Onefirm'sresults.Yourswill vary."
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-google-case-study-results.webp": {
+"sha256": "6e226467985b6f6c21dc9b3e6ed8b9c223a99d814189658d6c4a391415ba5098",
+"text": "300leads in one month 30 cases per month 1,300% returnoninvestment"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-infographic.webp": {
+"sha256": "a2e11cf5883f16218c2effbc91c7593cffb7778d39dc6768f7525924a374ac18",
+"text": "GOOGLELOCALSERVICESADSFORLAWYERS LSA Command What Google's law firm case study reports BEFORE THE6O-DAYPLAN AFTER Casescosttoomuch Find the gaps Googlecasestudy(2022):new workathalfthepreviouscost Limited monthly Routing gaps 300 budget identified To increase leadsinonemonth responsiveness 30 Highcost percase LeadsandROl cases per month tracked 1,300% Phone-routinggaps Leads and return, Not defined in the study measured returnoninvestment HowLSACommandcoversthesamegaptoday SEPARATEFROMTHECASESTUDY Within30seconds 100% Instantly Notes on every lead ofcallsansweredwithin30seconds Al messaging responds instantly Results above are from Google's case study (2022). LSA Command was not part of that campaign. Results vary."
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-notes-notifications-high-value-leads.webp": {
+"sha256": "6d9b3e8ef8d5f2bf116964d93088fd748df81846fe0e13900be33a2ad108abf1",
+"text": "WHATLSACOMMANDADDS Notes onthelead inGoogle Agency-brandedtextand LSA High-valueleadsidentified email notifications EXAMPLELAWGROUP·LEADS EA ExampleAgency Dana R. Yourlogohere DR Messagelead·Example Law Group Dana R. DR Car accident consult LEAD NOTES fromExampleAgency·now ★ High-value lead identified NewleadforExampleLawGroup:Dana Caraccident,wantsaconsultthis R., car accident. Tap to view notes. Sam T. week ST Askedaboutofficehours EMAIL fromExampleAgency NewGoogleLSAlead Pat K. PK Injury claim,ready tobook Dana R.·Car accidentconsult ★ High-value lead identified Saved onthelead inGoogleLSA Viewlead notes Lee M. Your client sees the notes right where the LM lead lives. Outsidethe servicearea"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-phone-routing-gaps.webp": {
+"sha256": "9524dfe59c1d6b131acefadf4f6f4f2d504f1dc91a9fe859807c3a01800407bb",
+"text": "PHONE-ROUTINGGAPS:WHATTOFIX Missed calls.Voicemail.Unanswered messages. Missedcall New Example LSAlead LawGroup Rollstovoicemail Eachoneisfixable Messageleadunanswered LSACommand'sframing,notfromthestudy"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-video-thumbnail.webp": {
+"sha256": "a6d1edc43bebf9c746cd4b7d4f12430a71a8ba1f333ddb75d3524c98c6bfd4cf",
+"text": "LSA Command SPEED-TO-LEAD AI CASESTUDY Google Local Services Ads for Lawyers 300 leads inonemonth What Google's law firm case study shows"
+},
+"blog/google-local-services-ads-for-lawyers-case-study/google-original-case-study.webp": {
+"sha256": "50b1abcee423ad913d7b3056fa98f00435c2b39ee7a1a95079f64f7745b667a4",
+"text": "Google LocalServices Ads CASE STUDY HoWooeleraneMarkaring booked new work for at half the previous cost The challenge approachtogenerating leadsrequired substantial spending per case. The combination of a limited monthly budget and Only pay for results high cost-per-acquisition (CPA) was proving unsustainable. Control your client's budget and make The approach sure they only pay when a customer gets in touch directly from their ad. The agency helped drive more quality leads with Local Services Ads. With a strong presence in their Sign upforLocal ServicesAds now:g.co/localservices community, decided to make Local Services Ads their primary lead-generation tool because it put their ads in front of customers searching for legal services in the local area. 300leads With a 60-day plan, developeda systemfor that generated and tracked leads while also tracking return on in onemonth investment (ROl). This approach increased accountability by identifying phone-routinggapsto increaseresponsiveness.This newfocus on Local Services Ads helpedrefresh digital strategies and 30 cases complemented other Googletools they wereusing, like Google Business Profile. per month Results and The partnership between helped generate a 1,300% average R01. 1,300% returnoninvestment @ 2022 Google LLC Google 1600AmphitheatreParkway MountainView,CA94043 www.google.com 2022Google LLC.All rightsreserved.GoogleandtheGoogle logo aretrademarksofGoogleLLC.All othercompanyand productnamesmaybetrademarksof therespectivecompanieswithwhichtheyareassociated."
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-200-per-client-voice-ai-included.webp": {
+"sha256": "9393cb9f0899e3658d54d851412296aa47897c2d966f5b324c8ee3ad9a4489ab",
+"text": "Leadnotes Notifications Weeklysummary Robocall blocking Survey High-value leadsidentified Al messaging $200 /monthperclient t.VoiceAlincluded Setup usually takes one call"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-booked-lsa-leads-video-thumbnail.jpg": {
+"sha256": "809f7be63604b69e5a1b7957039c461d86229c502943606b2776be50595850d3",
+"text": "WITHOUT WITHLSA COMMAND LSA COMMAND Lead Status Lead Status Booked Active INSIDE YOUR GOOGLE LSA ACCOUNT LSACOMMAND"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-booked-lsa-leads-video-thumbnail.webp": {
+"sha256": "fe2cfac7f8e4980feb292877ee970832a46d7f4b8552c8fc523b4c7c015d3f01",
+"text": "WITHOUT WITH LSA COMMAND LSA COMMAND Lead Status Lead Status Booked Active INSIDE YOUR GOOGLE LSA ACCOUNT LSACOMMAND"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-lead-summary-booked-status.webp": {
+"sha256": "c2408409f227143958b616e929733d55175f6ffeb32374ce409b21aae45b35c7",
+"text": "GOOGLE'SOWNLEADSUMMARY Lead Summary FILLEDOUT BYTHEBOT Booked Set bythe bot InsidetheGoogleLSAaccount Lead Status LeadStatus:Booked Billing Status Charged Customername Location Campaign Appointmentdetails CustomerName CustomerEmail CustomerPhone RealGoogleLSAaccount,customerdetailsblurred"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-lead-summary-inside-lsa-account.webp": {
+"sha256": "630c00b29ef8d147aa1c46321fa4c63e421dbbdb5c9df2c769e3023b0755d60f",
+"text": "InsideGoogle'sLSAplatform INSIDETHELOCALSERVICESADSACCOUNTITSELF NOTASEPARATEDASHBOARD GoogleLSAaccount Lead Summary Call transcript Example Plumbing Co.·Caller:Dana R. Lead Status I Booked Caller: Hi, my water heater is leaking. Bot reads Agent:Wecanhelp.DoesThursdayat10 Customer Name the transcript Dana R. AM work? Location Caller:Yes,pleasebook it. Sampletown Agent:YouarebookedforThursdayat10 AM. AdditionalDetails"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-lsa-leads-booked-flowchart.webp": {
+"sha256": "35ad82430c7c0a8f601e5d87758a288256eebe8db362a901683fa1c40c5a61a6",
+"text": "Local services ads lead inbox: how a call gets marked Booked From the first ring to Booked status inside Google's own LSA platform AnLSAlead calls A customer calls from the Google Local Services Ad. 100%of calls answered within 30 seconds From the first ring YES Teamanswers? NO Theclient's If no one answers,the 100% ofcalls answered teamtakesthe Al answers within30seconds call Theconversationistranscribed The Al call becomes a written transcript. TheAlidentifiesthe callasbooked Jobfound It reads the transcript and finds the job and the appointment. Appointment set The LSA Command bot fills out the Lead Summary It writes the details inside Google's own LSA platform. Filled in inside Lead Summary Filled inbytheLSACommand bot Google's own LSA Lead Status Booked platform, so the Customer Name Customername clientseesiton Location City, State the lead. Additional Details Light fixture installationappointment booked for 11/19 AblueBooked statusappears Theagency andtheownerget notes The lead now shows Booked in the lead inbox. andnotifications Booked Customer name City, State Both stay up to date on the booked call. LSA 100%ofcallsanswered $200 per month per client Isacommand.com Command within30seconds SPEED-TO-LEAD AI"
+},
+"blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-lsa-leads-list-booked.webp": {
+"sha256": "6de5d593bcd7a979960661d3b79bb429cdaab9e3f2656e1c15c3b6231027aa84",
+"text": "LEADLISTSHOWS:BOOKED Service type Location Campaignname Searchintent Lead status Category LocalServicesCamp Booked Booked,rightinthelead list RealGoogleLSAaccount,customerdetailsblurred"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-additional-details-booked-appointment.webp": {
+"sha256": "628d28c016342832882d20a887921d33ff5f789d98e6f8416bd263cf1134af1f",
+"text": "Campaign GOOGLE'SOWNLEADSUMMARY FILLEDOUT CustomerName BYTHEBOT Customer Email InsidetheGoogleLSAaccount CustomerPhone LeadStatus:Booked Customer name Location Location Appointment details Lightfixtureinstallation anappointmenthasbeenbooked Additional Details for11/19 at WHATTHEBOTWROTE Lightfixtureinstallation Appointmentbookedfor11/19 Withthe address (blurred here) Job and appointment, writtenbythe bot RealGoogleLSAaccount,customerdetailsblurred"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-blank-vs-filled-lead-summary.webp": {
+"sha256": "17f0c431e818560c26259fbfbe87bd8bea1c3b059fe549c14f65241cf2d286f6",
+"text": "InsidetheLocal ServicesAdsaccountitself Nota separate dashboard WithLSACommand:filled out WithoutLSACommand:mostlyblank Lead Summary Client sees whichleads becamejobs Lead Summary I Active Lead Status Lead Status I Booked Nomanual dataentry CustomerName Customer Name Dana R. Accountstaysaccurate Location Location Sampletown Additional Details Appointment booked Additional Details"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-bot-fills-out-lead-summary.webp": {
+"sha256": "057752cc6fc4312d710000a72373eea73aa82268af822654246508b6708bc152",
+"text": "100% GoogleLSAaccount OFCALLSANSWERED Lead Summary WITHIN3OSECONDS LeadStatus I Booked BOOKEDCALL? CustomerName Dana R. Location THEBOTFILLSOUT Sampletown,Example County THELEAD. Waterheater replacement Additional Details Appointment bookedforThursdayat 10 AM RightinyourLocal ServicesAds lead inbox Bot Notaseparatedashboard InsidetheGoogleLSAaccount"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-calls-answered-within-30-seconds.webp": {
+"sha256": "7a8e38dee858f633a84273d5953c888f2ffe663def59002e13272e63fb783592",
+"text": "CallsfromGoogleLSAleads 100% 30 sec OFCALLSANSWERED WITHIN3OSECONDS DanaR. Answered IncomingGoogleLSAcall LSA Command SPEED-TO-LEADAI"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-notes-notifications-high-value-leads.webp": {
+"sha256": "0af05122a70b2ad2f0608a3c2f18d983f01ea2a101d104feb7a0560c02e04dc8",
+"text": "ANDTHAT'SONEPIECE.LSACOMMANDALSO: Your logohere Your logo here Dana R. Dana R. ExampleAgency DR ExampleAgency Google LSA lead Water heater TEXT Service Lead notes Water heater NewleadforExample Lee T. LT Faucet question Dana R. Plumbing Co. High value NOTES DanaR.needsawater Instant Lee T. Sam K. Low value heater replaced SK Sewer line repair Your logohere Sam K. ExampleAgency High value EMAIL Note saved High-value leads Pat M. Low value NewleadforExample identified Plumbing Co. Notesontheleadin Instantagency-branded High-value leads Lead notes: Google LSA text and email identified high or lowvalue notifications"
+},
+"guides/negative-keywords/how-to-add-negative-keywords-screen.webp": {
+"sha256": "2a9b290d5af41c3543ee379c1e3dc546682a63577007eece970e6319f7bb8fb8",
+"text": "OVERVIEW ? Negative Keywords 路Dashboard Search keywords Negative keywords tell Google not to show your ad for searches you don't want. LSA Audit  Rank Tracker Identify Approve Send to Performance Max MANAGE 3 keywords to review 3 approved keywords 2 keywords active Al Agent 回Prompts Identify Settings General. Reviews Generatenegativekeywords:describe jobs or callers this business doesn't want Radius We don't do septic tanks, commercial jobs, or pool plumbing. Negative Keywords Lead Ratings  Generate negative keywords ± Import from Google Ads Add your own, e.g. septic tank Phrase Add @ Video Tutorials 2of 3selected Approve selected Reject selected Score Match type Source Negative keyword Details KIP 64 Phrase dAlGenerated Mentioned in 4 leads. Callers asking how to fix it themselves, not hire a pro. rental 52  Phrase aAl Generated Mentioned in 3 leads. Renters asking for landlord repairs. 41 water heater recall  Same trade Phrase Mentioned in 2leads.Approved as a negativekeywordby another plumber. Approve SendtoPerformanceMax Approved keywords that are not in Performance Max yet. β approved keywords will be added. 0of3selected Move back to review Reject selected SendtoPerformanceMax(LSA)(3) Negative Match Source Score keyword type Details septic tank Phrase a Al Generated Mentioned in9leads.Callers wanted work.This business does not offer it. commercial 88 Phrase a Al Generated Mentioned in 7 leads. Several leads a for large commercial jobs. 81 pool Phrase α Al Generated Mentioned in 6 leads, Pool plumbing plumbing were marked wrong job type. Otherkeywords Active inPerformanceMax (LSA)2 Rejected 0 0 of 2 selected Reject selected Negative keyword Match type Source Details Status free Performance Max (LSA) campaign: Sample Search Campaign GPerformanceMax (LSA) Phrase Active in Performance Max (LSA) jobs Performance Max (LSA) campaign: Sample Search Campaign Phrase G Performance Max (LSA) Active in Performance Max (LSA)"
+},
+"images/og-lsa-command.png": {
+"sha256": "13836a8d93a910727d6e241b6f592e31c24ef47ae0676ba8944dfbe63e91da1e",
+"text": "LSA Command 100% of LSA calls answered within 30 seconds Google Local Services Ads for agencies Isacommand.com Book a 30-minute walkthrough"
+},
+"images/og/affiliate-signup.png": {
+"sha256": "5c81b055d524c131a6bfef81fed46f81402d50ba310c29074b7907e3d92d04cb",
+"text": "LSA Command AGENCY SIGNUP Agency setup Stepbystep Create your Brand and logo Connecttheclient agency workspace Call flow and Al Go live Referral connected. Start self-service onboarding now. 100%of callsanswered within30 seconds Isacommand.com/affiliate/signup/ Create my workspace →"
+},
+"images/og/agencies.png": {
+"sha256": "6101cbab2f4bca8b02087248626a84cef85da16714740d4ba227eb57f97d3c06",
+"text": "LSA Command FORAGENCIES NewLSAlead ★ High value CALLNOTES Every client's LSA in one agency view LEAD RATING ★★★★★ White label, notes on every lead, $200 per Added toPerformance Max month per client 100%of callsanswered within30seconds See the agency view → Isacommand.com/agencies/"
+},
+"images/og/author-lsa-command-team.png": {
+"sha256": "81268f568d0c93c3be064e1c3adae4d83fd184c9d45f0c4361313f19eebaeb9c",
+"text": "LSA Command MEETTHETEAM 30s Built by an agency, max for agencies Answeredwithin3o seconds Al messaging responds instantly Why we built software to answer every Google Notes on every lead LSA lead 100% of callsanswered within30 seconds Meet the team → Isacommand.com/author/lsa-command-team/"
+},
+"images/og/blog-are-google-local-services-ads-worth-it.png": {
+"sha256": "dfb187da8ca297ca824a70ed4c47f4f66052dc9d4a3e3e3065c6da25d6906793",
+"text": "LSA Command AGENCY GUIDE Is Google LSA worth it? Run the math The real LSA math Lead cost, booked jobs and when LsA is not worth it 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Read the math →"
+},
+"images/og/blog-bad-google-lsa-leads.png": {
+"sha256": "d561c5d1bc2e4941a6a320cab0bbfa0a315ad12ae9fd89acd2f1475eed132547",
+"text": "LSACommand FIXBADLEADS Stop paying for bad LSAleads Spam, wrong numbers, out of area calls: causes and fixes 100%of callsanswered within30 seconds Isacommand.com/blog/ Get the fixes →"
+},
+"images/og/blog-google-local-services-ads-billing.png": {
+"sha256": "889f2d95b3068dc0168996819bd6728d2bc599fa1c9398c07da59968db726572",
+"text": "LSA Command BILLING GUIDE Guide Google LSA billing, finally clear Thresholds, charges, invoice credits and client setup 100% of calls answered within 30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-google-local-services-ads-cost.png": {
+"sha256": "a46cc27bd565f6d2f7430a837dadc1710051cabd7ea1b85c98d867d71c81998d",
+"text": "LSA Command COST GUIDE What Google LSA really costs The real LSA math Cost per lead, price drivers and cost per booked job 100%of callsanswered within30 seconds Isacommand.com/blog/ See the costs →"
+},
+"images/og/blog-google-local-services-ads-for-lawyers.png": {
+"sha256": "67ba9fd044b9311e97c54c3b6d378a6d39a0606c14857891d83eff153518e8a2",
+"text": "LSA Command FOR LAW FIRMS LSA for lawyers after Google Screened Google Verified, bar checks, lead costs and intake 100%ofcallsanswered within30seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-google-local-services-ads-performance-max.png": {
+"sha256": "5cc2d92ed40385c78b40f3873ebdff101685f48ce3faf384a7cf37ab88b871ab",
+"text": "LSA Command PMAXUPDATE Checklist LSA is moving to Performance Max What changes, what stays, and a checklist to act on now 100% of calls answered within 30 seconds Isacommand.com/blog/ Getthe checklist →"
+},
+"images/og/blog-google-local-services-ads-real-estate-agents.png": {
+"sha256": "01d927615ce0412d5cd9b7fad6a3a2f5b6888cf84baf21685317448e52dbc500",
+"text": "LSA Command Service area By zip code REALESTATE Zip Google LSA for Zip real estate agents Zip Zip License checks, targeting limits and referral fee Zip risk 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-google-local-services-ads-support.png": {
+"sha256": "10b60d0c8d67980c93eb77f9846587e0d5fa68c2426803e24ecf81a6f8e2bf20",
+"text": "LSA Command SUPPORT GUIDE LSA message lead Reach Google LSA Hi, can someone come out this week? support the right way Yes! What day works best for you? The right channel for each problem, and what to Respondedinstantly have ready 100%of callsanswered within30seconds Isacommand.com/blog/ Find my channel →"
+},
+"images/og/blog-google-lsa-dashboard.png": {
+"sha256": "2ea3d2a39f921006f64ce00fcda5b42be33bf295151cbdb2a52b4ab8b252f712",
+"text": "LSA Command Google LSAleads LSADASHBOARD Find the LSA dashboard, then level it up Plus every call answered within 30 seconds 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-google-lsa-phone-response-score.png": {
+"sha256": "a19b07f299d49221f6bd0e9a19cfec6fdefa6c8b504360cf2b8b0d753b786873",
+"text": "LSA Command MYTH CHECK 30s Is there an LSA max response score Answeredwithin3oseconds Al messaging responds instantly What Google measures, and how to answer Notes on every lead every call fast 100% of calls answered within 30 seconds Isacommand.com/blog/ Get the answer"
+},
+"images/og/blog-google-verified-badge.png": {
+"sha256": "f2ee314ad2df3abbb41fba876438548b4c2253ccd5e9035a627171ccd3e14e1f",
+"text": "LSA Command BADGEUPDATE Google Guaranteed is Google Verified now What changed and what to update on every client account 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See what changed→"
+},
+"images/og/blog-how-to-dispute-google-lsa-leads.png": {
+"sha256": "1d78af799d8c8964500cff5e3b7d802b5e3838841eafcb3656d5d99a35739f9a",
+"text": "LSA Command DISPUTEGUIDE Checklist Disputing LSA leads: what still works Charge Status, lead ratings and Google's automated review 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the steps →"
+},
+"images/og/blog-how-to-pause-google-local-services-ads.png": {
+"sha256": "826e85d16d16f2ee2ab6b1a7c83c07b1bd70988a9a1db991dd20826be5dc45a0",
+"text": "LSA Command HOW-TO GUIDE Guide Pause Google LSA the right way Old dashboard, Google Ads and partial pause options 100%of callsanswered within30 seconds Isacommand.com/blog/ Show me how →"
+},
+"images/og/blog-how-to-rank-higher-google-local-services-ads.png": {
+"sha256": "9e2f6f94be71b38ddecea000429fe21ca9362835cb4bad9bb44269d7fd27ebbb",
+"text": "LSA Command Google LsAleads RANKINGGUIDE Rank higher in Google LSA Reviews, responsiveness, hours and proximity, explained 100% of calls answered within30 seconds Isacommand.com/blog/ Climb the ranks"
+},
+"images/og/blog-how-to-set-up-google-local-services-ads.png": {
+"sha256": "102c2f5b723770616a2f437beb722688c96acf1671eb164ddc9e5750b865d9f9",
+"text": "LSA Command SETUPGUIDE Checklist Launch a client Google LSA on Eligibility, ownership, verification and the first 30 days 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-local-service-ads-lead-calls-nobody-answers.png": {
+"sha256": "8f1c0a66edf9088ae1533a5319bdd715d660883f110cc7915f0925e792e00a26",
+"text": "LSA Command LSA CALLS 30s When an LSA lead max calls, who answers Answeredwithin3oseconds Al messaging responds instantly How agencies get 1o0% of calls answered within Notes on every lead 30 seconds 100%ofcallsansweredwithin30seconds See what happens Isacommand.com/blog/"
+},
+"images/og/blog-local-services-ads-api.png": {
+"sha256": "2575bf7a41cac04f501ea1a7e12136e64b11a4f9ac0f2bd2fc1dbbb7b13772a5",
+"text": "LSA Command API GUIDE Guide WhattheLSAAP can automate Leads, calls, messages, ratings, budgets and bidding 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-local-services-ads-background-check-verification.png": {
+"sha256": "169e36c2b4636bfcf262d220d2aa3a08d55e47652139d6cde69d6df855e4ca59",
+"text": "LSA Command AGENCY CHECKLIST Checklist Clear LSA verification the first time Background checks, ID, insurance and licenses 100%of callsanswered within30 seconds Isacommand.com/blog/ Get the checklist →"
+},
+"images/og/blog-local-services-ads-budget-bidding.png": {
+"sha256": "a83fd1e16c6ee061e7a741819b035832f3404b496ca49dacee9dae66debef719",
+"text": "LSACommand BUDGETGUIDE Set LSA budget and bids with confidence The real LSA math Weekly budget, monthly max and the three bid modes 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-local-services-ads-categories.png": {
+"sha256": "26a795a08770acd0016ca30c315f3d34dcaa6139630108a57cc2c35c8520923b",
+"text": "LSA Command ELIGIBILITY LIST Checklist Can your client Google LSA? run The 2026 US category list, plus restricted and pilot 100% of calls answered within 30 seconds Isacommand.com/blog/ Checkthelist →"
+},
+"images/og/blog-local-services-ads-management-pricing.png": {
+"sha256": "469c3fa59a799fc090218770e516951aeaad0a35b11452252fa1c1be8312ebce",
+"text": "LSA Command PRICINGGUIDE Price LSA management The real LSA math for real margin Flat, per location, percent of spend or per lead 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See the margin math →"
+},
+"images/og/blog-local-services-ads-manager-account.png": {
+"sha256": "311a47ad1729844e23143e9ce6f5c205a8ea833e3811c41f957e5c3b288a84f2",
+"text": "LSA Command AGENCYSETUP Every client LSA under one manager account Linking, access levels and account ownership 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-local-services-ads-multiple-locations.png": {
+"sha256": "59442f5dc0ba3d017928b0c67c846cdf95ce7dcdd918625be7fd5220b369799e",
+"text": "LSA Command Service area By zip code MULTILOCATION Zip LSA for multi Zip location clients Zip Zip The overlap rule, duplicate account risk and a ● Zip checklist 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-local-services-ads-not-eligible-verification.png": {
+"sha256": "3fb43ce90a4e8384924d7268d29b88eee9ec5a2e293749347b65d558e6e7a9ff",
+"text": "LSA Command DEADLINEWARNING Checklist Beat the day 31 LSA shutoff The 30-day verification deadline after Performance Max 100%of callsanswered within30 seconds Isacommand.com/blog/ Avoid the shutoff →"
+},
+"images/og/blog-local-services-ads-not-showing.png": {
+"sha256": "3b33a5cf28f48d8ad6e8fd7221d8bdb1b934798a4e6d4b8406ee4f6ee8ab5e3c",
+"text": "LSA Command FIX-IT CHECKLIST Checklist LSA ads not showing? Fix it fast Work through the checklist in the right order 100% of calls answered within30 seconds Isacommand.com/blog/ Run the checklist →"
+},
+"images/og/blog-local-services-ads-optimization-checklist.png": {
+"sha256": "b8246dd8055d87f738fefb7bbef2c47caa906ac7eb2b0795c2ac4614b755e73d",
+"text": "LSA Command AGENCYCHECKLIST Checklist The LSA checklist we run on every client Weekly, monthly and quarterly, built on ranking factors 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Get the checklist →"
+},
+"images/og/blog-local-services-ads-partner-program.png": {
+"sha256": "03424a27e8a1e9dc9baa79f75818663548ceca6f8c2dd00564ccc8fe88c9901a",
+"text": "LSACommand AGENCY FAQ ★★★★★ Can agencies join the LSA Partner Program Agency answer What it is, who qualifies, and what to use instead 100%ofcallsansweredwithin30seconds Getthe answer . Isacommand.com/blog/"
+},
+"images/og/blog-local-services-ads-software-for-agencies.png": {
+"sha256": "9b3205554feecb659e0877a10ddd10e9080935defe0c7fe32958a595c1a87c05",
+"text": "LSA Command BUYERCHECKLIST MUSTHAVE INCLUDED What LSA software must do in 2026 Calls answered within 30 seconds, notes, white label 100%of callsansweredwithin30seconds Isacommand.com/blog/ Getthe checklist →"
+},
+"images/og/blog-local-services-ads-vs-google-ads.png": {
+"sha256": "51ff672f03da2527ec537613bd41bf5bc0b22518dd70684e078a91823e56fd2c",
+"text": "LSACommand LSA VS.SEARCHADS LSA SEARCH LSA vs. Google Ads: which one  pays off? Pricing, placement, control, and when to run both 100%of callsanswered within30seconds Isacommand.com/blog/ Compare the two"
+},
+"images/og/blog-lsa-command-pricing-explained.png": {
+"sha256": "61fd4add82dba7af2f697d7bc028a40432de577eb8887c33f083df4d81f2767e",
+"text": "LSA Command PRICING EXPLAINED $200 What $200 per client actually covers per month,per client Every feature included Every feature included, plus the client book math 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See what's included →"
+},
+"images/og/blog-lsa-crm-integration-agencies.png": {
+"sha256": "59c65e7f761ab397cd2ceeffb8efbabb84fca5236777617b43b8f2d50153ab79",
+"text": "LSA Command CRM GUIDE GOOGLELSA YOURCRM Connect Google LSA to your CRM Mapping, duplicates, imports and handoffs 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-lsa-lead-disputes-agencies.png": {
+"sha256": "edad25cb62b92b414121961eeb2973a39e1af8f7e627f3bad91e7c2794390770",
+"text": "LSA Command AGENCYPLAYBOOK Handle bad LSAleads across every client Automated review, what qualifies and a weekly routine 100%of calls answered within30 seconds Isacommand.com/blog/ Get the routine"
+},
+"images/og/blog-lsa-lead-notifications.png": {
+"sha256": "d7136eb400e409c20162e7422c1a4b84ece24b1342662ef2ee69f6b1a5fd538c",
+"text": "LSA Command LEADNOTIFICATIONS LSA message lead Get LSA lead Hi, can someone come out this week? notifications by text Yes! What day works best for you? The app is gone. Here is how to get texts with Responded instantly notes. 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Show me how →"
+},
+"images/og/blog-lsa-maximize-conversions-vs-target-cpa.png": {
+"sha256": "2bb778bad9f6fe72f674fa5c9b3ea1e4887e847867adf8f9dce40d03541568a7",
+"text": "LSA Command BIDDINGGUIDE MAX CONV. TARGETCPA Max Conversions or Target CPA? Pick the right LSA bid strategy after PerformanceMax 100%of callsanswered within30seconds Isacommand.com/blog/ Pick my strategy"
+},
+"images/og/blog-lsa-missed-call-charges.png": {
+"sha256": "c4e67182c551750adaee30cf994ef8ebe0c38c1c3d5ce7199dd86fb46cca5f59",
+"text": "LSA Command BILLING CHANGE Google now bills missed LSA calls The real LSA math Find the charges on your bill, plus 6 fixes 100%of callsanswered within30 seconds Isacommand.com/blog/ Check my bill →"
+},
+"images/og/blog-lsa-multiple-clients-performance-max-agencies.png": {
+"sha256": "18351314c40c7d3c51f3a93d1ce2e4525e22abade321b0c08d040f5de0fcc85b",
+"text": "LSA Command Google LSAleads AGENCY SETUP Run LSA for every client after PMax Manager account, access, notifications and recordings 100%of callsanswered within30 seconds Isacommand.com/blog/ Get the setup →"
+},
+"images/og/blog-lsa-performance-max-migration-agencies.png": {
+"sha256": "b715e20d74821617afc7f7677ce0b5bd722a4a37911623ec89da6d8379d9f28f",
+"text": "LSA Command MIGRATIONPLAYBOOK Checklist Your PMax migration runbook for LSA 6 steps, plus the reporting gap that shows zero leads 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ Get the runbook →"
+},
+"images/og/blog-lsa-reporting-software-agencies.png": {
+"sha256": "7f85f20fc2ee99d77747aba1bf2c3e51c8f770a8dbf6812ef5c52072cd01b44e",
+"text": "LSA Command Google LsAleads BUYER GUIDE Pick LSA reporting clients trust Booked jobs, lead feedback and a demo checklist 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-lsa-vs-google-ads-for-agencies.png": {
+"sha256": "2214f11ff0e4086eda2ad3978764038f5c543ddbf819089d820cc45686800a6c",
+"text": "LSA Command AGENCYFRAMEWORK LSA SEARCH LSA, Search, or both? What to recommend to each client, and why 100%of callsanswered within30 seconds Isacommand.com/blog/ Get the framework →"
+},
+"images/og/blog-multi-account-lsa-software-agencies.png": {
+"sha256": "556db6c0f3c2cde3b4252b1d7c5568a0cc2e6bdb58289b8bcd5d44eeab2c781c",
+"text": "LSA Command Google LSAleads BUYER GUIDE LsA software built for many accounts Separation, mapping, routing and a portfolio view 100%of callsanswered within30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-respond-to-google-lsa-message-leads.png": {
+"sha256": "611f6ee712bb95b832f05fdc9053ecaac52540746602d0bd073148016bd18e10",
+"text": "LSA Command MESSAGELEADS LSA message lead Make sure your Hi, can someone come out this week? LSA replies arrive Yes! What day works best for you? Speed, wording and the replies in minutes badge Respondedinstantly 100%of callsanswered within30seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog-white-label-local-services-ads-agencies.png": {
+"sha256": "33a876b0fd941d68600bc6a5b8b62c1e911f864c0c11ba303b0c7349cd989333",
+"text": "LSA Command WHITE LABEL ★★★★★ Sell LSA management under your brand The real work, access, ownership and partners Under your brand 100% of calls answered within 30 seconds Isacommand.com/blog/ Read the guide →"
+},
+"images/og/blog.png": {
+"sha256": "9bace67ed9b3b069f62e8e0b70634a433ab33d31f5a37df2e8cfbf76d319aba9",
+"text": "LSA Command LSA PLAYBOOK Guide Win more jobs from Google LSA Practical guides for agencies and contractors 100%of callsanswered within30 seconds Browse the guides → Isacommand.com/blog/"
+},
+"images/og/book.png": {
+"sha256": "a214b893539e0391349fbaba8a5a72ff0646b1c1bda2ee147d8752b005cae27f",
+"text": "LSA Command Book your call Free BOOKYOUR CALL Book your free 10 12 13 11 14 15 16 17 19 20 18 30-minute LSA 21 22 23 24 25 26 28 walkthrough 10:00AM 11:30AM 2:00PM 30-minuteLSAwalkthrough We audit one of your Google LsA accounts, live 100%ofcallsansweredwithin30seconds Book my walkthrough → Isacommand.com/book/"
+},
+"images/og/booked.png": {
+"sha256": "707f1173eb2abec5a682a212794b8112423f243140df6e6dce0cf10b4600c382",
+"text": "LSA Command You're booked Free YOU'REBOOKED You're booked. 10 12 13 11 14 15 16 17 19 20 21 Check your inbox. 22 23 24 25 26 27 28 10:00AM 11:30AM 2:00PM Bring one Google LsA account. We audit it live. 3O-minuteLSAwalkthrough 100%of callsanswered within30 seconds Isacommand.com/booked/ See what's next →"
+},
+"images/og/case-studies-pool-contractor-a.png": {
+"sha256": "f3b0889783e2f4faaded17ce58ec2a57c15f56e5a98634d8fdb9be7828d7254e",
+"text": "LSA Command Results Google LSA POOL CONTRACTOR A ANSWERED<30S 18% → 100% Monthly leads MONTHLYLEADS from 17 to 56 17 → 56 Sub-30-second replies 18% to 100%, quality LEAD QUALITY 2.35 to 4.13 2.35 →> 4.13 100%of callsanswered within30 seconds Isacommand.com/case-studies/ Seethe full results →"
+},
+"images/og/case-studies-pool-contractor-b.png": {
+"sha256": "4a5ff5033a44125d89ff7fca5e4e59f0c8437ea9e8888cae9608b2b552e26125",
+"text": "LSA Command Results Google LSA POOL CONTRACTOR B ANSWERED<30S 40% > 100% Monthly leads MONTHLYLEADS from 10 to 42 10 → 42 Sub-30-second replies 40% to 100%, quality LEAD QUALITY 2.50 → 3.30 2.50 to 3.30 100%of callsanswered within30 seconds Isacommand.com/case-studies/ Seethe full results →"
+},
+"images/og/case-studies-pool-contractor-c.png": {
+"sha256": "5f94d85ca111e00e766e3eddb1f9df55efdf49442bbb3f49e2bbe610883aff67",
+"text": "LSA Command Results Google LSA POOL CONTRACTOR C ANSWERED<3OS 27% > 100% Monthly leads MONTHLYLEADS from 11 to 49 11 → 49 Sub-30-second replies 27% to 100%, quality LEAD QUALITY 2.45 to 4.19 2.45 → 4.19 100%of callsanswered within30 seconds See the full results Isacommand.com/case-studies/"
+},
+"images/og/case-studies.png": {
+"sha256": "f8c5b87584ceeb7ee5df2fe5c8f9303d8fef5fe6aff392842926b9af74d97834",
+"text": "LSA Command Results POOL CONTRACTOR RESULTS GoogleLSA 28% to 100% answered ANSWERED<3OS 28% → 100% leads up 3.9x MONTHLYLEADS 1x → 3.9x Three pool contractors, faster replies, more GoogleLsAleads 100%ofcallsanswered within30 seconds Isacommand.com/case-studies/ Read the case studies →"
+},
+"images/og/cookie-policy.png": {
+"sha256": "37407fc044df85ee3a7c635dbbc35786c8929cc60823a0550db4cda9e8176247",
+"text": "LSA Command COOKIEPOLICY Guide How we use cookies What we set, why, and how to manage them Read the policy → lsacommand.com/cookie-policy.html"
+},
+"images/og/discovery.png": {
+"sha256": "218322c7c502492c42b25f5569bba5b0153446b51c6629151aa4507e7e2607b4",
+"text": "LSA Command Book your call Free PICK A TIME Pick a time for your 10 12 13 14 15 16 17 19 18 20 free LSA walkthrough 21 22 23 24 25 26 27 28 10:00AM 11:30AM 3o minutes. We audit one of your LsA accounts 2:00 PM live. 30-minuteLSAwalkthrough 100%ofcallsansweredwithin30seconds Isacommand.com/discoveryl Open the calendar →"
+},
+"images/og/gdpr.png": {
+"sha256": "15bc065ffd0edfc35e8e5ca136913b649cbd695e284ecae48338bccd08188b45",
+"text": "LSA Command PRIVACY AND GDPR Your data rights, in plain terms How LsA Command handles personal data under GDPR Read the GDPR page → Isacommand.com/gdpr.html"
+},
+"images/og/hipaa-compliance.png": {
+"sha256": "0b710dfca6bc5d004696209d1428587514b2166de78644701f63806664e63c65",
+"text": "LSA Command HIPAA COMPLIANCE Privacy-minded handling of sensitive info Our approach to protected health information Isacommand.com/hipaa-compliance.html Read our approach →"
+},
+"images/og/industries-electricians.png": {
+"sha256": "3458bb80be5ec228effe82d32877044c195c7a3339fb2cea1c41365950565cbd",
+"text": "LSA Command FORELECTRICIANS 30s Every electrical max LSA call, answered Answeredwithin3oseconds Al messaging responds instantly Within 30 seconds, with notes that flag urgent Notes on every lead jobs 100%ofcallsansweredwithin30seconds See it for electricians Isacommand.com/industries/electricians/"
+},
+"images/og/industries-hvac.png": {
+"sha256": "7c1c51770470e0c5116f3bec1d27406857ce090d6704552cbf0444412aa93035",
+"text": "LSA Command FOR HVAC PROS 30s Win more AC and max furnace LSAjobs Answeredwithin3oseconds Al messaging responds instantly Every HVAc call answered within 3o seconds, Notes on every lead day and night 100%ofcallsansweredwithin30seconds Isacommand.com/industries/hvac/ See it for HVAC →"
+},
+"images/og/industries-plumbers.png": {
+"sha256": "c8f22ce7f599c617ba7279db117854458be7e6e22e33485fd9a9d2c622b82864",
+"text": "LSA Command FORPLUMBERS NewLSAlead ★ High value Every plumbing CALLNOTES LSA call, answered LEADRATING ★★★★★ Lead notes in hand before your callback Added to Performance Max 100%of callsanswered within30 seconds Isacommand.com/industries/plumbers/ See it for plumbers →"
+},
+"images/og/industries-pool-contractors.png": {
+"sha256": "98407cad5680c0302d4c4f545b11ca415e1eee2c7a9486026f7b0b8aeb5e9eac",
+"text": "LSA Command POOL CONTRACTORS 30s Google LSA for max pool contractors Answered within 30 seconds Al messaging responds instantly Every lead answered, plus three pool case Notes on every lead studies 100%ofcallsansweredwithin30seconds Isacommand.com/industries/ See the pool playbook →"
+},
+"images/og/industries-roofers.png": {
+"sha256": "f6f822c42b4c1503d7935bed4585a60cc4249a5f31cc5e36f3808d011bf7472e",
+"text": "LSA Command FORROOFERS 30s Crews on the roof? max Leads still I answered. Answeredwithin3oseconds Al messaging responds instantly Every LsAcall answered within3o seconds, Notes on every lead notes on each 100%ofcallsansweredwithin30seconds See it for roofers Isacommand.com/industries/roofers/"
+},
+"images/og/industries.png": {
+"sha256": "c4c7d661826e8213c4e400ee784df4b4bab9e9c5f24777d5a8805dc018fad6fa",
+"text": "LSA Command BYINDUSTRY TRADES LSA One LSA system for every trade HVAC, plumbing, roofing, electrical and pool 100%of callsanswered within30 seconds Isacommand.com/industries/ Find my industry →"
+},
+"images/og/local-service-ads.png": {
+"sha256": "105f81ffbea404a4bcfceab3524daba733b7691ce3af87fcaec0b288f3c8597d",
+"text": "LSA Command LSA EXPLAINED Guide Local Service Ads, explained How they work, what they cost and how Google ranks them 100%of callsanswered within30 seconds Read the explainer → Isacommand.com/local-service-ads/"
+},
+"images/og/lsa-ai-call-answering.png": {
+"sha256": "0b05d43bf805da52e0d4f33da1e5e8ddda6586e86c0a0b8f6e7c772dbfdc8859",
+"text": "LSA Command AI CALL ANSWERING 30s max 100% of calls answered within 30  seconds. Answeredwithin3o seconds Al messaging responds instantly 100% of LsA calls answered within 30 seconds Notes on every lead 100%ofcallsansweredwithin30seconds Isacommand.com/lsa-ai-call-answering/ See the call flow →"
+},
+"images/og/lsa-lead-disputes.png": {
+"sha256": "d1b8bc2a02df9b6238cce898a5b153757f7203036b9a422c5cbfb388b2dcbcaa",
+"text": "LSACommand LEAD DISPUTES Lead feedback to Google, on autopilot Every lead scored,feedback sent,recorded credits tracked 100%of callsanswered within30 seconds Seehowit works Isacommand.com/lsa-lead-disputes/"
+},
+"images/og/lsa-message-leads.png": {
+"sha256": "9113f4363605cf416c24d7ca96e4cc756fce098caa18345317496bb9b3f6670f",
+"text": "LSA Command MESSAGELEADS LSA message lead Every LSA message, Hi,cansomeonecomeout this week? answered instantly Yes!What day works best for you? Replies verified, and re-sent if they never arrive Respondedinstantly 100%ofcallsansweredwithin30seconds Isacommand.com/lsa-message-leads/ See message replies →"
+},
+"images/og/lsa-notes-and-notifications.png": {
+"sha256": "c87987fa8b47528c169cb03e291c7a088914b18e07d1c2da0f0b249e1815c9d3",
+"text": "LSA Command LEADNOTES NewLSAlead ★ High value Notes on every LSA CALLNOTES lead, automatically LEAD RATING ★★★★★ Added to Performance Max, sent by text and AddedtoPerformance Max email 100%ofcallsansweredwithin30seconds See aleadnote → Isacommand.com/lsa-notes-and-notifications/"
+},
+"images/og/lsa-reviews.png": {
+"sha256": "61038c62fd1a4335c246634efcca90e1c4a35a23dc318eedce10c17245febba9",
+"text": "LSA Command LSA REVIEWS ★★★★★ More LSA reviews, on autopilot Follow up by call or text after every job New review 100%of calls answered within30 seconds Grow my reviews Isacommand.com/lsa-reviews/"
+},
+"images/og/lsa-service-area.png": {
+"sha256": "2c6890baa54e3c68d042fbd7dd2782ad2d414adc67bf22494afe013fd969be7e",
+"text": "LSA Command Service area By zipcode SERVICE AREA Target LSA by zip Zip Zip code, track every city Zip Zip Cities, counties and zips pushed straight to LSA Zip 100%ofcallsansweredwithin30seconds See zip targeting → Isacommand.com/lsa-service-area/"
+},
+"images/og/onboarding.png": {
+"sha256": "29a4a50cc8036e802b1da7f161b3091383d0955bdc505c4e8d64e10fbd6bdc4f",
+"text": "LSA Command AGENCY ONBOARDING Agency setup Stepbystep Get your agency Brand and logo Connecttheclient live, step by step Call flow and Al Go live Workspace, branding, first client and call flow 100%of callsanswered within30 seconds Continue setup → app.lsacommand.com"
+},
+"images/og/pricing.png": {
+"sha256": "622ec1be41fb4f0045c5a94f438c597cbdc2b2f8ebfdf468d221aca3a59ddf90",
+"text": "LSA Command SIMPLE PRICING $200 $200 per client, per month permonth,perclient Everyfeatureincluded Everyfeature included.Whitelabel foragencies 100%ofcallsansweredwithin30seconds Isacommand.com/pricing/ See pricing →"
+},
+"images/og/privacy-policy.png": {
+"sha256": "6c1fc4175fc139ce2ee71c2ac7ab3af406526214443153bc4d0d568c1edf195a",
+"text": "LSA Command PRIVACYPOLICY How we protect your information What we collect, how we use it, how we protect it Read the policy → Isacommand.com/privacy-policy.html"
+},
+"images/og/resources-lsa-client-report-template.png": {
+"sha256": "caa3408f83bce51c285e8168c45d9d2914ced94d5878113a345b3923a3023042",
+"text": "LSA Command Google LSA leads FREE TEMPLATE The LSA client report, done for you Leads, credits, cost per booked job, calls answered 100% of callsanswered within30 seconds Get the template → Isacommand.com/resources/"
+},
+"images/og/resources-lsa-pmax-migration-checklist.png": {
+"sha256": "e2b672443eb65427c6f94939c89e4a806b50d4defb48cf1ea206627c693e5300",
+"text": "LSA Command FREE CHECKLIST Checklist Move LSA to Performance Max safely 2 pages: prep, budgets, bidding, ratings and reporting 100% of calls answered within30 seconds Download the checklist → Isacommand.com/resources/"
+},
+"images/og/resources.png": {
+"sha256": "3d0fae47aad4a1df56a5ff2b58a8e7ba66b5ea29d3d02d926b1532bbc5b1d944",
+"text": "LSA Command FREERESOURCES Guide Free LSA templates and tools Client report template, PMax checklist and calculators 100%of callsanswered within30 seconds Isacommand.com/resources/ Grab theresources"
+},
+"images/og/setup.png": {
+"sha256": "030eaac114806d5eac5c28ae5a99a2c19d1f5f074c3e91c0515438f26dbf43b2",
+"text": "LSA Command AGENCYGUIDE Agency setup Stepbystep Get your agency live Brand and logo Connecttheclient Your brand, your first client, two video Call flow and Al walkthroughs Go live 100%ofcallsansweredwithin30seconds Start setup → Isacommand.com/setup/"
+},
+"images/og/support.png": {
+"sha256": "8bf2ff3c94b523ac649110d58ea3c8413b9784e597a1a1c665a6fad2f8ff82c3",
+"text": "LSA Command CUSTOMERSUPPORT LSA message lead help? How can we Hi, can someone come out this week? Account, LsA connection, leads and billing Yes! What day works best for you? 100%of callsanswered within30 seconds Respondedinstantly Isacommand.com/support.html Contact support →"
+},
+"images/og/terms-of-service.png": {
+"sha256": "bdd269c736a0e930568da09f25a3df9269ce18893341ec59f293fb9dcc7b5605",
+"text": "LSA Command TERMSOFSERVICE Guide The terms for using LSA Command Acceptable use and responsibilities, in one place Read the terms Isacommand.com/terms-of-service.html"
+},
+"images/og/tools-lsa-account-health-grader.png": {
+"sha256": "78680fcfff73ff2094ea075d907aebc054d9b1c5cd47ede2d0760a66873a3452",
+"text": "LSA Command Account health FREE GRADER Grade any LSA account out of ioo outof100 16 questions, a grade and your top three fixes Top3fixesranked 100% of calls answered within 30 seconds Grade my account → Isacommand.com/tools/"
+},
+"images/og/tools-lsa-agency-margin-calculator.png": {
+"sha256": "97860efe56d9b63219db55f7abd52f0c6a2933fd1ec9ab1a9a9a2653971981ad",
+"text": "LSA Command Margin calculator Free FREE CALCULATOR Clients What does each LSA Hours per client client really earn? Your monthly fee Margin per client Count the hours, compare manual vs. automated 100% of calls answered within30 seconds Isacommand.com/tools/ Run the calculator →"
+},
+"images/og/tools-lsa-budget-calculator.png": {
+"sha256": "e2e8dd3baca8019e24a2bc0feb1d0e011b3f483a3a96441b165e4db7be6a1d32",
+"text": "LSA Command Budget calculator Free FREE CALCULATOR Jobs wanted Find the right Booking rate LSA budget fast Cost per lead Weekly budget, monthly max and daily, from Weekly budget your numbers 100% of calls answered within30 seconds Isacommand.com/tools Run the calculator →"
+},
+"images/og/tools-lsa-lead-dispute-helper.png": {
+"sha256": "c03dddb8e9df8059dd590acc21f8d4dac587a89ee6e86266fdc25e7c47156340",
+"text": "LSA Command FREE TOOL Does this lead fit Google's credit rules? Check one lead, get feedback text ready to paste 100%ofcallsansweredwithin30seconds Checka lead→ Isacommand.com/tools/"
+},
+"images/og/tools-lsa-missed-call-calculator.png": {
+"sha256": "b6ecb5dc7129b47bbc5499a6f0a1f9e89a02aea101fb772ca9e378bfe6402771",
+"text": "LSA Command Missed-call cost Free FREECALCULATOR Missed calls What do missed LSA Booking rate calls really cost? Average job value Charged leads and lost jobs under the 20- Lost revenue second rule 100% of calls answered within30 seconds Isacommand.com/tools/ Run the calculator -→"
+},
+"images/og/tools.png": {
+"sha256": "837f4e230d03d0396abae77cec08f94b250dac1a1ba121bb47278adbc2baf594",
+"text": "LSA Command Free LSA tools FREE TOOLS 5tools 5 free Google Budget calculator Missed-call calculator LsA tools Agency margin calculator Account health grader Your numbers, live results, nothing stored Lead dispute helper 100%of callsanswered within30 seconds Isacommand.com/tools/ Try the tools →"
+},
+"images/og/what-you-get.png": {
+"sha256": "3ee2d38d6ac9d4946fc013942740d7b90318fad3edabb95bdbef15073e5afca4",
+"text": "LSA Command SCREENBY SCREEN NewLsAlead ★ High value See exactly CALLNOTES what you get LEADRATING ★★★★★ Lead notes, notifications, reports and the call Added to Performance Max flow 100%of callsanswered within30 seconds Isacommand.com/what-you-get/ Take the tour →"
+},
+"p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-how-to-screen.webp": {
+"sha256": "2a9b290d5af41c3543ee379c1e3dc546682a63577007eece970e6319f7bb8fb8",
+"text": "OVERVIEW ? Negative Keywords 路Dashboard Search keywords Negative keywords tell Google not to show your ad for searches you don't want. LSA Audit  Rank Tracker Identify Approve Send to Performance Max MANAGE 3 keywords to review 3 approved keywords 2 keywords active Al Agent 回Prompts Identify Settings General. Reviews Generatenegativekeywords:describe jobs or callers this business doesn't want Radius We don't do septic tanks, commercial jobs, or pool plumbing. Negative Keywords Lead Ratings  Generate negative keywords ± Import from Google Ads Add your own, e.g. septic tank Phrase Add @ Video Tutorials 2of 3selected Approve selected Reject selected Score Match type Source Negative keyword Details KIP 64 Phrase dAlGenerated Mentioned in 4 leads. Callers asking how to fix it themselves, not hire a pro. rental 52  Phrase aAl Generated Mentioned in 3 leads. Renters asking for landlord repairs. 41 water heater recall  Same trade Phrase Mentioned in 2leads.Approved as a negativekeywordby another plumber. Approve SendtoPerformanceMax Approved keywords that are not in Performance Max yet. β approved keywords will be added. 0of3selected Move back to review Reject selected SendtoPerformanceMax(LSA)(3) Negative Match Source Score keyword type Details septic tank Phrase a Al Generated Mentioned in9leads.Callers wanted work.This business does not offer it. commercial 88 Phrase a Al Generated Mentioned in 7 leads. Several leads a for large commercial jobs. 81 pool Phrase α Al Generated Mentioned in 6 leads, Pool plumbing plumbing were marked wrong job type. Otherkeywords Active inPerformanceMax (LSA)2 Rejected 0 0 of 2 selected Reject selected Negative keyword Match type Source Details Status free Performance Max (LSA) campaign: Sample Search Campaign GPerformanceMax (LSA) Phrase Active in Performance Max (LSA) jobs Performance Max (LSA) campaign: Sample Search Campaign Phrase G Performance Max (LSA) Active in Performance Max (LSA)"
+},
+"p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-identify-and-approve-steps.webp": {
+"sha256": "2922dbccf5600665896d3cdf4bf6b2a27929201539120961cce6195c8e002d05",
+"text": "Prompts Identify Settings Find the searches you don't want. The strongest keywords are at the top. Check the ones you want and approve them. General Reviews Generatenegativekeywords:describejobsorcallersthisbusinessdoesn'twant Radius Wedon'tdoseptictanks,commercialjobs,orpoolplumbing Negative Keywords Lead Ratings Add your own, e.g. septic tank Phrase ± Importfrom Google Ads Generatenegativekeywords Add OVideo Tutorials 2of3selected Approveselected Reject selected Score Matchtype Source Negative keyword Details 64 Phrase dbAlGenerated Mentioned in4 leads.Callersasking howtofix itthemselves, nothireapro. rental 52 Phrase b Al Generated Mentioned in3leads.Renters askingforlandlord repairs. waterheaterrecall 41 Phrase Sametrade Mentioned in2leads.Approvedasanegativekeywordbyanotherplumber."
+},
+"p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-confirmation-box.webp": {
+"sha256": "9c83d8e08270199e83034248d19a6f44a7fcdd968a6fddccaae0685094124d04",
+"text": " NegativeKeywords 路 Dashboard Search keywords Negativekeywords tell Googlenotto showyour ad forsearches youdon't want. LSAAudit  Rank Tracker Identify Approve Send to Performance Max 3 keywords to review 3 approved keywords 2 keywords active AIAgent 图,Prompts Identify Settings Find the searches you don't want.The strongest keywords are at the top. Check the ones you want and approve them. General Reviews Generate negative keywords: des Radius SendtoPerformanceMax(LSA)? We don't do septic tanks, commerci Negative This updates the live Performance Max (LSA) campaign for Lead Ratings Sample Plumbing Co.:  Generate negativekeywords Addyourown,e.g.septictan Phrasev • 3 approved negative keywords will be added. Add @ Video Tutorials O rejected negative words will be removed. 2 of 3 selected Approveselected Cancel Send to Performance Max (LSA) Negative keyword Score Phrase 64 diy dAl Generated Mentioned in 4leads.Callers asking how to fix it themselves, not hirea pro. rental 52 Phrase  Al Generated Mentioned in 3 leads. Renters asking for landlordrepairs. 41 water heater recall Phrase Sametrade Mentioned in2leads.Approvedas anegativekeywordbyanother plumber. Approve SendtoPerformanceMax Approved keywords that are not in Performance Max yet. 3approved keywords will be added. 0of 3 selected Move backto review Reject selected >SendtoPerformanceMax (LSA)(3) Negative Match Source Score Details"
+},
+"p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads/performance-max-negative-keywords-local-services-ads-send-to-performance-max-button.webp": {
+"sha256": "bedd5cd9763a326072f21293fbdf078d2897414d775f2b9af8f5f63e93533737",
+"text": "SendtoPerformanceMax approvedkeywords will be added. >SendtoPerformanceMax(LSA)(3)"
+},
+"p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.jpg": {
+"sha256": "b1c795f2db8abbbbcd2883c1ab54a55bb00cda58482e5f069a339a491a51e652",
+"text": "LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent categoryscreening Costperlead October2026missedcallrule 100%ofcallsansweredwithin30seconds"
+},
+"p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.webp": {
+"sha256": "cb06d52de7914a3938fbca3f4515055e529903b4b40c47a33af321c94d127e69",
+"text": "LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent category screening Costper lead October2026missedcallrule 100%ofcallsansweredwithin30seconds"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/blog-google-local-services-ads-pay-per-lead.png": {
+"sha256": "6644af13d919dd1394e7ded8a346a5733c2f8e34b5d965797dbce5184c576ab2",
+"text": "LSA Command LOCALSERVICESADS2026 Lead charges 2026 Google LSA pay per lead: Answeredcall Charged Missedcall,over2os what you're charged for Charged Repeat within 15 days Not charged The Google Local Services Ads payment model, Spamorrobocall Not charged the 20-second missed call rule and a terms checklist 100%ofcallsansweredwithin30seconds Isacommand.com/blog/ See what counts →"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-15-day-rule.webp": {
+"sha256": "4f1a9f279bb3b00f5d67c50cd349bba32a911a9fcf48b4f6997bccc86d2d7f57",
+"text": "Same number or email within 15 days: not charged again 15-DAYWINDOW Day1 Day3 Day2 Day4 Day5 (..0) .00- Charged Day8 Day6 Day7 Day9 Day10 Notcharged Samecaller,day9 Day 11 Day12 Day13 Day15 Source:GoogleLocalServicesHelp,Howleadswork"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-calls-answered-within-30-seconds.webp": {
+"sha256": "9779979bb32a1ca0f005dc14818a20b7ebd025c277c52a9ae5c344a95986b7cc",
+"text": "Calls answered within 30 seconds Al answers from the first ring EVERYGOOGLELSACALL Fromthe first ring Alanswers os 10s 15s 20s 30s Within30s Al messaging responds instantly Hi,cansomeonefixmywaterheater this week? InstantAlmessaging Yes, we can.What day works for you?  Googlesetseverycharge"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-charge-status.webp": {
+"sha256": "829db8515381cd8f8644c3ac74e76bd9d2c1a0ccd3246a1469ed626d26471c9e",
+"text": "Charged TYPE WHATHAPPENED CHARGESTATUS LSACOMMANDNOTES Charged Phonecall Answeredbyteamat8s Waterheaterleak,today.Highvalue Phonecall AnsweredbyAlat15s Charged Booked:drainclearing,Thu9AM Message Al responded instantly Charged Quoterequest:bathroomremodel Phonecall Repeat call,day3 Notcharged Samecallerwithin15days Phone call Robocall Not charged Blocked,nonotificationsent Phone call In review AnsweredbyAlat15s Wrong servicearea noted Phone call Credited Answeredbyteamat11s Solicitation call noted Illustrativeexample,fictionaldata"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-flowchart.webp": {
+"sha256": "e07b0c1a752c0d9239dcdaf61c9a53e51b9641d4c63614e83250bf1aba34e4af",
+"text": "GoogleLocal ServicesAdspayperlead:whathappens LSA Command on every lead BehindthesceneswithLSACommand,andwhat Googlechargesfor.Illustrativeflowchart. Acustomercalls,messagesorbooksfromtheLSAad MESSAGE BOOKING Al messaging responds Booking Booking request Message Lead type? instantly Usand Canadaonly,per Jobdetailscaptured Google Phone Robocall or Blocked Yes spam? Kept out of notifications No iWithin30s 100%ofcallsansweredwithin30seconds Message notes Teampicks By 30 s: Alanswers No idn Andcanbookthe job Yes Teamtalkstothe customer Booking 100%ofcallsansweredwithin30seconds Every call notated INPARALLEL Lead rated Text and email Notes on every lead High-value leads notifications Job,place,urgency identified To agency and owner Appointment No Yes booked? Follow-up fagged inthe Marked Booked in Google notes LSA Sotheteam callsback Lead summaryfilled in Googledecides:isthisavalid,chargeablelead? Charged Not charged InrevieworCredited Answeredcallorcallback. Spamor duplicates.Same Googlereassessesqualityover numberoremailwithin15days Missedcall over20sin 30days.Googledecidesevery business hours.Message, of activity. credit. voicemail or booking. ONGOOGLE'SSIDE:THEPAYPERLEADCHARGE.PERGOOGLE'SHOWLEADSWORKPAGE Weeklylead summary.Googlesurveyfilledinoneverylead.s2oopermonthperclient. Sources:Google Local Services Help (How leads work),Google Ads Help (Lead quality and budgets),checked Nov2o26. Ilustrative.No credits promised."
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-phone-menu-20-second-timer.webp": {
+"sha256": "99d81c804cfd472b84b1d2c91121ec1d5fb16f25d38c50d4a29374e4feb1dc5e",
+"text": "Phone menu:timer resets atthefirst key press How does the 2O-second rule work with an automated phone menu (IvR) or voicemail? If your automated phone system asks the caller to press a key to select an option and they PHONEMENUTIMER hang up without pressing a key, you aren't charged (even if the menu played for more than 20 seconds).Once the caller pressestheirfirst key,the2O-second timerresets.You're charged if the call continues for more than 2o seconds after that first key press. Additional key presses in multi-level menus don't reset the timer again. seconds Voicemail or greeting without a key press: If a call goes to voicemail or an automated greeting during your business hours, it's treated as a connected call and is charged if the caller stays on the line for more than 2o seconds, whether or not they leave a message.  Key 1  Key 2 How are\"business hours\"defined, and what ifI use an ad schedule? No second reset \"Business hours\" are the hours you set in your Google Business Profile, which you can update at any time. If you've set an ad schedule that differs from your business hours, Source:GoogleLocalServicesHelp,Howleadswork Since Oct1,2026 日Source:SearchEngineRoundtable,Aug25,2026"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-terms-checklist.webp": {
+"sha256": "c9ee9a42507c4f7df0f48b43f50ba047415464dee872d4d9bd9b2240042649bb",
+"text": "Checkbefore a clientaccepts Whoacceptstheterms Providerrequirements Agencyorbusinessowner.Googlesaysthetermsapplytothe MeetGoogle'sMinimumProviderRequirements.Termsallowa advertiser either way. recertificationrequest;Googlesayslicenseandinsurance reverificationis nolongerrequired afterthe move. Calland messagerecording Customerdisputes Googlemayrecordcallsandmessages.Getthepermissions Resolvingdisputeswithcustomersistheprovider'sjob,not local lawrequiresandtelltheteam. Google's. Businesshoursandadschedule Phone menu Missedcallsinbusinesshourscanbechargedafter20 With a press-a-key menu, the 20-second timer resets at the seconds.Hoursmust beright. first key press. Later key presses do not reset it again. Budget and bidding Leadfeedbackowner Dailybudget,Maximize Conversions orTargetCPA.Nomanual WhofillsinRatethisleadoneachlead,andhowfast. maxperlead. .lllustrativeexample,fictionaldata  Source:GoogleUAdditional Terms,lastmodifiedAug24,2026"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-video-thumbnail.webp": {
+"sha256": "d384e469bdecd1ddafae29453053113bcd046fc13057d2e81bed9cc6445c847d",
+"text": "LSACommand Lead charge status Answeredcall Charged Pay per lead: Missed,over20s Charged what gets Repeat, 15 days Not charged Spam call Not charged charged? Low quality Inreview Callsansweredwithin30s Google Local Services Ads, 2026 rules 20-second missed call rule"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-pay-per-lead-what-counts-as-a-charged-lead.webp": {
+"sha256": "b0f5f2a59b5db7b9bf4220490f7b8b478d380a2f011a0e0c57e22f2d480dff4b",
+"text": "What Google counts asa charged lead Valid leads are related to your business and can occur when customers find your ads on CANBECHARGED Google. Google's automated systems proactively filter out invalid activity (such as spam or Answeredcall or duplicate contacts) and machine learning models automatically credit low-quality leads. Valid callback leads can be generated in the following scenarios: Missed call, 20 . You answer a phone call or you call the customer back and speak with the customer. 20 s+, business hours .Youmissed a phone call during your business hours and the customer stays on the line for morethan2oseconds. Voicemail : If your call-receiving setup requires customers to press a key to route them to the relevant Voicemail:charged after 20 seconds inbusiness department, then the 2o second-timer will start once customers press the key.You won't hours be charged if customers don't press a keyto get routed. Textoremail . You receive a text message or email from the customer. . You receive a voicemail from the customer.. Bookingrequest(USand You receive a booking request from a customer (United States and Canada only). Canadaonly) Note:Call recordings andlead creditsaren'tavailablefortax specialistsorforhealthcareverticalslocated within the United States. Call recordings and lead credits aren't available for any verticals in Europe. 日Source:GoogleLocalServicesHelp,Howleadswork"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-payment-model-before-after.webp": {
+"sha256": "954dc8201a0d7b1b4cad840ce77539947a057beed20e97731cb7e413ebb41d9b",
+"text": "Google Local Services Ads payment model: before and after the move Illustrativeexample OldLSAdashboard GoogleAdswithpay-per-lead goals What you pay for Validleads,notclicks Valid leads, not clicks (unchanged) Daily budget = old weekly budget - 7. Monthly cap: daily Budget Averageweeklybudget × 30.4 Maximize Conversions (default) or one campaign-level Bidding Manual maxperlead,orTarget CPA bycategory Target CPA Conversions = charged leads. Cost / conv. = average Reporting LSAdashboard reports cost per lead Manual disputes no longer supported. Rate this lead Leadproblems Feedback and dispute options in thedashboard starts an automated review Whereyou work Local ServicesAdsdashboard Google Ads, Performance Max with pay-per-lead goals SummarizedfromGoogleAdsHelp17213585and17326057,checkedNovember2026. LSACommand"
+},
+"p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/google-local-services-ads-payment-model-rate-this-lead.webp": {
+"sha256": "5c7ff43a3b9ceeb3e304355ff05f555934371b56cef7af6b85f6e00eae11ce44",
+"text": "Rate thislead:automated evaluation OLDWAY Leads Manualdisputes SampleCustomer SC Inreview Ratethislead Phonecall. (...) ...- No longersupported Automatedevaluation Done Source:Go0gleAdsHelp17326057 Google reviews the lead.No manual dispute form. Inmostcases,within30days Job type not serviced No longer credited Source:GoogleLocalServicesHelp15100654"
+}
+}

@@ -129,7 +129,7 @@ def structured_data():
 # including _scheduled/ posts and the /p/ shareable previews. The dispute pages themselves may still link to each other.
 RETIRED_CLAIMS = [
     (r"\brings?\s+(?:(?:your|their|the|its)\s+)?(?:(?:client|team|business)(?:'s|’s)\s+)?(?:(?:own\s+)?team|phones?)\s+first\b|\b(?:your|their|the|client(?:'s|’s)|business(?:'s|’s))\s+team\s+rings?\s+first\b|\bteam\s+rings?\s+first\b", "team rings first"),
-    (r"(?<!from the )\bfirst\s+rings?\b(?!\s+to\b)|\bgets?\s+the\s+first\s+ring\b", "team gets the first ring"),
+    (r"(?<!from the )(?<!from )\bfirst\s+rings?\b(?!\s+to\b)|\bgets?\s+the\s+first\s+ring\b", "team gets the first ring"),
     (r"\b(?:10|ten)\s*(?:to|-|–)\s*(?:15|fifteen)\s*sec", "first 10 to 15 seconds"),
     (r"\bteam\s+first\b", "team first"),
     (r"\b(?:calls?|phones?|lines?)\s+rings?\s+(?:(?:the|your|their|its)\s+)?(?:client|business|office|firm|team|owner|staff|intake)(?:'s|’s)?\s*(?:(?:own\s+)?team\s+|phones?\s+)?first\b", "calls ring the client first"),
@@ -140,6 +140,14 @@ RETIRED_CLAIMS = [
     (r"\bfirst\s+chance\s+at\b", "first chance at the call"),
     (r"\bpeople\s+get\s+priority\b", "people get priority"),
     (r"\bbuilds?\s+the\s+reviews\b|\bmore\s+of\s+the\s+reviews\s+homeowners\s+compare\b", "builds the reviews"),
+    # Added after the image-text miss (Dec 4, 2026): other ways of saying the team rings or answers first, and the retired
+    # 10 to 15 / 15 second answer time. "30 seconds", "24/7" and "weekly lead summary" are approved and must never be listed here.
+    (r"\brings?\s+first\b|\bfirst\s+to\s+ring\b", "rings first"),
+    (r"\bteam\s+(?:answers?|picks?\s+up|takes\s+the\s+call|gets?)\s+first\b|\bteam\s+gets\s+the\s+first\b", "team answers first"),
+    (r"\b(?:10|ten)\s*(?:to|or|-|–)\s*(?:15|fifteen)\s*s(?:ec|\b)", "10 to 15 seconds (any spelling)"),
+    (r"(?<![:\d.])\b(?:15|fifteen)[\s-]*(?:seconds?|secs?)\b", "15 seconds"),
+    (r"\bfirst\s+(?:chance|opportunity)\s+to\s+(?:pick\s+up|answer)\b|\bbefore\s+the\s+AI\s+(?:answers|steps\s+in|picks\s+up)\b", "team gets the first chance before the AI"),
+    (r"\b(?:then|and\s+then)\s+(?:the\s+)?AI\s+(?:answers|takes\s+over|steps\s+in)\b|\bAI\s+answers\s+next\b", "then the AI answers"),
     # Retired Nov 21, 2026: daily and monthly summaries, review request after the job. Weekly lead summary and "24/7" are approved (Ryan, Dec 4, 2026, 11:42 AM ET).
     (r"\bdaily\s+(?:lead\s+)?summar(?:y|ies)\b", "daily summary (retired Nov 21)"),
     (r"\bmonthly\s+(?:lead\s+)?summar(?:y|ies)\b", "monthly summary (retired Nov 21)"),
@@ -151,10 +159,22 @@ DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-dis
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
 INTERNAL_NOTES = re.compile(r"(?i)internal note|pending alex|basecamp|INTERNAL PLACEHOLDER|pending from the report owner|product comment|\[PLACEHOLDER|Social Bot")
 
+def redirected_previews():
+    """/p/<id>/<slug>/ preview folders that vercel.json 308-redirects to the live page. They are never served, so the retired
+    claim and internal-note scans skip them until the folders are deleted (the GitHub push API cannot delete files)."""
+    out = set()
+    for r in json.loads((ROOT/"vercel.json").read_text()).get("redirects", []):
+        m = re.match(r"^/(p/[^/]+/[^/]+)/?$", r.get("source", ""))
+        d = r.get("destination", "")
+        live_dest = d.startswith("/") and not d.startswith("/p/") and (ROOT/d.strip("/")/"index.html").exists()
+        if m and "has" not in r and r.get("permanent") is True and "statusCode" not in r and live_dest: out.add(m.group(1) + "/")  # permanent:true and no statusCode override = Vercel 308, to a live page
+    return out
+
 def retired_claims():
+    skip_p = redirected_previews()
     files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
              and p.suffix in (".html", ".svg", ".js", ".json", ".txt", ".xml", ".py")
-             and not p.relative_to(ROOT).as_posix().startswith("scripts/check_seo")]
+             and not p.relative_to(ROOT).as_posix().startswith(("scripts/check_seo", "scripts/image_text_manifest") + tuple(skip_p))]
     hits = 0
     pats = [(re.compile(rx, re.I), label) for rx, label in RETIRED_CLAIMS]
     for f in sorted(files):
@@ -173,7 +193,78 @@ def retired_claims():
             for m in INTERNAL_NOTES.finditer(t):
                 hits += 1
                 err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} internal note in a public preview: {m.group(0)!r}")
-    print(f"check_seo retired claims: {len(files)} files scanned, {hits} problems")
+    print(f"check_seo retired claims: {len(files)} files scanned ({len(skip_p)} redirected /p/ previews skipped), {hits} problems")
+
+# Text baked into images (infographics, flowcharts, OG share images) is invisible to the scan above. On Dec 4, 2026 the retired
+# "team rings first, then AI answers at 10 to 15 seconds" wording sat in served infographics while every text check passed.
+# scripts/ocr_images.py reads every served image and records its text, with the image hash, in scripts/image_text_manifest.json.
+# Served bytes = the decoded .b64 sidecar when one exists (the Vercel build overwrites the raw file), else the raw file.
+# Banned wording found in a manifest entry fails the run (live pages and /p/ previews). In _scheduled/ it is a WARN until
+# IMAGE_SCHEDULED_BLOCKS is True. An image with no current reading is read on the spot when rapidocr-onnxruntime is installed (CI
+# installs it); otherwise it fails the push check and only warns in the publish run (--publish). Run scripts/ocr_images.py before pushing.
+IMAGE_SCHEDULED_BLOCKS = False
+IMAGE_EXTS = (".webp", ".png", ".jpg", ".jpeg")
+IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased with everything but letters and digits removed
+    (r"ringsfirst|ringfirst|firsttoring", "rings first"),
+    (r"(?:team|your|client\w*)(?:answers?|picksup|takesthecall|gets)first|teamgetsthefirst|getsthefirstrings?", "team answers first"),
+    (r"(?<!\d)(?:10|ten)(?:to|or)?(?:15|fifteen)s", "10 to 15 seconds"),
+    (r"(?<!\d)(?:15|fifteen)(?:seconds?|secs?)", "15 seconds"),
+    (r"nobodypicksup15|nopickupafter(?:10|15)", "no pickup after 10 to 15 seconds"),
+    (r"firstchance(?:to)?(?:pickup|answer)|teamgets?(?:the)?first(?:chance|opportunity|shot)|teamfirst(?:chance|opportunity)", "first chance to pick up"),
+    (r"(?:then|andthen)(?:the)?ai(?:answers|takesover|stepsin)|aianswersnext", "then the AI answers"),
+]
+
+def served_images():
+    import hashlib, base64
+    out = {}
+    for p in sorted(ROOT.rglob("*")):
+        if not p.is_file() or ({".git", "node_modules"} & set(p.parts)): continue
+        rel = p.relative_to(ROOT).as_posix()
+        if p.suffix == ".b64" and rel[:-4].lower().endswith(IMAGE_EXTS):
+            try: data = base64.b64decode(re.sub(r"\s", "", p.read_text()), validate=True)
+            except Exception: err(f"{rel}: not valid base64, so the image cannot be built or checked"); continue
+            out[rel[:-4]] = hashlib.sha256(data).hexdigest()
+        elif p.suffix.lower() in IMAGE_EXTS and not (ROOT/(rel + ".b64")).exists():
+            out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
+    return out
+
+def _ocr_text(rel):
+    """Reads one image's text with rapidocr-onnxruntime if it is installed (CI installs it); returns None if it is not."""
+    try:
+        import base64, io
+        from PIL import Image
+        import numpy as np
+        from rapidocr_onnxruntime import RapidOCR
+    except Exception: return None
+    side = ROOT/(rel + ".b64")
+    data = base64.b64decode(side.read_text()) if side.exists() else (ROOT/rel).read_bytes()
+    res, _ = RapidOCR()(np.array(Image.open(io.BytesIO(data)).convert("RGB")))
+    return " ".join(r[1] for r in (res or []))
+
+def image_text():
+    mf = ROOT/"scripts/image_text_manifest.json"
+    try: man = json.loads(mf.read_text())
+    except Exception as ex: err(f"scripts/image_text_manifest.json missing or unreadable ({ex}); run scripts/ocr_images.py"); return
+    if not isinstance(man, dict) or any(not isinstance(v, dict) or not re.fullmatch(r"[0-9a-f]{64}", str(v.get("sha256"))) or not isinstance(v.get("text"), str) for v in man.values()):
+        err("scripts/image_text_manifest.json has a malformed entry (each needs sha256 and text); run scripts/ocr_images.py"); return
+    skip_p = tuple(redirected_previews())
+    imgs = {k: v for k, v in served_images().items() if not k.startswith(skip_p)}; bad = unread = 0
+    pats = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_BANS]
+    by_sha = {v.get("sha256"): v for v in man.values()}  # a post's images keep their text reading when _scheduled/ moves them to blog/
+    for rel, sha in imgs.items():
+        ent = by_sha.get(sha); text = ent.get("text", "") if ent else None
+        if text is None: text = _ocr_text(rel)  # no current reading: read it now when OCR is available
+        if text is None:
+            unread += 1
+            e = (lambda m: print("WARN", m)) if ("--publish" in sys.argv or rel.startswith("_scheduled/")) else err
+            e(f"{rel}: image text not read for this version (run scripts/ocr_images.py and commit the manifest)"); continue
+        squashed = re.sub(r"[^a-z0-9]", "", text.lower())
+        for pat, label in pats:
+            if pat.search(squashed):
+                bad += 1
+                e = (lambda m: print("WARN", m)) if (rel.startswith("_scheduled/") and not IMAGE_SCHEDULED_BLOCKS) else err
+                e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
+    print(f"check_seo image text: {len(imgs)} served images, {bad} with retired wording, {unread} not readable")
 
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
@@ -204,5 +295,5 @@ def live(slugs):
 
 if __name__ == "__main__":
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims()
+    else: repo(); structured_data(); retired_claims(); image_text()
     sys.exit(1 if errs else 0)
