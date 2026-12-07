@@ -9,6 +9,10 @@ name: Publish watchdog
 #   - also runs when _scheduled/ changes on main (a push after a missed slot can still publish)
 #   - accepts workflow_dispatch and repository_dispatch (type: publish-watchdog) so an external
 #     cron can trigger it with a PAT if GitHub's scheduler stalls again
+# Dec 7, 2026 (4th miss): GitHub fired neither this workflow's 11:48 AM / 12:22 PM ET crons nor the
+# Scheduled publish crons, so every GitHub-side backstop was silent together. The real backstop must live
+# outside GitHub's scheduler: scripts/check_slot_live.py (no secrets, standard library) is run by a Grok Bot
+# routine at 11:40 AM and 12:10 PM ET on Mon/Thu, which dispatches this publisher when a post is overdue.
 # If a due, publishable post is still in _scheduled/, it runs the same publisher (same concurrency
 # group as scheduled-publish), then opens a GitHub issue and fails if the post is still unpublished.
 on:
@@ -22,13 +26,10 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [publish-watchdog]
+  # Any push to main runs the overdue check (it is cheap), not only pushes that touch _scheduled/.
+  # Commits pushed by the workflows themselves use GITHUB_TOKEN and do not re-trigger this.
   push:
     branches: [main]
-    paths:
-      - "_scheduled/**"
-      - "scripts/scheduled_publish.py"
-      - "scripts/check_overdue_scheduled.py"
-      - "scripts/check_live_youtube.py"
 permissions:
   contents: write
   issues: write
@@ -106,3 +107,16 @@ jobs:
           ref: main
       - name: Fail if a live page embeds a private or unavailable YouTube video
         run: python3 scripts/check_live_youtube.py
+
+  # Live check: nothing overdue and every post in the live sitemap returns 200 and is linked from /blog/.
+  # Runs on every trigger above (including the daily 1:07 PM ET cron), so a miss turns this workflow red.
+  slot-check:
+    runs-on: ubuntu-latest
+    needs: [watchdog]
+    if: always()
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Wait for the deploy after a publish, then check the live site
+        run: sleep 60 && python3 scripts/check_slot_live.py
