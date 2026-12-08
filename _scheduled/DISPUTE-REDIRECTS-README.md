@@ -13,9 +13,6 @@ No other live, scheduled or /p/ page links to these three pages (checked with rg
 
 ## When the credit study publishes
 
-The credit approval rate study (preview: /p/c6fpBxUtVthioHXUVhfejLDz/google-local-services-ads-credit-approval-rate/, proposed live URL /blog/google-local-services-ads-credit-approval-rate/) is not published yet. When it goes live, repoint these redirects to it:
+Automated since Dec 8, 2026. The study's entry in `_scheduled/schedule.json` (publish_at 2026-12-14T11:30:00-05:00) carries a `redirects` list. In the same run that publishes the study, `scripts/scheduled_publish.py` repoints the six dispute rules above to `/blog/google-local-services-ads-credit-approval-rate/`. The older /lsa-lead-disputes/ rules are left as they are.
 
-1. In vercel.json, change the destination of the six dispute rules above (and consider the older /lsa-lead-disputes/ rules) to `/blog/google-local-services-ads-credit-approval-rate/`.
-2. Do this in the same commit that publishes the study, so the redirects never point at a URL that does not exist yet.
-3. Run `python3 scripts/check_seo.py` and confirm 0 problems, then check each old URL returns 308 to the study.
-4. Update this table.
+The study is held while its HTML contains `CREDIT_DOLLARS_PENDING` (the dollars-credited figure from the data team). Nothing is repointed until it actually publishes. After it goes live, check that each old URL returns 308 to the study and update the table above.

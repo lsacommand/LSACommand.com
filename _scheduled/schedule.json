@@ -7,6 +7,115 @@
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-leads-to-gohighlevel/\">Send LSA Leads to GoHighLevel Without Retyping</a></h3><p>LSA Command sends LSA leads to GoHighLevel with tags. It fills in name, email, phone and address when the caller gives them.</p><p class=\"card-meta\"><time datetime=\"2026-12-10\">December 10, 2026</time> \u00b7 5 min read</p></article>"
   },
   {
+    "publish_at": "2026-12-14T11:30:00-05:00",
+    "from": "_scheduled/google-local-services-ads-credit-approval-rate",
+    "to": "blog/google-local-services-ads-credit-approval-rate",
+    "sitemap": "/blog/google-local-services-ads-credit-approval-rate/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Data study</p><h3><a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads Credit Approval Rate: 11.2% of Requests Approved</a></h3><p>Google approved 1,570 of 13,967 credit requests across 129 accounts. About 1 in 4 came back \"No credit, cap reached.\"</p><p class=\"card-meta\"><time datetime=\"2026-12-14\">December 14, 2026</time> \u00b7 10 min read</p></article>",
+    "patches": [
+      {
+        "file": "industries/roofers/index.html",
+        "find": "<li><a href=\"#faq\">Frequently asked questions</a></li></ol></nav></aside>",
+        "replace": "<li><a href=\"#credit-requests\">Google Local Services Ads for roofers: credit requests</a></li><li><a href=\"#faq\">Frequently asked questions</a></li></ol></nav></aside>"
+      },
+      {
+        "file": "industries/roofers/index.html",
+        "find": "<p><a href=\"/lsa-notes-and-notifications/\">See notes and notifications</a>.</p>\n<h2 id=\"faq\">Frequently asked questions</h2>",
+        "replace": "<p><a href=\"/lsa-notes-and-notifications/\">See notes and notifications</a>.</p>\n<h2 id=\"credit-requests\">Google Local Services Ads for roofers: 19.5% of credit requests approved</h2>\n<p>Over the 365 days ending December 8, 2026, Google approved 53 of 272 credit requests from roofers, or 19.5%, across 5 roofing accounts at 2 agencies. Across all trades in the same report, Google approved 1,570 of 13,967 credit requests, or 11.2%. Both figures are the share of credit requests approved, not the share of all leads that were credited.</p>\n<p>Roofers ran above the average, and most roofing credit requests were still not approved. About 1 in 4 credit requests across all trades came back \"No credit, cap reached,\" so credits cannot stand in for accurate job types and a tight service area. Google decides every credit, and LSA Command does not offer dispute help. For the full trade table, call types and method, see our <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads credit approval rate</a> study.</p>\n<h2 id=\"faq\">Frequently asked questions</h2>"
+      },
+      {
+        "file": "blog/google-local-services-ads-for-lawyers/index.html",
+        "find": "<li><a href=\"#how-legal-lsa-ads-rank\">How legal LSA ads rank</a></li>",
+        "replace": "<li><a href=\"#legal-lsa-credit-requests\">Credit requests by practice area</a></li><li><a href=\"#how-legal-lsa-ads-rank\">How legal LSA ads rank</a></li>"
+      },
+      {
+        "file": "blog/google-local-services-ads-for-lawyers/index.html",
+        "find": "<h2 id=\"how-legal-lsa-ads-rank\">How legal LSA ads rank</h2>",
+        "replace": "<h2 id=\"legal-lsa-credit-requests\">Google Local Services Ads for lawyers: credit requests by practice area</h2>\n<p>LSA Command\u2019s credit data shows how often Google approved credit requests on legal leads from Google Local Services Ads for lawyers over the 365 days ending December 8, 2026:</p>\n<ul><li><strong>Estate lawyers:</strong> 8.5% (313 of 3,675 credit requests, 12 accounts)</li><li><strong>Family lawyers:</strong> 12.6% (159 of 1,259, 4 accounts)</li><li><strong>Immigration lawyers:</strong> 14.6% (103 of 704, 5 accounts)</li><li><strong>Personal injury lawyers:</strong> 13.6% (58 of 425, 8 accounts)</li></ul>\n<p>Across all trades in the same report, Google approved 11.2% (1,570 of 13,967). Every figure is the share of credit requests approved, not the share of all leads credited. Estate lawyers had more credit requests than any other trade and one of the lowest approval rates.</p>\n<p>That ties back to intake. A legal lead that is the wrong matter type, or that reaches no one, is expensive, and Google approved fewer than 1 in 6 requests in every legal category above. Switch on only the practice areas the firm actually takes. Google decides every credit, and LSA Command does not offer dispute help. The full trade table and method are in our <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">LSA lead credit approval rate</a> study.</p>\n<h2 id=\"how-legal-lsa-ads-rank\">How legal LSA ads rank</h2>"
+      },
+      {
+        "file": "blog/google-local-services-ads-for-lawyers-case-study/index.html",
+        "find": "<p>Juris Digital\u2019s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google\u2019s billing rules is different from a qualified inquiry under a firm\u2019s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>",
+        "replace": "<p>Juris Digital\u2019s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google\u2019s billing rules is different from a qualified inquiry under a firm\u2019s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>\n<p>Credits do not close that gap either. In LSA Command\u2019s credit data, Google approved 8.5% of estate lawyers\u2019 credit requests, against 11.2% across all trades. The rates by practice area are in our guide to <a href=\"/blog/google-local-services-ads-for-lawyers/#legal-lsa-credit-requests\">Google Local Services Ads for lawyers</a>, and the full table is in the <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads credit approval rate</a> study.</p>"
+      },
+      {
+        "file": "local-service-ads/index.html",
+        "find": "<p>The honest summary: you can give Google consistent, accurate feedback on every lead. Whether a lead is credited is Google's decision. Any agency or tool that promises credits is promising something it does not control.</p>",
+        "replace": "<p>The honest summary: you can give Google consistent, accurate feedback on every lead. Whether a lead is credited is Google's decision. Any agency or tool that promises credits is promising something it does not control.</p>\n\n<p>How often does Google say yes? In our <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads credit approval rate</a> study, Google approved 11.2% of credit requests (1,570 of 13,967 over 365 days, across 129 accounts), and about 1 in 4 requests came back \"No credit, cap reached.\"</p>"
+      },
+      {
+        "file": "local-service-ads/index.html",
+        "find": "<p>See all three month-by-month tables on the <a href=\"/case-studies/\">case studies</a> page.</p>",
+        "replace": "<p>See all three month-by-month tables on the <a href=\"/case-studies/\">case studies</a> page.</p>\n\n<p>Across a much larger set, accounts got 9.3% more leads in their first 90 days on LSA Command: 137 accounts, with 26,589 Google LSA leads in the 90 days before their start date and 29,070 in the 90 days after. There was no control group and budgets were not checked, so this does not show that LSA Command caused the change. The method is in the <a href=\"/blog/google-local-services-ads-credit-approval-rate/#lead-volume\">credit approval rate study</a>.</p>"
+      }
+    ],
+    "remove_dirs": [
+      "p/YaY3se1X0DTqFVlDUUVO2umY/roofers",
+      "p/wZOoTQqCvd0Ha2weUMtO6BkI/google-local-services-ads-for-lawyers-case-study",
+      "p/AAJA8ov6TgvgNrCM1ox1J7n8/google-local-services-ads-for-lawyers",
+      "p/Kq3vLx9TmB2pW7nRd5ZsYc4H/local-service-ads"
+    ],
+    "redirects": [
+      {
+        "source": "/blog/how-to-dispute-google-lsa-leads/",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/blog/how-to-dispute-google-lsa-leads/index.html",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/blog/lsa-lead-disputes-agencies/",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/blog/lsa-lead-disputes-agencies/index.html",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/tools/lsa-lead-dispute-helper/",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/tools/lsa-lead-dispute-helper/index.html",
+        "destination": "/blog/google-local-services-ads-credit-approval-rate/"
+      },
+      {
+        "source": "/p/YaY3se1X0DTqFVlDUUVO2umY/roofers/",
+        "destination": "/industries/roofers/"
+      },
+      {
+        "source": "/p/YaY3se1X0DTqFVlDUUVO2umY/roofers",
+        "destination": "/industries/roofers/"
+      },
+      {
+        "source": "/p/wZOoTQqCvd0Ha2weUMtO6BkI/google-local-services-ads-for-lawyers-case-study/",
+        "destination": "/blog/google-local-services-ads-for-lawyers-case-study/"
+      },
+      {
+        "source": "/p/wZOoTQqCvd0Ha2weUMtO6BkI/google-local-services-ads-for-lawyers-case-study",
+        "destination": "/blog/google-local-services-ads-for-lawyers-case-study/"
+      },
+      {
+        "source": "/p/AAJA8ov6TgvgNrCM1ox1J7n8/google-local-services-ads-for-lawyers/",
+        "destination": "/blog/google-local-services-ads-for-lawyers/"
+      },
+      {
+        "source": "/p/AAJA8ov6TgvgNrCM1ox1J7n8/google-local-services-ads-for-lawyers",
+        "destination": "/blog/google-local-services-ads-for-lawyers/"
+      },
+      {
+        "source": "/p/Kq3vLx9TmB2pW7nRd5ZsYc4H/local-service-ads/",
+        "destination": "/local-service-ads/"
+      },
+      {
+        "source": "/p/Kq3vLx9TmB2pW7nRd5ZsYc4H/local-service-ads",
+        "destination": "/local-service-ads/"
+      }
+    ],
+    "note": "Dec 8, 2026 data (Alex). Held by CREDIT_DOLLARS_PENDING until the dollars-credited figure is filled. Patches add the credit data to /industries/roofers/, the lawyers guide and case study, and /local-service-ads/ in the same run."
+  },
+  {
     "publish_at": "2026-12-17T11:30:00-05:00",
     "from": "_scheduled/hvac-local-services-ads-management",
     "to": "blog/hvac-local-services-ads-management",
