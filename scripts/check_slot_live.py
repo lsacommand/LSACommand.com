@@ -44,7 +44,7 @@ def main():
         if due.year >= 2099 or due > NOW or it.get("hold"): continue
         st, html = get(RAW + it["from"] + "/index.html")
         if st == 200 and "VIDEO_ID_PENDING" in html: continue
-        if st == 200 and "CREDIT_DOLLARS_PENDING" in html:  # data hold: say so, it is waiting on a number, not on GitHub
+        if st == 200 and ("CREDIT_DOLLARS_PENDING" in html or "[CREDIT_DOLLARS" in html):  # data hold: say so, it is waiting on a number, not on GitHub
             problems.append(f"HELD {it['to']} was due {it['publish_at']} but still has CREDIT_DOLLARS_PENDING. Fill the dollar figure, then run the Scheduled publish workflow."); continue
         slug = it["to"].strip("/").split("/")[-1]
         code = get(f"{SITE}/blog/{slug}/", "HEAD")[0]

@@ -11,7 +11,7 @@
     "from": "_scheduled/google-local-services-ads-credit-approval-rate",
     "to": "blog/google-local-services-ads-credit-approval-rate",
     "sitemap": "/blog/google-local-services-ads-credit-approval-rate/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Data study</p><h3><a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads Credit Approval Rate: 11.2% of Requests Approved</a></h3><p>Google approved 1,570 of 13,967 credit requests across 129 accounts. About 1 in 4 came back \"No credit, cap reached.\"</p><p class=\"card-meta\"><time datetime=\"2026-12-14\">December 14, 2026</time> \u00b7 10 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Data study</p><h3><a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads Credit Approval Rate: [CREDIT_DOLLARS_SHORT] Credited Back</a></h3><p>Google credited back [CREDIT_DOLLARS] across 129 accounts and approved 1,570 of 13,967 credit requests (11.2%). About 1 in 4 came back \"No credit, cap reached.\"</p><p class=\"card-meta\"><time datetime=\"2026-12-14\">December 14, 2026</time> \u00b7 10 min read</p></article>",
     "patches": [
       {
         "file": "industries/roofers/index.html",
@@ -113,7 +113,7 @@
         "destination": "/local-service-ads/"
       }
     ],
-    "note": "Dec 8, 2026 data (Alex). Held by CREDIT_DOLLARS_PENDING until the dollars-credited figure is filled. Patches add the credit data to /industries/roofers/, the lawyers guide and case study, and /local-service-ads/ in the same run."
+    "note": "Dec 8, 2026 data (Alex). Dollar-led: held by the dollar hold marker and tokens in the post until scripts/fill_credit_dollars.py fills the dollars-credited figure. Patches add the credit data to /industries/roofers/, the lawyers guide and case study, and /local-service-ads/ in the same run."
   },
   {
     "publish_at": "2026-12-17T11:30:00-05:00",
