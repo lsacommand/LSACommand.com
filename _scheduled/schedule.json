@@ -113,7 +113,7 @@
         "destination": "/local-service-ads/"
       }
     ],
-    "note": "Dec 8, 2026 data (Alex). Dollar-led: held by the dollar hold marker and tokens in the post until scripts/fill_credit_dollars.py fills the dollars-credited figure. Patches add the credit data to /industries/roofers/, the lawyers guide and case study, and /local-service-ads/ in the same run."
+    "note": "Dec 8, 2026 data (data team). Dollar-led: held by the dollar hold marker and tokens in the post until scripts/fill_credit_dollars.py fills the dollars-credited figure. Patches add the credit data to /industries/roofers/, the lawyers guide and case study, and /local-service-ads/ in the same run."
   },
   {
     "publish_at": "2026-12-17T11:30:00-05:00",

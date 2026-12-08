@@ -1,40 +1,74 @@
-# Credit approval study: filling the dollars-credited headline
+# Credit approval study: clearing the publish holds
 
-Post: `_scheduled/google-local-services-ads-credit-approval-rate/` (publishes 2026-12-14 11:30 AM ET once filled).
-Preview: `/p/c6fpBxUtVthioHXUVhfejLDz/google-local-services-ads-credit-approval-rate/`.
+Post: `_scheduled/google-local-services-ads-credit-approval-rate/` (scheduled 2026-12-14 11:30 AM ET).
+Preview: `/p/c6fpBxUtVthioHXUVhfejLDz/google-local-services-ads-credit-approval-rate/` (noindex, shows `$[pending]` where a figure is due).
+The scheduler holds the post, and every live-page patch tied to it, while ANY marker below or any `[CREDIT_...]` token is in the HTML.
+`scripts/check_seo.py` fails if a marker or token ever reaches a served page, and `scripts/check_slot_live.py` reports a HELD post after 11:30 AM Dec 14.
+The data team's figures are due Dec 10, 2026. Run from the repo root. After each step: 10/10 review on the fixed rubric, `python3 scripts/check_seo.py`, then push.
 
-The dollar amount credited back is the priority headline (Ryan, Dec 8, 2026). The page is already built dollar-first.
-Tokens sit in every slot that leads with it:
+| Marker | What it holds | Clear it with |
+|---|---|---|
+| `CREDIT_DOLLARS_PENDING` | The dollars-credited headline (title, H1, first paragraph, first key figure, meta, OG image, first FAQ, schema, blog card) | `python3 scripts/fill_credit_dollars.py <whole dollars>` |
+| `CREDIT_CPL_PENDING` | The per-business section: average cost per lead and credited back per account, by trade and lead type, plus the key-figure, FAQ and schema lines that quote it | `python3 scripts/fill_credit_cpl.py cost-per-lead.csv [--total <headline dollars>]` |
+| `CAP_SPLIT_PENDING` | Two sections: "Google reviewed 10,630 credit requests and approved 14.8%" and "About 108 credit requests per account in this sample" | `python3 scripts/clear_cap_split.py --confirmed` (keep) or `--drop` (remove both and their table of contents entries) |
 
-| Slot | Copy once filled (example $184,320) |
-|---|---|
-| `<title>`, og:title, twitter:title, schema headline, breadcrumb, blog card title | Google Local Services Ads Credit Approval Rate: $184K Credited Back |
-| H1 | Google Local Services Ads Credit Approval Rate: $184,320 Credited Back, 11.2% of Requests Approved |
-| Meta, og and twitter description | Google credited back $184,320 across 129 LSA accounts in 365 days. The Google Local Services Ads credit approval rate was 11.2%: 1,570 of 13,967 requests. |
-| First paragraph (lede) | Google credited back $184,320 to the 129 accounts LSA Command monitors over the 365 days ending December 8, 2026. The Google Local Services Ads credit approval rate was 11.2%: ... |
-| Key figures headline and first item | $184,320 credited back by Google / $184,320 credited back by Google to the 129 accounts in the sample over the 365 days ending December 8, 2026. |
-| OG image (`...-og.svg`, `#og-dollars`) | $184,320 / credited back by Google / 11.2% of credit requests approved |
-| OG image alt, first FAQ, Sources, Dataset schema (USD PropertyValue) | filled the same way |
-| Methodology "Dollars credited back:" | the `--definition` text |
+## 1. Dollars credited back (CREDIT_DOLLARS_PENDING)
 
-Tokens: `[CREDIT_DOLLARS]` (full), `[CREDIT_DOLLARS_SHORT]` (title and card), `[CREDIT_DOLLARS_NUM]` (schema number), `[CREDIT_DOLLARS_DEF]` (methodology definition).
-The preview shows `$[amount pending]` and `$[pending]` in the same places.
+Dec 8, 2026: the data team's 10:02 AM email covers credit requests only (13,967 requests, 1,570 approved, 11.2%). The dollar figure is labelled as
+**approved credit requests, not automatic credits**, unless the data team later says otherwise. That is the default definition text in the fill script:
+"the dollar value of the 1,570 approved credit requests over the same 365 days. It covers approved credit requests only, not automatic credits."
 
-## Quick swap (when the data team sends the figure)
+    python3 scripts/fill_credit_dollars.py 184320                      # default definition
+    python3 scripts/fill_credit_dollars.py 184320 --definition "..."   # only if the data team says the figure covers something else
 
-1. Confirm what the figure covers: approved credit requests only, or automatic credits too, and the same 365-day window.
-2. From the repo root:
-   `python3 scripts/fill_credit_dollars.py 184320 --definition "the total Google credited back to these accounts over the same 365 days, as recorded in LSA Command."`
-   The script fills both copies, the OG images and the schedule.json card. It deletes the `CREDIT_DOLLARS_PENDING` markers, checks the JSON-LD parses, and prints the title and meta lengths. It fails if any token is left.
-3. If the figure's definition changes the meaning (for example, it includes automatic credits), adjust the lede and key-figure sentence by hand.
-4. Score the changed sections 10/10 on the fixed rubric. Then run `python3 scripts/check_seo.py` and push (one deploy).
+The data team must confirm: (a) the total dollars, (b) that it is the sum for the 1,570 approved credit requests only (no automatic credits), (c) the same 365 days ending Dec 8, 2026.
+If automatic credits are included, change `--definition` and edit the lede and first key figure ("on approved credit requests") by hand.
 
-## What blocks it until then
+## 2. Per-business dollars (CREDIT_CPL_PENDING)
 
-- `scripts/scheduled_publish.py` HOLDS the post, and every live-page patch tied to it, while `CREDIT_DOLLARS_PENDING` or any `[CREDIT_DOLLARS` token is in the HTML.
-- `scripts/check_slot_live.py` reports it as HELD after 11:30 AM ET Dec 14.
-- `scripts/check_overdue_scheduled.py` treats it as a deliberate hold.
-- `scripts/check_seo.py` fails if a marker or token reaches any served page.
-- Posts that link to the study (pay-per-lead Jan 7, credits guide Jan 25) are held while the study is unpublished.
+The owner wants the study to lead with what an average business in each trade gets back in a year:
+credited leads per business times average cost per lead. The table is built from the data team's Dec 8 file: accounts per trade, credit requests per account,
+approved credits per account. Cost per lead (Dec 10) and the dollar cells are tokens.
 
-There is no automatic rate-first fallback. If Ryan decides to publish without the figure, the last rate-first version is in commit a2c7306.
+Math (per account, over the 365 days ending Dec 8, 2026):
+- per trade: `approved / accounts x average cost per lead for the trade`
+- per lead type: `approved / accounts with that type x average cost per lead for that type` (phone call 1,310 over 129 accounts, message 260 over 85 accounts)
+- all trades: `(1,310 x phone call cost + 260 x message cost) / 129 accounts`; its cost per lead is that total over 1,570 approved credits
+- the range in the key figures uses trades with 100 or more credit requests; trades under 100 stay tagged small sample
+
+CSV (template `_scheduled/credit-cpl-template.csv`, all 19 trades and both lead types required, `$` and `,` are ignored):
+
+    type,name,cost_per_lead
+    trade,Roofer,48.20
+    call_type,Phone call,52.10
+
+    python3 scripts/fill_credit_cpl.py cost-per-lead.csv --check --total <headline dollars>   # prints the table and a cross-check, changes nothing
+    python3 scripts/fill_credit_cpl.py cost-per-lead.csv                                      # fills the scheduled copy and the preview
+
+The cross-check compares cost per lead x approved credits with the headline dollar total. A gap above about 10% means the two use different definitions.
+
+The data team must confirm: (a) average cost per lead by trade and by call type, and what it averages (charged leads in these accounts over the same window);
+(b) that "accounts" per trade are the accounts behind that trade's credit requests, and that dividing by them is the right "per business" figure
+(accounts that joined mid-window count in full, so the figure is an average in the window, not an annualised full-year account);
+(c) that one approved credit request is one credited lead. The data file has no split of approved credits by trade AND call type, so per-trade dollars use the trade's single cost per lead.
+
+## 3. Cap split and 108 per account (CAP_SPLIT_PENDING)
+
+Held copy and the numbers behind it:
+- 13,967 requests minus 3,337 "No credit, cap reached" = 10,630 reviewed. 1,570 / 10,630 = 14.77% (14.8%, about 1 in 7).
+- Of the 12,397 not approved: 3,337 (26.9%) cap answers, 9,060 (73.1%) reviewed and not approved.
+- 13,967 requests / 129 accounts = 108.27, about 108 per account in the window. The page frames it as observed, not proven, and says Google does not publish how its limit is set.
+
+NOTE on the owner's angle "Google's cap blocks more credits than lead quality does": the numbers do NOT support it. Cap answers (3,337) are fewer than
+requests reviewed and not approved (9,060). The held section says only what the data supports (about 1 in 4 requests never got a judgment on the lead).
+It also leaves out "most businesses never file enough to reach the limit": the data has no information about other businesses.
+
+The data team must confirm: (a) the 3,337 cap-reached requests are a separate group from the 1,570 approved (no request counted in both), with the same window;
+(b) the 129 accounts are all the accounts with credit requests in the window (so 108 is requests per account in the window, partial-year accounts included);
+(c) that no request is counted twice. If (a) fails, run `--drop` and remove the 14.8% angle.
+
+## What blocks publishing, in summary
+
+`scripts/scheduled_publish.py` HOLDS on `CREDIT_DOLLARS_PENDING`, `CREDIT_CPL_PENDING`, `CAP_SPLIT_PENDING`, `VIDEO_ID_PENDING` or an unfilled
+`[CREDIT_DOLLARS...]`, `[CREDIT_CPL_...]` or `[CREDIT_PERBIZ_...]` token. Posts that link to the study (pay-per-lead Jan 7, credits guide Jan 25) are held while it is unpublished.
+There is no automatic rate-first fallback. If the owner decides to publish without the dollar figures, the last rate-first version is in commit a2c7306.
