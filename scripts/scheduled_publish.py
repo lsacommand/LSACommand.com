@@ -4,7 +4,7 @@ _scheduled/schedule.json lists posts: {"publish_at": ISO time with offset, "from
 "sitemap": "/blog/<slug>/", "card": "<article class=post-card ...>...</article>" (optional blog index card)}.
 A due post is moved into place, added to sitemap.xml and blog/index.html (and /blog/ lastmod bumped), and removed from the schedule.
 The workflow then runs scripts/seo_links.py (related links, homepage latest guides, lastmod) and scripts/check_seo.py (fails the run on any gap).
-A post that still contains a hold marker (VIDEO_ID_PENDING, CREDIT_DOLLARS_PENDING, or an unfilled [CREDIT_DOLLARS...] token) is HELD (not published) and reported.
+A post that still contains a hold marker (VIDEO_ID_PENDING, CREDIT_DOLLARS_PENDING, or an unfilled [CREDIT_DOLLARS...], [CREDIT_CPL_...] or [CREDIT_PERBIZ_...] token, or CREDIT_CPL_PENDING or CAP_SPLIT_PENDING) is HELD (not published) and reported.
 A post that links to another /blog/<slug>/ still waiting in the schedule is HELD too, so a publish never ships a link to a page that is not out yet.
 Optional per-post keys, applied in the same run the post publishes: "patches" [{"file", "find", "replace"}] edits live pages
 (if any "find" text is missing the post is HELD and reported, so a live page never gets half an update); "remove_dirs" [repo paths]
@@ -21,7 +21,7 @@ ROOT = Path.cwd(); SCHED = ROOT/"_scheduled/schedule.json"
 NOW = datetime.now(ZoneInfo("America/New_York"))
 if len(sys.argv) > 1: NOW = datetime.fromisoformat(sys.argv[1])  # test override
 BF_END = datetime(2026, 12, 16, 0, 0, tzinfo=ZoneInfo("America/New_York"))
-HOLD_MARKERS = ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS")  # "[CREDIT_DOLLARS" catches every unfilled dollar token
+HOLD_MARKERS = ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS", "CREDIT_CPL_PENDING", "[CREDIT_CPL_", "[CREDIT_PERBIZ_", "CAP_SPLIT_PENDING")  # "[CREDIT_DOLLARS" catches every unfilled dollar token
 changed = []
 items = json.loads(SCHED.read_text()) if SCHED.exists() else []
 keep = []

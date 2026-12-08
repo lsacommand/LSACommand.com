@@ -37,7 +37,7 @@ def repo():
         if re.search(r'<meta[^>]+name="robots"[^>]+noindex', t, re.I): err(f"{u} has noindex")
         if "VIDEO_ID_PENDING" in t: err(f"{u} is live with VIDEO_ID_PENDING")
     for pg, t in pages.items():  # data placeholders must never reach a served page (the /p/ previews are excluded from pages)
-        if "CREDIT_DOLLARS_PENDING" in t or "[CREDIT_DOLLARS" in t or "[DOLLARS CREDITED BACK" in t: err(f"{pg.relative_to(ROOT)} is live with the CREDIT_DOLLARS_PENDING placeholder")
+        if any(m in t for m in ("CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS", "[DOLLARS CREDITED BACK", "CREDIT_CPL_PENDING", "[CREDIT_CPL_", "[CREDIT_PERBIZ_", "CAP_SPLIT_PENDING")): err(f"{pg.relative_to(ROOT)} is live with a data hold marker or placeholder (CREDIT_DOLLARS_PENDING, CREDIT_CPL_PENDING, CAP_SPLIT_PENDING or a [CREDIT_...] token)")
     for l in locs:
         rel = l.replace(SITE + "/", "")
         f = ROOT/(rel + "index.html" if rel == "" or rel.endswith("/") else rel)

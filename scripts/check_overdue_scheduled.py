@@ -29,7 +29,7 @@ def overdue_items():
             continue
         src = ROOT / it["from"]
         html = src / "index.html"
-        if html.exists() and any(m in html.read_text() for m in ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS")):
+        if html.exists() and any(m in html.read_text() for m in ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS", "CREDIT_CPL_PENDING", "[CREDIT_CPL_", "[CREDIT_PERBIZ_", "CAP_SPLIT_PENDING")):
             continue
         reason = "folder missing" if not src.exists() else "still in _scheduled/ after publish_at"
         found.append({
