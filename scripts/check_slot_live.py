@@ -4,7 +4,7 @@ Standard library only, no secrets: the repo and the site are public.
 
 What it checks (exit 1 and a loud OVERDUE / DOWN line on any failure):
   1. OVERDUE: a post in _scheduled/schedule.json on main is past publish_at, is not held (hold key, year 2099,
-     VIDEO_ID_PENDING) and is still unpublished. This is the Dec 7, 2026 failure: GitHub never fired either
+     VIDEO_ID_PENDING) and is still unpublished. A post held only by CREDIT_DOLLARS_PENDING is reported as HELD. This is the Dec 7, 2026 failure: GitHub never fired either
      the Scheduled publish cron or the Publish watchdog cron, so a due post sat in _scheduled/ and 404ed.
   2. DOWN: every blog post listed in the live sitemap must return HTTP 200, be listed on /blog/, and a post whose
      publish_at has passed must be live (200) at its public URL.
@@ -44,6 +44,8 @@ def main():
         if due.year >= 2099 or due > NOW or it.get("hold"): continue
         st, html = get(RAW + it["from"] + "/index.html")
         if st == 200 and "VIDEO_ID_PENDING" in html: continue
+        if st == 200 and "CREDIT_DOLLARS_PENDING" in html:  # data hold: say so, it is waiting on a number, not on GitHub
+            problems.append(f"HELD {it['to']} was due {it['publish_at']} but still has CREDIT_DOLLARS_PENDING. Fill the dollar figure, then run the Scheduled publish workflow."); continue
         slug = it["to"].strip("/").split("/")[-1]
         code = get(f"{SITE}/blog/{slug}/", "HEAD")[0]
         problems.append(f"OVERDUE {slug} was due {it['publish_at']} and is still in _scheduled/ (live URL status {code}). Run the Scheduled publish workflow on main now.")

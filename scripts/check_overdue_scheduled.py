@@ -2,7 +2,7 @@
 """Fail if a publishable scheduled post is past publish_at and still in _scheduled/.
 
 A post is skipped (not a failure) when it is intentionally held: it has a "hold" key,
-its publish_at year is 2099, or its HTML still contains VIDEO_ID_PENDING.
+its publish_at year is 2099, or its HTML still contains a hold marker (VIDEO_ID_PENDING, CREDIT_DOLLARS_PENDING).
 
 Run from the repo root. Exit 0 when none are overdue; exit 1 and print each overdue
 slug otherwise. Used by the SEO check (fails loudly on push) and the publish watchdog.
@@ -29,7 +29,7 @@ def overdue_items():
             continue
         src = ROOT / it["from"]
         html = src / "index.html"
-        if html.exists() and "VIDEO_ID_PENDING" in html.read_text():
+        if html.exists() and any(m in html.read_text() for m in ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING")):
             continue
         reason = "folder missing" if not src.exists() else "still in _scheduled/ after publish_at"
         found.append({

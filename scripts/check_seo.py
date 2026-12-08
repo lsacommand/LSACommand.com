@@ -36,6 +36,8 @@ def repo():
         if not c or c.group(1) != SITE + u: err(f"{u} canonical is {c.group(1) if c else 'missing'}")
         if re.search(r'<meta[^>]+name="robots"[^>]+noindex', t, re.I): err(f"{u} has noindex")
         if "VIDEO_ID_PENDING" in t: err(f"{u} is live with VIDEO_ID_PENDING")
+    for pg, t in pages.items():  # data placeholders must never reach a served page (the /p/ previews are excluded from pages)
+        if "CREDIT_DOLLARS_PENDING" in t or "[DOLLARS CREDITED BACK" in t: err(f"{pg.relative_to(ROOT)} is live with the CREDIT_DOLLARS_PENDING placeholder")
     for l in locs:
         rel = l.replace(SITE + "/", "")
         f = ROOT/(rel + "index.html" if rel == "" or rel.endswith("/") else rel)
@@ -67,10 +69,10 @@ def repo():
                 if m and m.group(1) in when:  # a scheduled post (itself or another): file must exist in its folder
                     src = next(x["from"] for x in sched if x["to"].strip("/").split("/")[-1] == m.group(1))
                     g = ROOT/src/m.group(2)  # images may sit as <name>.b64 until publish decodes them
-                    if not (g.is_file() or g.with_name(g.name + ".b64").is_file() or (g/"index.html").is_file()): sserr(f"{i['from']} links to {l}, which does not exist in {src}")
+                    if not (g.is_file() or g.with_name(g.name + ".b64").is_file() or (g/"index.html").is_file()): serr(f"{i['from']} links to {l}, which does not exist in {src}")
                     elif when[m.group(1)] > i["publish_at"]:
-                        sserr(f"{i['from']} ({i['publish_at'][:10]}) links to {l}, which publishes later ({when[m.group(1)][:10]})")
-                else: sserr(f"{i['from']} links to {l}, which is neither live nor scheduled")
+                        serr(f"{i['from']} ({i['publish_at'][:10]}) links to {l}, which publishes later ({when[m.group(1)][:10]})")
+                else: serr(f"{i['from']} links to {l}, which is neither live nor scheduled")
     rb = (ROOT/"robots.txt").read_text()
     if f"Sitemap: {SITE}/sitemap.xml" not in rb: err("robots.txt has no Sitemap line")
     if re.search(r"(?im)^Disallow:\s*/\s*$", rb): err("robots.txt disallows the whole site")

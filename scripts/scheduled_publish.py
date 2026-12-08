@@ -4,12 +4,15 @@ _scheduled/schedule.json lists posts: {"publish_at": ISO time with offset, "from
 "sitemap": "/blog/<slug>/", "card": "<article class=post-card ...>...</article>" (optional blog index card)}.
 A due post is moved into place, added to sitemap.xml and blog/index.html (and /blog/ lastmod bumped), and removed from the schedule.
 The workflow then runs scripts/seo_links.py (related links, homepage latest guides, lastmod) and scripts/check_seo.py (fails the run on any gap).
-A post that still contains VIDEO_ID_PENDING is HELD (not published) and reported. Any <file>.b64 in a post folder is decoded to <file> on publish.
+A post that still contains a hold marker (VIDEO_ID_PENDING, CREDIT_DOLLARS_PENDING) is HELD (not published) and reported.
+A post that links to another /blog/<slug>/ still waiting in the schedule is HELD too, so a publish never ships a link to a page that is not out yet.
+Optional per-post keys, applied in the same run the post publishes: "patches" [{"file", "find", "replace"}] edits live pages
+(if any "find" text is missing the post is HELD and reported, so a live page never gets half an update); "remove_dirs" [repo paths]
+deletes retired /p/ preview folders; "redirects" [{"source", "destination"}] adds 301s or repoints existing ones in vercel.json. Any <file>.b64 in a post folder is decoded to <file> on publish.
 Also removes <!-- BLACK-FRIDAY-OFFER-START ... END --> blocks once the offer has ended (Dec 16, 2026 00:00 ET).
 When a post in _scheduled/share-previews.json publishes, its /p/<token>/<slug>/ copy is removed and a 301 to the live URL is added to vercel.json.
-MANUAL STEP when the credit approval rate study publishes (/blog/google-local-services-ads-credit-approval-rate/): repoint the dispute redirects in
-vercel.json (/blog/how-to-dispute-google-lsa-leads/, /blog/lsa-lead-disputes-agencies/, /tools/lsa-lead-dispute-helper/, with and without index.html)
-to the study URL, in the same commit. See _scheduled/DISPUTE-REDIRECTS-README.md."""
+When the credit approval rate study publishes, its schedule entry repoints the dispute redirects in vercel.json to the study URL
+("redirects" key), so the old manual step is automated. See _scheduled/DISPUTE-REDIRECTS-README.md."""
 import json, re, shutil, sys
 from datetime import datetime
 from pathlib import Path
@@ -18,16 +21,33 @@ ROOT = Path.cwd(); SCHED = ROOT/"_scheduled/schedule.json"
 NOW = datetime.now(ZoneInfo("America/New_York"))
 if len(sys.argv) > 1: NOW = datetime.fromisoformat(sys.argv[1])  # test override
 BF_END = datetime(2026, 12, 16, 0, 0, tzinfo=ZoneInfo("America/New_York"))
+HOLD_MARKERS = ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING")
 changed = []
 items = json.loads(SCHED.read_text()) if SCHED.exists() else []
 keep = []
+waiting = {Path(i["to"]).name for i in items}  # slugs not published yet; a post that links to one of these is held
+vj_extra = []  # (source, destination) 301s requested by posts published this run
 for it in items:
     due = datetime.fromisoformat(it["publish_at"])
     src, dst = ROOT/it["from"], ROOT/it["to"]
     if due > NOW: keep.append(it); continue
     if not src.exists(): print("MISSING", it["from"]); keep.append(it); continue
-    if "VIDEO_ID_PENDING" in (src/"index.html").read_text():
-        print("HELD (VIDEO_ID_PENDING)", it["from"]); keep.append(it); continue
+    html = (src/"index.html").read_text()
+    marker = next((m for m in HOLD_MARKERS if m in html), None)
+    if marker:
+        print(f"HELD ({marker})", it["from"]); keep.append(it); continue
+    deps = sorted({m for m in re.findall(r'href="(?:https://lsacommand\.com)?/blog/([^/"#?]+)/', html) if m in waiting and m != Path(it["to"]).name})
+    if deps:
+        print("HELD (links to unpublished " + ", ".join(deps) + ")", it["from"]); keep.append(it); continue
+    misses = [p["file"] for p in it.get("patches", []) if p["find"] not in (ROOT/p["file"]).read_text()]
+    if misses:
+        print("HELD (PATCH MISS: live text changed in " + ", ".join(misses) + "; refresh the patch)", it["from"]); keep.append(it); continue
+    for p in it.get("patches", []):
+        f = ROOT/p["file"]; f.write_text(f.read_text().replace(p["find"], p["replace"], 1)); changed.append(p["file"])
+    for d in it.get("remove_dirs", []):
+        if (ROOT/d).exists(): shutil.rmtree(ROOT/d); changed.append(d)
+    vj_extra += [(r["source"], r["destination"]) for r in it.get("redirects", [])]
+    waiting.discard(Path(it["to"]).name)
     if dst.exists(): shutil.rmtree(dst)
     shutil.move(str(src), str(dst)); changed.append(it["to"])
     # Binary images can be committed as base64 text (<name>.webp.b64) when only a text-only Git API is available.
@@ -56,6 +76,15 @@ if NOW >= BF_END:
         if ".git" in f.parts: continue
         t = f.read_text()
         if "BLACK-FRIDAY" in t and pat.search(t): f.write_text(pat.sub("", t)); changed.append(str(f.relative_to(ROOT)))
+
+if vj_extra:
+    vjp = ROOT/"vercel.json"; vjd = json.loads(vjp.read_text()); reds = vjd.setdefault("redirects", [])
+    for source, dest in vj_extra:
+        hit = [r for r in reds if r.get("source") == source and "has" not in r]
+        for r in hit: r["destination"] = dest
+        if not hit: reds.insert(1, {"source": source, "destination": dest, "permanent": True})
+        print("REDIRECT", source, "->", dest)
+    vjp.write_text(json.dumps(vjd, indent=2) + "\n")
 
 # Retire shareable /p/<token>/<slug>/ previews once the matching post is live.
 # Mapping lives in _scheduled/ so it is not deployed (see .vercelignore).
