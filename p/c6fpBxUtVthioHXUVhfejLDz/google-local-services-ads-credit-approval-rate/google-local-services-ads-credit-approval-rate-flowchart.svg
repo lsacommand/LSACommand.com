@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1560" width="1200" height="1560" role="img" aria-labelledby="t d"><title id="t">How a Google Local Services Ads credit request moves through review</title><desc id="d">Process flowchart of a Google Local Services Ads credit request. Google assesses the lead at first contact and does not charge for leads it determines are invalid or low quality. Charged leads can be reassessed over a 30-day period. For an invalid lead, you can optionally submit the Rate this lead survey. Charge Status may show In review. Google decides Charged or Credited. Credits are usually applied to the account balance within 30 days. The original charge still appears on the invoice.</desc><rect width="1200" height="1560" fill="#fff"/><text x="600" y="52" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#07243A">How a credit request moves through review</text><text x="600" y="90" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">Google Local Services Ads. Google decides every credit. Illustrative process.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1640" width="1200" height="1640" role="img" aria-labelledby="t d"><title id="t">How a Google Local Services Ads credit request moves through review</title><desc id="d">Process flowchart of a Google Local Services Ads credit request. Google assesses the lead at first contact and does not charge for leads it determines are invalid or low quality. Charged leads can be reassessed over a 30-day period. For an invalid lead, you can optionally submit the Rate this lead survey. Charge Status may show In review. Google decides Charged or Credited. In this study, 11.2% of 13,967 credit requests were credited and 88.8% were not approved, including 3,337 (23.9%) that came back No credit, cap reached. Message leads were approved 16.2% of the time and phone calls 10.6%. Credits are usually applied to the account balance within 30 days. The original charge still appears on the invoice.</desc><rect width="1200" height="1640" fill="#fff"/><text x="600" y="52" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="32" font-weight="800" fill="#07243A">How a credit request moves through review</text><text x="600" y="90" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">Google Local Services Ads. Google decides every credit. Outcomes from 13,967 credit requests.</text>
 
 <rect x="100" y="130" width="1000" height="140" rx="20" fill="#07243A" stroke="#07243A" stroke-width="4"/>
 <text x="600" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">A lead arrives and Google assesses it</text>
@@ -18,20 +18,20 @@
 <text x="600" y="815" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#07243A">Charge Status may show In review</text>
 <text x="600" y="852" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">In review is not a credit yet. The review can end either way.</text>
 
-<rect x="93" y="960" width="480" height="150" rx="20" fill="#FFF4F4" stroke="#C4473A" stroke-width="4"/>
-<text x="333" y="1020" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#07243A">Stays Charged</text>
-<text x="333" y="1058" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">The credit request was</text>
-<text x="333" y="1086" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">not approved</text>
+<rect x="93" y="960" width="480" height="210" rx="20" fill="#FFF4F4" stroke="#C4473A" stroke-width="4"/>
+<text x="333" y="1010" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#07243A">Not approved: 88.8%</text>
+<text x="333" y="1048" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">12,397 credit requests</text>
+<text x="333" y="1076" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">not approved, including</text><text x="333" y="1112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#C4473A">3,337 (23.9% of all requests)</text><text x="333" y="1140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">No credit, cap reached</text>
 
-<rect x="627" y="960" width="480" height="150" rx="20" fill="#E8F9EC" stroke="#2E9E57" stroke-width="4"/>
-<text x="867" y="1020" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#07243A">Credited</text>
-<text x="867" y="1058" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">Auto-credit or a bonus</text>
-<text x="867" y="1086" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">credit for leaving feedback</text>
+<rect x="627" y="960" width="480" height="210" rx="20" fill="#E8F9EC" stroke="#2E9E57" stroke-width="4"/>
+<text x="867" y="1010" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="700" fill="#07243A">Credited: 11.2%</text>
+<text x="867" y="1048" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">1,570 credit requests approved</text><text x="867" y="1084" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">Auto-credit or a bonus</text>
+<text x="867" y="1112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#07243A">credit for leaving feedback</text><text x="867" y="1140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#2E9E57" font-weight="700">Messages 16.2%, calls 10.6%</text>
 
-<rect x="100" y="1180" width="1000" height="150" rx="20" fill="#07243A" stroke="#07243A" stroke-width="4"/>
-<text x="600" y="1238" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">If credited, the credit hits the account balance</text>
-<text x="600" y="1278" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">Google says this happens within 30 days in most cases.</text>
-<text x="600" y="1306" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">The original charge still appears on the invoice.</text>
+<rect x="100" y="1240" width="1000" height="150" rx="20" fill="#07243A" stroke="#07243A" stroke-width="4"/>
+<text x="600" y="1298" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#fff">If credited, the credit hits the account balance</text>
+<text x="600" y="1338" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">Google says this happens within 30 days in most cases.</text>
+<text x="600" y="1366" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#fff">The original charge still appears on the invoice.</text>
 
 <path d="M600 270V330" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 322L600 338L612 322" stroke="#00AFC6" stroke-width="5" fill="none"/>
 <path d="M600 470V530" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 522L600 538L612 522" stroke="#00AFC6" stroke-width="5" fill="none"/>
@@ -43,11 +43,11 @@
 <path d="M333 930H867" stroke="#00AFC6" stroke-width="5" fill="none"/>
 <path d="M333 930V950" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M321 942L333 958L345 942" stroke="#00AFC6" stroke-width="5" fill="none"/>
 <path d="M867 930V950" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M855 942L867 958L879 942" stroke="#00AFC6" stroke-width="5" fill="none"/>
-<path d="M333 1110V1140H867V1110" stroke="#00AFC6" stroke-width="5" fill="none"/>
-<path d="M600 1140V1170" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 1162L600 1178L612 1162" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M333 1170V1200H867V1170" stroke="#00AFC6" stroke-width="5" fill="none"/>
+<path d="M600 1200V1230" stroke="#00AFC6" stroke-width="5" fill="none"/><path d="M588 1222L600 1238L612 1222" stroke="#00AFC6" stroke-width="5" fill="none"/>
 
-<text x="600" y="1410" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">Manual lead disputes are no longer supported. Google no longer supports credits</text>
-<text x="600" y="1442" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">for job type not serviced or geo not serviced. Process summarized from Google help pages.</text>
-<text x="600" y="1474" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4b5d6b">11.4% in this study is the share of credit requests approved, not the share of all leads credited.</text>
-<text x="600" y="1520" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4b5d6b">The report gives no total lead count, so this page does not state the share of all leads credited.</text>
+<text x="600" y="1470" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">Manual lead disputes are no longer supported. Google no longer supports credits</text>
+<text x="600" y="1502" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" fill="#4b5d6b">for job type not serviced or geo not serviced. Process summarized from Google help pages.</text>
+<text x="600" y="1534" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4b5d6b">11.2% in this study is the share of credit requests approved, not the share of all leads credited.</text>
+<text x="600" y="1580" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#4b5d6b">Source: LSA Command aggregated credit report, 129 accounts, 17 agencies, 365 days to December 8, 2026.</text>
 </svg>
