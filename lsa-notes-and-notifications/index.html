@@ -97,14 +97,6 @@
         },
         {
           "@type": "Question",
-          "name": "Do robocalls trigger a notification?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Calls flagged as robocalls are logged in the dashboard and do not send a notification."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Does this replace Google's own lead email?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -203,7 +195,6 @@ fpr("click");
     <button type="button" role="tab" id="wyg-tab-other-emails" aria-controls="wyg-panel-other-emails" aria-selected="false" tabindex="-1">More notification emails</button>
     <button type="button" role="tab" id="wyg-tab-takeover" aria-controls="wyg-panel-takeover" aria-selected="false" tabindex="-1">Conversation takeover</button>
     <button type="button" role="tab" id="wyg-tab-survey" aria-controls="wyg-panel-survey" aria-selected="false" tabindex="-1">Lead survey</button>
-    <button type="button" role="tab" id="wyg-tab-robocalls" aria-controls="wyg-panel-robocalls" aria-selected="false" tabindex="-1">Most robocalls blocked</button>
     <button type="button" role="tab" id="wyg-tab-dashboard" aria-controls="wyg-panel-dashboard" aria-selected="false" tabindex="-1">The new dashboard</button>
     <button type="button" role="tab" id="wyg-tab-agent" aria-controls="wyg-panel-agent" aria-selected="false" tabindex="-1">Your AI agent, your rules</button>
     <button type="button" role="tab" id="wyg-tab-callflow" aria-controls="wyg-panel-callflow" aria-selected="false" tabindex="-1">Call flow</button>
@@ -240,12 +231,6 @@ fpr("click");
     <div class="wyg-media">
       <figure class="wyg-fig"><img src="/images/google-lsa-lead-survey-filled-out.svg" width="1400" height="856" loading="lazy" decoding="async" alt="Illustration of the Google LSA lead survey filled in by LSA Command: a 1 to 5 star rating, reasons ticked and a note. Illustration only, not an actual Google screen (sample data)"><figcaption>Illustration of the survey. Not an actual Google screen. Sample data.</figcaption></figure>
       <figure class="wyg-fig"><img src="/images/google-lsa-lead-survey-time-saved.svg" width="1400" height="765" loading="lazy" decoding="async" alt="Comparison of filling out the Google LSA lead survey by hand in five steps after every lead with LSA Command picking the 1 to 5 rating, ticking the reasons and writing the note (sample data)"><figcaption>By hand compared with LSA Command. Sample data.</figcaption></figure>
-    </div>
-  </section>
-  <section class="wyg-panel" id="wyg-panel-robocalls" aria-labelledby="wyg-title-robocalls">
-    <div class="wyg-text"><h3 id="wyg-title-robocalls">Most robocalls blocked</h3><p>Most robocalls and spam are screened out. They are tagged Blocked / Robocall in the lead log and kept out of lead notifications, so they don't take up the team's time. You can also add numbers to a blacklist.</p></div>
-    <div class="wyg-media wyg-media-one">
-      <figure class="wyg-fig"><img src="/images/google-lsa-robocalls-blocked.svg" width="1400" height="1358" loading="lazy" decoding="async" alt="Google LSA, most robocalls blocked. Lead log filtered to robocalls: four calls tagged Blocked / Robocall and Not charged, above a robocall protection panel with three layers (known spam caller screening, AI spam detection, your blocked numbers) and a blacklist of phone numbers (sample data)"><figcaption>Robocalls in the lead log, and the blacklist. Sample data.</figcaption></figure>
     </div>
   </section>
   <section class="wyg-panel" id="wyg-panel-dashboard" aria-labelledby="wyg-title-dashboard">
@@ -317,7 +302,6 @@ fpr("click");
 <li><strong>To the right people.</strong> The client, the agency, or both.</li>
 <li><strong>Enough to act on.</strong> The text gives the lead type, the customer's phone number and a link to the conversation. The email adds the customer's name, the location and the transcript.</li>
 <li><strong>A way in.</strong> The link also lets a person take over the conversation themselves.</li>
-<li><strong>No noise from spam.</strong> Calls flagged as robocalls are logged and do not send a notification.</li>
 </ul>
 <figure class="shot"><img src="/images/google-lsa-lead-flow-notes-notifications.svg" width="1800" height="664" loading="lazy" decoding="async" alt="Google LSA lead notes and notifications. Four steps for every lead. A lead comes in. Calls are answered within 30 seconds, and AI messaging responds instantly to message leads. Lead notes are written, High-value leads identified, and text and email notifications sent (sample data)"><figcaption>Where notes and notifications sit in the flow for every lead. Sample data.</figcaption></figure>
 <p>Notes and notifications are the last two steps of one flow. <a href="/lsa-ai-call-answering/">AI call answering</a> makes sure calls are answered within 30 seconds. AI messaging responds instantly to <a href="/lsa-message-leads/">message leads</a>. Either way, the notes and the notification follow.</p>
@@ -335,7 +319,7 @@ fpr("click");
 </div>
 
 <h2 id="faq">Frequently asked questions</h2>
-<div class="faq"><details><summary>What is in the lead notes?</summary><p>Every lead gets an AI summary, the full transcript and the call recording, plus a Google LSA rating and an AI performance score.</p></details><details><summary>Are the notes added to Performance Max?</summary><p>Yes. LSA Command writes notes on every lead and adds them to Performance Max, for accounts on Google's Performance Max version of LSA.</p></details><details><summary>Who receives the notifications?</summary><p>Text and email notifications go to the client, the agency, or both. You decide who is on the list for each client.</p></details><details><summary>What does High-value leads identified mean?</summary><p>It is the label LSA Command puts on the best leads. It appears in the lead notes, in the lead list and in the dashboard summary, so the client's team knows which leads to call back first.</p></details><details><summary>Are notifications sent for message leads as well as calls?</summary><p>Yes. Calls and message leads both get lead notes and a text and email notification.</p></details><details><summary>Do robocalls trigger a notification?</summary><p>No. Calls flagged as robocalls are logged in the dashboard and do not send a notification.</p></details><details><summary>Does this replace Google&#x27;s own lead email?</summary><p>No. Google still sends its own email for a phone lead. LSA Command adds a text, a fuller email and lead notes, so the client does not have to log in to find out what the caller wanted.</p></details><details><summary>Can notifications carry our agency&#x27;s brand?</summary><p>Yes. LSA Command has white-label options, including sending email from a mailbox on your agency's domain. The <a href="/setup/">setup guide</a> shows how.</p></details><details><summary>How much does it cost?</summary><p>Notes and notifications are included in LSA Command at $200 per month per client. <a href="/pricing/">See pricing</a>.</p></details></div>
+<div class="faq"><details><summary>What is in the lead notes?</summary><p>Every lead gets an AI summary, the full transcript and the call recording, plus a Google LSA rating and an AI performance score.</p></details><details><summary>Are the notes added to Performance Max?</summary><p>Yes. LSA Command writes notes on every lead and adds them to Performance Max, for accounts on Google's Performance Max version of LSA.</p></details><details><summary>Who receives the notifications?</summary><p>Text and email notifications go to the client, the agency, or both. You decide who is on the list for each client.</p></details><details><summary>What does High-value leads identified mean?</summary><p>It is the label LSA Command puts on the best leads. It appears in the lead notes, in the lead list and in the dashboard summary, so the client's team knows which leads to call back first.</p></details><details><summary>Are notifications sent for message leads as well as calls?</summary><p>Yes. Calls and message leads both get lead notes and a text and email notification.</p></details><details><summary>Does this replace Google&#x27;s own lead email?</summary><p>No. Google still sends its own email for a phone lead. LSA Command adds a text, a fuller email and lead notes, so the client does not have to log in to find out what the caller wanted.</p></details><details><summary>Can notifications carry our agency&#x27;s brand?</summary><p>Yes. LSA Command has white-label options, including sending email from a mailbox on your agency's domain. The <a href="/setup/">setup guide</a> shows how.</p></details><details><summary>How much does it cost?</summary><p>Notes and notifications are included in LSA Command at $200 per month per client. <a href="/pricing/">See pricing</a>.</p></details></div>
 <section class="cta-box"><h2>Get an LSA account audit on your walkthrough.</h2><p>Book a 30-minute walkthrough with our team and bring one client's Google LSA account. We pull its response rate, lead quality and lead volume live. You share your screen, so no passwords are needed. Rather talk now? Call or text <a href="tel:+19897124370" data-cta="notes-footer-call">989-712-4370</a>.</p><p><strong>LSA Command is sold only to marketing agencies</strong>, at $200 per month per client. <a href="/pricing/">See pricing</a>.</p><a class="button button-lg" href="https://lsacommand.com/book/" data-cta="notes-footer">Book a 30-minute walkthrough</a></section>
 <aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-ai-call-answering/">AI call answering</a></li><li><a href="/lsa-message-leads/">Message lead response</a></li><li><a href="/lsa-notes-and-notifications/">Notes and notifications</a></li><li><a href="/agencies/">LSA Command for agencies</a></li><li><a href="/what-you-get/">See exactly what you get</a></li><li><a href="/blog/lsa-lead-notifications/">Guide: Google LSA lead notifications</a></li></ul></aside>
 <script>
