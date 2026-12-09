@@ -272,11 +272,6 @@
       "permanent": true
     },
     {
-      "source": "/images/sample-robocalls-blocked.svg",
-      "destination": "/images/google-lsa-robocalls-blocked.svg",
-      "permanent": true
-    },
-    {
       "source": "/images/sample-sms-to-takeover-flow.svg",
       "destination": "/images/lsa-lead-conversation-takeover-flow.svg",
       "permanent": true
