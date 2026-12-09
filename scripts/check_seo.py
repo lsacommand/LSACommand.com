@@ -5,7 +5,7 @@ Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blo
   robots.txt allows crawling and lists the sitemap; vercel.json may set X-Robots-Tag only on the noindex SOP PDF under /guides/negative-keywords/ and on /p/:path* shareable preview copies; the homepage footer lists the newest post;
   every JSON-LD block parses and VideoObject/Article fields and dates pass (see structured_data).
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
-  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--offline] [--live [slug ...]]
+  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--offline] [--selftest] [--live [slug ...]]
   --offline skips the YouTube publish date lookups (VideoObject uploadDate before the YouTube publish date only WARNs)."""
 import json, re, sys, time, urllib.request
 from pathlib import Path
@@ -151,6 +151,14 @@ RETIRED_CLAIMS = [
     (r"(?<![:\d.])\b(?:15|fifteen)[\s-]*(?:seconds?|secs?)\b", "15 seconds"),
     (r"\bfirst\s+(?:chance|opportunity)\s+to\s+(?:pick\s+up|answer)\b|\bbefore\s+the\s+AI\s+(?:answers|steps\s+in|picks\s+up)\b", "team gets the first chance before the AI"),
     (r"\b(?:then|and\s+then)\s+(?:the\s+)?AI\s+(?:answers|takes\s+over|steps\s+in)\b|\bAI\s+answers\s+next\b", "then the AI answers"),
+    # Added Dec 9, 2026 (Ryan: no "team rings, then AI picks up" order and no timeout in seconds anywhere): the call flow settings wording
+    # ("Call Timeout", "Redirect to AI"), "No answer? The AI picks up", "Call rings client's team", and a made-up forwarding or overflow
+    # timeout. Google's 20 second missed call rule ("stays on the line more than 20 seconds") and our "within 30 seconds" do not match: "after 20 seconds" is allowed only
+    # when a charge or bill word follows it, and the scan stops at the first full stop or tag.
+    (r"\bcall\s+timeouts?\b|\bredirect\s+to\s+(?:the\s+)?AI\b|\bredirect\s+to\s+a\s+new\s+phone\s+number\b", "call timeout / Redirect to AI settings wording"),
+    (r"\bno\s+answer\?\s*(?:the\s+)?AI\b|\bno\s+pick-?up,\s*(?:the\s+)?AI\b|\bif\s+(?:no\s+one|nobody|the\s+team)\s+answers(?:\s+in\s+time)?,?\s+(?:the\s+call\s+)?(?:goes\s+(?:straight\s+)?to\s+the\s+)?AI\b", "no answer, then the AI picks up"),
+    (r"\b(?:calls?|phones?)\s+rings?\s+(?:the\s+|your\s+|their\s+|its\s+)?(?:client|team|office|business|owner|staff)(?:'s|’s)?\b", "call rings the client's team"),
+    (r"\b(?:forward|transfer|overflow|ring|rings|ringing|redirect)\w*\b[^.<>\n]{0,60}\b(?:after|at|for|in)\s+(?:about\s+|around\s+|roughly\s+)?(?!20\s*(?:s|sec|secs|seconds?)\b[^.<>\n]{0,40}(?:charg|bill))\d+\s*(?:s|sec|secs|seconds?)\b|\b\d+[\s-]*(?:s|sec|secs|seconds?)[\s-]+(?:call\s+)?timeout\b|\btimeout\s+of\s+\d+\s*(?:s|sec|seconds?)\b", "made-up timeout in seconds before forwarding or the AI"),
     # Retired Nov 21, 2026: daily and monthly summaries, review request after the job. Weekly lead summary and "24/7" are approved (Ryan, Dec 4, 2026, 11:42 AM ET).
     (r"\bdaily\s+(?:lead\s+)?summar(?:y|ies)\b", "daily summary (retired Nov 21)"),
     (r"\bmonthly\s+(?:lead\s+)?summar(?:y|ies)\b", "monthly summary (retired Nov 21)"),
@@ -184,6 +192,14 @@ def redirected_previews():
         if m and "has" not in r and r.get("permanent") is True and "statusCode" not in r and live_dest: out.add(m.group(1) + "/")  # permanent:true and no statusCode override = Vercel 308, to a live page
     return out
 
+def charge_rule_20s(t, m):
+    """True when the match is Google's own 20 second missed call charge rule: the '20 seconds' is followed within 50 characters by charge or bill
+    wording ("... voicemail after 20 seconds, Google can charge it") and the matched words do not send the call to the AI, the team or an
+    answering service. Any other timeout claim, even in the same sentence, is still flagged."""
+    k = re.search(r"\b20\s*(?:s|sec|secs|seconds?)\b", m.group(0), re.I)
+    if not k or re.search(r"\bAI\b|\bteam\b|answering service|\boffice\b", m.group(0), re.I): return False
+    return bool(re.search(r"charg|\bbill", t[m.start() + k.end():m.start() + k.end() + 50], re.I))
+
 def retired_claims():
     skip_p = redirected_previews()
     files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
@@ -196,6 +212,7 @@ def retired_claims():
         t = f.read_text(errors="replace")
         for pat, label in pats:
             for m in pat.finditer(t):
+                if label.startswith("made-up timeout") and charge_rule_20s(t, m): continue
                 hits += 1
                 err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} retired claim ({label}): {m.group(0)!r}")
         if not rel.startswith(DISPUTE_OWN):
@@ -229,7 +246,17 @@ IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased
 ]
 # Retired Dec 9, 2026 (robocall blocking). Every image with this text was regenerated on Dec 9, 2026, so it fails everywhere:
 # live pages, _scheduled/ posts and /p/ previews, whatever IMAGE_SCHEDULED_BLOCKS says.
-IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)")]
+IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
+    # Added Dec 9, 2026. Dashboard mockup items that are not approved features, and the rings-first call flow UI wording.
+    (r"automateddisputeslog|disputesapprovedascredits|disputedleads|disputedtab|seedisputed|converteddisputed", "dispute dashboard item (retired)"),
+    (r"monthlyperformancereport", "monthly performance report (retired daily and monthly summaries)"),
+    (r"newreviews", "new reviews dashboard tile (review features retired; Ryan asked for this phrase to be banned)"),
+    (r"calltimeout|redirecttoai|redirecttoanew|whoanswersfirst|nopickup|noanswerthe(?:ai|al)", "call timeout / redirect to AI settings wording"),
+    (r"callrings(?:the|your)?(?:client|team|office|business)|howmanysecondsyour", "team rings first wording"),
+    (r"(?:\d+|ten)secondtimeout|timeoutof\d+", "made-up timeout in seconds"),
+    (r"(?:forward|overflow|redirect|ring)(?:s|ed|ing)?(?:after|at|in)(?:about|around|roughly)?(?:\d+|ten|fifteen)(?:s|sec|secs|seconds?)", "forward or overflow after N seconds"),
+    # An answer-time axis that marks 15 s (the retired "AI answers at 15 seconds"); a plain 30 s axis or Google's 20 s rule is fine.
+    (r"(?<!\d)10s15s", "answer-time axis with a 15 second marker")]
 # SVGs can carry a raster (data:image/...;base64) whose text no text scan sees; on Dec 9, 2026 fifteen served SVGs still showed
 # "Robocalls blocked" that way. Each embedded raster is a served image named "<file>.svg#raster<n>".
 SVG_RASTER = re.compile(r'href="data:image/(?:webp|png|jpe?g);base64,([^"]+)"')
@@ -380,7 +407,41 @@ def live(slugs):
         print(f"live check attempt {attempt + 1} failed, retrying in 60s"); time.sleep(60)
     print(f"check_seo live: {slugs}, {len(errs)} problems")
 
+def selftest():
+    """python3 scripts/check_seo.py --selftest : the Dec 9, 2026 call flow bans catch the retired wording and leave legitimate wording alone."""
+    must_flag = ["Call rings client's team, then no pickup, AI answers", "Set a call timeout of 10 seconds", "Redirect to AI when no one answers", "No answer? The AI agent picks up",
+                 "calls forwarded to the AI after 25 seconds", "overflow to the answering service after about 10 seconds", "a 15 second timeout before the AI answers", "the call rings the team first", "calls are forwarded to the AI after 20 seconds", "calls forwarded to the AI after 30 seconds", "Google may charge a missed call, and calls are forwarded to the AI after 20 seconds"]
+    must_pass = ["Google can charge a missed call when the caller stays on the line more than 20 seconds.", "100% of calls are answered within 30 seconds.",
+                 "The call rings out to voicemail. Inside business hours, after 20 seconds, it can be charged.", "The call is answered by the client's team or by the AI.",
+                 "AI messaging responds instantly to message leads.", "Calls are forwarded to your office number.",
+                 "A call forwarded to voicemail after 20 seconds can still be charged as a lead.", "If the call rings out for more than 20 seconds Google may bill it.",
+                 "If a forwarded call goes to voicemail after 20 seconds, Google can charge it.", "The lead status shows Disputed or Credited in Google's own list of statuses."]
+    pats = [(re.compile(rx, re.I), lab) for rx, lab in RETIRED_CLAIMS]
+    hit = lambda t: any(not (lab.startswith("made-up timeout") and charge_rule_20s(t, m)) for p, lab in pats for m in p.finditer(t))
+    bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
+    bad += image_selftest()
+    print("check_seo selftest:", "ok" if not bad else "FAILED: " + "; ".join(bad)); sys.exit(1 if bad else 0)
+
+def image_selftest():
+    """Each case is (image text, label that must fire, or None when the text must pass). Cases are written out by hand, not derived from the patterns."""
+    sq = lambda t: re.sub(r"[^a-z0-9]", "", t.lower())
+    cases = [("Automated Disputes Log", "dispute dashboard item (retired)"), ("Disputes approved as credits", "dispute dashboard item (retired)"),
+             ("Leads Missed calls Converted Disputed", "dispute dashboard item (retired)"), ("Monthly Performance Report", "monthly performance report (retired daily and monthly summaries)"),
+             ("New reviews", "new reviews dashboard tile (review features retired; Ryan asked for this phrase to be banned)"),
+             ("Call Timeout", "call timeout / redirect to AI settings wording"), ("Redirect to AI", "call timeout / redirect to AI settings wording"),
+             ("No pickup, AI answers", "call timeout / redirect to AI settings wording"),
+             ("Call rings client's team", "team rings first wording"), ("Forward after 10 seconds", "forward or overflow after N seconds"), ("Overflow after 30 seconds", "forward or overflow after N seconds"), ("Call forwarded to the voicemail after 20 seconds", None), ("10 second timeout", "made-up timeout in seconds"), ("Timeout of 10", "made-up timeout in seconds"),
+             ("0 s 10 s 15 s 20 s 30 s AI answers", "answer-time axis with a 15 second marker"), ("Robocalls blocked", "robocall (retired Dec 9, 2026)"),
+             ("Within 30 seconds", None), ("Google can charge after 20 seconds", None), ("Weekly lead summary", None), ("Booked", None),
+             ("Notes and notifications", None), ("Calls answered within 30 seconds 0 s 10 s 20 s 30 s", None)]
+    bad = []
+    for text, want in cases:
+        hits = {lab for rx, lab in IMAGE_SQUASHED_ALWAYS_BLOCK if re.search(rx, sq(text))}
+        if (want is None and hits) or (want is not None and want not in hits): bad.append(f"{text!r}: expected {want}, got {sorted(hits)}")
+    return bad
+
 if __name__ == "__main__":
+    if "--selftest" in sys.argv: selftest()
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
     else: repo(); structured_data(); retired_claims(); image_text(); page_guards()
     sys.exit(1 if errs else 0)
