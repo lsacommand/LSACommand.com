@@ -176,6 +176,10 @@ RETIRED_CLAIMS = [
     # "accounts with no negative keywords" (a cited study about Google Ads accounts) is allowed; claiming LSA has none is not.
     (r"(?<!with\s)\bno\s+negative\s+keywords?\b", "no negative keywords (Performance Max can use them)"),
     (r"\branking\s+boost\b", "ranking boost promise"),
+    # Dec 9, 2026 (last pass): always "within 30 seconds"; never "under 30", "sub-30" or "<30s". A quoted third party may say "in under 30 seconds".
+    (r"(?<!\bin\s)\bunder[\s-]30[\s-]seconds?\b(?!\s+(?:to|of)\b)|\bunder[\s-]?30\s?s\b|\banswered\s+(?:in\s+)?under\s+30\b|\bsub[\s-]30\b|(?:&lt;|<)\s?30\s?s(?:ec(?:ond)?s?)?\b", "under 30 seconds (write within 30 seconds)"),
+    # The product is LSA Command, not "the bot".
+    (r"\b(?:the|our)\s+(?:LSA\s+Command\s+)?bot\b|\bLSA\s+Command\s+bot\b", "bot wording (say LSA Command)"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
@@ -252,11 +256,17 @@ IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
     (r"monthlyperformancereport", "monthly performance report (retired daily and monthly summaries)"),
     (r"newreviews", "new reviews dashboard tile (review features retired; Ryan asked for this phrase to be banned)"),
     (r"calltimeout|redirecttoai|redirecttoanew|whoanswersfirst|nopickup|noanswerthe(?:ai|al)", "call timeout / redirect to AI settings wording"),
-    (r"callrings(?:the|your)?(?:client|team|office|business)|howmanysecondsyour", "team rings first wording"),
+    (r"callrings(?:the|your)?(?:client|team|office|business)|howmanysecondsyour|teamgetsthefirst|firstchancetopick|(?:\d+|ten)to(?:\d+|fifteen)seconds|teamanswers(?:yes|no)?|ifnooneanswers", "team rings first wording"),
     (r"(?:\d+|ten)secondtimeout|timeoutof\d+", "made-up timeout in seconds"),
     (r"(?:forward|overflow|redirect|ring)(?:s|ed|ing)?(?:after|at|in)(?:about|around|roughly)?(?:\d+|ten|fifteen)(?:s|sec|secs|seconds?)", "forward or overflow after N seconds"),
     # An answer-time axis that marks 15 s (the retired "AI answers at 15 seconds"); a plain 30 s axis or Google's 20 s rule is fine.
-    (r"(?<!\d)10s15s", "answer-time axis with a 15 second marker")]
+    (r"(?<!\d)10s15s", "answer-time axis with a 15 second marker"),
+    # Added Dec 9, 2026 (last pass), after a 2x OCR found these in small or sloped image text the 1x OCR missed.
+    (r"(?:under|sub|lessthan|answered|responserate|rate)30s", "under 30 seconds (write within 30 seconds)"),
+    (r"thebot(?!tom|tle|h)|commandbot|botreads|botwrote|botfills|bythebot", "bot wording (say LSA Command)"),
+    (r"monthlyperfor|monthly(?:lead)?(?:summary|report)|daily(?:ai)?(?:lead)?(?:report|summary)", "daily or monthly summary or report (retired)"),
+    (r"autorequestreviews|requestreviewsauto|reviewrequests?after|localwritereview|pastethisreview", "review requests (retired)"),
+    (r"disputehelper|disputesfiled|filedispute", "dispute help (retired)")]
 # SVGs can carry a raster (data:image/...;base64) whose text no text scan sees; on Dec 9, 2026 fifteen served SVGs still showed
 # "Robocalls blocked" that way. Each embedded raster is a served image named "<file>.svg#raster<n>".
 SVG_RASTER = re.compile(r'href="data:image/(?:webp|png|jpe?g);base64,([^"]+)"')
@@ -287,17 +297,25 @@ def served_images():
                 except Exception: err(f"{rel}: embedded raster {i} is not valid base64")
     return out
 
+# Each image is read at 1x and 2x (Dec 9, 2026): the 1x read missed small, sloped or blurred text. A manifest entry without this mode is unread.
+OCR_MODE = "1x+2x"          # read at 1x and at 2x
+OCR_MODE_LARGE = "1x-large"  # longest side over 2600 px: already large enough, read at 1x only
+OCR_MODES = {OCR_MODE, OCR_MODE_LARGE}
+_OCR = []
 def _ocr_text(rel):
-    """Reads one image's text with rapidocr-onnxruntime if it is installed (CI installs it); returns None if it is not."""
+    """Reads one image's text (1x and 2x) with rapidocr-onnxruntime if it is installed (CI installs it); returns None if it is not."""
     try:
         import io
         from PIL import Image
         import numpy as np
         from rapidocr_onnxruntime import RapidOCR
     except Exception: return None
-    data = image_bytes(rel)
-    res, _ = RapidOCR()(np.array(Image.open(io.BytesIO(data)).convert("RGB")))
-    return " ".join(r[1] for r in (res or []))
+    if not _OCR: _OCR.append(RapidOCR())
+    im = Image.open(io.BytesIO(image_bytes(rel))).convert("RGB")
+    res, _ = _OCR[0](np.array(im)); text = " ".join(r[1] for r in (res or []))
+    if max(im.size) <= 2600:
+        res2, _ = _OCR[0](np.array(im.resize((im.size[0] * 2, im.size[1] * 2), Image.LANCZOS))); text += " || " + " ".join(r[1] for r in (res2 or []))
+    return text
 
 def image_text():
     mf = ROOT/"scripts/image_text_manifest.json"
@@ -309,7 +327,7 @@ def image_text():
     imgs = {k: v for k, v in served_images().items() if not k.startswith(skip_p)}; bad = unread = 0
     pats = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_BANS]
     hard = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_ALWAYS_BLOCK]
-    by_sha = {v.get("sha256"): v for v in man.values()}  # a post's images keep their text reading when _scheduled/ moves them to blog/
+    by_sha = {v.get("sha256"): v for v in man.values() if v.get("ocr") in OCR_MODES}  # a post's images keep their text reading when _scheduled/ moves them to blog/
     for rel, sha in imgs.items():
         ent = by_sha.get(sha); text = ent.get("text", "") if ent else None
         if text is None: text = _ocr_text(rel)  # no current reading: read it now when OCR is available
@@ -410,12 +428,12 @@ def live(slugs):
 def selftest():
     """python3 scripts/check_seo.py --selftest : the Dec 9, 2026 call flow bans catch the retired wording and leave legitimate wording alone."""
     must_flag = ["Call rings client's team, then no pickup, AI answers", "Set a call timeout of 10 seconds", "Redirect to AI when no one answers", "No answer? The AI agent picks up",
-                 "calls forwarded to the AI after 25 seconds", "overflow to the answering service after about 10 seconds", "a 15 second timeout before the AI answers", "the call rings the team first", "calls are forwarded to the AI after 20 seconds", "calls forwarded to the AI after 30 seconds", "Google may charge a missed call, and calls are forwarded to the AI after 20 seconds"]
+                 "calls forwarded to the AI after 25 seconds", "overflow to the answering service after about 10 seconds", "a 15 second timeout before the AI answers", "the call rings the team first", "calls are forwarded to the AI after 20 seconds", "Under-30-second answer rate", "Calls answered under 30 seconds", "100% answered under 30 seconds", "Under 30s response", "answered in under 30 seconds", "Sub-30-second answers", "&lt;30s", "Set by the bot", "the LSA Command bot fills out the Lead Summary", "calls forwarded to the AI after 30 seconds", "Google may charge a missed call, and calls are forwarded to the AI after 20 seconds"]
     must_pass = ["Google can charge a missed call when the caller stays on the line more than 20 seconds.", "100% of calls are answered within 30 seconds.",
                  "The call rings out to voicemail. Inside business hours, after 20 seconds, it can be charged.", "The call is answered by the client's team or by the AI.",
                  "AI messaging responds instantly to message leads.", "Calls are forwarded to your office number.",
                  "A call forwarded to voicemail after 20 seconds can still be charged as a lead.", "If the call rings out for more than 20 seconds Google may bill it.",
-                 "If a forwarded call goes to voicemail after 20 seconds, Google can charge it.", "The lead status shows Disputed or Credited in Google's own list of statuses."]
+                 "If a forwarded call goes to voicemail after 20 seconds, Google can charge it.", "One agency says messages get a reply in under 30 seconds.", "Bates Media describes its protocol: messages get a reply in under 30 seconds.", "Google's examples are a bot, a silent call or a scam.", "The lead status shows Disputed or Credited in Google's own list of statuses."]
     pats = [(re.compile(rx, re.I), lab) for rx, lab in RETIRED_CLAIMS]
     hit = lambda t: any(not (lab.startswith("made-up timeout") and charge_rule_20s(t, m)) for p, lab in pats for m in p.finditer(t))
     bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
@@ -432,6 +450,14 @@ def image_selftest():
              ("No pickup, AI answers", "call timeout / redirect to AI settings wording"),
              ("Call rings client's team", "team rings first wording"), ("Forward after 10 seconds", "forward or overflow after N seconds"), ("Overflow after 30 seconds", "forward or overflow after N seconds"), ("Call forwarded to the voicemail after 20 seconds", None), ("10 second timeout", "made-up timeout in seconds"), ("Timeout of 10", "made-up timeout in seconds"),
              ("0 s 10 s 15 s 20 s 30 s AI answers", "answer-time axis with a 15 second marker"), ("Robocalls blocked", "robocall (retired Dec 9, 2026)"),
+             ("Answered < 30 s", "under 30 seconds (write within 30 seconds)"), ("Under 30 seconds", "under 30 seconds (write within 30 seconds)"), ("Sub-30s response", "under 30 seconds (write within 30 seconds)"),
+             ("Set by the bot", "bot wording (say LSA Command)"), ("The bot reads the transcript", "bot wording (say LSA Command)"), ("Booked call? The bot fills out the lead", "bot wording (say LSA Command)"),
+             ("Monthly Perforn Report", "daily or monthly summary or report (retired)"), ("Monthly Performance Summary", "daily or monthly summary or report (retired)"), ("Daily AI Report", "daily or monthly summary or report (retired)"),
+             ("Auto Request Reviews", "review requests (retired)"), ("https://search.google.com/local/writereview? Click the link above and copy/paste this review:", "review requests (retired)"), ("Lead dispute helper", "dispute help (retired)"), ("3 disputes filed with transcript evidence", "dispute help (retired)"),
+             ("The client's team gets the first 10 to 15 seconds", "team rings first wording"), ("Their team has the first chance to pick up.", "team rings first wording"),
+             ("Team answers? YES NO", "team rings first wording"), ("If no one answers, the AI answers", "team rings first wording"),
+             ("The call is answered by the client's team or by the AI.", None), ("No LSA lead call goes unanswered", None),
+             ("Answered within 30s", None), ("Set by LSA Command", None), ("At the bottom of the list", None), ("Weekly lead summary", None), ("Google rating", None), ("Disputing LSA leads: what still works", None),
              ("Within 30 seconds", None), ("Google can charge after 20 seconds", None), ("Weekly lead summary", None), ("Booked", None),
              ("Notes and notifications", None), ("Calls answered within 30 seconds 0 s 10 s 20 s 30 s", None)]
     bad = []

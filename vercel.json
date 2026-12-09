@@ -328,12 +328,22 @@
     },
     {
       "source": "/images/sample-daily-ai-report-email.svg",
-      "destination": "/images/google-lsa-daily-report-high-value-lead-address.svg",
+      "destination": "/images/google-lsa-high-value-leads-identified.svg",
+      "permanent": true
+    },
+    {
+      "source": "/images/google-lsa-daily-report-high-value-lead-address.svg",
+      "destination": "/images/google-lsa-high-value-leads-identified.svg",
+      "permanent": true
+    },
+    {
+      "source": "/images/google-lsa-monthly-summary-high-value-leads-address.svg",
+      "destination": "/images/google-lsa-high-value-leads-identified.svg",
       "permanent": true
     },
     {
       "source": "/images/sample-monthly-summary-email.svg",
-      "destination": "/images/google-lsa-monthly-summary-high-value-leads-address.svg",
+      "destination": "/images/google-lsa-high-value-leads-identified.svg",
       "permanent": true
     },
     {
@@ -483,7 +493,12 @@
     },
     {
       "source": "/review-ai-sms-example.jpg",
-      "destination": "/review-request-sms-example.svg",
+      "destination": "/images/google-lsa-lead-flow-notes-notifications.svg",
+      "permanent": true
+    },
+    {
+      "source": "/review-request-sms-example.svg",
+      "destination": "/images/google-lsa-lead-flow-notes-notifications.svg",
       "permanent": true
     }
   ]
