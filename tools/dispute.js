@@ -55,9 +55,9 @@
 
   /* Each reason: what it is, how it lines up with Google's rules, and the start of the feedback text. */
   var REASONS = {
-    spam: { label: 'Spam, robocall or bot', verdict: 'strong', source: '7195435',
+    spam: { label: 'Spam, automated call or bot', verdict: 'strong', source: '7195435',
       why: 'Google says its systems filter invalid activity such as spam and credit low-quality leads. A spam lead that still shows as charged is the clearest case there is.',
-      text: 'Spam or robocall, not a real customer. There was no service request.' },
+      text: 'Spam or automated call, not a real customer. There was no service request.' },
     duplicate: { label: 'Same customer again, less than 15 days after their last contact (same number or email)', verdict: 'strong', source: '7195435',
       why: 'Google says that once a lead is charged, follow-up calls or messages from the same phone number or email aren’t charged again, as long as there has been contact within the last 15 days.',
       text: 'Duplicate lead. This customer already contacted us from the same phone number or email within the last 15 days, and an earlier lead from them was charged.' },
