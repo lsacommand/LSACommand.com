@@ -180,10 +180,10 @@
   },
   {
     "publish_at": "2027-01-18T11:30:00-05:00",
-    "from": "_scheduled/lsa-marketing-for-plumbing-companies",
-    "to": "blog/lsa-marketing-for-plumbing-companies",
-    "sitemap": "/blog/lsa-marketing-for-plumbing-companies/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA Marketing for Plumbing Companies: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for plumbers before frozen pipe season, with sources.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 8 min read</p></article>"
+    "from": "_scheduled/google-lsa-weekly-lead-summary",
+    "to": "blog/google-lsa-weekly-lead-summary",
+    "sitemap": "/blog/google-lsa-weekly-lead-summary/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA Weekly Lead Summary: Every Lead Rated, So High Value Leads Stand Out</a></h3><p>Google LSA weekly lead summary: every lead rated high or low value, so high value leads stand out. See how LSA Command shows the reason for each rating.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 6 min read</p></article>"
   },
   {
     "publish_at": "2027-01-21T11:30:00-05:00",
@@ -198,6 +198,13 @@
     "to": "blog/local-services-ads-credits",
     "sitemap": "/blog/local-services-ads-credits/",
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-credits/\">Google Local Services Ads Credits: How to Read the Local Services Ads Credit Status on Every Lead</a></h3><p>Google local services ads credits, explained: the four charge statuses, the bonus credit decisions, and how to read the local services ads credit status on every lead.</p><p class=\"card-meta\"><time datetime=\"2027-01-25\">January 25, 2027</time> \u00b7 9 min read</p></article>"
+  },
+  {
+    "publish_at": "2027-01-28T11:30:00-05:00",
+    "from": "_scheduled/lsa-marketing-for-plumbing-companies",
+    "to": "blog/lsa-marketing-for-plumbing-companies",
+    "sitemap": "/blog/lsa-marketing-for-plumbing-companies/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA Marketing for Plumbing Companies: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for plumbers before frozen pipe season, with sources.</p><p class=\"card-meta\"><time datetime=\"2027-01-28\">January 28, 2027</time> \u00b7 8 min read</p></article>"
   },
   {
     "publish_at": "2099-12-31T11:30:00-05:00",
