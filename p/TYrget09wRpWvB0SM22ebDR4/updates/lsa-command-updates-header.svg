@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">What's new in LSA Command: product updates for agencies managing Google Local Services Ads</title>
+<desc id="d">Header graphic for LSA Command product updates. Three labels: New features, Improvements, Fixes. Each edition links to a guide.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07243A"/><stop offset="1" stop-color="#0B3B57"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1080" cy="90" r="210" fill="#00AFC6" opacity=".12"/>
+<circle cx="1130" cy="560" r="150" fill="#F2A900" opacity=".10"/>
+<text x="80" y="120" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#7FE3F0" letter-spacing="4">LSA COMMAND UPDATES</text>
+<text x="80" y="220" font-family="Outfit,Arial,sans-serif" font-size="80" font-weight="800" fill="#FFFFFF">What's new in</text>
+<text x="80" y="310" font-family="Outfit,Arial,sans-serif" font-size="80" font-weight="800" fill="#FFFFFF">LSA Command</text>
+<text x="80" y="375" font-family="Inter,Arial,sans-serif" font-size="32" fill="#D7EEF5">Product updates for agencies managing</text>
+<text x="80" y="418" font-family="Inter,Arial,sans-serif" font-size="32" fill="#D7EEF5">Google Local Services Ads</text>
+<g font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700">
+<rect x="80" y="476" width="250" height="68" rx="34" fill="#00AFC6"/><text x="205" y="520" text-anchor="middle" fill="#07243A">New features</text>
+<rect x="350" y="476" width="260" height="68" rx="34" fill="#FFFFFF"/><text x="480" y="520" text-anchor="middle" fill="#07243A">Improvements</text>
+<rect x="630" y="476" width="150" height="68" rx="34" fill="#F2A900"/><text x="705" y="520" text-anchor="middle" fill="#07243A">Fixes</text>
+</g>
+<text x="80" y="590" font-family="Inter,Arial,sans-serif" font-size="24" fill="#9FC3D1">lsacommand.com</text>
+</svg>

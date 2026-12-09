@@ -40,5 +40,23 @@
     "publish_at": "2027-01-18T11:30:00-05:00",
     "publish_date": "Monday, January 18, 2027",
     "status": "scheduled Mon Jan 18, 2027 11:30 AM ET (Ryan approved Dec 9, 12:15 PM ET); the publisher retires this preview with a 301 on publish"
+  },
+  {
+    "slug": "updates",
+    "token": "TYrget09wRpWvB0SM22ebDR4",
+    "path": "/p/TYrget09wRpWvB0SM22ebDR4/updates/",
+    "live": "/updates/",
+    "publish_at": null,
+    "publish_date": null,
+    "status": "proposed, not scheduled; placeholder preview for the LSA Command updates newsletter home. Not live, not in the sitemap. Needs Ryan's approval before any live /updates/ page."
+  },
+  {
+    "slug": "2026-12-edition-template",
+    "token": "TYrget09wRpWvB0SM22ebDR4",
+    "path": "/p/TYrget09wRpWvB0SM22ebDR4/updates/2026-12-edition-template/",
+    "live": "/updates/2026-12-edition-template/",
+    "publish_at": null,
+    "publish_date": null,
+    "status": "proposed, not scheduled; placeholder preview for the LSA Command updates newsletter home. Not live, not in the sitemap. Needs Ryan's approval before any live /updates/ page."
   }
 ]
