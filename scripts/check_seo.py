@@ -156,6 +156,11 @@ RETIRED_CLAIMS = [
     (r"\breview\s+requests?\s+after\s+(?:the\s+)?job", "review request after the job (retired Nov 21)"),
     # Approved wording is "AI messaging responds instantly" (Dec 3, 2026).
     (r"\bmessaging\s+repl(?:y|ies)\b", "AI messaging replies (use: AI messaging responds instantly)"),
+    # Ryan, Dec 9, 2026, 12:15 PM ET: "Allow voice AI included everywhere, keep ryan@lsacommand.com off the website, remove
+    # robocall blocking." Robocall blocking is no longer a claim; say "spam" or "automated call" for Google's credit categories.
+    # "voice AI included", "weekly lead summary" and "24/7" are APPROVED and must never be listed here.
+    (r"robo[\s-]*calls?", "robocall (retired Dec 9, 2026)"),
+    (r"ryan@lsacommand\.com", "private email on a public page (use 989-712-4370 or lsacommand.com)"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
@@ -215,6 +220,9 @@ IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased
     (r"firstchance(?:to)?(?:pickup|answer)|teamgets?(?:the)?first(?:chance|opportunity|shot)|teamfirst(?:chance|opportunity)", "first chance to pick up"),
     (r"(?:then|andthen)(?:the)?ai(?:answers|takesover|stepsin)|aianswersnext", "then the AI answers"),
 ]
+# Retired Dec 9, 2026 (robocall blocking). Fails on live pages; only WARNs in _scheduled/ and /p/ previews until their
+# flowcharts and charge images are regenerated (they are listed in the WARN lines). Move it into IMAGE_SQUASHED_BANS then.
+IMAGE_SQUASHED_WARN_PREVIEW = [(r"robocal", "robocall (retired Dec 9, 2026)")]
 
 def served_images():
     import hashlib, base64
@@ -252,6 +260,7 @@ def image_text():
     skip_p = tuple(redirected_previews())
     imgs = {k: v for k, v in served_images().items() if not k.startswith(skip_p)}; bad = unread = 0
     pats = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_BANS]
+    soft = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_WARN_PREVIEW]
     by_sha = {v.get("sha256"): v for v in man.values()}  # a post's images keep their text reading when _scheduled/ moves them to blog/
     for rel, sha in imgs.items():
         ent = by_sha.get(sha); text = ent.get("text", "") if ent else None
@@ -265,6 +274,11 @@ def image_text():
             if pat.search(squashed):
                 bad += 1
                 e = (lambda m: print("WARN", m)) if (rel.startswith("_scheduled/") and not IMAGE_SCHEDULED_BLOCKS) else err
+                e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
+        for pat, label in soft:
+            if pat.search(squashed):
+                bad += 1
+                e = (lambda m: print("WARN", m)) if rel.startswith(("_scheduled/", "p/")) else err
                 e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
     print(f"check_seo image text: {len(imgs)} served images, {bad} with retired wording, {unread} not readable")
 
