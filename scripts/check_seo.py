@@ -5,7 +5,8 @@ Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blo
   robots.txt allows crawling and lists the sitemap; vercel.json may set X-Robots-Tag only on the noindex SOP PDF under /guides/negative-keywords/ and on /p/:path* shareable preview copies; the homepage footer lists the newest post;
   every JSON-LD block parses and VideoObject/Article fields and dates pass (see structured_data).
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
-  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--live [slug ...]]"""
+  With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--offline] [--live [slug ...]]
+  --offline skips the YouTube publish date lookups (VideoObject uploadDate before the YouTube publish date only WARNs)."""
 import json, re, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path.cwd(); SITE = "https://lsacommand.com"; errs = []
@@ -161,6 +162,12 @@ RETIRED_CLAIMS = [
     # "voice AI included", "weekly lead summary" and "24/7" are APPROVED and must never be listed here.
     (r"robo[\s-]*calls?", "robocall (retired Dec 9, 2026)"),
     (r"ryan@lsacommand\.com", "private email on a public page (use 989-712-4370 or lsacommand.com)"),
+    # Dec 9, 2026 (Neon site review): wording that was removed from live pages and must not come back.
+    (r"\bterminal\s+bot\b", "terminal bot"),
+    (r"\bsee\s+it\s+on\s+your\s+own\s+LSA\s+account\b", "See it on your own LSA account"),
+    # "accounts with no negative keywords" (a cited study about Google Ads accounts) is allowed; claiming LSA has none is not.
+    (r"(?<!with\s)\bno\s+negative\s+keywords?\b", "no negative keywords (Performance Max can use them)"),
+    (r"\branking\s+boost\b", "ranking boost promise"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
@@ -220,9 +227,20 @@ IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased
     (r"firstchance(?:to)?(?:pickup|answer)|teamgets?(?:the)?first(?:chance|opportunity|shot)|teamfirst(?:chance|opportunity)", "first chance to pick up"),
     (r"(?:then|andthen)(?:the)?ai(?:answers|takesover|stepsin)|aianswersnext", "then the AI answers"),
 ]
-# Retired Dec 9, 2026 (robocall blocking). Fails on live pages; only WARNs in _scheduled/ and /p/ previews until their
-# flowcharts and charge images are regenerated (they are listed in the WARN lines). Move it into IMAGE_SQUASHED_BANS then.
-IMAGE_SQUASHED_WARN_PREVIEW = [(r"robocal", "robocall (retired Dec 9, 2026)")]
+# Retired Dec 9, 2026 (robocall blocking). Every image with this text was regenerated on Dec 9, 2026, so it fails everywhere:
+# live pages, _scheduled/ posts and /p/ previews, whatever IMAGE_SCHEDULED_BLOCKS says.
+IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)")]
+# SVGs can carry a raster (data:image/...;base64) whose text no text scan sees; on Dec 9, 2026 fifteen served SVGs still showed
+# "Robocalls blocked" that way. Each embedded raster is a served image named "<file>.svg#raster<n>".
+SVG_RASTER = re.compile(r'href="data:image/(?:webp|png|jpe?g);base64,([^"]+)"')
+
+def image_bytes(rel):
+    """Served bytes for a served_images() key: decoded .b64 sidecar, raw file, or the n-th raster embedded in an SVG."""
+    import base64
+    if "#raster" in rel:
+        f, n = rel.split("#raster"); return base64.b64decode(SVG_RASTER.findall((ROOT/f).read_text(errors="replace"))[int(n)])
+    side = ROOT/(rel + ".b64")
+    return base64.b64decode(re.sub(r"\s", "", side.read_text())) if side.exists() else (ROOT/rel).read_bytes()
 
 def served_images():
     import hashlib, base64
@@ -236,18 +254,21 @@ def served_images():
             out[rel[:-4]] = hashlib.sha256(data).hexdigest()
         elif p.suffix.lower() in IMAGE_EXTS and not (ROOT/(rel + ".b64")).exists():
             out[rel] = hashlib.sha256(p.read_bytes()).hexdigest()
+        elif p.suffix.lower() == ".svg":
+            for i, b in enumerate(SVG_RASTER.findall(p.read_text(errors="replace"))):
+                try: out[f"{rel}#raster{i}"] = hashlib.sha256(base64.b64decode(b)).hexdigest()
+                except Exception: err(f"{rel}: embedded raster {i} is not valid base64")
     return out
 
 def _ocr_text(rel):
     """Reads one image's text with rapidocr-onnxruntime if it is installed (CI installs it); returns None if it is not."""
     try:
-        import base64, io
+        import io
         from PIL import Image
         import numpy as np
         from rapidocr_onnxruntime import RapidOCR
     except Exception: return None
-    side = ROOT/(rel + ".b64")
-    data = base64.b64decode(side.read_text()) if side.exists() else (ROOT/rel).read_bytes()
+    data = image_bytes(rel)
     res, _ = RapidOCR()(np.array(Image.open(io.BytesIO(data)).convert("RGB")))
     return " ".join(r[1] for r in (res or []))
 
@@ -260,7 +281,7 @@ def image_text():
     skip_p = tuple(redirected_previews())
     imgs = {k: v for k, v in served_images().items() if not k.startswith(skip_p)}; bad = unread = 0
     pats = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_BANS]
-    soft = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_WARN_PREVIEW]
+    hard = [(re.compile(rx), label) for rx, label in IMAGE_SQUASHED_ALWAYS_BLOCK]
     by_sha = {v.get("sha256"): v for v in man.values()}  # a post's images keep their text reading when _scheduled/ moves them to blog/
     for rel, sha in imgs.items():
         ent = by_sha.get(sha); text = ent.get("text", "") if ent else None
@@ -275,12 +296,62 @@ def image_text():
                 bad += 1
                 e = (lambda m: print("WARN", m)) if (rel.startswith("_scheduled/") and not IMAGE_SCHEDULED_BLOCKS) else err
                 e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
-        for pat, label in soft:
+        for pat, label in hard:
             if pat.search(squashed):
                 bad += 1
-                e = (lambda m: print("WARN", m)) if rel.startswith(("_scheduled/", "p/")) else err
-                e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
+                err(f"{rel}: retired claim inside the image ({label}); regenerate the image")
     print(f"check_seo image text: {len(imgs)} served images, {bad} with retired wording, {unread} not readable")
+
+# Dec 9, 2026 (Neon site review). Social share images must be raster: Facebook, LinkedIn and X do not render an .svg og:image.
+SOCIAL_IMG = re.compile(r'<meta\s+(?:property|name)="(og:image(?::url|:secure_url)?|twitter:image(?::src)?)"\s+content="([^"]+)"|<meta\s+content="([^"]+)"\s+(?:property|name)="(og:image|twitter:image)"', re.I)
+# Case study names must link to their case study, never to the homepage.
+CASE_LINK = re.compile(r'<a\s[^>]*href="(?:https://lsacommand\.com)?/"[^>]*>((?:(?!</a>).)*?Pool\s+Contractor\s+[ABC]\b(?:(?!</a>).)*?)</a>', re.I | re.S)
+YT_ID = re.compile(r'(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=)|youtu\.be/|i\.ytimg\.com/vi/)([A-Za-z0-9_-]{11})')
+
+def youtube_published(vid, cache):
+    """YouTube publish time for a video id, cached in scripts/youtube_publish_dates.json; None when it cannot be fetched."""
+    if vid in cache: return cache[vid]
+    try:
+        _, _, b = get(f"https://www.youtube.com/watch?v={vid}")
+        m = re.search(r'"publishDate":"([^"]+)"', b) or re.search(r'itemprop="datePublished" content="([^"]+)"', b)
+    except Exception: return None
+    if m and TZ_RE.match(m.group(1)): cache[vid] = m.group(1)
+    return cache.get(vid)
+
+def page_guards():
+    from datetime import datetime
+    skip_p = tuple(redirected_previews())
+    files = [p for p in ROOT.rglob("*.html") if not ({".git", "node_modules"} & set(p.parts)) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
+    cp = ROOT/"scripts/youtube_publish_dates.json"
+    try: cache = json.loads(cp.read_text())
+    except Exception: cache = {}
+    n0 = len(cache); hits = 0
+    for f in sorted(files):
+        rel = f.relative_to(ROOT).as_posix(); t = f.read_text(errors="replace")
+        live_page = not rel.startswith(("_scheduled/", "p/"))
+        for m in SOCIAL_IMG.finditer(t):
+            u = (m.group(2) or m.group(3) or "").split("?")[0]
+            if u.lower().endswith(".svg"):
+                hits += live_page
+                (err if live_page else (lambda x: print("WARN", x)))(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} social image is an SVG ({m.group(1) or m.group(4)} {u}); use a PNG or JPG")
+        for m in CASE_LINK.finditer(t):
+            hits += 1
+            err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} '{re.sub(r'<[^>]+>', '', m.group(1)).strip()[:60]}' links to the homepage; link it to its case study")
+        if "--offline" in sys.argv: continue
+        for b in re.finditer(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", t, re.S):
+            try: data = json.loads(b.group(1))
+            except Exception: continue
+            for n in _nodes(data):
+                if "VideoObject" not in _types(n) or not TZ_RE.match(str(n.get("uploadDate", ""))): continue
+                ids = {i for k in ("embedUrl", "contentUrl", "url", "thumbnailUrl") for v in (n.get(k) if isinstance(n.get(k), list) else [n.get(k)]) for i in YT_ID.findall(str(v or ""))}
+                for vid in ids:
+                    pub = youtube_published(vid, cache)
+                    if pub and datetime.fromisoformat(n["uploadDate"].replace("Z", "+00:00")) < datetime.fromisoformat(pub.replace("Z", "+00:00")):
+                        print("WARN", f"{rel}: VideoObject uploadDate {n['uploadDate']} is before the YouTube publish date {pub} (video {vid})")
+    if len(cache) != n0:
+        try: cp.write_text(json.dumps(dict(sorted(cache.items())), indent=0) + "\n")
+        except Exception: pass
+    print(f"check_seo page guards: {len(files)} pages, {hits} problems (live SVG social images, case study links to the homepage)")
 
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
@@ -311,5 +382,5 @@ def live(slugs):
 
 if __name__ == "__main__":
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims(); image_text()
+    else: repo(); structured_data(); retired_claims(); image_text(); page_guards()
     sys.exit(1 if errs else 0)
