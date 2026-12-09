@@ -409,6 +409,43 @@ def page_guards():
         except Exception: pass
     print(f"check_seo page guards: {len(files)} pages, {hits} problems (live SVG social images, case study links to the homepage)")
 
+# Every post ships with its YouTube video (Ryan's rule). On Dec 9, 2026 the Jan 21 electrician post and two others were scheduled
+# with no video and nothing would have stopped them. A schedule.json entry that is not held (no "hold" key, publish_at before
+# 2099, no hold marker in its HTML) must embed a real YouTube video: a youtube(-nocookie).com/embed or watch?v= URL, a youtu.be
+# link, or data-video-id / data-youtube-id with an 11-character id. VIDEO_ID_PENDING never counts as a video.
+VIDEO_HOLD_MARKERS = ("VIDEO_ID_PENDING", "CREDIT_DOLLARS_PENDING", "[CREDIT_DOLLARS", "CREDIT_CPL_PENDING", "[CREDIT_CPL_", "[CREDIT_PERBIZ_", "CAP_SPLIT_PENDING")
+YT_EMBED = re.compile(r'(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=)|youtu\.be/|data-(?:video|youtube)-id=")([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])')
+def has_youtube(html): return any("PENDING" not in v for v in YT_EMBED.findall(html))
+def entry_held(it, html): return bool(it.get("hold")) or str(it.get("publish_at", "")) >= "2099" or any(m in html for m in VIDEO_HOLD_MARKERS)
+def scheduled_videos():
+    sp = ROOT/"_scheduled/schedule.json"
+    items = json.loads(sp.read_text()) if sp.exists() else []
+    bad = 0
+    for it in items:
+        f = ROOT/it.get("from", "")/"index.html"
+        html = f.read_text(errors="replace") if f.exists() else ""
+        if entry_held(it, html) or has_youtube(html): continue
+        bad += 1
+        err(f"{it.get('from')} (publish_at {it.get('publish_at')}) has no YouTube embed or data-youtube-id and is not held; add its video or set a hold key")
+    print(f"check_seo scheduled videos: {len(items)} entries, {bad} problems (non-held posts with no YouTube video)")
+def video_selftest():
+    """Cases are written out by hand: (entry, html, should fail)."""
+    emb = '<div class="yt-facade" data-video-id="FO4wQLv96C0"></div>'
+    cases = [({"publish_at": "2027-01-21T11:30:00-05:00"}, "<p>No video here.</p>", True),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<a href="https://www.youtube.com/watch?v=PENDING_ABC">Watch</a>', True),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, emb, False),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<iframe src="https://www.youtube-nocookie.com/embed/U78Vq9k--A4"></iframe>', False),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<div data-youtube-id="WX46HG8oaD8"></div>', False),
+             ({"publish_at": "2027-01-21T11:30:00-05:00", "hold": "HELD until the video exists"}, "<p>No video here.</p>", False),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<div class="yt-facade" data-video-id="VIDEO_ID_PENDING"></div>', False),
+             ({"publish_at": "2099-12-31T11:30:00-05:00"}, "<p>No video here.</p>", False),
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<img src="/blog/x/x-video-thumbnail.webp" alt="video">', True)]
+    out = []
+    for it, html, should_fail in cases:
+        fails = not (entry_held(it, html) or has_youtube(html))
+        if fails != should_fail: out.append(f"video check {html[:50]!r} {it}: expected {'fail' if should_fail else 'pass'}")
+    return out
+
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
     return r.status, dict((k.lower(), v) for k, v in r.headers.items()), r.read().decode("utf-8", "replace")
@@ -449,6 +486,7 @@ def selftest():
     hit = lambda t: any(not (lab.startswith("made-up timeout") and charge_rule_20s(t, m)) for p, lab in pats for m in p.finditer(t))
     bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
     bad += image_selftest()
+    bad += video_selftest()
     print("check_seo selftest:", "ok" if not bad else "FAILED: " + "; ".join(bad)); sys.exit(1 if bad else 0)
 
 def image_selftest():
@@ -480,5 +518,5 @@ def image_selftest():
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims(); image_text(); page_guards()
+    else: repo(); structured_data(); retired_claims(); image_text(); page_guards(); scheduled_videos()
     sys.exit(1 if errs else 0)

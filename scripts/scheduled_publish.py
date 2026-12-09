@@ -32,6 +32,9 @@ for it in items:
     due = datetime.fromisoformat(it["publish_at"])
     src, dst = ROOT/it["from"], ROOT/it["to"]
     if due > NOW: keep.append(it); continue
+    # Dec 9, 2026: a "hold" key now holds the post by itself. Before this, only a hold marker in the HTML held a post,
+    # so a post with a hold key but no marker (electrician, Jan 21) would still have published without its video.
+    if it.get("hold"): print("HELD (hold key)", it["from"]); keep.append(it); continue
     if not src.exists(): print("MISSING", it["from"]); keep.append(it); continue
     html = (src/"index.html").read_text()
     marker = next((m for m in HOLD_MARKERS if m in html), None)
