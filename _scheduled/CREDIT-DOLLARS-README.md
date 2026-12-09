@@ -24,6 +24,12 @@ Dec 8, 2026: the data team's 10:02 AM email covers credit requests only (13,967 
 The data team must confirm: (a) the total dollars, (b) that it is the sum for the 1,570 approved credit requests only (no automatic credits), (c) the same 365 days ending Dec 8, 2026.
 If automatic credits are included, change `--definition` and edit the lede and first key figure ("on approved credit requests") by hand.
 
+The script also renders the share image. It always needs Pillow (`pip install pillow`, whichever renderer is used) plus one SVG renderer: Google Chrome or Chromium on the PATH (used first), `rsvg-convert`, or `cairosvg` (`pip install cairosvg`). After the dollar fill it turns the filled `google-local-services-ads-credit-approval-rate-og.svg` into a 1200x630 PNG
+(headless Chrome, then rsvg-convert, then cairosvg), writes it as `google-local-services-ads-credit-approval-rate-og.png.b64` (the sidecar `decode-b64.mjs` decodes at build),
+points `og:image`, `twitter:image` and the schema image at the `.png`, and removes the `-og.svg`. It does this for the scheduled post and the `/p/` preview, so the post passes the
+rule that a live page's social image must be a raster file (Facebook, LinkedIn and X do not render an SVG share image). To look at the PNG, decode the sidecar: `base64 -d _scheduled/google-local-services-ads-credit-approval-rate/google-local-services-ads-credit-approval-rate-og.png.b64 > /tmp/og.png` and open `/tmp/og.png`; this `_scheduled/` sidecar is the publishing artifact to inspect (the script writes the same file for any preview copy it finds) (macOS: `base64 -D -i "_scheduled/google-local-services-ads-credit-approval-rate/google-local-services-ads-credit-approval-rate-og.png.b64" -o /tmp/og.png`). Then refresh the image text record
+(`/tmp/ocrenv/bin/python scripts/ocr_images.py`, setup is in that script's header), open the PNG once to confirm the dollar figure fits on the line, and run `python3 scripts/check_seo.py`.
+
 ## 2. Per-business dollars (CREDIT_CPL_PENDING)
 
 The owner wants the study to lead with what an average business in each trade gets back in a year:
