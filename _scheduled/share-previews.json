@@ -28,9 +28,9 @@
     "token": "en2MzkytGX8wiqT7NM_Ov8JM",
     "path": "/p/en2MzkytGX8wiqT7NM_Ov8JM/white-label-lsa-audit/",
     "live": "/blog/white-label-lsa-competitor-audit/",
-    "publish_at": "2027-02-01T11:30:00-05:00",
-    "publish_date": "Monday, February 1, 2027",
-    "status": "proposed, not scheduled; awaiting approval. Preview folder keeps the old slug; live slug will be white-label-lsa-competitor-audit"
+    "publish_at": "2027-02-04T11:30:00-05:00",
+    "publish_date": "Thursday, February 4, 2027",
+    "status": "proposed for Thu Feb 4, 2027 (moved from Mon Feb 1 on Dec 9, 2026), not scheduled; awaiting approval. Preview folder keeps the old slug; live slug will be white-label-lsa-competitor-audit"
   },
   {
     "slug": "google-lsa-weekly-lead-summary",
@@ -58,5 +58,23 @@
     "publish_at": null,
     "publish_date": null,
     "status": "proposed, not scheduled; placeholder preview for the LSA Command updates newsletter home. Not live, not in the sitemap. Needs Ryan's approval before any live /updates/ page."
+  },
+  {
+    "slug": "google-ads-ad-schedule-business-profile-call-hours",
+    "token": "C69-eXHERpmLJ3HBqTwSFMIS",
+    "path": "/p/C69-eXHERpmLJ3HBqTwSFMIS/google-ads-ad-schedule-business-profile-call-hours/",
+    "live": "/blog/google-ads-ad-schedule-business-profile-call-hours/",
+    "publish_at": "2027-01-25T11:30:00-05:00",
+    "publish_date": "Monday, January 25, 2027",
+    "status": "scheduled with hold until its YouTube video ID arrives"
+  },
+  {
+    "slug": "after-hours-call-answering-local-services-ads",
+    "token": "yqVDWQtXFGD7-2eBV_W_nVIy",
+    "path": "/p/yqVDWQtXFGD7-2eBV_W_nVIy/after-hours-call-answering-local-services-ads/",
+    "live": "/blog/after-hours-call-answering-local-services-ads/",
+    "publish_at": "2027-02-01T11:30:00-05:00",
+    "publish_date": "Monday, February 1, 2027",
+    "status": "scheduled with hold until its YouTube video ID arrives"
   }
 ]
