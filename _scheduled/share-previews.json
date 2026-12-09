@@ -31,5 +31,14 @@
     "publish_at": "2027-01-28T11:30:00-05:00",
     "publish_date": "Thursday, January 28, 2027",
     "status": "proposed, not scheduled; awaiting approval. Preview folder keeps the old slug; live slug will be white-label-lsa-competitor-audit"
+  },
+  {
+    "slug": "google-lsa-weekly-lead-summary",
+    "token": "8O5zM5cXUcJNSTSfzeQwDH57",
+    "path": "/p/8O5zM5cXUcJNSTSfzeQwDH57/google-lsa-weekly-lead-summary/",
+    "live": "/blog/google-lsa-weekly-lead-summary/",
+    "publish_at": "2027-01-18T11:30:00-05:00",
+    "publish_date": "Monday, January 18, 2027",
+    "status": "proposed, not scheduled; awaiting approval. Calendar: Jan 18 is currently reserved for the plumbing post in schedule.json (see README)"
   }
 ]
