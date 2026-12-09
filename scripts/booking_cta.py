@@ -18,8 +18,8 @@ What it does
        sticky dismissible bottom bar (shown by lsa-tracking.js after the top CTA scrolls away)
      Posts that already carry a hand-written CTA for a slot (article-start-book / article-mid-book /
      article-footer-book) keep it; the script only tags it with data-cta-position.
-     The Black Friday line sits inside <!-- BLACK-FRIDAY-OFFER START ... --> / <!-- BLACK-FRIDAY-OFFER END -->
-     and is only added to posts that do not already have a Black Friday block.
+     The year-end agency offer line sits inside <!-- BLACK-FRIDAY-OFFER START ... --> / <!-- BLACK-FRIDAY-OFFER END -->
+     and is only added to posts that do not already have a year-end offer block.
 """
 import html, json, re, sys
 from pathlib import Path
@@ -36,7 +36,7 @@ PROOF = ("Across three pool contractor accounts, leads answered within 30 second
 PROOF_SHORT = ("From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, "
                "December 2025 to April 2026 (<a href=\"/case-studies/\">case studies</a>).")
 BF = ("<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
-      "<p class=\"book-cta-offer\"><strong>Black Friday offer:</strong> get 5 client locations live on LSA Command "
+      "<p class=\"book-cta-offer\"><strong>Year-end agency offer:</strong> get 5 client locations live on LSA Command "
       "by December 15, 2026, and the first month is free on every location you add before December 15.</p>\n"
       "<!-- BLACK-FRIDAY-OFFER END -->\n")
 
@@ -102,8 +102,8 @@ def sticky_block(slug):
             '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar">'
             '<p class="book-sticky-text"><strong>100% of your clients\' Google LSA calls answered within 30 seconds.</strong> '
             "\n<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
-            '<span class="book-sticky-offer">Black Friday: get 5 client locations live by December 15, 2026, and the first month is free on every location you add before then.</span>'
-            '<span class="book-sticky-offer-short">Black Friday: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
+            '<span class="book-sticky-offer">Year-end agency offer: get 5 client locations live by December 15, 2026, and the first month is free on every location you add before then.</span>'
+            '<span class="book-sticky-offer-short">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
             "\n<!-- BLACK-FRIDAY-OFFER END -->\n"
             '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
             + link(slug, "sticky", "Book my walkthrough") +
@@ -190,7 +190,7 @@ def apply_post(t, slug):
             if len(usable) >= 3:
                 at = usable[max(2, (len(usable) + 1) // 2)] if len(usable) > 2 else None
         if at is not None:
-            # Never land inside a Black Friday block.
+            # Never land inside a year-end offer block.
             bfs = t.rfind("BLACK-FRIDAY-OFFER START", 0, at)
             if bfs != -1 and t.rfind("BLACK-FRIDAY-OFFER END", 0, at) < bfs:
                 at = t.find("\n", t.find("BLACK-FRIDAY-OFFER END", at)) + 1
