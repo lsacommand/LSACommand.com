@@ -180,6 +180,13 @@ RETIRED_CLAIMS = [
     (r"(?<!\bin\s)\bunder[\s-]30[\s-]seconds?\b(?!\s+(?:to|of)\b)|\bunder[\s-]?30\s?s\b|\banswered\s+(?:in\s+)?under\s+30\b|\bsub[\s-]30\b|(?:&lt;|<)\s?30\s?s(?:ec(?:ond)?s?)?\b", "under 30 seconds (write within 30 seconds)"),
     # The product is LSA Command, not "the bot".
     (r"\b(?:the|our)\s+(?:LSA\s+Command\s+)?bot\b|\bLSA\s+Command\s+bot\b", "bot wording (say LSA Command)"),
+    # Ryan, Dec 9, 2026, 3:05 PM ET ("Yes to all"): review replies are not a feature; spam screening stays off the site
+    # (Google's own credit wording such as "spam or duplicate contacts" is fine); the uncited "20 to 30 percent of calls missed"
+    # line is reworded; GoHighLevel is the only integration example, so other tools in the old mockup must not come back.
+    (r"\breview[\s-]+repl(?:y|ies)\b|\brepl(?:y|ies)\s+to\s+(?:the\s+client(?:'s|’s)\s+)?reviews\b|\bAI[\s-]+generated\s+review\s+responses\b|\bAI[\s-]+generated\s+responses\s+to\s+reviews\b|\breviews\s+with\s+AI[\s-]+generated\b", "review replies (not a feature, Dec 9, 2026)"),
+    (r"\bspam[\s-]+screening\b|\bscreens?\s+(?:out\s+)?spam\b|\bspam\s+(?:is|gets)\s+(?:filtered|screened)\b|\bspam[\s-]+filter(?:s|ing)?\b|\b(?:LSA\s+Command|we|the\s+AI)\s+(?:also\s+)?(?:filters?|screens?|blocks?)\s+(?:out\s+)?spam\b", "spam screening (not a feature, Dec 9, 2026)"),
+    (r"\b20\s+to\s+30\s+percent\s+of\s+(?:LSA\s+)?calls\b", "uncited 20 to 30 percent of calls missed"),
+    (r"\bcalendly\b|\bcallrail\b|\bdialpad\b", "integration other than GoHighLevel"),
 ]
 DISPUTE_TARGETS = ("/blog/how-to-dispute-google-lsa-leads/", "/blog/lsa-lead-disputes-agencies/", "/tools/lsa-lead-dispute-helper/")
 DISPUTE_OWN = ("blog/how-to-dispute-google-lsa-leads", "blog/lsa-lead-disputes-agencies", "tools/lsa-lead-dispute-helper")
@@ -266,7 +273,11 @@ IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
     (r"thebot(?!tom|tle|h)|commandbot|botreads|botwrote|botfills|bythebot", "bot wording (say LSA Command)"),
     (r"monthlyperfor|monthly(?:lead)?(?:summary|report)|daily(?:ai)?(?:lead)?(?:report|summary)", "daily or monthly summary or report (retired)"),
     (r"autorequestreviews|requestreviewsauto|reviewrequests?after|localwritereview|pastethisreview", "review requests (retired)"),
-    (r"disputehelper|disputesfiled|filedispute", "dispute help (retired)")]
+    (r"disputehelper|disputesfiled|filedispute", "dispute help (retired)"),
+    # Added Dec 9, 2026, 3:05 PM ET (Ryan, "Yes to all"). Google's credit wording "spamorduplicatecontacts" stays allowed.
+    (r"reviewrepl|repliesto(?:the)?(?:clients)?reviews|reviewswithaigenerated|aigeneratedreviewrespons", "review replies (not a feature)"),
+    (r"spamscreen|screensspam|screenspam|spamisfiltered|spamgetsfiltered|spamfilter|lsacommandfiltersspam|wefilterspam|blocksspam|screens?outspam|filters?outspam|blocks?outspam", "spam screening (not a feature)"),
+    (r"calendly|callrail|dialpad", "integration other than GoHighLevel")]
 # SVGs can carry a raster (data:image/...;base64) whose text no text scan sees; on Dec 9, 2026 fifteen served SVGs still showed
 # "Robocalls blocked" that way. Each embedded raster is a served image named "<file>.svg#raster<n>".
 SVG_RASTER = re.compile(r'href="data:image/(?:webp|png|jpe?g);base64,([^"]+)"')
