@@ -9,6 +9,21 @@
 "ocr": "1x+2x",
 "text": "Afterhourscall answering Every call the business missed Tag on the lead Dashboard card Rescued·Afterhours Rescuedcalls,last4weeks Busy Noanswer Afterhours Booked Example data. LsA Command for agencies || Afterhourscall answering Every call the business missed Tag on the lead Dashboard card Rescued calls,last 4 weeks Rescued·Afterhours No answer Busy After hours Booked Example data. LsA Command for agencies"
 },
+"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-flowchart.png": {
+"sha256": "ecec35a046bc00462de02224922600c76f77afecc143c9a82a8f0d2cd94fb935",
+"ocr": "1x-large",
+"text": "Business registration check and Google LSA migration Two separate tracks: the verification check and the migration TRACK A:THE BUSINESS REGISTRATION CHECK The email arrives: \"Business registration check\" A1 The reported example says the check was successful Check the status in Google Ads A2 Primary Display Status panel: serving health Advertiser Verification: open tasks and check statuses A3a A3b Passed or approved Failed or not started No registration proof Use an organization payments to upload. profile. Upload registration proof or a DBA document. If Pending, wait for review. Finish the other checks that apply A4 Representative affiliation, plus licenses where required Separate event: Google has not tied the email to a migration Track B starts only when Google sends its ownmigration notice TRACK B: THE GOOGLE LSA MIGRATION Migration notice: a separate email B1 Google says it comes 14 days before Save your historical reports before the move Migration day Settings move over to Google Ads B2 Historical average weekly budget divided by 7 becomes the daily average Run the post-move checklist Status, name mismatch, budget, bidding, B3 lead types, Business Profile, then the Leads page and notifications Running on pay-per-lead Performance Max B4 Google says allow up to two weeks to ramp back up Illustrative process based on Google's help pages as of December 10, 2026, not a screenshot. Isacommand.com"
+},
+"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-og.png": {
+"sha256": "6f6763a5ecc22769d7966bd9ed73406998036f89044aec265421e5e3cd6da6fc",
+"ocr": "1x+2x",
+"text": "LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds. || LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds."
+},
+"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-video-thumbnail.webp": {
+"sha256": "d609a1da9477760865959c300754c5d89811eef72cc02750abe92791e1d27813",
+"ocr": "1x+2x",
+"text": "LSACommand Business registration checkemail? GoogleLSAmigration checklistforagencies Example data.Nota screenshot of any account. || LsACommand Business registration check email? GoogleLSAmigration checklistforagencies Example data. Not a screenshot of any account"
+},
 "_scheduled/download-local-services-ads-historical-reports/blog-download-local-services-ads-historical-reports.png": {
 "sha256": "e6eea57c20e98ac795dbbbd33b619d2f1be9b01e8a60efcfa1f5826ce6a5d343",
 "ocr": "1x+2x",
@@ -1583,6 +1598,21 @@
 "sha256": "f297805fd94ed317410b398fbc670b5b1aa22d2f097e771c41a3ba8120fd1ba8",
 "ocr": "1x+2x",
 "text": "LSA COMMAND UPDATES What's new LSA Command Product updates for agencies managing Google Local Services Ads New features Improvements Fixes Isacommand.com || LSA COMMAND UPDATES What's new in LSA Command Product updates for agencies managing Google Local Services Ads New features Improvements Fixes Isacommand.com"
+},
+"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-flowchart.png": {
+"sha256": "ecec35a046bc00462de02224922600c76f77afecc143c9a82a8f0d2cd94fb935",
+"ocr": "1x-large",
+"text": "Business registration check and Google LSA migration Two separate tracks: the verification check and the migration TRACK A:THE BUSINESS REGISTRATION CHECK The email arrives: \"Business registration check\" A1 The reported example says the check was successful Check the status in Google Ads A2 Primary Display Status panel: serving health Advertiser Verification: open tasks and check statuses A3a A3b Passed or approved Failed or not started No registration proof Use an organization payments to upload. profile. Upload registration proof or a DBA document. If Pending, wait for review. Finish the other checks that apply A4 Representative affiliation, plus licenses where required Separate event: Google has not tied the email to a migration Track B starts only when Google sends its ownmigration notice TRACK B: THE GOOGLE LSA MIGRATION Migration notice: a separate email B1 Google says it comes 14 days before Save your historical reports before the move Migration day Settings move over to Google Ads B2 Historical average weekly budget divided by 7 becomes the daily average Run the post-move checklist Status, name mismatch, budget, bidding, B3 lead types, Business Profile, then the Leads page and notifications Running on pay-per-lead Performance Max B4 Google says allow up to two weeks to ramp back up Illustrative process based on Google's help pages as of December 10, 2026, not a screenshot. Isacommand.com"
+},
+"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-og.png": {
+"sha256": "6f6763a5ecc22769d7966bd9ed73406998036f89044aec265421e5e3cd6da6fc",
+"ocr": "1x+2x",
+"text": "LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds. || LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds."
+},
+"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-video-thumbnail.webp": {
+"sha256": "d609a1da9477760865959c300754c5d89811eef72cc02750abe92791e1d27813",
+"ocr": "1x+2x",
+"text": "LSACommand Business registration checkemail? GoogleLSAmigration checklistforagencies Example data.Nota screenshot of any account. || LsACommand Business registration check email? GoogleLSAmigration checklistforagencies Example data. Not a screenshot of any account"
 },
 "p/en2MzkytGX8wiqT7NM_Ov8JM/white-label-lsa-audit/white-label-lsa-competitor-audit-og.png": {
 "sha256": "0123051b593b2ab9629a307665a7c8cab36e2d489559fbf078629fa62dae04f3",

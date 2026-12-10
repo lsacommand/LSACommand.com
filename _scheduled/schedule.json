@@ -228,6 +228,15 @@
     "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Mon Feb 8, 2027 11:30 AM ET (moved from Jan 25 on Dec 9, 2026 so the schedule match post can take Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
   },
   {
+    "publish_at": "2027-02-11T11:30:00-05:00",
+    "from": "_scheduled/business-registration-check-google-lsa-migration",
+    "to": "blog/business-registration-check-google-lsa-migration",
+    "sitemap": "/blog/business-registration-check-google-lsa-migration/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/business-registration-check-google-lsa-migration/\">Got a Business Registration Check Email From Google? Your Google LSA Migration Checklist</a></h3><p>Got a business registration check email from Google? What it means, what Google says the check asks for, and a checklist for each client account before and after a Google LSA migration.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> \u00b7 8 min read</p></article>",
+    "hold": true,
+    "note": "HELD until the matching YouTube video exists (every post ships with its video). Proposed slot Thu Feb 11, 2027 11:30 AM ET, the next open Mon or Thu slot after Feb 8 (Feb 4 is the white-label proposal); drafted Dec 10, 2026 from Ryan's approved topic. Time sensitive: the report it cites is dated Dec 9, 2026, so ask Ryan whether to move it earlier. To release: add the YouTube embed (yt-facade with data-video-id, noscript link and VideoObject), confirm the byline and card dates, then remove the hold key."
+  },
+  {
     "publish_at": "2099-12-31T11:30:00-05:00",
     "from": "_scheduled/lsa-lead-rating",
     "to": "blog/lsa-lead-rating",
