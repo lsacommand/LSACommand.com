@@ -202,7 +202,14 @@
     "to": "blog/lsa-marketing-for-plumbing-companies",
     "sitemap": "/blog/lsa-marketing-for-plumbing-companies/",
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA Marketing for Plumbing Companies: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for plumbers before frozen pipe season, with sources.</p><p class=\"card-meta\"><time datetime=\"2027-01-28\">January 28, 2027</time> \u00b7 8 min read</p></article>",
-    "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 9, 2026). Nominal slot Thu Jan 28, 2027 11:30 AM ET. No video is planned yet. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject, confirm the byline and card dates, then remove this key."
+    "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 9, 2026). Nominal slot Thu Jan 28, 2027 11:30 AM ET. No video is planned yet. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject, confirm the byline and card dates, then remove this key.",
+    "patches": [
+      {
+        "file": "industries/plumbers/index.html",
+        "find": "<p>Managing more than one trade? See",
+        "replace": "<p>For the reasons behind each step, see our <a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA marketing for plumbing companies</a> checklist.</p>\n          <p>Managing more than one trade? See"
+      }
+    ]
   },
   {
     "publish_at": "2027-02-01T11:30:00-05:00",
