@@ -76,5 +76,14 @@
     "publish_at": "2027-02-01T11:30:00-05:00",
     "publish_date": "Monday, February 1, 2027",
     "status": "scheduled with hold until its YouTube video ID arrives"
+  },
+  {
+    "slug": "business-registration-check-google-lsa-migration",
+    "token": "WPrOdQVzwngXF-NIYmQdJ4mW",
+    "path": "/p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/",
+    "live": "/blog/business-registration-check-google-lsa-migration/",
+    "publish_at": "2027-02-11T11:30:00-05:00",
+    "publish_date": "Thursday, February 11, 2027",
+    "status": "proposed for Thu Feb 11, 2027 with hold until its YouTube video ID arrives; not scheduled for release; awaiting Ryan's approval of the draft"
   }
 ]
