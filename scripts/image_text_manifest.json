@@ -99,6 +99,21 @@
 "ocr": "1x+2x",
 "text": "Ad scheduleinGoogleAds Do your hours match? Ad schedule Profile hours Different Example data.LsA Command for agencies || AdscheduleinGoogleAds Do your hours match? Profile hours Ad schedule Different Example data. LsA Command for agencies"
 },
+"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.png": {
+"sha256": "1a484911b28b1faf77e8ebd1e50c8ea28b607f741bab27ea7ae37ca4eb847168",
+"ocr": "1x-large",
+"text": "Google Ads call tracking bug and the Google forwarding number gap What broke, what to audit, and an independent call record TRACK 1: HOW GOOGLE ADS CALL TRACKING SHOULD WORK A caller taps Call on an ad or Business Profile 1a Call reporting is on for the account A Google forwarding number tracks the call 1b It routes the call to the business line Google keeps its record of the call 1C Call details report, Calls from ads conversion, and the conversions bidding learns from TRACK 2: WHAT THE REPORTED BUG DID Some calls skipped the forwarding number Location-based ads, including Business Profile calls 2a reached from them Reported July to December 2026, reportedly fixed The call still reached a business number 2b But Google's record is missing: no Call details, no ad or keyword, no Calls from ads conversion Bidding could not learn from those calls 2c History reportedly cannot be restored Local Services Ads: not named as affected by any source Their number is a Google forwarding number too, so run the same weekly check TRACK 3: THE AUDIT Count calls weekly from July 1, 2026 3a Your own call log against Google's Call details or the Local Services Ads lead inbox Check the settings 3b Call reporting on, Calls from ads is primary, Business Profile linked with call history List bidding exposure and note the window 3c Compare before changing any targets The call reaches the business line 4a Caller ID is captured 100% of calls answered within 30 seconds 4b Al call answering, 24/7 Transcript, notes and notifications 4c A note on the lead in Google LSA A call log to hold against Google's numbers Isacommand.com"
+},
+"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png": {
+"sha256": "4239a52fcd32dc8e6989cf5fced2ad158766ed5ff8ac85b67d242b2ff89dc0c8",
+"ocr": "1x+2x",
+"text": "LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 1o0% of calls answered within 30 seconds. || LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 100% of calls answered within 30 seconds."
+},
+"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp": {
+"sha256": "792b160afb127f230c7788db745b549eb7e1c81bf07298d9a5c1b9b7570c710a",
+"ocr": "1x+2x",
+"text": "LSACommand Google Ads call Your call log tracking bug Skipped Googleforwarding number:callsmissing Google report fromreports Exampledata.Nota screenshotof anyaccount || LSACommand Google Ads call Your call log tracking bug SkippedGoogleforwarding number:callsmissing Googlereport from reports Example data. Not a screenshot of any account"
+},
 "_scheduled/google-local-services-ads-pay-per-lead/blog-google-local-services-ads-pay-per-lead.png": {
 "sha256": "42ce62de2645900cf09cce1991ea70e0e5287bc7c85bb5d0fd450175b50b304f",
 "ocr": "1x+2x",
@@ -1593,6 +1608,21 @@
 "sha256": "5c7ff43a3b9ceeb3e304355ff05f555934371b56cef7af6b85f6e00eae11ce44",
 "ocr": "1x+2x",
 "text": "Rate thislead:automated evaluation OLDWAY Leads Manualdisputes SampleCustomer SC Inreview Ratethislead Phonecall. (...) ...- No longersupported Automatedevaluation Done Source:Go0gleAdsHelp17326057 Google reviews the lead.No manual dispute form. Inmostcases,within30days Job type not serviced No longer credited Source:GoogleLocalServicesHelp15100654 || Ratethislead:automated evaluation Leads OLD WAY Manual disputes SampleCustomer Inreview Ratethislead Phone call . (...) ...-.... No longersupported Automated evaluation Done Source:GoogleAdsHelp17326057 Google reviews the lead. No manual dispute form. Inmostcases,within30days Job typenot serviced Nolongercredited Source:Google LocalServices Help 15100654"
+},
+"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.png": {
+"sha256": "1a484911b28b1faf77e8ebd1e50c8ea28b607f741bab27ea7ae37ca4eb847168",
+"ocr": "1x-large",
+"text": "Google Ads call tracking bug and the Google forwarding number gap What broke, what to audit, and an independent call record TRACK 1: HOW GOOGLE ADS CALL TRACKING SHOULD WORK A caller taps Call on an ad or Business Profile 1a Call reporting is on for the account A Google forwarding number tracks the call 1b It routes the call to the business line Google keeps its record of the call 1C Call details report, Calls from ads conversion, and the conversions bidding learns from TRACK 2: WHAT THE REPORTED BUG DID Some calls skipped the forwarding number Location-based ads, including Business Profile calls 2a reached from them Reported July to December 2026, reportedly fixed The call still reached a business number 2b But Google's record is missing: no Call details, no ad or keyword, no Calls from ads conversion Bidding could not learn from those calls 2c History reportedly cannot be restored Local Services Ads: not named as affected by any source Their number is a Google forwarding number too, so run the same weekly check TRACK 3: THE AUDIT Count calls weekly from July 1, 2026 3a Your own call log against Google's Call details or the Local Services Ads lead inbox Check the settings 3b Call reporting on, Calls from ads is primary, Business Profile linked with call history List bidding exposure and note the window 3c Compare before changing any targets The call reaches the business line 4a Caller ID is captured 100% of calls answered within 30 seconds 4b Al call answering, 24/7 Transcript, notes and notifications 4c A note on the lead in Google LSA A call log to hold against Google's numbers Isacommand.com"
+},
+"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png": {
+"sha256": "4239a52fcd32dc8e6989cf5fced2ad158766ed5ff8ac85b67d242b2ff89dc0c8",
+"ocr": "1x+2x",
+"text": "LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 1o0% of calls answered within 30 seconds. || LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 100% of calls answered within 30 seconds."
+},
+"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp": {
+"sha256": "792b160afb127f230c7788db745b549eb7e1c81bf07298d9a5c1b9b7570c710a",
+"ocr": "1x+2x",
+"text": "LSACommand Google Ads call Your call log tracking bug Skipped Googleforwarding number:callsmissing Google report fromreports Exampledata.Nota screenshotof anyaccount || LSACommand Google Ads call Your call log tracking bug SkippedGoogleforwarding number:callsmissing Googlereport from reports Example data. Not a screenshot of any account"
 },
 "p/TYrget09wRpWvB0SM22ebDR4/updates/lsa-command-updates-header-og.png": {
 "sha256": "f297805fd94ed317410b398fbc670b5b1aa22d2f097e771c41a3ba8120fd1ba8",
