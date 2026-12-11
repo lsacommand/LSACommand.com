@@ -27,7 +27,7 @@
 <rect x="150" y="1030" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
 <circle cx="230" cy="1105.0" r="40" fill="#00AFC6"/><text x="230" y="1119.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">5</text>
 <text x="300" y="1092" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">One tap callback</text>
-<text x="300" y="1138" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Including the extension Google assigns on message leads</text>
+<text x="300" y="1138" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Tap to call the customer back without dialing an extension</text>
 <path d="M600 1186 L600 1226" stroke="#F2A900" stroke-width="6"/><path d="M584 1218 L600 1236 L616 1218 Z" fill="#F2A900"/>
 <rect x="150" y="1240" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
 <circle cx="230" cy="1315.0" r="40" fill="#00AFC6"/><text x="230" y="1329.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">6</text>
