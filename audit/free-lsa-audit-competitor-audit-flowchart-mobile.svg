@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1590" width="600" height="1590" role="img" aria-labelledby="t d">
+<title id="t">Free LSA audit flowchart: Competitor Audit, then the Missed Lead Audit</title>
+<desc id="d">How the free LSA audit works. Step 1: enter your name, work email and the business, picked from Google or added by hand. Step 2: the Competitor Audit runs while you keep the page open. Step 3: results show on screen in about 2 minutes and a copy is emailed: rank for the main keyword, the competitors that show next to the business, how the profile compares, and recommendations. Then you decide: want the calls and messages? Step 4: the optional Missed Lead Audit, with Google sign-in, shows calls answered within 30 seconds, calls not answered, message reply time and an estimate of what missed leads cost. Rather talk first? Book a walkthrough with the LSA Command team.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#007b8d"/></marker>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052536"/><stop offset="1" stop-color="#0a3a52"/></linearGradient>
+</defs>
+<rect width="600" height="1590" rx="28" fill="#f4fbfd"/>
+
+<text x="300" y="56" text-anchor="middle" font-family="Outfit,Inter,Arial,sans-serif" font-size="30" font-weight="800" fill="#052536">How the free LSA audit works</text>
+<text x="300" y="88" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="17" fill="#365362">Competitor Audit, then the Missed Lead Audit</text>
+<g font-family="Inter,Arial,sans-serif">
+<g transform="translate(100,120)">
+<rect width="400" height="226" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="38" cy="40" r="21" fill="#04d9eb"/><text x="38" y="48" text-anchor="middle" font-size="21" font-weight="800" fill="#052536">1</text>
+<text x="20" y="98" font-size="21" font-weight="800" fill="#052536">Enter the details</text>
+<text x="20" y="128" font-size="16" fill="#365362">Your name, work email</text>
+<text x="20" y="152" font-size="16" fill="#365362">and the business: pick</text>
+<text x="20" y="176" font-size="16" fill="#365362">it from Google or add</text>
+<text x="20" y="200" font-size="16" fill="#365362">it by hand.</text>
+</g>
+<path d="M300 352L300 380" stroke="#007b8d" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<g transform="translate(100,386)">
+<rect width="400" height="226" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="38" cy="40" r="21" fill="#04d9eb"/><text x="38" y="48" text-anchor="middle" font-size="21" font-weight="800" fill="#052536">2</text>
+<text x="20" y="98" font-size="21" font-weight="800" fill="#052536">The audit runs</text>
+<text x="20" y="128" font-size="16" fill="#365362">Keep the page open</text>
+<text x="20" y="152" font-size="16" fill="#365362">while it checks the</text>
+<text x="20" y="176" font-size="16" fill="#365362">business against the</text>
+<text x="20" y="200" font-size="16" fill="#365362">ones next to it.</text>
+</g>
+<path d="M300 618L300 646" stroke="#007b8d" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<g transform="translate(100,652)">
+<rect width="400" height="226" rx="20" fill="url(#g)"/>
+<circle cx="38" cy="40" r="21" fill="#04d9eb"/><text x="38" y="48" text-anchor="middle" font-size="21" font-weight="800" fill="#052536">3</text>
+<text x="20" y="98" font-size="21" font-weight="800" fill="#fff">Results on screen</text>
+<text x="20" y="128" font-size="16" fill="#cdeff5">In about 2 minutes,</text>
+<text x="20" y="152" font-size="16" fill="#cdeff5">plus an email copy.</text>
+<text x="20" y="176" font-size="16" fill="#cdeff5">Rank, competitors,</text>
+<text x="20" y="200" font-size="16" fill="#cdeff5">profile, recommendations.</text>
+</g>
+<text x="300" y="908" text-anchor="middle" font-size="16" font-weight="700" fill="#007b8d">Want the calls and messages?</text>
+<path d="M300 918L300 946" stroke="#007b8d" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<g transform="translate(100,952)">
+<rect width="400" height="226" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<circle cx="38" cy="40" r="21" fill="#04d9eb"/><text x="38" y="48" text-anchor="middle" font-size="21" font-weight="800" fill="#052536">4</text>
+<text x="20" y="98" font-size="21" font-weight="800" fill="#052536">Missed Lead Audit</text>
+<text x="20" y="128" font-size="16" fill="#365362">Optional next step.</text>
+<text x="20" y="152" font-size="16" fill="#365362">Sign in with Google to</text>
+<text x="20" y="176" font-size="16" fill="#365362">see the calls and</text>
+<text x="20" y="200" font-size="16" fill="#365362">messages.</text>
+</g>
+<path d="M300 1184L300 1212" stroke="#007b8d" stroke-width="3" fill="none" marker-end="url(#a)"/>
+<g transform="translate(100,1218)">
+<rect width="400" height="176" rx="20" fill="url(#g)"/>
+<text x="20" y="46" font-size="21" font-weight="800" fill="#fff">What it shows</text>
+<text x="20" y="76" font-size="16" fill="#cdeff5">Calls answered within</text>
+<text x="20" y="100" font-size="16" fill="#cdeff5">30 seconds, calls not</text>
+<text x="20" y="124" font-size="16" fill="#cdeff5">answered, message reply</text>
+<text x="20" y="148" font-size="16" fill="#cdeff5">time, missed lead cost.</text>
+</g>
+<text x="300" y="1416" text-anchor="middle" font-size="16" font-weight="700" fill="#007b8d">Or talk first</text>
+<g transform="translate(100,1434)">
+<rect width="400" height="150" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<text x="20" y="46" font-size="21" font-weight="800" fill="#052536">Rather talk first?</text>
+<text x="20" y="76" font-size="16" fill="#365362">Book a walkthrough</text>
+<text x="20" y="100" font-size="16" fill="#365362">with the LSA Command</text>
+<text x="20" y="124" font-size="16" fill="#365362">team.</text>
+</g>
+</g>
+</svg>
