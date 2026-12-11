@@ -9,20 +9,10 @@
 "ocr": "1x+2x",
 "text": "Afterhourscall answering Every call the business missed Tag on the lead Dashboard card Rescued·Afterhours Rescuedcalls,last4weeks Busy Noanswer Afterhours Booked Example data. LsA Command for agencies || Afterhourscall answering Every call the business missed Tag on the lead Dashboard card Rescued calls,last 4 weeks Rescued·Afterhours No answer Busy After hours Booked Example data. LsA Command for agencies"
 },
-"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-flowchart.png": {
-"sha256": "ecec35a046bc00462de02224922600c76f77afecc143c9a82a8f0d2cd94fb935",
-"ocr": "1x-large",
-"text": "Business registration check and Google LSA migration Two separate tracks: the verification check and the migration TRACK A:THE BUSINESS REGISTRATION CHECK The email arrives: \"Business registration check\" A1 The reported example says the check was successful Check the status in Google Ads A2 Primary Display Status panel: serving health Advertiser Verification: open tasks and check statuses A3a A3b Passed or approved Failed or not started No registration proof Use an organization payments to upload. profile. Upload registration proof or a DBA document. If Pending, wait for review. Finish the other checks that apply A4 Representative affiliation, plus licenses where required Separate event: Google has not tied the email to a migration Track B starts only when Google sends its ownmigration notice TRACK B: THE GOOGLE LSA MIGRATION Migration notice: a separate email B1 Google says it comes 14 days before Save your historical reports before the move Migration day Settings move over to Google Ads B2 Historical average weekly budget divided by 7 becomes the daily average Run the post-move checklist Status, name mismatch, budget, bidding, B3 lead types, Business Profile, then the Leads page and notifications Running on pay-per-lead Performance Max B4 Google says allow up to two weeks to ramp back up Illustrative process based on Google's help pages as of December 10, 2026, not a screenshot. Isacommand.com"
-},
-"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-og.png": {
-"sha256": "6f6763a5ecc22769d7966bd9ed73406998036f89044aec265421e5e3cd6da6fc",
+"_scheduled/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-og.png": {
+"sha256": "b60b0f057d16b19ca8e973a642682f7f8b62bb8885037e9be67025e896020f95",
 "ocr": "1x+2x",
-"text": "LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds. || LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds."
-},
-"_scheduled/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-video-thumbnail.webp": {
-"sha256": "d609a1da9477760865959c300754c5d89811eef72cc02750abe92791e1d27813",
-"ocr": "1x+2x",
-"text": "LSACommand Business registration checkemail? GoogleLSAmigration checklistforagencies Example data.Nota screenshot of any account. || LsACommand Business registration check email? GoogleLSAmigration checklistforagencies Example data. Not a screenshot of any account"
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Are Google LSA Message Leads Worth It? Fix Replies That Never Arrive Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Are Google LSA Message Leads Worth It? Fix Replies  That Never Arrive Isacommand.com"
 },
 "_scheduled/download-local-services-ads-historical-reports/blog-download-local-services-ads-historical-reports.png": {
 "sha256": "e6eea57c20e98ac795dbbbd33b619d2f1be9b01e8a60efcfa1f5826ce6a5d343",
@@ -99,21 +89,6 @@
 "ocr": "1x+2x",
 "text": "Ad scheduleinGoogleAds Do your hours match? Ad schedule Profile hours Different Example data.LsA Command for agencies || AdscheduleinGoogleAds Do your hours match? Profile hours Ad schedule Different Example data. LsA Command for agencies"
 },
-"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.png": {
-"sha256": "1a484911b28b1faf77e8ebd1e50c8ea28b607f741bab27ea7ae37ca4eb847168",
-"ocr": "1x-large",
-"text": "Google Ads call tracking bug and the Google forwarding number gap What broke, what to audit, and an independent call record TRACK 1: HOW GOOGLE ADS CALL TRACKING SHOULD WORK A caller taps Call on an ad or Business Profile 1a Call reporting is on for the account A Google forwarding number tracks the call 1b It routes the call to the business line Google keeps its record of the call 1C Call details report, Calls from ads conversion, and the conversions bidding learns from TRACK 2: WHAT THE REPORTED BUG DID Some calls skipped the forwarding number Location-based ads, including Business Profile calls 2a reached from them Reported July to December 2026, reportedly fixed The call still reached a business number 2b But Google's record is missing: no Call details, no ad or keyword, no Calls from ads conversion Bidding could not learn from those calls 2c History reportedly cannot be restored Local Services Ads: not named as affected by any source Their number is a Google forwarding number too, so run the same weekly check TRACK 3: THE AUDIT Count calls weekly from July 1, 2026 3a Your own call log against Google's Call details or the Local Services Ads lead inbox Check the settings 3b Call reporting on, Calls from ads is primary, Business Profile linked with call history List bidding exposure and note the window 3c Compare before changing any targets The call reaches the business line 4a Caller ID is captured 100% of calls answered within 30 seconds 4b Al call answering, 24/7 Transcript, notes and notifications 4c A note on the lead in Google LSA A call log to hold against Google's numbers Isacommand.com"
-},
-"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png": {
-"sha256": "4239a52fcd32dc8e6989cf5fced2ad158766ed5ff8ac85b67d242b2ff89dc0c8",
-"ocr": "1x+2x",
-"text": "LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 1o0% of calls answered within 30 seconds. || LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 100% of calls answered within 30 seconds."
-},
-"_scheduled/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp": {
-"sha256": "792b160afb127f230c7788db745b549eb7e1c81bf07298d9a5c1b9b7570c710a",
-"ocr": "1x+2x",
-"text": "LSACommand Google Ads call Your call log tracking bug Skipped Googleforwarding number:callsmissing Google report fromreports Exampledata.Nota screenshotof anyaccount || LSACommand Google Ads call Your call log tracking bug SkippedGoogleforwarding number:callsmissing Googlereport from reports Example data. Not a screenshot of any account"
-},
 "_scheduled/google-local-services-ads-pay-per-lead/blog-google-local-services-ads-pay-per-lead.png": {
 "sha256": "42ce62de2645900cf09cce1991ea70e0e5287bc7c85bb5d0fd450175b50b304f",
 "ocr": "1x+2x",
@@ -168,6 +143,11 @@
 "sha256": "5c7ff43a3b9ceeb3e304355ff05f555934371b56cef7af6b85f6e00eae11ce44",
 "ocr": "1x+2x",
 "text": "Rate thislead:automated evaluation OLDWAY Leads Manualdisputes SampleCustomer SC Inreview Ratethislead Phonecall. (...) ...- No longersupported Automatedevaluation Done Source:Go0gleAdsHelp17326057 Google reviews the lead.No manual dispute form. Inmostcases,within30days Job type not serviced No longer credited Source:GoogleLocalServicesHelp15100654 || Ratethislead:automated evaluation Leads OLD WAY Manual disputes SampleCustomer Inreview Ratethislead Phone call . (...) ...-.... No longersupported Automated evaluation Done Source:GoogleAdsHelp17326057 Google reviews the lead. No manual dispute form. Inmostcases,within30days Job typenot serviced Nolongercredited Source:Google LocalServices Help 15100654"
+},
+"_scheduled/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-og.png": {
+"sha256": "539e4fd012fd8ca1507fad4f2e65249f1d49b1352182ecde5069d373fada5705",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit Isacommand.com"
 },
 "_scheduled/google-lsa-login/blog-google-lsa-login.png": {
 "sha256": "125baee6b035f920d21fb16212f6c2afb6997fe5fa3d1898b586d7668e728e5f",
@@ -379,6 +359,11 @@
 "ocr": "1x+2x",
 "text": "LSA Command SPEED-TO-LEADAI LOCALSERVICEADSPHONENUMBER GOOGLETRACKINGNUMBER () ..-... ext Google sends an extension.Get REALCALLERNUMBER the real number. Inthetextandemailnotification 100%ofcallsansweredwithin30seconds ||  LSA Command SPEED-TO-LEAD AI LOCALSERVICEADSPHONENUMBER GOOGLETRACKINGNUMBER ext Google sends an extension.Get REALCALLERNUMBER the real number. In the text and email notification 100%ofcallsansweredwithin30seconds"
 },
+"_scheduled/local-services-ads-app-discontinued/local-services-ads-app-discontinued-og.png": {
+"sha256": "2bd479516fc6746727e3b99ac5c8b7278d55a45ffdc63afe8fd3d54029817a77",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads App Discontinued: How to Get Lead Notifications Now Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads App Discontinued: How to Get Lead Notifications Now Isacommand.com"
+},
 "_scheduled/local-services-ads-credits/google-local-services-ads-credits-flowchart.webp": {
 "sha256": "1706d31b2a9cca000f135ef906b2b54b647dd6530cbcfee98259211a81ae0c25",
 "ocr": "1x-large",
@@ -448,6 +433,16 @@
 "sha256": "89b29e7aacf7a8ede9750e5a16f91ac1a03ead1f2ddb91daa7dbfb9f90f400e6",
 "ocr": "1x+2x",
 "text": "High-value leads identified ExampleAgency Yourlogohere Roofingclient1·GoogleLSAleads LEAD TYPE NOTES ANSWEREDBY RATING LEADSTATUS CustomerA Roofleak,wantsaninspectionthisweek.Insuranceclaim Phone call ★★★★ Team,8s Booked (000) open High value CustomerB Asked for a full roof replacement quote,two story home. Phone call Al, 17 s ★★★★★ Booked (000) 00 High value CustomerC Message Al, instant Gutterrepairquestion.Askedforacallbacktomorrow. ★★★★★ Active (000) 600-0000 CustomerD Phone call Team, 11s Missingshinglesafterastorm.Wantsapricerangefirst. ★★命★★ Active CustomerE Wrong service:asked about window cleaning.Not a fit. Phone call Al, 16 s ★★★★★ Active (000)  llustrativeexample,fictionaldata || High-valueleadsidentified Example Agency  Your logo here Roofingclient1·GoogleLSAleads LEAD TYPE NOTES ANSWEREDBY RATING LEADSTATUS CustomerA Roofleak,wantsaninspectionthisweek.Insuranceclaim Phone call Team, 8 s 食★★★★ Booked open. 000 High value CustomerB Askedforafullroof replacement quote,twostoryhome. Phone call Al, 17 s ★★★★育 Booked (000) 000-00 High value CustomerC Message Al, instant Gutter repair question.Asked for a callback tomorrow. ★★★★★ Active (000) CustomerD Team, 11 s Phone call Missing shingles after a storm. Wants a price range first ★★育★★ Active (000)000-0000 CustomerE Phone call Al, 16 s Wrong service: asked about window cleaning.Not afit. ★★★★★ Active (000) 000-0000 lllustrativeexample,fictionaldata"
+},
+"_scheduled/local-services-ads-negative-keywords/local-services-ads-negative-keywords-og.png": {
+"sha256": "005b45ddd0ef15fb23b4cdae0c19320f702e699b89d5956b5e0eb3bc80cad903",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Negative Keywords: Build Them From Real Bad Calls Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Negative Keywords: Build Them From Real Bad Calls Isacommand.com"
+},
+"_scheduled/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-og.png": {
+"sha256": "a0a08612ad2d8ece8dc35134cd977594255ba45e47ee84ef1a9c6020637850ea",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist Isacommand.com"
 },
 "_scheduled/local-services-ads-updates/blog-local-services-ads-updates.png": {
 "sha256": "7b4651eafbc4fe23d48f2f0a737b8bdda921e64045770b1e7a889a60f2969212",
@@ -538,6 +533,36 @@
 "sha256": "b4aeabc853ddccf0fed518625b72aafa6f2cc384c5d2268de0e05db176dce8a2",
 "ocr": "1x+2x",
 "text": "You stay in control LSA Command Held by strictness AILEADSCORINGFORLSA Customer A Phonecall·AnytownPlumbing Co. Google Local Al rating Dissatisfied Services Ads Reject Edit Approve Lead Rating Al rates everylead. You approve what Google sees. Illustrativeexample,fictionaldata || You stayin control LSA Command Held bystrictness AILEADSCORINGFORLSA Customer A Phone call ·Anytown Plumbing Co. Google Local Al rating Dissatisfied Services Ads Reject Edit Approve Lead Rating Al rates every lead. You approve what Google sees. Illustrative example, fictional data"
+},
+"blog/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-flowchart.png": {
+"sha256": "ecec35a046bc00462de02224922600c76f77afecc143c9a82a8f0d2cd94fb935",
+"ocr": "1x-large",
+"text": "Business registration check and Google LSA migration Two separate tracks: the verification check and the migration TRACK A:THE BUSINESS REGISTRATION CHECK The email arrives: \"Business registration check\" A1 The reported example says the check was successful Check the status in Google Ads A2 Primary Display Status panel: serving health Advertiser Verification: open tasks and check statuses A3a A3b Passed or approved Failed or not started No registration proof Use an organization payments to upload. profile. Upload registration proof or a DBA document. If Pending, wait for review. Finish the other checks that apply A4 Representative affiliation, plus licenses where required Separate event: Google has not tied the email to a migration Track B starts only when Google sends its ownmigration notice TRACK B: THE GOOGLE LSA MIGRATION Migration notice: a separate email B1 Google says it comes 14 days before Save your historical reports before the move Migration day Settings move over to Google Ads B2 Historical average weekly budget divided by 7 becomes the daily average Run the post-move checklist Status, name mismatch, budget, bidding, B3 lead types, Business Profile, then the Leads page and notifications Running on pay-per-lead Performance Max B4 Google says allow up to two weeks to ramp back up Illustrative process based on Google's help pages as of December 10, 2026, not a screenshot. Isacommand.com"
+},
+"blog/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-og.png": {
+"sha256": "6f6763a5ecc22769d7966bd9ed73406998036f89044aec265421e5e3cd6da6fc",
+"ocr": "1x+2x",
+"text": "LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds. || LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds."
+},
+"blog/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-video-thumbnail.webp": {
+"sha256": "d609a1da9477760865959c300754c5d89811eef72cc02750abe92791e1d27813",
+"ocr": "1x+2x",
+"text": "LSACommand Business registration checkemail? GoogleLSAmigration checklistforagencies Example data.Nota screenshot of any account. || LsACommand Business registration check email? GoogleLSAmigration checklistforagencies Example data. Not a screenshot of any account"
+},
+"blog/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.png": {
+"sha256": "1a484911b28b1faf77e8ebd1e50c8ea28b607f741bab27ea7ae37ca4eb847168",
+"ocr": "1x-large",
+"text": "Google Ads call tracking bug and the Google forwarding number gap What broke, what to audit, and an independent call record TRACK 1: HOW GOOGLE ADS CALL TRACKING SHOULD WORK A caller taps Call on an ad or Business Profile 1a Call reporting is on for the account A Google forwarding number tracks the call 1b It routes the call to the business line Google keeps its record of the call 1C Call details report, Calls from ads conversion, and the conversions bidding learns from TRACK 2: WHAT THE REPORTED BUG DID Some calls skipped the forwarding number Location-based ads, including Business Profile calls 2a reached from them Reported July to December 2026, reportedly fixed The call still reached a business number 2b But Google's record is missing: no Call details, no ad or keyword, no Calls from ads conversion Bidding could not learn from those calls 2c History reportedly cannot be restored Local Services Ads: not named as affected by any source Their number is a Google forwarding number too, so run the same weekly check TRACK 3: THE AUDIT Count calls weekly from July 1, 2026 3a Your own call log against Google's Call details or the Local Services Ads lead inbox Check the settings 3b Call reporting on, Calls from ads is primary, Business Profile linked with call history List bidding exposure and note the window 3c Compare before changing any targets The call reaches the business line 4a Caller ID is captured 100% of calls answered within 30 seconds 4b Al call answering, 24/7 Transcript, notes and notifications 4c A note on the lead in Google LSA A call log to hold against Google's numbers Isacommand.com"
+},
+"blog/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png": {
+"sha256": "4239a52fcd32dc8e6989cf5fced2ad158766ed5ff8ac85b67d242b2ff89dc0c8",
+"ocr": "1x+2x",
+"text": "LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 1o0% of calls answered within 30 seconds. || LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 100% of calls answered within 30 seconds."
+},
+"blog/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp": {
+"sha256": "792b160afb127f230c7788db745b549eb7e1c81bf07298d9a5c1b9b7570c710a",
+"ocr": "1x+2x",
+"text": "LSACommand Google Ads call Your call log tracking bug Skipped Googleforwarding number:callsmissing Google report fromreports Exampledata.Nota screenshotof anyaccount || LSACommand Google Ads call Your call log tracking bug SkippedGoogleforwarding number:callsmissing Googlereport from reports Example data. Not a screenshot of any account"
 },
 "blog/google-local-services-ads-for-lawyers-case-study/google-local-services-ads-for-lawyers-60-day-plan.webp": {
 "sha256": "f9b226a5e02354f7529ab9e2b7fb4d318583f9a1d7f4094145c87203979eb94f",
@@ -779,15 +804,15 @@
 "ocr": "1x+2x",
 "text": "InsidetheLocal ServicesAdsaccountitself Nota separate dashboard WithLSACommand:filled out WithoutLSACommand:mostlyblank Lead Summary Client sees whichleads becamejobs Lead Summary I Active Lead Status Lead Status I Booked Nomanual dataentry CustomerName Customer Name Dana R. Accountstaysaccurate Location Location Sampletown Additional Details Appointment booked Additional Details || Inside the Local Services Ads account itself. Nota separate dashboard. WithLSACommand:filledout Without LSA Command: mostly blank Client sees whichleads becamejobs Lead Summary Lead Summary Active Lead Status Booked Lead Status Nomanual dataentry Customer Name Dana R. Customer Name Account stays accurate Location Sampletown Location Additional Details Appointment booked Additional Details"
 },
-"blog/local-services-ads-lead-inbox/lsa-leads-lsa-command-fills-out-lead-summary.webp": {
-"sha256": "dfdd472c75661d637d414c4880ff49e597e368c198bb21c0f067ef2d74917418",
-"ocr": "1x+2x",
-"text": "%00T GoogleLSAaccount OFCALLSANSWERED Lead Summary WITHIN3OSECONDS Lead Status I Booked BOOKEDCALL? CustomerName Dana R. Location LSACOMMANDFILLS Sampletown,ExampleCounty OUTTHELEAD Waterheaterreplacement Additional Details AppointmentbookedforThursdayat 10 AM LSACommand RightinyourLocal ServicesAds leadinbox Not a separate dashboard InsidetheGoogleLSAaccount || 100% Google LSA account OFCALLSANSWERED Lead Summary WITHIN3OSECONDS Lead Status Booked BOOKEDCALL? CustomerName Dana R. LSACOMMAND FILLS Location Sampletown, Example County Water heater replacement OUTTHE LEAD. AdditionalDetails Appointment booked for Thursday at 10 AM LSACommand Rightinyour Local Services Ads leadinbox Not a separate dashboard InsidetheGoogleLSAaccount"
-},
 "blog/local-services-ads-lead-inbox/lsa-leads-calls-answered-within-30-seconds.webp": {
 "sha256": "7a8e38dee858f633a84273d5953c888f2ffe663def59002e13272e63fb783592",
 "ocr": "1x+2x",
 "text": "CallsfromGoogleLSAleads 100% 30 sec OFCALLSANSWERED WITHIN3OSECONDS DanaR. Answered IncomingGoogleLSAcall LSA Command SPEED-TO-LEADAI || CallsfromGoogleLSAleads 30 sec OFCALLSANSWERED WITHIN 3OSECONDS Dana R. Answered IncomingGoogleLSAcall LSA Command SPEED-TO-LEADAI"
+},
+"blog/local-services-ads-lead-inbox/lsa-leads-lsa-command-fills-out-lead-summary.webp": {
+"sha256": "dfdd472c75661d637d414c4880ff49e597e368c198bb21c0f067ef2d74917418",
+"ocr": "1x+2x",
+"text": "%00T GoogleLSAaccount OFCALLSANSWERED Lead Summary WITHIN3OSECONDS Lead Status I Booked BOOKEDCALL? CustomerName Dana R. Location LSACOMMANDFILLS Sampletown,ExampleCounty OUTTHELEAD Waterheaterreplacement Additional Details AppointmentbookedforThursdayat 10 AM LSACommand RightinyourLocal ServicesAds leadinbox Not a separate dashboard InsidetheGoogleLSAaccount || 100% Google LSA account OFCALLSANSWERED Lead Summary WITHIN3OSECONDS Lead Status Booked BOOKEDCALL? CustomerName Dana R. LSACOMMAND FILLS Location Sampletown, Example County Water heater replacement OUTTHE LEAD. AdditionalDetails Appointment booked for Thursday at 10 AM LSACommand Rightinyour Local Services Ads leadinbox Not a separate dashboard InsidetheGoogleLSAaccount"
 },
 "blog/local-services-ads-lead-inbox/lsa-leads-notes-notifications-high-value-leads.webp": {
 "sha256": "0af05122a70b2ad2f0608a3c2f18d983f01ea2a101d104feb7a0560c02e04dc8",
@@ -1544,6 +1569,11 @@
 "ocr": "1x+2x",
 "text": "Ad scheduleinGoogleAds Do your hours match? Ad schedule Profile hours Different Example data.LsA Command for agencies || AdscheduleinGoogleAds Do your hours match? Profile hours Ad schedule Different Example data. LsA Command for agencies"
 },
+"p/F9DVh_vZq1uXAITleLcPIiwL/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-og.png": {
+"sha256": "b60b0f057d16b19ca8e973a642682f7f8b62bb8885037e9be67025e896020f95",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Are Google LSA Message Leads Worth It? Fix Replies That Never Arrive Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Are Google LSA Message Leads Worth It? Fix Replies  That Never Arrive Isacommand.com"
+},
 "p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management/hvac-local-services-ads-management-video-thumbnail.jpg": {
 "sha256": "b1c795f2db8abbbbcd2883c1ab54a55bb00cda58482e5f069a339a491a51e652",
 "ocr": "1x+2x",
@@ -1553,6 +1583,11 @@
 "sha256": "cb06d52de7914a3938fbca3f4515055e529903b4b40c47a33af321c94d127e69",
 "ocr": "1x+2x",
 "text": "LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent category screening Costper lead October2026missedcallrule 100%ofcallsansweredwithin30seconds || LSACommand HVACLSAMANAGEMENT Google Local Services Ads for HVAC Companies 15 HVAC job types Urgent category screening Costper lead October 2026 missed call rule 100%ofcallsansweredwihin30seconds"
+},
+"p/IiIS4y4Paxt6GUICT_advuRS/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-og.png": {
+"sha256": "539e4fd012fd8ca1507fad4f2e65249f1d49b1352182ecde5069d373fada5705",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit Isacommand.com"
 },
 "p/K5yl8T3kVu3qh9-7DVs5i7HH/google-local-services-ads-pay-per-lead/blog-google-local-services-ads-pay-per-lead.png": {
 "sha256": "42ce62de2645900cf09cce1991ea70e0e5287bc7c85bb5d0fd450175b50b304f",
@@ -1609,40 +1644,15 @@
 "ocr": "1x+2x",
 "text": "Rate thislead:automated evaluation OLDWAY Leads Manualdisputes SampleCustomer SC Inreview Ratethislead Phonecall. (...) ...- No longersupported Automatedevaluation Done Source:Go0gleAdsHelp17326057 Google reviews the lead.No manual dispute form. Inmostcases,within30days Job type not serviced No longer credited Source:GoogleLocalServicesHelp15100654 || Ratethislead:automated evaluation Leads OLD WAY Manual disputes SampleCustomer Inreview Ratethislead Phone call . (...) ...-.... No longersupported Automated evaluation Done Source:GoogleAdsHelp17326057 Google reviews the lead. No manual dispute form. Inmostcases,within30days Job typenot serviced Nolongercredited Source:Google LocalServices Help 15100654"
 },
-"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.png": {
-"sha256": "1a484911b28b1faf77e8ebd1e50c8ea28b607f741bab27ea7ae37ca4eb847168",
-"ocr": "1x-large",
-"text": "Google Ads call tracking bug and the Google forwarding number gap What broke, what to audit, and an independent call record TRACK 1: HOW GOOGLE ADS CALL TRACKING SHOULD WORK A caller taps Call on an ad or Business Profile 1a Call reporting is on for the account A Google forwarding number tracks the call 1b It routes the call to the business line Google keeps its record of the call 1C Call details report, Calls from ads conversion, and the conversions bidding learns from TRACK 2: WHAT THE REPORTED BUG DID Some calls skipped the forwarding number Location-based ads, including Business Profile calls 2a reached from them Reported July to December 2026, reportedly fixed The call still reached a business number 2b But Google's record is missing: no Call details, no ad or keyword, no Calls from ads conversion Bidding could not learn from those calls 2c History reportedly cannot be restored Local Services Ads: not named as affected by any source Their number is a Google forwarding number too, so run the same weekly check TRACK 3: THE AUDIT Count calls weekly from July 1, 2026 3a Your own call log against Google's Call details or the Local Services Ads lead inbox Check the settings 3b Call reporting on, Calls from ads is primary, Business Profile linked with call history List bidding exposure and note the window 3c Compare before changing any targets The call reaches the business line 4a Caller ID is captured 100% of calls answered within 30 seconds 4b Al call answering, 24/7 Transcript, notes and notifications 4c A note on the lead in Google LSA A call log to hold against Google's numbers Isacommand.com"
-},
-"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png": {
-"sha256": "4239a52fcd32dc8e6989cf5fced2ad158766ed5ff8ac85b67d242b2ff89dc0c8",
+"p/K6mf8MHkvxF-Aqh0Oi_4F0kD/local-services-ads-negative-keywords/local-services-ads-negative-keywords-og.png": {
+"sha256": "005b45ddd0ef15fb23b4cdae0c19320f702e699b89d5956b5e0eb3bc80cad903",
 "ocr": "1x+2x",
-"text": "LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 1o0% of calls answered within 30 seconds. || LsA Command Google Ads call tracking bug: the Google forwarding number gap and LsA What was reported, what is confirmed, and what to audit Built for agencies. 100% of calls answered within 30 seconds."
-},
-"p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp": {
-"sha256": "792b160afb127f230c7788db745b549eb7e1c81bf07298d9a5c1b9b7570c710a",
-"ocr": "1x+2x",
-"text": "LSACommand Google Ads call Your call log tracking bug Skipped Googleforwarding number:callsmissing Google report fromreports Exampledata.Nota screenshotof anyaccount || LSACommand Google Ads call Your call log tracking bug SkippedGoogleforwarding number:callsmissing Googlereport from reports Example data. Not a screenshot of any account"
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Negative Keywords: Build Them From Real Bad Calls Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Negative Keywords: Build Them From Real Bad Calls Isacommand.com"
 },
 "p/TYrget09wRpWvB0SM22ebDR4/updates/lsa-command-updates-header-og.png": {
 "sha256": "f297805fd94ed317410b398fbc670b5b1aa22d2f097e771c41a3ba8120fd1ba8",
 "ocr": "1x+2x",
 "text": "LSA COMMAND UPDATES What's new LSA Command Product updates for agencies managing Google Local Services Ads New features Improvements Fixes Isacommand.com || LSA COMMAND UPDATES What's new in LSA Command Product updates for agencies managing Google Local Services Ads New features Improvements Fixes Isacommand.com"
-},
-"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-flowchart.png": {
-"sha256": "ecec35a046bc00462de02224922600c76f77afecc143c9a82a8f0d2cd94fb935",
-"ocr": "1x-large",
-"text": "Business registration check and Google LSA migration Two separate tracks: the verification check and the migration TRACK A:THE BUSINESS REGISTRATION CHECK The email arrives: \"Business registration check\" A1 The reported example says the check was successful Check the status in Google Ads A2 Primary Display Status panel: serving health Advertiser Verification: open tasks and check statuses A3a A3b Passed or approved Failed or not started No registration proof Use an organization payments to upload. profile. Upload registration proof or a DBA document. If Pending, wait for review. Finish the other checks that apply A4 Representative affiliation, plus licenses where required Separate event: Google has not tied the email to a migration Track B starts only when Google sends its ownmigration notice TRACK B: THE GOOGLE LSA MIGRATION Migration notice: a separate email B1 Google says it comes 14 days before Save your historical reports before the move Migration day Settings move over to Google Ads B2 Historical average weekly budget divided by 7 becomes the daily average Run the post-move checklist Status, name mismatch, budget, bidding, B3 lead types, Business Profile, then the Leads page and notifications Running on pay-per-lead Performance Max B4 Google says allow up to two weeks to ramp back up Illustrative process based on Google's help pages as of December 10, 2026, not a screenshot. Isacommand.com"
-},
-"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-og.png": {
-"sha256": "6f6763a5ecc22769d7966bd9ed73406998036f89044aec265421e5e3cd6da6fc",
-"ocr": "1x+2x",
-"text": "LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds. || LsA Command Business registration check email from Google? Google LSA migration checklist What the email is, and what to check before and after the move Built for agencies. 10o% of calls answered within 30 seconds."
-},
-"p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/business-registration-check-google-lsa-migration-video-thumbnail.webp": {
-"sha256": "d609a1da9477760865959c300754c5d89811eef72cc02750abe92791e1d27813",
-"ocr": "1x+2x",
-"text": "LSACommand Business registration checkemail? GoogleLSAmigration checklistforagencies Example data.Nota screenshot of any account. || LsACommand Business registration check email? GoogleLSAmigration checklistforagencies Example data. Not a screenshot of any account"
 },
 "p/en2MzkytGX8wiqT7NM_Ov8JM/white-label-lsa-audit/white-label-lsa-competitor-audit-og.png": {
 "sha256": "0123051b593b2ab9629a307665a7c8cab36e2d489559fbf078629fa62dae04f3",
@@ -1653,6 +1663,16 @@
 "sha256": "f1470ad0a46b971b50b0420cc24e7ce6feb15e1ff622d0fc3943d02f71f2a95c",
 "ocr": "1x+2x",
 "text": "LSA·FORAGENCIES EA WHITE-LABEL ExampleAgency Yourlogohere Free competitor audit COMPETITOR Dana Ruiz AUDIT dana@brightlinehvac.example Brightline Heating &Air Every audit =your lead Run my competitoraudit New auditlead Saved forExampleAgency Isacommand.com || LSA·FORAGENCIES WHITE-LABEL EA Example Agency Yourlogo here Free competitor audit COMPETITOR Dana Ruiz AUDIT dana@brightlinehvac.example Brightline Heating & Air Every audit=your lead Runmycompetitoraudit New auditlead SavedforExampleAgency Isacommand.com"
+},
+"p/mmJUxp2gkq1huiWc1Pl1JGbp/local-services-ads-app-discontinued/local-services-ads-app-discontinued-og.png": {
+"sha256": "2bd479516fc6746727e3b99ac5c8b7278d55a45ffdc63afe8fd3d54029817a77",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads App Discontinued: How to Get Lead Notifications Now Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads App Discontinued: How to Get Lead Notifications Now Isacommand.com"
+},
+"p/mmugLeF0-RqIEnrYJKCRtG5i/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-og.png": {
+"sha256": "a0a08612ad2d8ece8dc35134cd977594255ba45e47ee84ef1a9c6020637850ea",
+"ocr": "1x+2x",
+"text": "LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist Isacommand.com || LSA COMMAND · GOOGLE LOCAL SERVICES ADS Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist Isacommand.com"
 },
 "p/yqVDWQtXFGD7-2eBV_W_nVIy/after-hours-call-answering-local-services-ads/after-hours-call-answering-local-services-ads-og.png": {
 "sha256": "662d8c8ed447edaf94175500bb155279c59af245ac7c0a614464d6b72320c967",

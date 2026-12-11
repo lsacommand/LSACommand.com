@@ -261,6 +261,51 @@
     "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Mon Feb 8, 2027 11:30 AM ET (moved from Jan 25 on Dec 9, 2026 so the schedule match post can take Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
   },
   {
+    "publish_at": "2027-02-11T11:30:00-05:00",
+    "from": "_scheduled/local-services-ads-negative-keywords",
+    "to": "blog/local-services-ads-negative-keywords",
+    "sitemap": "/blog/local-services-ads-negative-keywords/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-negative-keywords/\">Local Services Ads Negative Keywords: Build Them From Real Bad Calls</a></h3><p>Local Services Ads negative keywords work once an account runs in Performance Max. Build them from real bad calls, not generic lists, so good leads keep coming.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> \u00b7 7 min read</p></article>",
+    "note": "AEO article from Gemini Neon Job 74 (Job 45 briefs), staged Dec 11, 2026 on stage/aeo-5-article-drafts. Not approved for publishing yet.",
+    "hold": "HELD until the matching YouTube video exists and Ryan approves (every post ships with its video). Proposed slot Thursday February 11, 2027 11:30 AM ET. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject at the YOUTUBE_EMBED marker, remove the VIDEO_ID_PENDING comment, confirm the byline and card dates, then remove this key."
+  },
+  {
+    "publish_at": "2027-02-15T11:30:00-05:00",
+    "from": "_scheduled/local-services-ads-stopped-getting-calls",
+    "to": "blog/local-services-ads-stopped-getting-calls",
+    "sitemap": "/blog/local-services-ads-stopped-getting-calls/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-stopped-getting-calls/\">Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist</a></h3><p>Local Services Ads stopped getting calls? Run this 15-minute agency checklist: account status, verification, billing, budget and bids, then missed calls.</p><p class=\"card-meta\"><time datetime=\"2027-02-15\">February 15, 2027</time> \u00b7 7 min read</p></article>",
+    "note": "AEO article from Gemini Neon Job 74 (Job 45 briefs), staged Dec 11, 2026 on stage/aeo-5-article-drafts. Not approved for publishing yet.",
+    "hold": "HELD until the matching YouTube video exists and Ryan approves (every post ships with its video). Proposed slot Monday February 15, 2027 11:30 AM ET. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject at the YOUTUBE_EMBED marker, remove the VIDEO_ID_PENDING comment, confirm the byline and card dates, then remove this key."
+  },
+  {
+    "publish_at": "2027-02-18T11:30:00-05:00",
+    "from": "_scheduled/are-google-lsa-message-leads-worth-it",
+    "to": "blog/are-google-lsa-message-leads-worth-it",
+    "sitemap": "/blog/are-google-lsa-message-leads-worth-it/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/are-google-lsa-message-leads-worth-it/\">Are Google LSA Message Leads Worth It? Fix Replies That Never Arrive</a></h3><p>Google LSA message leads are worth it when every reply reaches the customer fast. Learn why message replies go undelivered and when to turn message leads on.</p><p class=\"card-meta\"><time datetime=\"2027-02-18\">February 18, 2027</time> \u00b7 6 min read</p></article>",
+    "note": "AEO article from Gemini Neon Job 74 (Job 45 briefs), staged Dec 11, 2026 on stage/aeo-5-article-drafts. Not approved for publishing yet.",
+    "hold": "HELD until the matching YouTube video exists and Ryan approves (every post ships with its video). Proposed slot Thursday February 18, 2027 11:30 AM ET. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject at the YOUTUBE_EMBED marker, remove the VIDEO_ID_PENDING comment, confirm the byline and card dates, then remove this key."
+  },
+  {
+    "publish_at": "2027-02-22T11:30:00-05:00",
+    "from": "_scheduled/local-services-ads-app-discontinued",
+    "to": "blog/local-services-ads-app-discontinued",
+    "sitemap": "/blog/local-services-ads-app-discontinued/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-app-discontinued/\">Local Services Ads App Discontinued: How to Get Lead Notifications Now</a></h3><p>Google retired the Local Services Ads app in January 2025. Here is what replaced it, why leads show a forwarding number extension, and how agencies get notifications now.</p><p class=\"card-meta\"><time datetime=\"2027-02-22\">February 22, 2027</time> \u00b7 6 min read</p></article>",
+    "note": "AEO article from Gemini Neon Job 74 (Job 45 briefs), staged Dec 11, 2026 on stage/aeo-5-article-drafts. Not approved for publishing yet.",
+    "hold": "HELD until the matching YouTube video exists and Ryan approves (every post ships with its video). Proposed slot Monday February 22, 2027 11:30 AM ET. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject at the YOUTUBE_EMBED marker, remove the VIDEO_ID_PENDING comment, confirm the byline and card dates, then remove this key."
+  },
+  {
+    "publish_at": "2027-02-25T11:30:00-05:00",
+    "from": "_scheduled/google-lsa-job-type-not-serviced",
+    "to": "blog/google-lsa-job-type-not-serviced",
+    "sitemap": "/blog/google-lsa-job-type-not-serviced/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-job-type-not-serviced/\">Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit</a></h3><p>Google no longer credits job type not serviced or out of area leads in Local Services Ads. Here is how agencies stop paying for them before the phone rings.</p><p class=\"card-meta\"><time datetime=\"2027-02-25\">February 25, 2027</time> \u00b7 6 min read</p></article>",
+    "note": "AEO article from Gemini Neon Job 74 (Job 45 briefs), staged Dec 11, 2026 on stage/aeo-5-article-drafts. Not approved for publishing yet.",
+    "hold": "HELD until the matching YouTube video exists and Ryan approves (every post ships with its video). Proposed slot Thursday February 25, 2027 11:30 AM ET. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject at the YOUTUBE_EMBED marker, remove the VIDEO_ID_PENDING comment, confirm the byline and card dates, then remove this key."
+  },
+  {
     "publish_at": "2099-12-31T11:30:00-05:00",
     "from": "_scheduled/lsa-lead-rating",
     "to": "blog/lsa-lead-rating",
