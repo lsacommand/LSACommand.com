@@ -60,11 +60,12 @@ h1,h2,h3,.guide-card h2{font-family:Outfit,Inter,sans-serif}.blog-hero{backgroun
 .book-sticky[hidden]{display:none}
 .book-sticky-text{margin:0;line-height:1.4}
 .book-sticky-offer,.book-sticky-offer-short{color:#ffe7a3}.book-sticky-offer-short{display:none}.book-sticky-offer~.book-sticky-extra{display:none}
+.book-sticky-deal{color:#ffe7a3}.book-sticky-deal~.book-sticky-extra{display:none}
 .book-sticky .button{padding:9px 18px;white-space:nowrap}
 .book-sticky-close{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
 .book-sticky-close:focus-visible{outline:3px solid #04d9eb;outline-offset:2px}
 body.has-book-sticky{padding-bottom:72px}
-@media(max-width:600px){.book-sticky-extra,.book-sticky-offer,.book-sticky-offer-short{display:none!important}}
-@media(max-width:760px){.book-sticky{flex-wrap:wrap;justify-content:flex-start;gap:6px;padding:8px 52px 10px 14px;font-size:.84rem}.book-sticky-text{flex:1 1 100%}.book-sticky-text strong{font-weight:650}.book-sticky .button{flex:1 1 auto;padding:9px 14px}.book-sticky-offer{display:none!important}.book-sticky-offer-short{display:block;font-size:.78rem}.book-sticky-close{top:12px;transform:none}.book-cta-top{display:block}.book-cta-top .book-cta-copy{margin-bottom:10px}body.has-book-sticky{padding-bottom:110px}}
+@media(max-width:600px){.book-sticky-extra,.book-sticky-offer,.book-sticky-offer-short,.book-sticky-deal{display:none!important}}
+@media(max-width:760px){.book-sticky{flex-wrap:wrap;justify-content:flex-start;gap:6px;padding:8px 52px 10px 14px;font-size:.84rem}.book-sticky-text{flex:1 1 100%}.book-sticky-text strong{font-weight:650}.book-sticky .button{flex:1 1 auto;padding:9px 14px}.book-sticky-offer{display:none!important}.book-sticky-offer-short,.book-sticky-deal{display:block;font-size:.78rem}.book-sticky-close{top:12px;transform:none}.book-cta-top{display:block}.book-cta-top .book-cta-copy{margin-bottom:10px}body.has-book-sticky{padding-bottom:110px}}
 @media print{.book-sticky{display:none!important}}
 /* LSA-BOOK-CTA CSS END */
