@@ -219,6 +219,16 @@ def charge_rule_20s(t, m):
     if not k or re.search(r"\bAI\b|\bteam\b|answering service|\boffice\b", m.group(0), re.I): return False
     return bool(re.search(r"charg|\bbill", t[m.start() + k.end():m.start() + k.end() + 50], re.I))
 
+# Dec 11, 2026 (LCWC-31, Ryan's go-ahead for the comparison pages): the /compare/ pages name competitors such as CallRail
+# as competitors, not as LSA Command integrations. The "integration other than GoHighLevel" ban still applies everywhere else;
+# outside compare/ a mention is allowed only as the anchor text of a link to /compare/lsa-command-vs-callrail/.
+COMPARE_DIR = "compare/"
+def compare_page_mention(rel, t, m):
+    if rel.startswith(COMPARE_DIR) and rel.endswith((".html", ".svg")): return True
+    if t[max(0, m.start() - 3):m.start()].lower() == "vs-": return True  # the /compare/lsa-command-vs-callrail/ URL itself
+    before = t[max(0, m.start() - 160):m.start()]
+    return bool(re.search(r'href="/compare/lsa-command-vs-callrail/"[^<]*$', before)) and m.group(0).lower() == "callrail"
+
 def retired_claims():
     skip_p = redirected_previews()
     files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
@@ -232,6 +242,7 @@ def retired_claims():
         for pat, label in pats:
             for m in pat.finditer(t):
                 if label.startswith("made-up timeout") and charge_rule_20s(t, m): continue
+                if label.startswith("integration other than") and compare_page_mention(rel, t, m): continue
                 hits += 1
                 err(f"{rel}:{t.count(chr(10), 0, m.start()) + 1} retired claim ({label}): {m.group(0)!r}")
         if not rel.startswith(DISPUTE_OWN):
@@ -361,6 +372,7 @@ def image_text():
                 e = (lambda m: print("WARN", m)) if (rel.startswith("_scheduled/") and not IMAGE_SCHEDULED_BLOCKS) else err
                 e(f"{rel}: retired claim inside the image ({label}); regenerate the image")
         for pat, label in hard:
+            if label.startswith("integration other than") and rel.startswith(("compare/", "images/og/compare-")): continue  # competitor named on a /compare/ page (see COMPARE_DIR)
             if pat.search(squashed):
                 bad += 1
                 err(f"{rel}: retired claim inside the image ({label}); regenerate the image")
