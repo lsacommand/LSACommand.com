@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google Ads Call Tracking Bug: Google Forwarding Number Audit</title>
+  <meta name="description" content="A reported Google Ads call tracking bug skipped the Google forwarding number on some calls, hiding them from reports. LSA scope and a nine-step audit.">
+  <link rel="canonical" href="https://lsacommand.com/blog/google-ads-call-tracking-bug/">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Google Ads Call Tracking Bug: Google Forwarding Number Audit">
+  <meta property="og:description" content="A reported Google Ads call tracking bug skipped the Google forwarding number on some calls, hiding them from reports. LSA scope and a nine-step audit.">
+  <meta property="og:url" content="https://lsacommand.com/blog/google-ads-call-tracking-bug/">
+  <meta property="og:image" content="https://lsacommand.com/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Google Ads call tracking bug: the Google forwarding number gap and LSA. What was reported, what is confirmed, and what to audit. Built for agencies. 100% of calls answered within 30 seconds.">
+  <meta property="article:published_time" content="2027-02-15T11:30:00-05:00">
+  <meta property="article:modified_time" content="2027-02-15T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google Ads Call Tracking Bug: Google Forwarding Number Audit">
+  <meta name="twitter:description" content="A reported Google Ads call tracking bug skipped the Google forwarding number on some calls, hiding them from reports. LSA scope and a nine-step audit.">
+  <meta name="twitter:image" content="https://lsacommand.com/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png">
+  <meta name="twitter:image:alt" content="Google Ads call tracking bug: the Google forwarding number gap and LSA. What was reported, what is confirmed, and what to audit. Built for agencies. 100% of calls answered within 30 seconds.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/google-ads-call-tracking-bug/#main",
+      "url": "https://lsacommand.com/blog/google-ads-call-tracking-bug/",
+      "name": "Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies",
+      "headline": "Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies",
+      "description": "A reported Google Ads call tracking bug skipped the Google forwarding number on some calls, hiding them from reports. LSA scope and a nine-step audit.",
+      "image": "https://lsacommand.com/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-og.png",
+      "datePublished": "2027-02-15T11:30:00-05:00",
+      "dateModified": "2027-02-15T11:30:00-05:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/google-ads-call-tracking-bug/",
+      "keywords": "google ads call tracking, google forwarding number"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What was the Google Ads call tracking bug?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A global bug that stopped Google from using a Google forwarding number on some calls from location-based Google Ads and from the Business Profile reached through them, according to Search Engine Roundtable on December 10, 2026. The affected calls were missing from the Call details report, were not tied to an ad or keyword, and were not counted as “Calls from ads” conversions. Search Engine Roundtable reported that Google support told the advertiser who found it that it was “a global issue on our end.”"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Did the Google Ads call tracking bug affect Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No source we found says so. The reported tests were on location-based Google Ads and the Business Profile reached from them. We found no test of Local Services Ads either way, so check your own accounts instead of assuming."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the missing call data be restored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Search Engine Roundtable reports that the history from the bug period appears to be lost and cannot be added back to Google Ads. Compare Google's reports with your own call logs, and note the July to December 2026 window in client reports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will call conversions jump now that Google reportedly fixed the bug?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They might in affected accounts. The advertiser wrote on December 5, 2026 that advertisers “may start seeing more reported calls and conversions” if the change holds. That is an expectation, not a Google statement. Treat any step up as a measurement change until your own call logs show the same increase."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a Google forwarding number and why does it matter for Google LSA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a number Google places on an ad so it can track a call and route it to the business number. Google says the number on a Local Services Ad is a Google forwarding number, and that calls through it are recorded in the US and Canada (except healthcare verticals and tax specialists). After the move to Performance Max with pay-per-lead goals, Google says phone calls are a required primary conversion goal, so Google's call record matters more."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should an LSA agency audit first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare weekly call counts from each client's own phone system with Google's Call details report or the lead inbox, starting July 1, 2026. Then check that call reporting is on, that the “Calls from ads” conversion action is primary, and that the Business Profile is linked with call history turned on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does LSA Command keep its own record of Google LSA calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For Google LSA calls, LSA Command works on the business side of the call, after Google forwards it. It captures caller ID, answers 100% of calls within 30 seconds, writes notes on every call and sends notifications. It does not fix or restore Google's reports. LSA Command is $200 per month per client, voice AI included."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies",
+          "item": "https://lsacommand.com/blog/google-ads-call-tracking-bug/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+</head>
+<body>
+<aside class="preview-banner" role="status"><p>Preview: not published yet. Proposed for February 15, 2027 at 11:30 AM ET, on hold until its video is ready. Suggestions welcome.</p></aside>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" href="https://lsacommand.com/book/" data-cta="nav-book">Book an LSA audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies</h1>
+        <p class="lede">Search Engine Roundtable reports that Google confirmed and fixed a Google Ads call tracking bug that kept some calls out of its call reports and conversion counts for months. The reported scope was location-based Google Ads and the Business Profile reached from them, and no source names Local Services Ads. It still matters to Google LSA agencies, because LSA calls and the pay-per-lead Performance Max campaigns LSA accounts are moving to also use a Google forwarding number.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-02-15">February 15, 2027</time> <span aria-hidden="true">·</span> 9 min read</p>
+      </header>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Book a walkthrough, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Bring one client account and the LSA Command team walks you through it live in 30 minutes. No passwords change hands. $200 per month per client, voice AI included.</p></div><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-call-tracking-bug&amp;cta_position=top" data-cta="post-top-book" data-cta-position="top">Book my 30-minute walkthrough</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#watch">Watch the video</a></li>
+<li><a href="#broke">What broke in Google Ads call tracking</a></li>
+<li><a href="#scope">Did the bug hit Local Services Ads?</a></li>
+<li><a href="#bidding">Why conversion-based bidding suffered</a></li>
+<li><a href="#lsa">Why LSA agencies should care about the Google forwarding number</a></li>
+<li><a href="#audit">Google Ads call tracking audit: nine steps</a></li>
+<li><a href="#included">How LSA Command keeps its own call record</a></li>
+<li><a href="#confirmed">Confirmed and not confirmed</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#book">See it on a walkthrough</a></li></ol></nav></aside>
+        <div class="article-body">
+<p id="answer"><strong>Short answer:</strong> Google Ads call tracking depends on a forwarding number that sits between the caller and the business line. Search Engine Roundtable reported on December 10, 2026 that a global bug stopped Google from using that number on some calls from location-based ads and from the Business Profile reached through them. Those calls were missing from the Call details report, were not tied to the ad or keyword, and were not counted as “Calls from ads” conversions. The callers still reached a business number. What went missing was Google's record of the calls, and that record reportedly cannot be restored. Compare Google's numbers with your own call logs, and keep an independent record of every call.</p>
+<p class="disclosure"><strong>Note:</strong> the flowchart is an illustration of the process, not a screenshot of an account. The video uses example data, and no client names, accounts or phone numbers are shown.</p>
+          <div class="video-with-infographic">
+          <figure class="video" id="watch">
+            <div class="yt-facade">
+              <img src="/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-video-thumbnail.webp" alt="Google Ads call tracking bug video thumbnail: a call log and a Google report that do not match, with the words Skipped Google forwarding number: calls missing from reports, example data" title="Google Ads Call Tracking Bug: Skipped Google Forwarding Number, Calls Missing From Reports" width="1280" height="720" decoding="async" fetchpriority="high">
+            </div>
+            <figcaption>Video coming soon: Google Ads Call Tracking Bug: Skipped Google Forwarding Number, Calls Missing From Reports. It goes up with this post, proposed for Monday, February 15, 2027.</figcaption>
+          </figure>
+          <figure class="infographic">
+            <a href="/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.svg"><img src="/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/google-ads-call-tracking-bug-google-forwarding-number-flowchart.svg" width="1200" height="3576" loading="lazy" decoding="async" alt="Google Ads call tracking bug flowchart with four tracks about the Google forwarding number. Track 1, how Google Ads call tracking should work: a caller taps the call button on an ad or Business Profile, a Google forwarding number tracks the call and routes it to the business line, and the call shows in the Call details report, in the Calls from ads conversion and in bidding. Track 2, what the reported bug did to some calls from location-based ads, including Business Profile calls reached from them: the forwarding number was skipped, the call still reached a business number, but it was missing from Call details, attribution and the conversion, and the history reportedly cannot be restored. Local Services Ads are not named as affected. Track 3, the audit: compare weekly call counts from July 1, 2026 with Google&#x27;s count, check the call reporting and Calls from ads settings, note the bidding exposure and annotate the window. Track 4, an independent record on the business side for Google LSA calls: the call reaches the business line, caller ID is captured, 100% of calls are answered within 30 seconds, and transcripts, notes and notifications follow." title="Google Ads call tracking bug and Google forwarding number flowchart"></a>
+            <figcaption>Google Ads call tracking bug flowchart: how the Google forwarding number should work, what the reported bug did, what to audit and how an independent call record stays complete. Illustrative process, not a screenshot.</figcaption>
+          </figure>
+          </div>
+
+<h2 id="broke">What broke in Google Ads call tracking</h2>
+<p>Google's <a href="https://support.google.com/google-ads/answer/2454052" rel="noopener" target="_blank">About call reporting</a> page says that when call reporting is on, Google assigns a Google forwarding number to your ad, and that turning the feature on “uses a Google forwarding number to track calls as conversions.” Google's <a href="https://support.google.com/google-ads/answer/2382961" rel="noopener" target="_blank">Google forwarding number</a> page says the number acts as an intermediary: it routes the call to your real business number while Google tracks details such as time, duration, campaign and ad group.</p>
+<p>That number is what lets Google see a call at all. Google's <a href="https://support.google.com/google-ads/answer/9099302" rel="noopener" target="_blank">view details of each call</a> page lists details a tracked call shows in the Call details report, including start time, duration, status, call source, call type, campaign, ad group and search keyword.</p>
+<p>Here is what was reported about the Google Ads call tracking break, in order. One advertiser who tests this for clients found it, and every item below is his finding or Search Engine Roundtable's report, not a Google notice.</p>
+<ul>
+<li><strong>July 7, 2026:</strong> he posted that Google often did not use a forwarding number for calls from Business Profile based ads, which he separated from “local search/map pack ads,” and that without one these calls were not recorded as “Calls from ads” conversions. See his post on <a href="https://x.com/i/status/2074635382155612530" rel="noopener" target="_blank">Google Business Profile ads calls without a Google forwarding number</a>.</li>
+<li><strong>September 2, 2026:</strong> he wrote that his own third-party call tracking account showed these calls, without click data, while Google's call reports and “Calls from ads” conversions did not. See <a href="https://x.com/i/status/2095234647189778486" rel="noopener" target="_blank">calls missing from Google Ads call reports</a>.</li>
+<li><strong>November 5 and 6, 2026:</strong> he said that in his testing Google had skipped the forwarding number about 98% of the time on this click-to-call format for several months, and that after he removed the Google Ads phone number from a client's Business Profile to test it, click-to-calls used the default Business Profile number with no forwarding number. See his posts on <a href="https://x.com/i/status/2118455446969172224" rel="noopener" target="_blank">Google forwarding numbers skipped on location-based ads</a> and <a href="https://x.com/i/status/2118813537854181724" rel="noopener" target="_blank">click-to-call with no Google forwarding number</a>.</li>
+<li><strong>December 5, 2026:</strong> he saw forwarding numbers applied again in his tests, with the calls appearing in the Call details report. See <a href="https://x.com/i/status/2129316514100625835" rel="noopener" target="_blank">Google forwarding number progress on location-based ads</a>.</li>
+<li><strong>December 10, 2026:</strong> Search Engine Roundtable reported that Google support told him “this was a global issue on our end rather than anything misconfigured in your account,” and that Google confirmed a global fix. Read the <a href="https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html" rel="noopener" target="_blank">Google Ads forwarding numbers bug</a> report.</li>
+</ul>
+<p>He noticed unusually low conversion rates and phone call counts for two click types, “Mobile clicks-to-call” and “Get location details.” Search Engine Roundtable says the history from the bug period appears to be lost, with no way to get the call details and conversions into Google Ads.</p>
+<p>The same advertiser says three related problems may still be open. None is confirmed by Google:</p>
+<ul>
+<li>Calls from Business Profile based ads seem to use the Call Asset number instead of the Google Ads phone number set in the profile's advanced settings.</li>
+<li>In a few tests, tapping Call on a Business Profile reached from a location extension still did not use a forwarding number.</li>
+<li>Call details forwarding data is still missing for calls from these ads. That is the feature that passes call data to a third-party call tracking system, as he asked in his <a href="https://x.com/i/status/2129317475548311795" rel="noopener" target="_blank">call details forwarding for Google Business Profile calls</a> post.</li>
+</ul>
+<h2 id="scope">Did the Google Ads call tracking bug hit Local Services Ads?</h2>
+<p><strong>No source we found says so.</strong> The reported tests were on location-based Google Ads and the Business Profile reached from them, and the first post separates those ads from local search and map pack ads. Search Engine Roundtable does not mention Local Services Ads. We also found no test of Local Services Ads either way, so treat the answer as unknown, not as cleared.</p>
+<p>Local Services Ads leads have a record of their own. Google's <a href="https://support.google.com/localservices/answer/6224859" rel="noopener" target="_blank">manage leads and jobs</a> page says the number on your ad is a Google forwarding number, that calls are forwarded to your actual business number, and that your lead inbox keeps a record of your leads. In a client report, do not write that the bug hit Local Services Ads. Write that it was reported on location-based Google Ads, and that you are checking Local Services Ads as well.</p>
+<h2 id="bidding">Why conversion-based bidding suffered, and why call conversions may jump</h2>
+<p>Google's <a href="https://support.google.com/google-ads/answer/6095882" rel="noopener" target="_blank">measure calls from ads</a> page says conversion measurement lets you use automated bid strategies such as Target CPA and Target ROAS, which “automatically optimize your campaigns according to your business goals.” Google Ads call tracking can feed bidding only through the conversions Google records. A call that never gets a forwarding number never becomes a “Calls from ads” conversion, so bidding never sees it.</p>
+<p>The advertiser wrote that accounts serving many of these ads and using conversion-based bidding were the ones with problems. Google has not said how much bidding was affected.</p>
+<p>Now the other side. On December 5, 2026, the advertiser wrote that, if the change holds, advertisers “may start seeing more reported calls and conversions” under “Get location details” and “Mobile clicks-to-call.” That is his expectation. It is not a measured result and not a Google statement. If you see a step up in early December, treat it as a measurement change until your own call logs show the same increase. We suggest holding budget and target changes until you have compared the two.</p>
+<p>One more detail from Google's <a href="https://support.google.com/google-ads/answer/7180997" rel="noopener" target="_blank">analyze call reporting data</a> page: phone calls are reported on the date they occur, but phone call conversions are reported on the date of the ad click. Compare your call log against Google's phone call counts (both dated by the call), not against phone call conversions (dated by the ad click), or the dates may not line up.</p>
+<h2 id="lsa">Why LSA agencies should care about the Google forwarding number</h2>
+<ul>
+<li><strong>The LSA number is a Google forwarding number too.</strong> Google's <a href="https://support.google.com/localservices/answer/6224859" rel="noopener" target="_blank">manage leads and jobs</a> page says so, and adds that in the US and Canada, calls through it are recorded by Google (except healthcare verticals and tax specialists). Our <a href="/blog/local-service-ads-phone-number/">local service ads phone number</a> guide shows what that means for caller ID.</li>
+<li><strong>LSA accounts are moving to pay-per-lead Performance Max.</strong> Google's <a href="https://support.google.com/google-ads/answer/17213585" rel="noopener" target="_blank">Local Services Ads transition to Performance Max campaigns with pay-per-lead goals</a> page says existing campaigns will be migrated automatically. Google's <a href="https://support.google.com/google-ads/answer/17325352" rel="noopener" target="_blank">pay-per-lead goals</a> page says phone calls are a mandatory primary conversion goal, and its <a href="https://support.google.com/google-ads/answer/17326057" rel="noopener" target="_blank">lead quality and budgets</a> page says you bid with Maximize Conversions or Target CPA. After the move, the calls Google records feed the mandatory primary conversion goal your bidding strategy optimizes on. See our <a href="/blog/lsa-performance-max-migration-agencies/">LSA Performance Max migration</a> playbook and <a href="/blog/lsa-maximize-conversions-vs-target-cpa/">LSA bidding with Maximize Conversions or Target CPA</a>.</li>
+<li><strong>Support can be wrong for months.</strong> According to Search Engine Roundtable, the advertiser filed several tickets and was told, in various ways, that what he saw was expected, and Google confirmed a global issue only months later.</li>
+</ul>
+<p>None of this shows that pay-per-lead campaigns have the same Google Ads call tracking fault. It shows why a second record of every call is cheap insurance.</p>
+<h2 id="audit">Google Ads call tracking audit: nine steps for this week</h2>
+<p>Run these once per client account. Steps 1 to 7 apply to Google Ads accounts with call or location assets. Step 8 covers Local Services Ads, and step 9 closes the loop in your reports. Where a step names a menu, the wording is Google's.</p>
+<ol class="howto-steps">
+<li id="step-1"><strong>Set the window.</strong> Use July 1, 2026 to today, in weekly buckets. The first report is dated July 7, 2026, and Search Engine Roundtable reported the fix on December 10, 2026.</li>
+<li id="step-2"><strong>Count calls outside Google.</strong> Pull weekly call counts from the client's phone system, call tracking provider or answering record. This is your source of truth. Count each call on the date it happens.</li>
+<li id="step-3"><strong>Pull Google's count.</strong> In Google Ads, click Campaigns, open Insights and reports, then Report editor, and under “Ads and assets” click Call details. Count calls by week. Google notes that if “Ad group” is a column, you cannot see call details for Performance Max campaigns.</li>
+<li id="step-4"><strong>Segment by click type.</strong> Look at “Mobile clicks-to-call” and “Get location details,” the two types where the advertiser found low counts. Look for a gap between Google's count and yours that opens in the window and narrows after early December.</li>
+<li id="step-5"><strong>Check the setup.</strong> Open Admin, then Account settings, and confirm Call reporting is on. In Goals, then Summary, confirm the “Calls from ads” conversion action is active and set as a primary goal. Google says calls made from a Business Profile attributed to an ad interaction show in “Calls from ads” when the profile is in an eligible country, linked to the Google Ads account, and has call history enabled alongside call reporting. See Google's <a href="https://support.google.com/google-ads/answer/6100664" rel="noopener" target="_blank">phone call conversion tracking</a> and <a href="https://support.google.com/google-ads/answer/6095882" rel="noopener" target="_blank">measure calls from ads</a> pages.</li>
+<li id="step-6"><strong>List the bidding exposure.</strong> Write down every campaign that bids on call conversions with Maximize Conversions, Target CPA or a similar strategy, plus the window and the early December change. Our suggestion, not Google's: hold target and budget changes for a week or two while you compare against your call log, and change one thing at a time.</li>
+<li id="step-7"><strong>Check third-party call tracking.</strong> If a client uses a call tracking provider with Google's <a href="https://support.google.com/google-ads/answer/9729405" rel="noopener" target="_blank">call details forwarding</a>, check whether click data arrives for calls from location-based ads. The advertiser says it was still missing after the fix, which Google has not confirmed. Google says the feature needs account-level call reporting and a supported provider, and you can check it under Admin, Account settings, in the Call reporting drop-down.</li>
+<li id="step-8"><strong>Repeat for Local Services Ads.</strong> Each week, compare the client's own call log with the Local Services Ads lead inbox, or the Leads page in Google Ads after a migration. Count calls by date. Write down each account's migration date when it moves and repeat the comparison the week after. See Google's <a href="https://support.google.com/localservices/answer/7195435" rel="noopener" target="_blank">how leads work</a> page.</li>
+<li id="step-9"><strong>Note the window in reports.</strong> Add a line to client reports that cover July to December 2026: calls reported in Google Ads for location-based ads may be undercounted in that window, and year-over-year comparisons should say so.</li>
+</ol>
+<h2 id="included">How LSA Command keeps its own record of every call it answers</h2>
+<p>LSA Command does not fix Google's reports, restore missing history or change Google Ads call tracking. It works on the business side of the call, after Google forwards it, so its record does not depend on Google Ads call reporting. For each Google LSA call LSA Command answers:</p>
+<ul>
+<li><strong>Caller ID is captured</strong> as the call comes in, with no extension.</li>
+<li><strong>100% of calls are answered within 30 seconds</strong>, 24/7. See our <a href="/lsa-ai-call-answering/">AI answering service for Google LSA calls</a>.</li>
+<li><strong>Every call is transcribed with notes</strong>, a note goes on the lead in Google LSA, high-value leads are identified, and booked calls are marked Booked.</li>
+<li><strong><a href="/lsa-notes-and-notifications/">LSA lead notes and notifications</a></strong> go out by text and email, plus a <a href="/blog/google-lsa-weekly-lead-summary/">Google LSA weekly lead summary</a>.</li>
+</ul>
+<p>That gives you a call log to hold up against Google's numbers. It cannot cover a call that never reaches the business line. For message leads, AI messaging responds instantly. LSA Command is $200 per month per client, voice AI included.</p>
+<h2 id="confirmed">Google Ads call tracking bug: confirmed and not confirmed</h2>
+<table class="data-table">
+<caption>What we could and could not check about the Google Ads call tracking bug as of December 11, 2026</caption>
+<thead><tr><th scope="col">Claim</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>Google skipped the forwarding number on some calls from location-based ads and from the Business Profile reached through them</td><td>Reported by Search Engine Roundtable from one advertiser's tests and Google support emails</td></tr>
+<tr><td>Google support called it “a global issue on our end”</td><td>Reported by Search Engine Roundtable, which says it saw the emails</td></tr>
+<tr><td>The affected calls were missing from Call details, attribution and “Calls from ads” conversions</td><td>Reported by the same source, and consistent with how Google says call reporting works</td></tr>
+<tr><td>Google fixed the bug globally</td><td>Reported by Search Engine Roundtable. We found no public Google notice</td></tr>
+<tr><td>The history from the bug period cannot be restored</td><td>Reported as “it seems,” not stated by Google</td></tr>
+<tr><td>Local Services Ads were affected</td><td>Not stated by any source we found</td></tr>
+<tr><td>Three follow-up problems remain</td><td>One advertiser's tests, not confirmed by Google</td></tr>
+<tr><td>Reported calls and conversions may jump now</td><td>The advertiser's conditional expectation (“if this holds”), not measured and not confirmed by Google</td></tr>
+<tr><td>Conversion-based bidding lost a measured share of conversions</td><td>Not measured by any source and not stated by Google</td></tr>
+<tr><td>The Local Services Ads number is a Google forwarding number, and US and Canada calls through it are recorded (except healthcare verticals and tax specialists)</td><td>Confirmed on Google's Local Services Help page</td></tr>
+<tr><td>Pay-per-lead campaigns require a phone call goal and bid with Maximize Conversions or Target CPA</td><td>Confirmed on Google's pay-per-lead pages</td></tr>
+<tr><td>Pay-per-lead campaigns can have the same fault</td><td>Not stated by any source we found</td></tr>
+</tbody>
+</table>
+
+          <!-- X_POST_SLOT: when the X post exists, add a "Join the conversation on X" link to it here, and make sure the X post links back to this page. -->
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>What was the Google Ads call tracking bug?</summary><p>A global bug that stopped Google from using a Google forwarding number on some calls from location-based Google Ads and from the Business Profile reached through them, according to Search Engine Roundtable on December 10, 2026. The affected calls were missing from the Call details report, were not tied to an ad or keyword, and were not counted as “Calls from ads” conversions. Search Engine Roundtable reported that Google support told the advertiser who found it that it was “a global issue on our end.”</p></details>
+            <details><summary>Did the Google Ads call tracking bug affect Local Services Ads?</summary><p>No source we found says so. The reported tests were on location-based Google Ads and the Business Profile reached from them. We found no test of Local Services Ads either way, so check your own accounts instead of assuming.</p></details>
+            <details><summary>Can the missing call data be restored?</summary><p>Search Engine Roundtable reports that the history from the bug period appears to be lost and cannot be added back to Google Ads. Compare Google's reports with your own call logs, and note the July to December 2026 window in client reports.</p></details>
+            <details><summary>Will call conversions jump now that Google reportedly fixed the bug?</summary><p>They might in affected accounts. The advertiser wrote on December 5, 2026 that advertisers “may start seeing more reported calls and conversions” if the change holds. That is an expectation, not a Google statement. Treat any step up as a measurement change until your own call logs show the same increase.</p></details>
+            <details><summary>What is a Google forwarding number and why does it matter for Google LSA?</summary><p>It is a number Google places on an ad so it can track a call and route it to the business number. Google says the number on a Local Services Ad is a Google forwarding number, and that calls through it are recorded in the US and Canada (except healthcare verticals and tax specialists). After the move to Performance Max with pay-per-lead goals, Google says phone calls are a required primary conversion goal, so Google's call record matters more.</p></details>
+            <details><summary>What should an LSA agency audit first?</summary><p>Compare weekly call counts from each client's own phone system with Google's Call details report or the lead inbox, starting July 1, 2026. Then check that call reporting is on, that the “Calls from ads” conversion action is primary, and that the Business Profile is linked with call history turned on.</p></details>
+            <details><summary>How does LSA Command keep its own record of Google LSA calls?</summary><p>For Google LSA calls, LSA Command works on the business side of the call, after Google forwards it. It captures caller ID, answers 100% of calls within 30 seconds, writes notes on every call and sends notifications. It does not fix or restore Google's reports. LSA Command is $200 per month per client, voice AI included.</p></details>
+          </div>
+
+          <h2 id="sources">Sources</h2>
+          <ul class="sources">
+            <li><a href="https://www.seroundtable.com/google-ads-forwarding-numbers-bug-42728.html" rel="noopener" target="_blank">Google Ads forwarding numbers bug</a> (Search Engine Roundtable, December 10, 2026)</li>
+            <li><a href="https://x.com/i/status/2074635382155612530" rel="noopener" target="_blank">Google Business Profile ads calls without a Google forwarding number</a> (X post, July 7, 2026)</li>
+            <li><a href="https://x.com/i/status/2095234647189778486" rel="noopener" target="_blank">Calls missing from Google Ads call reports</a> (X post, September 2, 2026)</li>
+            <li><a href="https://x.com/i/status/2118455446969172224" rel="noopener" target="_blank">Google forwarding numbers skipped on location-based ads</a> (X post, November 5, 2026)</li>
+            <li><a href="https://x.com/i/status/2118813537854181724" rel="noopener" target="_blank">Click-to-call with no Google forwarding number</a> (X post, November 6, 2026)</li>
+            <li><a href="https://x.com/i/status/2129316514100625835" rel="noopener" target="_blank">Google forwarding number progress on location-based ads</a> (X post, December 5, 2026)</li>
+            <li><a href="https://x.com/i/status/2129317475548311795" rel="noopener" target="_blank">Call details forwarding for Google Business Profile calls</a> (X post, December 5, 2026)</li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/2382961" rel="noopener" target="_blank">Google forwarding number</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/2454052" rel="noopener" target="_blank">About call reporting</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/9099302" rel="noopener" target="_blank">View details of each call</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/7180997" rel="noopener" target="_blank">Analyze call reporting data</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/6095882" rel="noopener" target="_blank">Measure calls from ads</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/6100664" rel="noopener" target="_blank">About phone call conversion tracking</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/9729405" rel="noopener" target="_blank">About call details forwarding for call ads</a></li>
+            <li>Local Services Help: <a href="https://support.google.com/localservices/answer/6224859" rel="noopener" target="_blank">Manage leads and jobs</a></li>
+            <li>Local Services Help: <a href="https://support.google.com/localservices/answer/7195435" rel="noopener" target="_blank">How leads work</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/17213585" rel="noopener" target="_blank">Local Services Ads transition to Performance Max campaigns with pay-per-lead goals</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/17325352" rel="noopener" target="_blank">About goals and leads for pay-per-lead goals</a></li>
+            <li>Google Ads Help: <a href="https://support.google.com/google-ads/answer/17326057" rel="noopener" target="_blank">Lead quality and budgets for campaigns with pay-per-lead goals</a></li>
+          </ul>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/local-service-ads-phone-number/">Local service ads phone number: why your number has an extension</a></li><li><a href="/blog/lsa-performance-max-migration-agencies/">LSA in Performance Max: the agency migration playbook</a></li><li><a href="/blog/lsa-maximize-conversions-vs-target-cpa/">LSA bidding: Maximize Conversions or Target CPA</a></li><li><a href="/blog/lsa-missed-call-charges/">Google LSA missed call charges: how to check your bill</a></li></ul></aside>
+
+          <div class="cta-box" id="book">
+            <h2 id="price-and-next-step">See it on a walkthrough</h2>
+            <p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+            <p>Bring one client account. See the call flow behind our promise of 100% of calls answered within 30 seconds, and how every lead gets notes and notifications. $200 per month per client, voice AI included. The walkthrough takes 30 minutes.</p>
+            <p><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-call-tracking-bug&amp;cta_position=end" data-cta-position="end" data-cta="article-footer-book">Book my 30-minute walkthrough</a></p>
+          </div>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar"><p class="book-sticky-text"><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per client, voice AI included.</span></p><a class="button" href="https://lsacommand.com/book/?post_slug=google-ads-call-tracking-bug&amp;cta_position=sticky" data-cta="post-sticky-book" data-cta-position="sticky">Book my walkthrough</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="https://lsacommand.com/book/" data-cta="footer-book">Book an LSA audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>
