@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
-<title id="t">Free LSA audit flowchart: Competitor Audit, then the Missed Lead Audit</title>
-<desc id="d">How the free LSA audit works. Step 1: enter your name, work email and the business, picked from Google or added by hand. Step 2: the Competitor Audit runs while you keep the page open. Step 3: results show on screen in about 2 minutes and a copy is emailed: rank for the main keyword, the competitors that show next to the business, how the profile compares, and recommendations. Then you decide: want the calls and messages? Step 4: the optional Missed Lead Audit, with Google sign-in, shows calls answered within 30 seconds, calls not answered, message reply time and an estimate of what missed leads cost. Rather talk first? Book a walkthrough with the LSA Command team.</desc>
+<title id="t">Free LSA audit flowchart: Competitor Audit first, then the optional Missed Lead Audit</title>
+<desc id="d">How the free LSA audit works. Step 1: enter your name, work email and the business, picked from Google or added by hand. Step 2: the Competitor Audit runs while you keep the page open. Step 3: results show on screen in about 2 minutes and a copy is emailed: rank for the main keyword, the competitors that show next to the business, how the profile compares, and recommendations. Then you decide: want the calls and messages? Step 4: the optional Missed Lead Audit, with Google sign-in, shows calls answered within 30 seconds, calls not answered, average message reply time and an estimate of the missed lead cost. Want to talk through the results? Book a walkthrough with the LSA Command team.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#007b8d"/></marker>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#052536"/><stop offset="1" stop-color="#0a3a52"/></linearGradient>
@@ -55,17 +55,19 @@
 <text x="20" y="46" font-size="21" font-weight="800" fill="#fff">What it shows</text>
 <text x="20" y="76" font-size="16" fill="#cdeff5">Calls answered within</text>
 <text x="20" y="100" font-size="16" fill="#cdeff5">30 seconds, calls not</text>
-<text x="20" y="124" font-size="16" fill="#cdeff5">answered, message reply</text>
-<text x="20" y="148" font-size="16" fill="#cdeff5">time, missed lead cost.</text>
+<text x="20" y="124" font-size="16" fill="#cdeff5">answered, average</text>
+<text x="20" y="148" font-size="16" fill="#cdeff5">message reply time,</text>
+<text x="20" y="172" font-size="16" fill="#cdeff5">estimated missed lead cost.</text>
 </g>
-<text x="760" y="392" font-size="15" font-weight="700" fill="#007b8d">Or talk first</text>
+<text x="760" y="392" font-size="15" font-weight="700" fill="#007b8d">Or talk to the team</text>
 <path d="M745 346L745 424" stroke="#9bb8c4" stroke-width="2" stroke-dasharray="6 6" fill="none" marker-end="url(#a)"/>
 <g transform="translate(620,430)">
-<rect width="250" height="150" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
-<text x="20" y="46" font-size="21" font-weight="800" fill="#052536">Rather talk first?</text>
-<text x="20" y="76" font-size="16" fill="#365362">Book a walkthrough</text>
-<text x="20" y="100" font-size="16" fill="#365362">with the LSA Command</text>
-<text x="20" y="124" font-size="16" fill="#365362">team.</text>
+<rect width="250" height="180" rx="20" fill="#fff" stroke="#b9d3dd" stroke-width="2"/>
+<text x="20" y="46" font-size="21" font-weight="800" fill="#052536">Talk to the team</text>
+<text x="20" y="76" font-size="16" fill="#365362">Want to talk through</text>
+<text x="20" y="100" font-size="16" fill="#365362">the results? Book a</text>
+<text x="20" y="124" font-size="16" fill="#365362">walkthrough with the</text>
+<text x="20" y="148" font-size="16" fill="#365362">LSA Command team.</text>
 </g>
 </g>
 </svg>
