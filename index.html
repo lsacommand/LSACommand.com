@@ -365,16 +365,16 @@ fpr("click");
     <header class="fixed top-0 w-full z-50 bg-white/95 backdrop-blur border-b border-line">
         <div class="max-w-7xl mx-auto px-5 sm:px-6 h-20 flex justify-between items-center gap-4">
             <a href="/" aria-label="LSA Command home" class="flex items-center shrink-0">
-                <img src="/lsa-command-logo.svg" alt="LSA Command" class="h-14 w-auto" width="720" height="240" loading="eager" decoding="async">
+                <img src="/lsa-command-logo.svg" alt="LSA Command" class="h-10 min-[400px]:h-12 sm:h-14 w-auto" width="720" height="240" loading="eager" decoding="async">
             </a>
-            <nav class="flex items-center gap-4 xl:gap-6 text-sm font-bold" aria-label="Main navigation">
+            <nav class="flex items-center gap-3 sm:gap-4 xl:gap-6 text-sm font-bold" aria-label="Main navigation">
                 <a href="/agencies/" data-cta="nav-agencies" class="hidden sm:inline whitespace-nowrap hover:text-teal">Agencies</a>
                 <a href="/lsa-notes-and-notifications/" class="hidden xl:inline whitespace-nowrap hover:text-teal">Notes and notifications</a>
                 <a href="/pricing/" data-cta="nav-pricing" class="whitespace-nowrap hover:text-teal">Pricing</a>
                 <a href="/case-studies/" class="hidden md:inline whitespace-nowrap hover:text-teal">Case studies</a>
                 <a href="/industries/" class="hidden lg:inline whitespace-nowrap hover:text-teal">Industries</a>
                 <a href="/blog/" class="hidden lg:inline whitespace-nowrap hover:text-teal">Blog</a>
-                <a href="https://lsacommand.com/audit/" data-cta="nav-audit" class="btn btn-primary !py-2.5 !px-5 whitespace-nowrap">Free LSA audit</a>
+                <a href="https://lsacommand.com/audit/" data-cta="nav-audit" aria-label="Run a free Competitor Audit" class="btn btn-primary !py-2.5 !px-3 !text-sm sm:!text-base sm:!px-5 whitespace-nowrap"><span class="sm:hidden" aria-hidden="true">Run free audit</span> <span class="hidden sm:inline">Run a free Competitor Audit</span></a>
             </nav>
         </div>
     </header>
@@ -388,16 +388,16 @@ fpr("click");
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.08]">Google Local Services Ads software for agencies</h1>
                     <p class="font-heading text-2xl sm:text-3xl font-black text-teal mt-6 max-w-3xl mx-auto leading-snug">LSA Command writes notes on every lead and adds them to Performance Max.</p>
                     <p class="text-lg text-muted mt-4 max-w-3xl mx-auto leading-relaxed">
-                        It also answers every client's LSA calls within 30 seconds, replies to message leads
-                        instantly, and sends text and email notifications to your client and your team. One agency
+                        It answers 100% of every client's LSA calls within 30 seconds, AI messaging responds instantly to message leads, and text and email notifications go to your client and your team. One agency
                         view, a dashboard for each client, your brand on all of it.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-3 justify-center mt-8">
                         <a href="https://lsacommand.com/audit/" data-cta="hero-audit" class="btn btn-primary text-lg">Run a free Competitor Audit</a>
                         <a href="/pricing/" data-cta="hero-pricing" class="btn btn-ghost text-lg">$200 per month per client</a>
                     </div>
-                    <p class="text-sm text-muted mt-5">
-                        Rather talk now? Call or text <a href="sms:+19897124370" data-cta="hero-text" class="font-bold text-teal underline underline-offset-4">989-712-4370</a>.
+                    <p class="text-sm text-muted mt-4">Results on screen in about 2 minutes, plus an email copy. No passwords needed.</p>
+                    <p class="text-sm text-muted mt-3">
+                        Rather talk now? <a href="tel:+19897124370" data-cta="hero-call" class="font-bold text-teal underline underline-offset-4">Call 989-712-4370</a> or <a href="sms:+19897124370" data-cta="hero-text" class="font-bold text-teal underline underline-offset-4">text 989-712-4370</a>.
                         We work only with marketing agencies. Own a business? Ask your agency about LSA Command.
                     </p>
                 </div>
@@ -1083,7 +1083,7 @@ fpr("click");
                     <p class="text-lg text-[#b9dbe4] mt-5">The free Competitor Audit needs no passwords. Results show on screen, and a copy goes to your email.</p>
                     <ul class="space-y-3 mt-6 text-[#e8fbff]">
                         <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">1</span><span>Enter your name, your work email and the business, then see its rank, the competitors next to it and recommendations.</span></li>
-                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">2</span><span>Add the optional Missed Lead Audit to see calls answered within 30 seconds, calls not answered and message reply time.</span></li>
+                        <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">2</span><span>Add the optional Missed Lead Audit to see calls answered within 30 seconds, calls not answered and average message reply time.</span></li>
                         <li class="flex gap-3"><span aria-hidden="true" class="text-aqua font-black">3</span><span>Ready to fix what it finds? LSA Command is $200 per month per client. If you sign up, <a href="/setup/" class="underline underline-offset-4">we handle the LSA setup for you</a>.</span></li>
                     </ul>
                 </div>
@@ -1160,11 +1160,19 @@ fpr("click");
     </footer>
 
     <!-- Sticky mobile CTA -->
-    <div class="fixed bottom-0 left-0 w-full z-50 bg-white/95 backdrop-blur border-t border-line p-3 lg:hidden grid grid-cols-[1fr_auto] gap-3">
+    <div id="home-sticky" class="fixed bottom-0 left-0 w-full z-50 bg-white/95 backdrop-blur border-t border-line p-3 lg:hidden grid grid-cols-[1fr_auto] gap-3">
         <a href="https://lsacommand.com/audit/" data-cta="sticky-audit" class="btn btn-primary !py-3 text-sm">Run a free Competitor Audit</a>
         <a href="sms:+19897124370" data-cta="sticky-text" class="btn btn-ghost !py-3 text-sm">Text us</a>
     </div>
 <script>
+(function () {
+  // Show the sticky mobile bar only after the hero button has scrolled out of view.
+  var bar = document.getElementById("home-sticky"), hero = document.querySelector('[data-cta="hero-audit"]');
+  if (bar && hero && "IntersectionObserver" in window) {
+    bar.style.display = "none";
+    new IntersectionObserver(function (e) { bar.style.display = e[0].isIntersecting ? "none" : ""; }).observe(hero);
+  }
+})();
 (function () {
   // "See exactly what you get" tabs. Without this script every panel simply shows, stacked.
   document.querySelectorAll('[data-wyg]').forEach(function (g) {
