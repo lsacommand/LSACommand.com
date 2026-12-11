@@ -99,6 +99,14 @@ def _nodes(o):
 def _types(n):
     t = n.get("@type", []); return set(t if isinstance(t, list) else [t])
 
+def parse_ld(rel, text, report):
+    """Parse one JSON-LD block. A block that does not parse is reported through report() and returns None.
+    Dec 11, 2026: the old inline handler bound the exception to the name of the reporter ("except Exception as e: e(...)"),
+    so a broken block crashed the whole run with a TypeError instead of failing it with a message."""
+    try: return json.loads(text)
+    except Exception as ex:
+        report(f"{rel}: JSON-LD does not parse ({ex})"); return None
+
 def structured_data():
     """JSON-LD guardrail: every block parses; VideoObject has name, description, thumbnailUrl, uploadDate with
     timezone, and embedUrl or contentUrl; Article/BlogPosting has datePublished, and every date has a timezone.
@@ -112,8 +120,8 @@ def structured_data():
         e = (lambda m: print("WARN", m)) if ("--publish" in sys.argv and rel.startswith("_scheduled/")) else err
         for m in re.finditer(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", f.read_text(), re.S):
             blocks += 1
-            try: data = json.loads(m.group(1))
-            except Exception as e: e(f"{rel}: JSON-LD does not parse ({e})"); continue
+            data = parse_ld(rel, m.group(1), e)
+            if data is None: continue
             roots = data if isinstance(data, list) else [data]
             top = {id(r) for r in roots} | {id(g) for r in roots if isinstance(r, dict) for g in r.get("@graph", []) if isinstance(g, dict)}
             for n in _nodes(data):  # top = page-level nodes; nested references (hasPart, itemListElement) only need valid dates
@@ -446,6 +454,119 @@ def video_selftest():
         if fails != should_fail: out.append(f"video check {html[:50]!r} {it}: expected {'fail' if should_fail else 'pass'}")
     return out
 
+# Dec 11, 2026 (Gemini Neon review of all 44 blog posts, Job 62). Template regressions that every other check missed:
+# 1. Six posts carried an editor note "<!-- To embed after the video is live: replace the marker below with <figure ...><iframe ...> ... -->".
+#    Browsers hide it, but text extractors and answer engines end a comment at the first ">" and printed "and add VideoObject schema. -->".
+#    So a served page may not hold a comment with markup inside it, and no "-->" may survive outside comments, scripts and styles.
+# 2. A post quoted Google's UK support number. The only phone number allowed on a public page is 989-712-4370 (tel:+19897124370);
+#    561-861-3238 is banned in every spelling. 555-01xx style fictional numbers in form placeholders are allowed.
+# 3. A served image was named "...-bot-fills-out-...". "Bot" wording is banned, so a served image file name, or a page reference to one,
+#    may not contain the word bot (bottom, robot and similar are fine).
+# 4. About 300 outbound citations used a brand as the whole anchor ("Source: Google Ads Help", "SER", "Watch on YouTube"). Ryan's rule
+#    (Dec 3, 2026): an outbound link's anchor is the keyword the linked page targets, never the brand name or a word like "study".
+# 5. A visible "Updated" date must match the BlogPosting dateModified date.
+HOLD_COMMENT = re.compile(r"^\s*(?:CREDIT_DOLLARS_PENDING|CREDIT_CPL_PENDING|CAP_SPLIT_PENDING|VIDEO_ID_PENDING)")
+def leaked_comment_problems(html_text):
+    """Problems a naive HTML-to-text reader would print: comments holding markup, and a '-->' left in visible text."""
+    out = []
+    for m in re.finditer(r"<!--(.*?)-->", html_text, re.S):
+        if ("<" in m.group(1) or ">" in m.group(1)) and not HOLD_COMMENT.match(m.group(1)):
+            out.append(f"HTML comment holds markup, which text readers print: {m.group(0)[:70]!r}")
+    vis = re.sub(r"<!--.*?-->", "", html_text, flags=re.S)
+    vis = re.sub(r"<(script|style)\b.*?</\1>", "", vis, flags=re.S | re.I)
+    for m in re.finditer(r"-->|--&gt;|&lt;!--", vis):
+        out.append(f"comment marker in visible text: {vis[max(0, m.start() - 50):m.end()]!r}")
+    return out
+PHONE_RX = re.compile(r"(?<![\w/=.%-])(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]\d{3}[\s.-]\d{4}(?![\w])|(?<![\w/])0\d{2,4}[\s-]\d{3}[\s-]\d{3,4}(?![\w])|\+44[\s\d]{9,14}|\+\d{2,3}[\s-]\d[\d\s-]{7,14}\d")
+def phone_problems(text):
+    out = []
+    t = re.sub(r'data:[a-z/+.-]+;base64,[A-Za-z0-9+/=]+', "", text)
+    for m in PHONE_RX.finditer(t):
+        digits = re.sub(r"\D", "", m.group(0))
+        if digits in ("9897124370", "19897124370") or re.fullmatch(r"1?555\d{7}", digits) and digits[-7:-4] == "555": continue
+        out.append(f"phone number that is not 989-712-4370: {m.group(0).strip()!r}")
+    for m in re.finditer(r'(?:tel|sms):([+\d(][^"\'?&<\s]*)', t):
+        if re.sub(r"\D", "", m.group(1)) not in ("19897124370", "9897124370"): out.append(f"tel/sms link to a number that is not 989-712-4370: {m.group(0)!r}")
+    if re.search(r"561\D{0,3}861\D{0,3}3238", t): out.append("the GoHighLevel number 561-861-3238")
+    return out
+BOT_NAME = re.compile(r"(?:^|[^a-z])(?:chat)?bots?(?:[^a-z]|$)", re.I)
+IMG_REF = re.compile(r'(?:src|href|content|srcset|"url"|"contentUrl"|"thumbnailUrl")\s*[=:]\s*"([^"]+\.(?:webp|png|jpe?g|gif|svg|avif))"', re.I)
+def bot_image_problems(names):
+    return [f"image file name contains the word bot: {n}" for n in names if BOT_NAME.search(n.rsplit("/", 1)[-1].rsplit(".", 1)[0])]
+BRAND_ANCHOR = re.compile(r"^(?:Sources?:\s*)?\(?(?:Google(?:['’]s)?(?: Ads| Local Services| Advertising Policies)? Help|Local Services Help|Google Ads policy|Google Ads API (?:docs|documentation)|Google|Google['’]s (?:help page|source)|SER|Search Engine Roundtable|Search Engine Journal|Search Engine Land|PPC Land|Sterling Sky|SearchLight Digital|WebFX|Valley Marketing Group|Invoca|ServiceTitan|LocaliQ|WordStream|YouTube|Watch on YouTube|help page|report|reports|reported|announced|study|this study|source|here|this article|click here|read more)(?:,? (?:on )?\(?(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}\)?)?\)?\.?$", re.I)
+def brand_anchor_problems(html_text):
+    out = []
+    body = re.sub(r"<!--.*?-->", "", html_text, flags=re.S)
+    for m in re.finditer(r'<a\s[^>]*href="(https?://(?!(?:www\.)?lsacommand\.com)[^"]+)"[^>]*>(.*?)</a>', body, re.S):
+        a = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", m.group(2))).strip()
+        if a and BRAND_ANCHOR.match(a): out.append(f"outbound link uses a brand or generic word as its anchor ({a!r} -> {m.group(1)[:70]}); use the keyword the linked page targets")
+    return out
+def updated_date_problems(html_text):
+    vis = re.search(r'Updated <time datetime="(\d{4}-\d\d-\d\d)"', html_text)
+    if not vis: return []
+    for m in re.finditer(r"<script[^>]*application/ld\+json[^>]*>(.*?)</script>", html_text, re.S):
+        try: data = json.loads(m.group(1))
+        except Exception: continue
+        for n in _nodes(data):
+            if _types(n) & ARTICLE_TYPES and n.get("datePublished") and n.get("dateModified"):
+                if str(n["dateModified"])[:10] != vis.group(1): return [f"visible Updated date {vis.group(1)} does not match BlogPosting dateModified {str(n['dateModified'])[:10]}"]
+                return []
+    return []
+def template_guards():
+    skip_p = tuple(redirected_previews()); hits = 0
+    served_text = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules", "scripts"} & set(p.parts))
+                   and p.suffix in (".html", ".svg", ".js", ".json", ".xml", ".txt") and not p.relative_to(ROOT).as_posix().startswith(skip_p)
+                   and p.name not in ("vercel.json", "package.json", "package-lock.json")]
+    for f in sorted(served_text):
+        rel = f.relative_to(ROOT).as_posix(); t = f.read_text(errors="replace")
+        e = (lambda m: print("WARN", m)) if ("--publish" in sys.argv and rel.startswith("_scheduled/")) else err
+        probs = phone_problems(t)
+        if f.suffix == ".html":
+            probs += leaked_comment_problems(t) + updated_date_problems(t)
+            if rel.startswith(("blog/", "_scheduled/")): probs += brand_anchor_problems(t)
+            probs += [f"page references {u}, whose file name contains the word bot" for u in IMG_REF.findall(t) if bot_image_problems([u.split("?")[0]])]
+        for pr in probs: hits += 1; e(f"{rel}: {pr}")
+    imgs = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
+            and re.search(r"\.(?:webp|png|jpe?g|gif|svg|avif)(?:\.b64)?$", p.name, re.I) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
+    for pr in bot_image_problems([i[:-4] if i.endswith(".b64") else i for i in imgs]): hits += 1; err(pr)
+    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates)")
+def template_selftest():
+    """Cases are written out by hand: (function, input, should report a problem)."""
+    cases = [
+        (leaked_comment_problems, '<p>Hi</p><!-- To embed: replace the marker below with <figure class="video"><iframe src="x"></iframe></figure> and add VideoObject schema. -->', True),
+        (leaked_comment_problems, "<p>and add VideoObject schema. --></p>", True),
+        (leaked_comment_problems, "<!-- YOUTUBE_EMBED: video-1 --><p>Fine</p><!-- LSA-BOOK-CTA top START -->", False),
+        (leaked_comment_problems, '<!-- CREDIT_DOLLARS_PENDING: fill with python3 scripts/fill_credit_dollars.py <whole dollars> --><p>x</p>', False),
+        (leaked_comment_problems, "<script>var a = '-->';</script><p>ok</p>", False),
+        (phone_problems, "<p>For Europe, Google lists UK English 0800 026 8043.</p>", True),
+        (phone_problems, "<p>Call 561-861-3238</p>", True),
+        (phone_problems, '<a href="tel:+15618613238">Call</a>', True),
+        (phone_problems, "<p>Call (212) 555-1234 today</p>", True),
+        (phone_problems, '<p>Call or text <a href="tel:+19897124370">989-712-4370</a> or +1-989-712-4370.</p>', False),
+        (phone_problems, '<input placeholder="(555) 555-0123">', False),
+        (phone_problems, '<time datetime="2026-12-03">December 3, 2026</time> 2026-12-03T11:30:00-05:00', False),
+        (lambda n: bot_image_problems([n]), "blog/x/lsa-leads-bot-fills-out-lead-summary.webp", True),
+        (lambda n: bot_image_problems([n]), "blog/x/chatbot-reply.png", True),
+        (lambda n: bot_image_problems([n]), "blog/x/lsa-leads-lsa-command-fills-out-lead-summary.webp", False),
+        (lambda n: bot_image_problems([n]), "blog/x/bottom-cta-robots-abbott.png", False),
+        (brand_anchor_problems, '<a href="https://support.google.com/localservices/answer/7195435">Source: Google Local Services Help</a>', True),
+        (brand_anchor_problems, '<a href="https://www.seroundtable.com/x.html">SER</a>', True),
+        (brand_anchor_problems, '<a href="https://www.youtube.com/watch?v=U78Vq9k--A4">Watch on YouTube</a>', True),
+        (brand_anchor_problems, '<a href="https://www.seroundtable.com/x.html">Search Engine Roundtable, July 21, 2026</a>', True),
+        (brand_anchor_problems, '<a href="https://example.com/s">this study</a>', True),
+        (brand_anchor_problems, 'Source: <a href="https://support.google.com/localservices/answer/7195435">how LSA leads are charged</a> (Local Services Help)', False),
+        (brand_anchor_problems, '<a href="https://www.youtube.com/watch?v=U78Vq9k--A4">Google LSA Negative Keywords: One Bad Lead, Whole Trade (2026)</a>', False),
+        (brand_anchor_problems, '<a href="https://lsacommand.com/pricing/">Google</a>', False),
+        (updated_date_problems, '<p class="article-meta">Updated <time datetime="2026-11-14">Nov 14</time></p><script type="application/ld+json">{"@type": "BlogPosting", "datePublished": "2026-07-02T11:30:00-04:00", "dateModified": "2026-12-03T10:00:00-05:00"}</script>', True),
+        (updated_date_problems, '<p class="article-meta">Updated <time datetime="2026-12-03">Dec 3</time></p><script type="application/ld+json">{"@type": "BlogPosting", "datePublished": "2026-07-02T11:30:00-04:00", "dateModified": "2026-12-03T10:00:00-05:00"}</script>', False),
+    ]
+    out = [f"template check {getattr(fn, '__name__', 'fn')} {inp[:60]!r}: expected {'a problem' if want else 'no problem'}" for fn, inp, want in cases if bool(fn(inp)) != want]
+    got = []; parse_ld("x.html", '{"@type": "BlogPosting", "headline": "broken" "x"}', got.append)
+    if not got: out.append("parse_ld did not report a broken JSON-LD block")
+    got2 = []; parse_ld("x.html", '{"@type": "BlogPosting"}', got2.append)
+    if got2: out.append("parse_ld reported a valid JSON-LD block")
+    return out
+
 def get(u):
     r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (compatible; LSACommandSEOCheck/1.0)"}), timeout=30)
     return r.status, dict((k.lower(), v) for k, v in r.headers.items()), r.read().decode("utf-8", "replace")
@@ -487,6 +608,7 @@ def selftest():
     bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
     bad += image_selftest()
     bad += video_selftest()
+    bad += template_selftest()
     print("check_seo selftest:", "ok" if not bad else "FAILED: " + "; ".join(bad)); sys.exit(1 if bad else 0)
 
 def image_selftest():
@@ -518,5 +640,5 @@ def image_selftest():
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims(); image_text(); page_guards(); scheduled_videos()
+    else: repo(); structured_data(); retired_claims(); image_text(); page_guards(); scheduled_videos(); template_guards()
     sys.exit(1 if errs else 0)

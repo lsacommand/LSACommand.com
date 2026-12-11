@@ -12,7 +12,7 @@ What it does
   2. Every blog post (blog/<slug>/index.html and _scheduled/<slug>/index.html) gets the shared
      booking CTA blocks, each wrapped in <!-- LSA-BOOK-CTA <pos> START/END --> markers so a re-run
      replaces them instead of stacking:
-       top    under the lede / article header
+       top    after the first paragraph of the article body (under the article header if there is none)
        mid    right after the booked-call Lead Summary proof (#booked-in-google-lsa), else the middle H2
        end    replaces the post's plain end-of-post booking box (keeps its headline)
        sticky dismissible bottom bar (shown by lsa-tracking.js after the top CTA scrolls away)
@@ -102,8 +102,9 @@ def sticky_block(slug):
             '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar">'
             '<p class="book-sticky-text"><strong>100% of your clients\' Google LSA calls answered within 30 seconds.</strong> '
             "\n<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
-            '<span class="book-sticky-offer">Year-end agency offer: get 5 client locations live by December 15, 2026, and the first month is free on every location you add before then.</span>'
-            '<span class="book-sticky-offer-short">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
+            # One offer sentence for every screen width (Dec 11, 2026). Two spans swapped by CSS read as a duplicated
+            # sentence to screen readers, text extractors and answer engines (Neon blog review, Dec 10, 2026).
+            '<span class="book-sticky-deal">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
             "\n<!-- BLACK-FRIDAY-OFFER END -->\n"
             '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
             + link(slug, "sticky", "Book my walkthrough") +
@@ -157,9 +158,17 @@ def apply_post(t, slug):
     elif re.search(r'data-cta="article-(start|early)-book"', t):
         t = tag_existing(t, r"article-(?:start|early)-book", "top")
     else:
+        # Since Dec 11, 2026 the top CTA sits after the first paragraph of the article body, so the reader gets
+        # the H1, lede, byline and the opening answer before any promo (Neon blog review, Dec 10, 2026).
+        bs = t.find('class="article-body"')
+        bi = t.find(">", bs) + 1 if bs != -1 else -1
+        sa = re.match(r'\s*(?:<div class="approved-copy">\s*)?<div class="short-answer"[^>]*>', t[bi:]) if bi > 0 else None
+        pe = (t.find("</div>", bi + sa.end()) + len("</div>")) if sa else (t.find("</p>", bi) + len("</p>") if bi > 0 and t.find("</p>", bi) != -1 else -1)
         hs = t.find('<header class="article-header"')
         he = t.find("</header>", hs) if hs != -1 else -1
-        if he != -1:
+        if pe > 0:
+            t = t[:pe] + "\n" + top_block(slug) + t[pe:].lstrip("\n")
+        elif he != -1:
             i = he + len("</header>")
             t = t[:i] + "\n" + top_block(slug) + t[i:].lstrip("\n")
         else:
@@ -239,12 +248,13 @@ CSS = r"""/* LSA-BOOK-CTA CSS START (scripts/booking_cta.py blocks) */
 .book-sticky[hidden]{display:none}
 .book-sticky-text{margin:0;line-height:1.4}
 .book-sticky-offer,.book-sticky-offer-short{color:#ffe7a3}.book-sticky-offer-short{display:none}.book-sticky-offer~.book-sticky-extra{display:none}
+.book-sticky-deal{color:#ffe7a3}.book-sticky-deal~.book-sticky-extra{display:none}
 .book-sticky .button{padding:9px 18px;white-space:nowrap}
 .book-sticky-close{position:absolute;right:10px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font-size:1.3rem;line-height:1;cursor:pointer}
 .book-sticky-close:focus-visible{outline:3px solid #04d9eb;outline-offset:2px}
 body.has-book-sticky{padding-bottom:72px}
-@media(max-width:600px){.book-sticky-extra,.book-sticky-offer,.book-sticky-offer-short{display:none!important}}
-@media(max-width:760px){.book-sticky{flex-wrap:wrap;justify-content:flex-start;gap:6px;padding:8px 52px 10px 14px;font-size:.84rem}.book-sticky-text{flex:1 1 100%}.book-sticky-text strong{font-weight:650}.book-sticky .button{flex:1 1 auto;padding:9px 14px}.book-sticky-offer{display:none!important}.book-sticky-offer-short{display:block;font-size:.78rem}.book-sticky-close{top:12px;transform:none}.book-cta-top{display:block}.book-cta-top .book-cta-copy{margin-bottom:10px}body.has-book-sticky{padding-bottom:110px}}
+@media(max-width:600px){.book-sticky-extra,.book-sticky-offer,.book-sticky-offer-short,.book-sticky-deal{display:none!important}}
+@media(max-width:760px){.book-sticky{flex-wrap:wrap;justify-content:flex-start;gap:6px;padding:8px 52px 10px 14px;font-size:.84rem}.book-sticky-text{flex:1 1 100%}.book-sticky-text strong{font-weight:650}.book-sticky .button{flex:1 1 auto;padding:9px 14px}.book-sticky-offer{display:none!important}.book-sticky-offer-short,.book-sticky-deal{display:block;font-size:.78rem}.book-sticky-close{top:12px;transform:none}.book-cta-top{display:block}.book-cta-top .book-cta-copy{margin-bottom:10px}body.has-book-sticky{padding-bottom:110px}}
 @media print{.book-sticky{display:none!important}}
 /* LSA-BOOK-CTA CSS END */
 """
