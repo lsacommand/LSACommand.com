@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1510" width="1200" height="1510" role="img" aria-labelledby="t d">
+<title id="t">Job type not serviced prevention flowchart</title><desc id="d">Job type not serviced prevention flowchart: check last month&#x27;s paid leads, sort them into job type not serviced, out of area leads and real buyers, uncheck job types, trim ZIP codes, add Performance Max negative keywords, then check again 30 days later.</desc>
+<rect width="1200" height="1510" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="130" fill="#07243A"/>
+<text x="600" y="62" text-anchor="middle" font-family="Outfit, Inter, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">Job type not serviced prevention flowchart</text>
+<text x="600" y="104" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="24" fill="#9FE3EC">What LSA Command does behind the scenes, step by step</text>
+<rect x="150" y="190" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="265.0" r="40" fill="#00AFC6"/><text x="230" y="279.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">1</text>
+<text x="300" y="252" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Check last month&#x27;s paid leads</text>
+<text x="300" y="298" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Lead notes show what each caller asked for</text>
+<path d="M600 346 L600 386" stroke="#F2A900" stroke-width="6"/><path d="M584 378 L600 396 L616 378 Z" fill="#F2A900"/>
+<rect x="150" y="400" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="475.0" r="40" fill="#00AFC6"/><text x="230" y="489.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">2</text>
+<text x="300" y="462" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Sort every lead</text>
+<text x="300" y="508" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Wrong job type, out of area, or a real buyer</text>
+<path d="M600 556 L600 596" stroke="#F2A900" stroke-width="6"/><path d="M584 588 L600 606 L616 588 Z" fill="#F2A900"/>
+<rect x="150" y="610" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="685.0" r="40" fill="#00AFC6"/><text x="230" y="699.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">3</text>
+<text x="300" y="672" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Uncheck unwanted job types</text>
+<text x="300" y="718" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">A checked job type keeps sending those calls</text>
+<path d="M600 766 L600 806" stroke="#F2A900" stroke-width="6"/><path d="M584 798 L600 816 L616 798 Z" fill="#F2A900"/>
+<rect x="150" y="820" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="895.0" r="40" fill="#00AFC6"/><text x="230" y="909.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">4</text>
+<text x="300" y="882" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Trim the service area</text>
+<text x="300" y="928" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Remove fringe ZIP codes that pull out of area leads</text>
+<path d="M600 976 L600 1016" stroke="#F2A900" stroke-width="6"/><path d="M584 1008 L600 1026 L616 1008 Z" fill="#F2A900"/>
+<rect x="150" y="1030" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="1105.0" r="40" fill="#00AFC6"/><text x="230" y="1119.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">5</text>
+<text x="300" y="1092" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Add negative keywords if migrated</text>
+<text x="300" y="1138" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Performance Max accounts can filter search terms</text>
+<path d="M600 1186 L600 1226" stroke="#F2A900" stroke-width="6"/><path d="M584 1218 L600 1236 L616 1218 Z" fill="#F2A900"/>
+<rect x="150" y="1240" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
+<circle cx="230" cy="1315.0" r="40" fill="#00AFC6"/><text x="230" y="1329.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">6</text>
+<text x="300" y="1302" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Check again in 30 days</text>
+<text x="300" y="1348" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Compare paid leads by type before and after</text>
+<text x="600" y="1486" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20" fill="#5B6B7A">Illustrative process, not a screenshot. lsacommand.com</text></svg>

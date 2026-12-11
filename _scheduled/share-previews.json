@@ -76,5 +76,50 @@
     "publish_at": "2027-02-01T11:30:00-05:00",
     "publish_date": "Monday, February 1, 2027",
     "status": "scheduled with hold until its YouTube video ID arrives"
+  },
+  {
+    "slug": "local-services-ads-negative-keywords",
+    "token": "K6mf8MHkvxF-Aqh0Oi_4F0kD",
+    "path": "/p/K6mf8MHkvxF-Aqh0Oi_4F0kD/local-services-ads-negative-keywords/",
+    "live": "/blog/local-services-ads-negative-keywords/",
+    "publish_at": "2027-02-11T11:30:00-05:00",
+    "publish_date": "Thursday, February 11, 2027",
+    "status": "proposed, held until its YouTube video exists and Ryan approves"
+  },
+  {
+    "slug": "local-services-ads-stopped-getting-calls",
+    "token": "mmugLeF0-RqIEnrYJKCRtG5i",
+    "path": "/p/mmugLeF0-RqIEnrYJKCRtG5i/local-services-ads-stopped-getting-calls/",
+    "live": "/blog/local-services-ads-stopped-getting-calls/",
+    "publish_at": "2027-02-15T11:30:00-05:00",
+    "publish_date": "Monday, February 15, 2027",
+    "status": "proposed, held until its YouTube video exists and Ryan approves"
+  },
+  {
+    "slug": "are-google-lsa-message-leads-worth-it",
+    "token": "F9DVh_vZq1uXAITleLcPIiwL",
+    "path": "/p/F9DVh_vZq1uXAITleLcPIiwL/are-google-lsa-message-leads-worth-it/",
+    "live": "/blog/are-google-lsa-message-leads-worth-it/",
+    "publish_at": "2027-02-18T11:30:00-05:00",
+    "publish_date": "Thursday, February 18, 2027",
+    "status": "proposed, held until its YouTube video exists and Ryan approves"
+  },
+  {
+    "slug": "local-services-ads-app-discontinued",
+    "token": "mmJUxp2gkq1huiWc1Pl1JGbp",
+    "path": "/p/mmJUxp2gkq1huiWc1Pl1JGbp/local-services-ads-app-discontinued/",
+    "live": "/blog/local-services-ads-app-discontinued/",
+    "publish_at": "2027-02-22T11:30:00-05:00",
+    "publish_date": "Monday, February 22, 2027",
+    "status": "proposed, held until its YouTube video exists and Ryan approves"
+  },
+  {
+    "slug": "google-lsa-job-type-not-serviced",
+    "token": "IiIS4y4Paxt6GUICT_advuRS",
+    "path": "/p/IiIS4y4Paxt6GUICT_advuRS/google-lsa-job-type-not-serviced/",
+    "live": "/blog/google-lsa-job-type-not-serviced/",
+    "publish_at": "2027-02-25T11:30:00-05:00",
+    "publish_date": "Thursday, February 25, 2027",
+    "status": "proposed, held until its YouTube video exists and Ryan approves"
   }
 ]
