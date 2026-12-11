@@ -17,7 +17,7 @@
 <rect x="150" y="610" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
 <circle cx="230" cy="685.0" r="40" fill="#00AFC6"/><text x="230" y="699.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">3</text>
 <text x="300" y="672" font-family="Outfit, Inter, Arial, sans-serif" font-size="34" font-weight="800" fill="#07243A">Candidate keywords scored 0 to 100</text>
-<text x="300" y="718" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Half AI strength rating, half how many bad calls mention it</text>
+<text x="300" y="718" font-family="Inter, Arial, sans-serif" font-size="25" fill="#33475B">Ranked by score and how many bad calls mention each term</text>
 <path d="M600 766 L600 806" stroke="#F2A900" stroke-width="6"/><path d="M584 798 L600 816 L616 798 Z" fill="#F2A900"/>
 <rect x="150" y="820" width="900" height="150" rx="22" fill="#F4FBFC" stroke="#00AFC6" stroke-width="4"/>
 <circle cx="230" cy="895.0" r="40" fill="#00AFC6"/><text x="230" y="909.0" text-anchor="middle" font-family="Outfit, Arial, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">4</text>
