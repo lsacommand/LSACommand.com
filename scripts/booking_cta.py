@@ -4,6 +4,11 @@
   python3 scripts/booking_cta.py            # apply to the repo this script lives in
   python3 scripts/booking_cta.py --check    # report only, exit 1 if anything is off
 
+Since the Competitor Audit swap (staged Dec 11, 2026): every primary CTA in the blog blocks goes to
+https://lsacommand.com/audit/ (the free Competitor Audit: results on screen in about 2 minutes, plus an email
+copy, then the optional Missed Lead Audit). /book/ stays as the secondary "Book a walkthrough" link.
+Never write "instant" or "instantly" about the audit, and never "full audit".
+
 What it does
   1. Site-wide: every booking link goes to https://lsacommand.com/book/ (never the old personal
      calendar URL), the GA4 cross-domain linker to the old calendar domain is removed, the /book
@@ -26,6 +31,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BOOK = "https://lsacommand.com/book/"
+AUDIT = "https://lsacommand.com/audit/"
+AUDIT_LABEL = "Run a free Competitor Audit"
 OLD_CAL = re.compile(r"https?://ryan\.diyai\.ai/30-min-discovery-call[^\"'\s<)]*")
 LINKER = re.compile(r",\s*linker:\s*\{\s*domains:\s*\[[^\]]*\]\s*\}")
 BLOCK = re.compile(r"[ \t]*<!-- LSA-BOOK-CTA (top|mid|end|sticky) START -->.*?<!-- LSA-BOOK-CTA \1 END -->\n?", re.S)
@@ -42,24 +49,32 @@ BF = ("<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
 
 
 def link(slug, pos, label, cls="button"):
-    return (f'<a class="{cls}" href="{BOOK}?post_slug={slug}&amp;cta_position={pos}" '
-            f'data-cta="post-{pos}-book" data-cta-position="{pos}">{label}</a>')
+    """Primary CTA: the free Competitor Audit on /audit/."""
+    return (f'<a class="{cls}" href="{AUDIT}?post_slug={slug}&amp;cta_position={pos}" '
+            f'data-cta="post-{pos}-audit" data-cta-position="{pos}">{label}</a>')
+
+
+def book_link(slug, pos, cls=None):
+    """Secondary CTA: a walkthrough with the team on /book/."""
+    c = f'class="{cls}" ' if cls else ""
+    return (f'<a {c}href="{BOOK}?post_slug={slug}&amp;cta_position={pos}" '
+            f'data-cta="post-{pos}-book" data-cta-position="{pos}">Book a walkthrough</a>')
 
 
 def top_block(slug):
     return ("<!-- LSA-BOOK-CTA top START -->\n"
-            '<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Book a walkthrough, top of article">'
+            '<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article">'
             '<div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p>'
             "<p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging responds instantly.</p>"
             '<p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p>'
-            "<p>Bring one client account and the LSA Command team audits it live in 30 minutes. No passwords "
-            "change hands, and you keep what the audit finds whether or not you go ahead. $200 per month per client.</p></div>"
-            + link(slug, "top", "Book my 30-minute walkthrough") +
+            "<p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an "
+            "email copy. No passwords needed. $200 per month per client.</p></div>"
+            + link(slug, "top", "Run my free Competitor Audit") +
             "</aside>\n<!-- LSA-BOOK-CTA top END -->\n")
 
 
-def contact(pos):
-    return (f'Prefer the phone? <a href="tel:+19897124370" data-cta="post-{pos}-call">Call 989-712-4370</a> or '
+def contact(pos, slug):
+    return (f'Rather talk to the team? {book_link(slug, pos)}, <a href="tel:+19897124370" data-cta="post-{pos}-call">call 989-712-4370</a> or '
             f'<a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-{pos}-text">text us</a>.')
 
 
@@ -69,13 +84,13 @@ def mid_block(slug, short=False):
             f"<p>Proof: {PROOF}</p>"
             "<p>When the AI books a job on a call, LSA Command fills the Lead Summary inside Google's LSA platform: "
             "Lead Status Booked, customer name, location, and appointment.</p>"
-            "<p>Bring one client account. The LSA Command team audits it live while you share your screen. "
-            "No passwords change hands.</p>")
+            "<p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. "
+            "Then add the Missed Lead Audit to see that client's calls and messages.</p>")
     return ("<!-- LSA-BOOK-CTA mid START -->\n"
-            '<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Book a walkthrough, middle of article">'
+            '<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article">'
             + ("<p class=\"book-cta-title\">Put this on every client's Google LSA account: 100% of calls answered within 30 seconds, with notes and notifications on every lead.</p>" if short else "<p class=\"book-cta-title\">Put this on every client's Google LSA account.</p>") + body +
-            "<p>" + link(slug, "mid", "Book my 30-minute walkthrough") +
-            f' <span class="book-cta-alt">{contact("mid")}</span></p>'
+            "<p>" + link(slug, "mid", "Run my free Competitor Audit") +
+            f' <span class="book-cta-alt">{contact("mid", slug)}</span></p>'
             "</aside>\n<!-- LSA-BOOK-CTA mid END -->\n")
 
 
@@ -86,12 +101,12 @@ def end_block(slug, headline, with_bf):
             f"<h2>{h}</h2>"
             "<p>100% of calls answered within 30 seconds. AI messaging responds instantly. Every lead gets notes and notifications, with High-value "
             "leads identified.</p>"
-            "<p>Bring one client's Google LSA account to a 30-minute walkthrough and the LSA Command team audits it "
-            "live. No passwords change hands, and you keep what the audit finds whether or not you go ahead.</p>"
+            "<p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, "
+            "plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p>"
             f'<p class="book-cta-proof">{PROOF_SHORT}</p>\n'
             "<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>\n"
             + (BF if with_bf else "")
-            + link(slug, "end", "Book my 30-minute walkthrough") +
+            + link(slug, "end", "Run my free Competitor Audit") + " " + book_link(slug, "end", "button button-ghost") +
             ' <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a>'
             ' <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a>'
             "</section>\n<!-- LSA-BOOK-CTA end END -->\n")
@@ -99,7 +114,7 @@ def end_block(slug, headline, with_bf):
 
 def sticky_block(slug):
     return ("<!-- LSA-BOOK-CTA sticky START -->\n"
-            '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Book a walkthrough, sticky bar">'
+            '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar">'
             '<p class="book-sticky-text"><strong>100% of your clients\' Google LSA calls answered within 30 seconds.</strong> '
             "\n<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
             # One offer sentence for every screen width (Dec 11, 2026). Two spans swapped by CSS read as a duplicated
@@ -107,7 +122,7 @@ def sticky_block(slug):
             '<span class="book-sticky-deal">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
             "\n<!-- BLACK-FRIDAY-OFFER END -->\n"
             '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
-            + link(slug, "sticky", "Book my walkthrough") +
+            + link(slug, "sticky", AUDIT_LABEL) +
             '<button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button>'
             "</div>\n<!-- LSA-BOOK-CTA sticky END -->\n")
 
