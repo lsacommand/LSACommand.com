@@ -128,7 +128,19 @@
     "from": "_scheduled/local-service-ads-phone-number",
     "to": "blog/local-service-ads-phone-number",
     "sitemap": "/blog/local-service-ads-phone-number/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-phone-number/\">Local Service Ads Phone Number: Why Your Local Service Ads Number Has an Extension</a></h3><p>The local service ads phone number on your ad is a Google forwarding number, and the local service ads number on a lead can carry an extension. Here is the fix.</p><p class=\"card-meta\"><time datetime=\"2026-12-24\">December 24, 2026</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-phone-number/\">Local Service Ads Phone Number: Why Your Local Service Ads Number Has an Extension</a></h3><p>The local service ads phone number on your ad is a Google forwarding number, and the local service ads number on a lead can carry an extension. Here is the fix.</p><p class=\"card-meta\"><time datetime=\"2026-12-24\">December 24, 2026</time> \u00b7 9 min read</p></article>",
+    "patches": [
+      {
+        "file": "blog/google-ads-call-tracking-bug/index.html",
+        "find": "recorded by Google (except healthcare verticals and tax specialists).</li>",
+        "replace": "recorded by Google (except healthcare verticals and tax specialists). Our <a href=\"/blog/local-service-ads-phone-number/\">local service ads phone number</a> guide shows what that means for caller ID.</li>"
+      },
+      {
+        "file": "blog/google-ads-call-tracking-bug/index.html",
+        "find": "<li><a href=\"/blog/lsa-performance-max-migration-agencies/\">",
+        "replace": "<li><a href=\"/blog/local-service-ads-phone-number/\">Local service ads phone number: why your number has an extension</a></li><li><a href=\"/blog/lsa-performance-max-migration-agencies/\">"
+      }
+    ]
   },
   {
     "publish_at": "2026-12-28T11:30:00-05:00",
@@ -149,7 +161,14 @@
     "from": "_scheduled/download-local-services-ads-historical-reports",
     "to": "blog/download-local-services-ads-historical-reports",
     "sitemap": "/blog/download-local-services-ads-historical-reports/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/download-local-services-ads-historical-reports/\">How to Download Local Services Ads Historical Reports (and What Google Local Services Ads Reports Leave Out)</a></h3><p>How to download Local Services Ads historical reports before migration: what Google Local Services Ads reports include, what they skip, and a backup checklist.</p><p class=\"card-meta\"><time datetime=\"2027-01-04\">January 4, 2027</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/download-local-services-ads-historical-reports/\">How to Download Local Services Ads Historical Reports (and What Google Local Services Ads Reports Leave Out)</a></h3><p>How to download Local Services Ads historical reports before migration: what Google Local Services Ads reports include, what they skip, and a backup checklist.</p><p class=\"card-meta\"><time datetime=\"2027-01-04\">January 4, 2027</time> \u00b7 9 min read</p></article>",
+    "patches": [
+      {
+        "file": "blog/business-registration-check-google-lsa-migration/index.html",
+        "find": "Download your historical reports before the move so you do not lose the full metrics.",
+        "replace": "Use our <a href=\"/blog/download-local-services-ads-historical-reports/\">download Local Services Ads historical reports</a> guide before the move so you do not lose the full metrics."
+      }
+    ]
   },
   {
     "publish_at": "2027-01-07T11:30:00-05:00",
@@ -178,7 +197,14 @@
     "from": "_scheduled/google-lsa-weekly-lead-summary",
     "to": "blog/google-lsa-weekly-lead-summary",
     "sitemap": "/blog/google-lsa-weekly-lead-summary/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA Weekly Lead Summary: Every Lead Rated, So High Value Leads Stand Out</a></h3><p>Google LSA weekly lead summary: every lead rated high or low value, so high value leads stand out. See how LSA Command shows the reason for each rating.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 6 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA Weekly Lead Summary: Every Lead Rated, So High Value Leads Stand Out</a></h3><p>Google LSA weekly lead summary: every lead rated high or low value, so high value leads stand out. See how LSA Command shows the reason for each rating.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 6 min read</p></article>",
+    "patches": [
+      {
+        "file": "blog/google-ads-call-tracking-bug/index.html",
+        "find": "plus a Google LSA weekly lead summary.",
+        "replace": "plus a <a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA weekly lead summary</a>."
+      }
+    ]
   },
   {
     "publish_at": "2027-01-21T11:30:00-05:00",
@@ -194,7 +220,14 @@
     "to": "blog/google-ads-ad-schedule-business-profile-call-hours",
     "sitemap": "/blog/google-ads-ad-schedule-business-profile-call-hours/",
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-ads-ad-schedule-business-profile-call-hours/\">Ad Schedule in Google Ads, Business Profile Hours and Call Hours: Why They Must Match</a></h3><p>Your ad schedule in Google Ads, your Google Business Profile hours and your call flow hours should match. See how LSA Command flags each difference for LSA clients.</p><p class=\"card-meta\"><time datetime=\"2027-01-25\">January 25, 2027</time> \u00b7 7 min read</p></article>",
-    "hold": "HELD until the matching YouTube video exists (every post ships with its video). Slot Mon Jan 25, 2027 11:30 AM ET, set Dec 9, 2026 with Social Bot. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING (facade, noscript link and VideoObject), set VideoObject uploadDate to the YouTube publish time if later, confirm the byline and card dates, then remove this key."
+    "hold": "HELD until the matching YouTube video exists (every post ships with its video). Slot Mon Jan 25, 2027 11:30 AM ET, set Dec 9, 2026 with Social Bot. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING (facade, noscript link and VideoObject), set VideoObject uploadDate to the YouTube publish time if later, confirm the byline and card dates, then remove this key.",
+    "patches": [
+      {
+        "file": "blog/business-registration-check-google-lsa-migration/index.html",
+        "find": "ad schedule in Google Ads",
+        "replace": "<a href=\"/blog/google-ads-ad-schedule-business-profile-call-hours/\">ad schedule in Google Ads</a>"
+      }
+    ]
   },
   {
     "publish_at": "2027-01-28T11:30:00-05:00",
@@ -228,29 +261,11 @@
     "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Mon Feb 8, 2027 11:30 AM ET (moved from Jan 25 on Dec 9, 2026 so the schedule match post can take Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
   },
   {
-    "publish_at": "2027-02-11T11:30:00-05:00",
-    "from": "_scheduled/business-registration-check-google-lsa-migration",
-    "to": "blog/business-registration-check-google-lsa-migration",
-    "sitemap": "/blog/business-registration-check-google-lsa-migration/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/business-registration-check-google-lsa-migration/\">Got a Business Registration Check Email From Google? Your Google LSA Migration Checklist</a></h3><p>Got a business registration check email from Google? What it means, what Google says the check asks for, and a checklist for each client account before and after a Google LSA migration.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> \u00b7 8 min read</p></article>",
-    "hold": true,
-    "note": "HELD until the matching YouTube video exists (every post ships with its video). Proposed slot Thu Feb 11, 2027 11:30 AM ET, the next open Mon or Thu slot after Feb 8 (Feb 4 is the white-label proposal); drafted Dec 10, 2026 from Ryan's approved topic. Time sensitive: the report it cites is dated Dec 9, 2026, so ask Ryan whether to move it earlier. To release: add the YouTube embed (yt-facade with data-video-id, noscript link and VideoObject), confirm the byline and card dates, then remove the hold key."
-  },
-  {
     "publish_at": "2099-12-31T11:30:00-05:00",
     "from": "_scheduled/lsa-lead-rating",
     "to": "blog/lsa-lead-rating",
     "sitemap": "/blog/lsa-lead-rating/",
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-lead-rating/\">Google Local Services Ads Lead Rating: AI Lead Scoring, and You Stay in Control</a></h3><p>A Google Local Services Ads lead rating tells Google which leads fit. See how AI lead scoring rates every lead, holds ratings for review and logs approvals.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 9 min read</p></article>",
     "hold": "HELD until the stuck-rating bug in Lead Ratings is fixed and confirmed. Nominal slot Mon Jan 18, 2027 11:30 AM ET. To release: set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline date and card date if needed, replace VIDEO_ID_PENDING, then remove this key."
-  },
-  {
-    "publish_at": "2027-02-15T11:30:00-05:00",
-    "from": "_scheduled/google-ads-call-tracking-bug",
-    "to": "blog/google-ads-call-tracking-bug",
-    "sitemap": "/blog/google-ads-call-tracking-bug/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-ads-call-tracking-bug/\">Google Ads Call Tracking Bug: What the Google Forwarding Number Gap Means for LSA Agencies</a></h3><p>A reported Google Ads call tracking bug skipped the Google forwarding number on some calls and hid them from reports. What was reported, what is not confirmed for Local Services Ads, and a nine-step audit.</p><p class=\"card-meta\"><time datetime=\"2027-02-15\">February 15, 2027</time> \u00b7 9 min read</p></article>",
-    "hold": true,
-    "note": "HELD until the matching YouTube video exists (every post ships with its video). Proposed slot Mon Feb 15, 2027 11:30 AM ET, the next open Mon or Thu slot after Feb 11 (Feb 4 is the white-label proposal); drafted Dec 11, 2026 from Ryan's approved topic (Google Ads forwarding number bug, Search Engine Roundtable, Dec 10, 2026). Time sensitive: ask Ryan whether to move it earlier once the video is ready. To release: add the YouTube embed (yt-facade with data-video-id, noscript link and VideoObject), set publish_at to the chosen Mon/Thu 11:30 ET slot, confirm the byline and card dates, then remove the hold key."
   }
 ]

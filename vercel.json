@@ -37,6 +37,26 @@
       "permanent": true
     },
     {
+      "source": "/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug",
+      "destination": "/blog/google-ads-call-tracking-bug/",
+      "permanent": true
+    },
+    {
+      "source": "/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug/",
+      "destination": "/blog/google-ads-call-tracking-bug/",
+      "permanent": true
+    },
+    {
+      "source": "/p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration",
+      "destination": "/blog/business-registration-check-google-lsa-migration/",
+      "permanent": true
+    },
+    {
+      "source": "/p/WPrOdQVzwngXF-NIYmQdJ4mW/business-registration-check-google-lsa-migration/",
+      "destination": "/blog/business-registration-check-google-lsa-migration/",
+      "permanent": true
+    },
+    {
       "source": "/p/77UHhRTzXk2YEByZR0sjMniD/performance-max-negative-keywords-local-services-ads",
       "destination": "/blog/performance-max-negative-keywords-local-services-ads/",
       "permanent": true
