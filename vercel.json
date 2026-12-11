@@ -500,6 +500,11 @@
       "source": "/review-request-sms-example.svg",
       "destination": "/images/google-lsa-lead-flow-notes-notifications.svg",
       "permanent": true
+    },
+    {
+      "source": "/blog/local-services-ads-lead-inbox/lsa-leads-bot-fills-out-lead-summary.webp",
+      "destination": "/blog/local-services-ads-lead-inbox/lsa-leads-lsa-command-fills-out-lead-summary.webp",
+      "permanent": true
     }
   ]
 }
