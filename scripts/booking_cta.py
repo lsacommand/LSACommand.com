@@ -7,7 +7,7 @@
 Since the Competitor Audit swap (staged Dec 11, 2026): every primary CTA in the blog blocks goes to
 https://lsacommand.com/audit/ (the free Competitor Audit: results on screen in about 2 minutes, plus an email
 copy, then the optional Missed Lead Audit). /book/ stays as the secondary "Book a walkthrough" link.
-Never write "instant" or "instantly" about the audit, and never "full audit".
+The Competitor Audit takes about 2 minutes; only AI messaging responds instantly. Use "Missed Lead Audit" for the calls-and-messages audit.
 
 What it does
   1. Site-wide: every booking link goes to https://lsacommand.com/book/ (never the old personal
@@ -33,6 +33,7 @@ ROOT = Path(__file__).resolve().parent.parent
 BOOK = "https://lsacommand.com/book/"
 AUDIT = "https://lsacommand.com/audit/"
 AUDIT_LABEL = "Run a free Competitor Audit"
+END_HEADLINE = "See where your client stands on Google Local Services Ads."
 OLD_CAL = re.compile(r"https?://ryan\.diyai\.ai/30-min-discovery-call[^\"'\s<)]*")
 LINKER = re.compile(r",\s*linker:\s*\{\s*domains:\s*\[[^\]]*\]\s*\}")
 BLOCK = re.compile(r"[ \t]*<!-- LSA-BOOK-CTA (top|mid|end|sticky) START -->.*?<!-- LSA-BOOK-CTA \1 END -->\n?", re.S)
@@ -69,7 +70,7 @@ def top_block(slug):
             '<p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p>'
             "<p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an "
             "email copy. No passwords needed. $200 per month per client.</p></div>"
-            + link(slug, "top", "Run my free Competitor Audit") +
+            + link(slug, "top", AUDIT_LABEL) +
             "</aside>\n<!-- LSA-BOOK-CTA top END -->\n")
 
 
@@ -79,23 +80,22 @@ def contact(pos, slug):
 
 
 def mid_block(slug, short=False):
-    body = ("" if short else
+    body = ("<p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy.</p>" if short else
             "<p>100% of calls answered within 30 seconds. AI messaging responds instantly.</p>"
             f"<p>Proof: {PROOF}</p>"
-            "<p>When the AI books a job on a call, LSA Command fills the Lead Summary inside Google's LSA platform: "
-            "Lead Status Booked, customer name, location, and appointment.</p>"
+            "<p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p>"
             "<p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. "
             "Then add the Missed Lead Audit to see that client's calls and messages.</p>")
     return ("<!-- LSA-BOOK-CTA mid START -->\n"
             '<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article">'
             + ("<p class=\"book-cta-title\">Put this on every client's Google LSA account: 100% of calls answered within 30 seconds, with notes and notifications on every lead.</p>" if short else "<p class=\"book-cta-title\">Put this on every client's Google LSA account.</p>") + body +
-            "<p>" + link(slug, "mid", "Run my free Competitor Audit") +
+            "<p>" + link(slug, "mid", AUDIT_LABEL) +
             f' <span class="book-cta-alt">{contact("mid", slug)}</span></p>'
             "</aside>\n<!-- LSA-BOOK-CTA mid END -->\n")
 
 
 def end_block(slug, headline, with_bf):
-    h = headline or "See it on one of your client accounts."
+    h = END_HEADLINE  # every end block leads with the audit (round 1 review, Dec 11, 2026); per-post headlines are retired
     return ("<!-- LSA-BOOK-CTA end START -->\n"
             f'<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="{html.escape(h, quote=True)}">'
             f"<h2>{h}</h2>"
@@ -106,7 +106,7 @@ def end_block(slug, headline, with_bf):
             f'<p class="book-cta-proof">{PROOF_SHORT}</p>\n'
             "<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>\n"
             + (BF if with_bf else "")
-            + link(slug, "end", "Run my free Competitor Audit") + " " + book_link(slug, "end", "button button-ghost") +
+            + link(slug, "end", AUDIT_LABEL) + " " + book_link(slug, "end", "button button-ghost") +
             ' <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a>'
             ' <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a>'
             "</section>\n<!-- LSA-BOOK-CTA end END -->\n")
