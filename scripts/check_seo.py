@@ -550,14 +550,17 @@ def template_guards():
         probs = phone_problems(t)
         if f.suffix == ".html":
             probs += leaked_comment_problems(t) + updated_date_problems(t) + mobile_nav_problems(t)
+            if "cdn.tailwindcss.com" in t: probs.append("page loads the Tailwind CDN script (slow on mobile); link a CSS file built by scripts/build_css.py instead")
             if rel.startswith(("blog/", "_scheduled/")): probs += brand_anchor_problems(t)
             probs += [f"page references {u}, whose file name contains the word bot" for u in IMG_REF.findall(t) if bot_image_problems([u.split("?")[0]])]
         for pr in probs: hits += 1; e(f"{rel}: {pr}")
     for pr in mobile_nav_files(): hits += 1; err(pr)
+    sys.path.insert(0, str(ROOT/"scripts")); import build_css  # built Tailwind CSS must match the classes on its pages
+    for pr in build_css.problems(): hits += 1; err(pr)
     imgs = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
             and re.search(r"\.(?:webp|png|jpe?g|gif|svg|avif)(?:\.b64)?$", p.name, re.I) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
     for pr in bot_image_problems([i[:-4] if i.endswith(".b64") else i for i in imgs]): hits += 1; err(pr)
-    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include)")
+    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include, Tailwind CDN and stale built CSS)")
 def template_selftest():
     """Cases are written out by hand: (function, input, should report a problem)."""
     cases = [
