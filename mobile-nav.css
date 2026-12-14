@@ -34,3 +34,16 @@ header nav a.mnav-desk{display:none}
 @media (min-width:1280px){header nav a.mnav-desk{display:inline-flex;align-items:center;white-space:nowrap}}
 @media (min-width:1024px){.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
 @media print{.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
+
+/* Phones: wide tables scroll inside themselves and tool forms fit the screen (fixes sideways page scroll on a few pages). */
+@media (max-width:760px){
+  .article-body table.data-table,table.data-table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  form.calc,.calc fieldset,.calc .fields{min-width:0;max-width:100%}
+  .calc input,.calc select{max-width:100%;min-width:0}
+}
+
+@media (max-width:760px){
+  .calc .fields{grid-template-columns:minmax(0,1fr)}
+  .calc .field,.calc .input-wrap{min-width:0;max-width:100%}
+  .calc{padding:24px 18px}
+}
