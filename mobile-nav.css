@@ -1,0 +1,34 @@
+/* LSA Command mobile menu. Shared by every page; see mobile-nav.js. Only applies up to 1023px wide, desktop is untouched. */
+.mnav-toggle,.mnav-panel,.mnav-scrim{display:none}
+@media (max-width:1023px){
+  html.mnav-js header nav.mnav-orig,html.mnav-js header nav[aria-label="Main navigation"]{display:none!important}
+  header.mnav-rel{position:relative}
+  html.mnav-js header .mnav-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;width:48px;height:48px;margin:0 0 0 auto;padding:0;background:#fff;color:#0b1f33;border:1.5px solid #6b8494;border-radius:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  html.mnav-js header .mnav-toggle[aria-expanded="true"]{background:#e7f8fa;border-color:#007b8d}
+  html.mnav-js header .mnav-toggle:focus-visible{outline:3px solid #007b8d;outline-offset:2px}
+  .mnav-ico{display:block;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+  .mnav-x{display:none}
+  .mnav-toggle[aria-expanded="true"] .mnav-bars{display:none}
+  .mnav-toggle[aria-expanded="true"] .mnav-x{display:inline}
+  .mnav-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+  html.mnav-js header .mnav-panel{display:block;position:absolute;top:100%;left:0;right:0;z-index:95;max-height:calc(100vh - 96px);overflow-y:auto;overscroll-behavior:contain;background:#fff;border-bottom:1px solid #d9e7ed;box-shadow:0 18px 34px rgba(7,36,58,.16);padding:6px 16px calc(18px + env(safe-area-inset-bottom));font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+  html.mnav-js header .mnav-panel[hidden]{display:none}
+  html.mnav-open .mnav-header{z-index:90}
+  html.mnav-open .mnav-scrim{display:block;position:fixed;inset:0;z-index:80;background:rgba(5,37,54,.45);cursor:pointer}
+  .mnav-list{list-style:none;margin:0;padding:0}
+  .mnav-list li{margin:0;padding:0;border-bottom:1px solid #e6f0f4}
+  .mnav-list li:last-child{border-bottom:0}
+  .mnav-list a{display:flex;align-items:center;min-height:48px;padding:10px 8px;font-size:1.05rem;font-weight:700;line-height:1.3;color:#0b1f33;text-decoration:none}
+  .mnav-list a:focus-visible{color:#007b8d;outline:3px solid #007b8d;outline-offset:-3px;border-radius:6px}
+  .mnav-list a[aria-current="page"]{color:#006373;box-shadow:inset 4px 0 0 #007b8d;padding-left:16px}
+  .mnav-cta{display:flex;align-items:center;justify-content:center;min-height:48px;margin:14px 0 0;padding:12px 20px;background:#04d9eb;color:#052536;border:1px solid #04bdce;border-radius:999px;font-weight:800;font-size:1rem;line-height:1.3;text-align:center;text-decoration:none}
+  .mnav-cta:focus-visible{outline:3px solid #0b1f33;outline-offset:3px}
+}
+@media (max-width:1023px) and (hover:hover){
+  html.mnav-js header .mnav-toggle:hover{background:#f1fbfc;border-color:#007b8d}
+  .mnav-list a:hover{color:#007b8d}
+  .mnav-cta:hover{background:#22e1ef}
+}
+@media (max-width:760px){html:not(.mnav-js) .site-header nav .nav-extra{display:inline}}
+@media (min-width:1024px){.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
+@media print{.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
