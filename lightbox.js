@@ -50,12 +50,12 @@
   function open(el) {
     if (!ov) build();
     lastFocus = document.activeElement;
-    img.src = el.currentSrc || el.src; img.alt = el.getAttribute('alt') || '';
+    img.src = el.getAttribute('data-full') || el.currentSrc || el.src; img.alt = el.getAttribute('alt') || '';
     cap.textContent = el.dataset.lbCap || captionFor(el);
     stage.classList.remove('lb-full'); btnSize.textContent = 'Actual size';
     ov.hidden = false; document.documentElement.classList.add('lb-lock'); stage.scrollTop = 0;
     btnClose.focus();
-    if (window.gtag) try { gtag('event', 'screenshot_expand', { image: (el.getAttribute('src') || '').split('/').pop() }); } catch (e) {}
+    if (window.gtag) try { gtag('event', 'screenshot_expand', { image: (el.getAttribute('data-full') || el.getAttribute('src') || '').split('/').pop() }); } catch (e) {}
   }
   function close() {
     ov.hidden = true; document.documentElement.classList.remove('lb-lock'); img.removeAttribute('src');
