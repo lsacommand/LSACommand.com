@@ -1,7 +1,8 @@
 /*
  * LSA Command conversion tracking (GA4 G-CSQW3SMTL4).
  *
- * KPI: booked walkthroughs on https://lsacommand.com/book/, attributed to the post that sent them.
+ * KPIs: free Competitor Audits started from https://lsacommand.com/audit/ (primary CTA since the audit
+ * swap) and booked walkthroughs on https://lsacommand.com/book/ (secondary), attributed to the post that sent them.
  *
  * Booking convention for every page on the site:
  *   - Every "book" CTA links to /book/ (absolute https://lsacommand.com/book/ is fine) and carries
@@ -12,6 +13,9 @@
  *   book_cta_click : a visitor clicks any booking link.  params: cta_position, cta_location, post_slug
  *   contact_click  : a visitor taps a call (tel:) or text (sms:) link.  params: method, cta_location, post_slug
  *   book_sticky_dismiss : the visitor closed the sticky booking bar.
+ *   audit_cta_click : a visitor clicks a primary CTA to /audit/.  params: cta_position, cta_location, post_slug
+ *   audit_start_click : on /audit/, a visitor clicks through to the Competitor Audit in the app.
+ *                       params: cta_location, origin_post_slug, origin_cta_position (from the last audit_cta_click)
  * Events sent from /book/ and /booked/ (see those pages):
  *   generate_lead + booking_complete : a booking is confirmed (mark generate_lead as a key event).
  *
@@ -28,6 +32,9 @@
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
   var FIRST_TOUCH_KEY = 'lsa-first-touch-v2';
   var ORIGIN_KEY = 'lsa-book-origin';
+  var AUDIT_PATTERN = /^(https?:\/\/(www\.)?lsacommand\.com)?\/audit\/?(\?|#|$)/;
+  var AUDIT_APP_PATTERN = /^https:\/\/app\.lsacommand\.com\/(audit|lsa-audit-landing)/;
+  var AUDIT_ORIGIN_KEY = 'lsa-audit-origin';
   var NINETY_DAYS = 90 * 24 * 60 * 60 * 1000;
 
   function store() { try { return window.localStorage; } catch (_) { return null; } }
@@ -107,6 +114,15 @@
       decorate(link, slug, position);
       send('book_cta_click', { cta_position: position, cta_location: where, post_slug: slug });
       try { window.sessionStorage.setItem('lsa-sticky-clicked', '1'); } catch (_) {}
+    } else if (AUDIT_PATTERN.test(href) && !/^\/audit\//.test(window.location.pathname)) {
+      var apos = positionOf(link, where);
+      writeJSON(AUDIT_ORIGIN_KEY, { post_slug: slug, cta_position: apos, cta_location: where, ts: Date.now() });
+      decorate(link, slug, apos);
+      send('audit_cta_click', { cta_position: apos, cta_location: where, post_slug: slug });
+      try { window.sessionStorage.setItem('lsa-sticky-clicked', '1'); } catch (_) {}
+    } else if (AUDIT_APP_PATTERN.test(href)) {
+      var origin = readJSON(AUDIT_ORIGIN_KEY) || {};
+      send('audit_start_click', { cta_location: where, post_slug: slug, origin_post_slug: origin.post_slug || 'direct', origin_cta_position: origin.cta_position || 'none' });
     }
   }, true);
 
