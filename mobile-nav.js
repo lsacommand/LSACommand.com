@@ -11,16 +11,34 @@
   var MENU = [
     ['Home', '/'], ['Agencies', '/agencies/'], ['What you get', '/what-you-get/'], ['Pricing', '/pricing/'],
     ['Case studies', '/case-studies/'], ['Industries', '/industries/'], ['Notes and notifications', '/lsa-notes-and-notifications/'],
-    ['Free tools', '/tools/'], ['Resources', '/resources/'], ['Blog', '/blog/']
+    ['Free tools', '/tools/'], ['LSA Account Health Grader', '/tools/lsa-account-health-grader/'], ['Resources', '/resources/'], ['Blog', '/blog/']
   ];
   var CTA_SEL = 'a.button, a.btn-primary, a.nav-button, a[data-cta="nav-book"], a[data-cta="header"], a[data-cta="nav-audit"]';
   function norm(p) { return (p || '').replace(/index\.html$/, '').replace(/([^\/])$/, '$1/'); }
+  /* Desktop (1280px and wider): one extra link in the existing header nav, styled by copying a sibling link, so the grader is
+   * reachable on every header variant without a markup change per page. Below 1280px it is hidden (the header would crowd). */
+  function addDesktopLink(nav) {
+    var href = '/tools/lsa-account-health-grader/';
+    if (nav.querySelector('a[href="' + href + '"]')) return;
+    var links = [].slice.call(nav.querySelectorAll(':scope > a'));
+    var plain = links.filter(function (a) { return !a.matches(CTA_SEL) && a.getAttribute('href') === '/pricing/'; })[0] || links.filter(function (a) { return !a.matches(CTA_SEL); })[0];
+    if (!plain) return;
+    var a = plain.cloneNode(false);
+    a.setAttribute('href', href); a.removeAttribute('data-cta'); a.removeAttribute('aria-current'); a.textContent = 'LSA Account Health Grader';
+    a.className = (plain.className + ' mnav-desk').replace(/\b(hidden|sm:inline|md:inline|lg:inline|xl:inline)\b/g, '').replace(/\s+/g, ' ').trim() + ' mnav-desk';
+    var tools = links.filter(function (l) { return l.getAttribute('href') === '/tools/'; })[0];
+    var blog = links.filter(function (l) { return l.getAttribute('href') === '/blog/'; })[0];
+    var after = tools || blog;
+    if (after) after.parentNode.insertBefore(a, after.nextSibling);
+    else nav.insertBefore(a, links.filter(function (l) { return l.matches(CTA_SEL); })[0] || null);
+  }
   function build() {
     var header = document.querySelector('header');
     var nav = header && (header.querySelector('nav[aria-label="Main navigation"]') || header.querySelector('nav'));
     if (!header || !nav) { root.classList.remove('mnav-js'); return; }
     if (header.querySelector('.mnav-toggle')) return;
     var own = header.hasAttribute('data-mnav-own');
+    if (!own) addDesktopLink(nav);
     var cta = nav.querySelector(CTA_SEL);
     var items = own ? [].slice.call(nav.querySelectorAll('a')).filter(function (a) { return a !== cta && a.getAttribute('href'); }).map(function (a) { return [a.textContent.trim(), a.getAttribute('href')]; }) : MENU;
     var here = norm(location.pathname);

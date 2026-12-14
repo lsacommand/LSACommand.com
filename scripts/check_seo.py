@@ -513,7 +513,7 @@ def updated_date_problems(html_text):
                 return []
     return []
 _MN_COMMENT = re.compile(r"<!--.*?-->", re.S)
-MOBILE_MENU_PATHS = ("/agencies/", "/what-you-get/", "/pricing/", "/case-studies/", "/industries/", "/lsa-notes-and-notifications/", "/tools/", "/resources/", "/blog/")
+MOBILE_MENU_PATHS = ("/agencies/", "/what-you-get/", "/pricing/", "/case-studies/", "/industries/", "/lsa-notes-and-notifications/", "/tools/", "/tools/lsa-account-health-grader/", "/resources/", "/blog/")
 def mobile_nav_problems(html_text):
     """Every page with a site header must load the shared mobile menu (/mobile-nav.css + /mobile-nav.js). Dec 14, 2026: the Blog link was hidden on phones because the header had no menu; python3 scripts/mobile_nav.py --apply adds the include."""
     clean = _MN_COMMENT.sub("", html_text)

@@ -30,5 +30,7 @@
   .mnav-cta:hover{background:#22e1ef}
 }
 @media (max-width:760px){html:not(.mnav-js) .site-header nav .nav-extra{display:inline}}
+header nav a.mnav-desk{display:none}
+@media (min-width:1280px){header nav a.mnav-desk{display:inline-flex;align-items:center;white-space:nowrap}}
 @media (min-width:1024px){.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
 @media print{.mnav-toggle,.mnav-panel,.mnav-scrim{display:none!important}}
