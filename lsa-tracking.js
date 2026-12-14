@@ -122,6 +122,12 @@
       try { window.sessionStorage.setItem('lsa-sticky-clicked', '1'); } catch (_) {}
     } else if (AUDIT_APP_PATTERN.test(href)) {
       var origin = readJSON(AUDIT_ORIGIN_KEY) || {};
+      // Pass this page's UTM/campaign params through to the audit app link (once, only when the link has no query yet).
+      if (href.indexOf('?') === -1 && window.location.search) {
+        var inQ = new URLSearchParams(window.location.search), outQ = new URLSearchParams();
+        UTM_KEYS.concat(['gclid', 'fbclid']).forEach(function (k) { if (inQ.get(k)) outQ.set(k, inQ.get(k)); });
+        if (outQ.toString()) link.setAttribute('href', href + '?' + outQ.toString());
+      }
       send('audit_start_click', { cta_location: where, post_slug: slug, origin_post_slug: origin.post_slug || 'direct', origin_cta_position: origin.cta_position || 'none' });
     }
   }, true);
