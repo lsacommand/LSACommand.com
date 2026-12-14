@@ -512,6 +512,33 @@ def updated_date_problems(html_text):
                 if str(n["dateModified"])[:10] != vis.group(1): return [f"visible Updated date {vis.group(1)} does not match BlogPosting dateModified {str(n['dateModified'])[:10]}"]
                 return []
     return []
+_MN_COMMENT = re.compile(r"<!--.*?-->", re.S)
+MOBILE_MENU_PATHS = ("/agencies/", "/what-you-get/", "/pricing/", "/case-studies/", "/industries/", "/lsa-notes-and-notifications/", "/tools/", "/resources/", "/blog/")
+def mobile_nav_problems(html_text):
+    """Every page with a site header must load the shared mobile menu (/mobile-nav.css + /mobile-nav.js). Dec 14, 2026: the Blog link was hidden on phones because the header had no menu; python3 scripts/mobile_nav.py --apply adds the include."""
+    clean = _MN_COMMENT.sub("", html_text)
+    if not re.search(r"<header\b", clean, re.I): return []
+    out = []
+    if not re.search(r"""<script[^>]+src=["']/mobile-nav\.js(?:\?[^"']*)?["']""", clean, re.I): out.append("has a header but does not load /mobile-nav.js (mobile menu); run python3 scripts/mobile_nav.py --apply")
+    if not re.search(r"""<link[^>]+href=["']/mobile-nav\.css(?:\?[^"']*)?["']""", clean, re.I): out.append("has a header but does not load /mobile-nav.css (mobile menu); run python3 scripts/mobile_nav.py --apply")
+    return out
+def mobile_nav_file_problems(js, css):
+    out = []
+    if not js.strip(): out.append("mobile-nav.js is missing or empty")
+    else:
+        for need in ("aria-expanded", "aria-controls", "Escape", "data-mnav-own"):
+            if need not in js: out.append(f"mobile-nav.js lost {need}")
+        for pth in MOBILE_MENU_PATHS:
+            if not re.search(r"""["']""" + re.escape(pth) + r"""["']""", js): out.append(f"mobile-nav.js menu no longer lists {pth}")
+    if not css.strip(): out.append("mobile-nav.css is missing or empty")
+    else:
+        for need in ("1023px", ".mnav-toggle", ".mnav-panel", ".mnav-scrim"):
+            if need not in css: out.append(f"mobile-nav.css lost {need}")
+    return out
+def mobile_nav_files():
+    rd = lambda n: (ROOT/n).read_text(encoding="utf-8") if (ROOT/n).exists() else ""
+    return mobile_nav_file_problems(rd("mobile-nav.js"), rd("mobile-nav.css"))
+
 def template_guards():
     skip_p = tuple(redirected_previews()); hits = 0
     served_text = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules", "scripts"} & set(p.parts))
@@ -522,14 +549,15 @@ def template_guards():
         e = (lambda m: print("WARN", m)) if ("--publish" in sys.argv and rel.startswith("_scheduled/")) else err
         probs = phone_problems(t)
         if f.suffix == ".html":
-            probs += leaked_comment_problems(t) + updated_date_problems(t)
+            probs += leaked_comment_problems(t) + updated_date_problems(t) + mobile_nav_problems(t)
             if rel.startswith(("blog/", "_scheduled/")): probs += brand_anchor_problems(t)
             probs += [f"page references {u}, whose file name contains the word bot" for u in IMG_REF.findall(t) if bot_image_problems([u.split("?")[0]])]
         for pr in probs: hits += 1; e(f"{rel}: {pr}")
+    for pr in mobile_nav_files(): hits += 1; err(pr)
     imgs = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
             and re.search(r"\.(?:webp|png|jpe?g|gif|svg|avif)(?:\.b64)?$", p.name, re.I) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
     for pr in bot_image_problems([i[:-4] if i.endswith(".b64") else i for i in imgs]): hits += 1; err(pr)
-    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates)")
+    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include)")
 def template_selftest():
     """Cases are written out by hand: (function, input, should report a problem)."""
     cases = [
@@ -557,10 +585,24 @@ def template_selftest():
         (brand_anchor_problems, 'Source: <a href="https://support.google.com/localservices/answer/7195435">how LSA leads are charged</a> (Local Services Help)', False),
         (brand_anchor_problems, '<a href="https://www.youtube.com/watch?v=U78Vq9k--A4">Google LSA Negative Keywords: One Bad Lead, Whole Trade (2026)</a>', False),
         (brand_anchor_problems, '<a href="https://lsacommand.com/pricing/">Google</a>', False),
+        (mobile_nav_problems, '<head></head><body><header><nav><a href="/blog/">Blog</a></nav></header>', True),
+        (mobile_nav_problems, '<head><link rel="stylesheet" href="/mobile-nav.css?v=1"></head><body><header></header>', True),
+        (mobile_nav_problems, '<head><script src="/mobile-nav.js?v=1"></script></head><body><header></header>', True),
+        (mobile_nav_problems, '<head><link rel="stylesheet" href="/mobile-nav.css?v=1"><script src="/mobile-nav.js?v=1"></script></head><body><header></header>', False),
+        (mobile_nav_problems, '<head></head><body><h1>Redirecting</h1></body>', False),
+        (mobile_nav_problems, '<head><!-- <script src="/mobile-nav.js"></script> --><link rel="stylesheet" href="/mobile-nav.css"></head><body><header></header>', True),
+        (mobile_nav_problems, "<head><link rel='stylesheet' href='/mobile-nav.css?v=2'><script src='/mobile-nav.js?v=2'></script></head><body><HEADER></HEADER>", False),
+        (mobile_nav_problems, '<!-- <header> old header --><p>No header here</p>', False),
+        (mobile_nav_problems, '<head></head><body><HEADER><nav></nav></HEADER>', True),
         (updated_date_problems, '<p class="article-meta">Updated <time datetime="2026-11-14">Nov 14</time></p><script type="application/ld+json">{"@type": "BlogPosting", "datePublished": "2026-07-02T11:30:00-04:00", "dateModified": "2026-12-03T10:00:00-05:00"}</script>', True),
         (updated_date_problems, '<p class="article-meta">Updated <time datetime="2026-12-03">Dec 3</time></p><script type="application/ld+json">{"@type": "BlogPosting", "datePublished": "2026-07-02T11:30:00-04:00", "dateModified": "2026-12-03T10:00:00-05:00"}</script>', False),
     ]
     out = [f"template check {getattr(fn, '__name__', 'fn')} {inp[:60]!r}: expected {'a problem' if want else 'no problem'}" for fn, inp, want in cases if bool(fn(inp)) != want]
+    good_js = "aria-expanded aria-controls Escape data-mnav-own " + " ".join("'" + x + "'" for x in MOBILE_MENU_PATHS)
+    good_css = "@media (max-width:1023px){.mnav-toggle{} .mnav-panel{} .mnav-scrim{}}"
+    for label, js_t, css_t, want in (("complete files", good_js, good_css, False), ("empty js", "", good_css, True), ("js lost Escape", good_js.replace("Escape", ""), good_css, True),
+                                      ("js lost /blog/", good_js.replace("'/blog/'", ""), good_css, True), ("css lost breakpoint", good_js, good_css.replace("1023px", ""), True), ("empty css", good_js, "", True)):
+        if bool(mobile_nav_file_problems(js_t, css_t)) != want: out.append(f"mobile_nav_file_problems {label}: expected {'a problem' if want else 'no problem'}")
     got = []; parse_ld("x.html", '{"@type": "BlogPosting", "headline": "broken" "x"}', got.append)
     if not got: out.append("parse_ld did not report a broken JSON-LD block")
     got2 = []; parse_ld("x.html", '{"@type": "BlogPosting"}', got2.append)
