@@ -111,7 +111,7 @@ BOOK_MAIN = '''<main id="main" class="container">
       <h2 class="book-after">What you see in 30 minutes</h2>
       <p>The full flow on a real account: the call answered, lead notes, High-value leads identified, and the notifications your clients get. When the AI books a job on a call, you see the Lead Summary filled in inside Google's LSA platform: Lead Status Booked, customer name, location and appointment.</p>
       <p>Then the LSA Command team audits your own client's account live, so you can compare what you just saw with what Google gives you today.</p>
-      <p><strong>$175 per month per location. Built for agencies only.</strong> You leave with what the audit found on that account, whether or not you go ahead.</p>
+      <p><strong>$200 per month per client. Built for agencies only.</strong> You leave with what the audit found on that account, whether or not you go ahead.</p>
     </section>
   </main>'''
 

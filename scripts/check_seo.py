@@ -266,10 +266,11 @@ IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased
 # Retired Dec 9, 2026 (robocall blocking). Every image with this text was regenerated on Dec 9, 2026, so it fails everywhere:
 # live pages, _scheduled/ posts and /p/ previews, whatever IMAGE_SCHEDULED_BLOCKS says.
 IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
-    # Dec 15, 2026 (Ryan): the price is $175 per month per location. $200 and "per client" pricing must not come back in any image.
-    # Text is squashed (letters and digits only), so "$200 per month per client" reads 200permonthperclient; the (?<!\\d) guard keeps $1,200 or $2,200 from matching.
-    (r"(?<!\d)200(?:per(?:month|mo\b|client|location)|month(?:per|\b))|(?<!\d)200\w{0,8}perclient", "old $200 price (the price is $175 per month per location)"),
-    (r"(?<!\d)175\w{0,10}perclient", "$175 priced per client (say per location)"),
+    # Dec 15, 2026 (Ryan): the software costs $200 per month per client. A $175 attempt the same day was reversed; $175 and "per location"
+    # pricing must not appear in any image. Text is squashed (letters and digits only), so "$175 per month per client" reads 175permonthperclient;
+    # the (?<!\d) guard keeps $1,175 or $2,175 from matching.
+    (r"(?<!\d)175(?:per(?:month|mo\b|client|location)|month(?:per|\b))|(?<!\d)175\w{0,8}per(?:client|location)", "$175 price (the price is $200 per month per client)"),
+    (r"(?<!\d)200\w{0,10}perlocation", "$200 priced per location (say per client)"),
     # Added Dec 9, 2026. Dashboard mockup items that are not approved features, and the rings-first call flow UI wording.
     (r"automateddisputeslog|disputesapprovedascredits|disputedleads|disputedtab|seedisputed|converteddisputed", "dispute dashboard item (retired)"),
     (r"monthlyperformancereport", "monthly performance report (retired daily and monthly summaries)"),
@@ -694,26 +695,26 @@ def live(slugs):
         print(f"live check attempt {attempt + 1} failed, retrying in 60s"); time.sleep(60)
     print(f"check_seo live: {slugs}, {len(errs)} problems")
 
-# Dec 15, 2026 (Ryan): LSA Command costs $175 per month per location. The Dec 11 pass moved every page to $200 while $175 was still being
-# decided and nothing recorded which number was final, so the price drifted between pages, schema, images and the calculators. This check
-# fixes the number in one place: a "$200" (or a price/lowPrice/highPrice of 200 in JSON-LD) that is an LSA Command price fails the run in
-# every live page, /p/ preview, _scheduled/ post, script and text file. "$200" is still fine where it is Google's own number or an
-# example, such as the billing threshold, a budget table or a cost-per-booked-job illustration (PRICE_OK_CONTEXT).
+# Dec 15, 2026 (Ryan): the software costs $200 per month per client. Earlier that day a change to $175 per month per location was made and
+# then reversed ("don't make it $175"). This check keeps the number from drifting again: a "$175" (or a price/lowPrice/highPrice of 175 in
+# JSON-LD) that is an LSA Command price fails the run in every live page, /p/ preview, _scheduled/ post, script and text file, and so does
+# pricing worded "per location". $200 per month per client is the correct price and passes. "$175" is fine where it is not our price,
+# such as a cost-per-lead example (PRICE_OK_CONTEXT).
 PRICE_CONTEXT = re.compile(r"per\s+(?:month|mo\b|client|location)|/\s?(?:mo\b|month)|a\s+month|monthly|flat\s+(?:price|fee|rate)|LSA\s+Command|pricing|software|subscription|per\s+seat|every\s+feature", re.I)
 PRICE_OK_CONTEXT = re.compile(r"threshold|budget|cost\s+per|per\s+booked|per\s+lead|per\s+job|illustration|Account\s+reaches|credit|charged|bid|retainer|management\s+fee|ad\s+spend", re.I)
-PRICE_200 = re.compile(r"(?:\$|&#36;|&dollar;|USD\s?)\s?200(?![\d,]|\.\d)(?!\s?(?:k\b|thousand))", re.I)
-PRICE_JSONLD_200 = re.compile(r'"(?:price|lowPrice|highPrice)"\s*:\s*"?200(?:\.0+)?"?(?![\d.])')
-PRICE_PER_CLIENT = re.compile(r"\$\s?175\s*(?:/\s?(?:mo(?:nth)?\b)|per\s+month|a\s+month|monthly)?\s*,?\s*(?:per|/|for\s+each|for\s+every)\s+client\b|\$\s?175[^<>\n]{0,12}\bper\s+client\b|per\s+client[^<>\n]{0,12}\$\s?175\b|>\s*Per client,? per month\s*<|One price per client\.", re.I)
+PRICE_175 = re.compile(r"(?:\$|&#36;|&dollar;|USD\s?)\s?175(?![\d,]|\.\d)(?!\s?(?:k\b|thousand))", re.I)
+PRICE_JSONLD_175 = re.compile(r'"(?:price|lowPrice|highPrice)"\s*:\s*"?175(?:\.0+)?"?(?![\d.])')
+PRICE_PER_LOCATION = re.compile(r"\$\s?200[^<>\n]{0,25}\bper\s+location\b|\bper\s+location\b[^<>\n]{0,12}\$\s?200\b|>\s*Per location,? per month\s*<|One price per location\.", re.I)
 
 def price_problems(t):
-    """(offset, label, text) for each retired price in t. Pure function so selftest can exercise it."""
+    """(offset, label, text) for each wrong price in t. Pure function so selftest can exercise it."""
     out = []
-    for m in PRICE_JSONLD_200.finditer(t): out.append((m.start(), "JSON-LD price of 200 (the price is 175)", m.group(0)))
-    for m in PRICE_200.finditer(t):
+    for m in PRICE_JSONLD_175.finditer(t): out.append((m.start(), "JSON-LD price of 175 (the price is 200)", m.group(0)))
+    for m in PRICE_175.finditer(t):
         ctx = t[max(0, m.start() - 90):m.end() + 90]
         if PRICE_OK_CONTEXT.search(ctx) and not re.search(r"LSA\s+Command|per\s+month|/\s?mo", t[max(0, m.start() - 40):m.end() + 40], re.I): continue
-        if PRICE_CONTEXT.search(t[max(0, m.start() - 70):m.end() + 70]): out.append((m.start(), "old $200 price (the price is $175 per month per location)", m.group(0)))
-    for m in PRICE_PER_CLIENT.finditer(t): out.append((m.start(), "$175 priced per client (say per location)", m.group(0)))
+        if PRICE_CONTEXT.search(t[max(0, m.start() - 70):m.end() + 70]): out.append((m.start(), "$175 price (the price is $200 per month per client)", m.group(0)))
+    for m in PRICE_PER_LOCATION.finditer(t): out.append((m.start(), "priced per location (say per client)", m.group(0)))
     return out
 
 def price_check():
@@ -730,11 +731,11 @@ def price_check():
     print(f"check_seo price: {len(files)} files scanned, {hits} problems")
 
 def price_selftest():
-    must_flag = ["$200 per month per client", "Flat price: $200/month", "LSA Command is $200 a month", '"price": "200"', '"lowPrice":200', "just &#36;200 per month for every feature",
-                 "$175 per month per client", "$175/month per client", "Pricing is $175 per client, per month", "$200 per location per month", "The software costs $200.", '<p class="per">Per client, per month</p>']
-    must_pass = ["$175 per month per location", "$175/month per location", "Account reaches $75 in charges: the card is charged and the threshold rises to $200",
-                 "<td>$1,400</td><td>$6,080</td><td>$200</td>", "Cost per lead (illustration) $200 per booked job", "5 locations $875 per month", "10 locations $1,750 per month",
-                 "a $1,200 per month retainer", "$2,200 per month", "One fee per client per month for management", '"price": "175"', '"price": "0"', "Your agency charges a management fee of $200 per client", "$20,000 per month"]
+    must_flag = ["$175 per month per client", "Flat price: $175/month", "LSA Command is $175 a month", '"price": "175"', '"lowPrice":175', "just &#36;175 per month for every feature",
+                 "$200 per month per location", "$200/month per location", "Pricing is $200 per location, per month", "The software costs $175.", '<p class="per">Per location, per month</p>', "One price per location. Everything included."]
+    must_pass = ["$200 per month per client", "$200/month per client", "LSA Command costs $200 per month per client.", "Account reaches $75 in charges: the card is charged and the threshold rises to $200",
+                 "<td>$1,400</td><td>$6,080</td><td>$200</td>", "Cost per lead (illustration) $175 per booked job", "5 clients $1,000 per month", "10 clients $2,000 per month",
+                 "a $1,175 per month retainer", "$2,175 per month", "One fee per client per month for management", '"price": "200"', '"price": "0"', "Your agency charges a management fee of $175 per client", "$17,500 per month", "One price per client. Everything included."]
     bad = [f"price check missed {t!r}" for t in must_flag if not price_problems(t)]
     bad += [f"price check wrongly flagged {t!r}: {price_problems(t)[0][1]}" for t in must_pass if price_problems(t)]
     return bad
@@ -776,7 +777,7 @@ def image_selftest():
              ("Team answers? YES NO", "team rings first wording"), ("If no one answers, the AI answers", "team rings first wording"),
              ("The call is answered by the client's team or by the AI.", None), ("No LSA lead call goes unanswered", None),
              ("Answered within 30s", None), ("Set by LSA Command", None), ("At the bottom of the list", None), ("Weekly lead summary", None), ("Google rating", None), ("Disputing LSA leads: what still works", None),
-             ("$200 per month per client", "old $200 price (the price is $175 per month per location)"), ("$200/month per client. Voice AI included", "old $200 price (the price is $175 per month per location)"), ("Your software cost: $200/month", "old $200 price (the price is $175 per month per location)"), ("$175 per month per client", "$175 priced per client (say per location)"), ("$175 per month per location", None), ("5 locations $875", None), ("An agency with 200 clients", None), ("200 locations", None), ("10 locations $1,750", None), ("$1,200 per month", None), ("Within 30 seconds", None), ("Google can charge after 20 seconds", None), ("Weekly lead summary", None), ("Booked", None),
+             ("$175 per month per client", "$175 price (the price is $200 per month per client)"), ("$175/month per client. Voice AI included", "$175 price (the price is $200 per month per client)"), ("Your software cost: $175/month", "$175 price (the price is $200 per month per client)"), ("$200 per month per location", "$200 priced per location (say per client)"), ("$200 per month per client", None), ("1 client $200", None), ("5 clients $1,000", None), ("10 clients $2,000", None), ("$1,175 per month", None), ("An agency with 175 clients", None), ("175 locations", None), ("Within 30 seconds", None), ("Google can charge after 20 seconds", None), ("Weekly lead summary", None), ("Booked", None),
              ("Notes and notifications", None), ("Calls answered within 30 seconds 0 s 10 s 20 s 30 s", None)]
     bad = []
     for text, want in cases:
