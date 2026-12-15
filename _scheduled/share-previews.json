@@ -84,5 +84,13 @@
     "live": "/blog/performance-max-message-leads-missing-extension/",
     "publish_at": "2099-12-31T11:30:00-05:00",
     "publish_date": "Date to be set (goes live with its video once Ryan approves the date)"
+  },
+  {
+    "slug": "lsa-agency-pricing",
+    "token": "9p4aov6l5oR2rBbyqiUFVt0z",
+    "path": "/p/9p4aov6l5oR2rBbyqiUFVt0z/lsa-agency-pricing/",
+    "live": "/blog/lsa-agency-pricing/",
+    "publish_at": "2027-01-21T11:30:00-05:00",
+    "publish_date": "Thursday, January 21, 2027"
   }
 ]
