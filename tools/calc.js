@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
 
-  var LSA_COMMAND_PER_CLIENT = 175;   // LSA Command's published agency price, $/location/month
+  var LSA_COMMAND_PER_CLIENT = 200;   // LSA Command's published agency price, $/client/month
   var DAYS_PER_MONTH = 30.4;          // Google's monthly-cap factor (weekly × 30.4 ÷ 7, or daily × 30.4)
   var MAXIMIZE_LEADS_MIN_PER_WEEK = 10; // Google: budget for at least 10 leads/week on Maximize leads
   var TARGET_CPA_MIN_PER_MONTH = 15;  // Google Ads: Target CPA only above 15 leads/month
@@ -42,7 +42,7 @@
     return r;
   }
 
-  /* 2. Agency LSA margin: manual lead review/disputes/reporting vs. with automation at $175/location. */
+  /* 2. Agency LSA margin: manual lead review/disputes/reporting vs. with automation at $200/client. */
   function agencyMargin(i) {
     var toolPerClient = i.toolPerClient == null ? LSA_COMMAND_PER_CLIENT : i.toolPerClient;
     var revenue = i.clients * i.fee;
