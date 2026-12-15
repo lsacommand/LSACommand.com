@@ -36,11 +36,16 @@
     "local-service-ads-eligibility": {
       "video_id": "AcHbTlGufdw",
       "youtube_live_at": "2027-01-14T11:30:00-05:00",
-      "note": "Dec 4 workshop long video (swapped from nYjY72GBisw per the Dec 9 calendar). The page still has VIDEO_ID_PENDING and the hold key, as before Dec 15; put AcHbTlGufdw in the facade, noscript link and VideoObject when releasing."
+      "note": "Dec 4 workshop long video (swapped from nYjY72GBisw per the Dec 9 calendar). Embedded in the facade, noscript link and VideoObject on Dec 15, 2026 and the hold key removed, like the other ready posts with a mapped video."
     },
     "google-lsa-weekly-lead-summary": {
       "video_id": "FO4wQLv96C0",
       "youtube_live_at": "2027-01-18T11:30:00-05:00"
+    },
+    "lsa-agency-pricing": {
+      "video_id": "8L0HuRsrIKY",
+      "youtube_live_at": "2027-01-21T11:30:00-05:00",
+      "note": "Your Client Found the LSA Software Price. Here's Why Your Fee Still Holds. Scheduled by Social Bot, private until go-live; the page embeds it with the facade pattern and publishes at 11:30 AM ET with the video (check_live_youtube allows a 90 minute grace)."
     }
   }
 }
