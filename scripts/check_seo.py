@@ -471,7 +471,7 @@ def slot_problems(items, vmap, html_of, live_slugs=()):
         if it is None:
             if slug not in live_slugs: out.append(f"video-map.json maps {v.get('video_id')} to {slug}, which is neither scheduled nor live")
             continue
-        if str(it.get("publish_at")) != v.get("youtube_live_at"):
+        if str(v.get("youtube_live_at", ""))[:1].isdigit() and str(it.get("publish_at")) != v.get("youtube_live_at"):  # "TBD" = go-live not decided
             out.append(f"{slug} publish_at {it.get('publish_at')} is detached from its video {v.get('video_id')} (YouTube live {v.get('youtube_live_at')}); move both or update video-map.json")
         ids = [i for i in YT_EMBED.findall(html_of(it)) if "PENDING" not in i]
         if ids and v.get("video_id") not in ids: out.append(f"{slug} embeds {sorted(set(ids))} but video-map.json maps {v.get('video_id')}")
@@ -500,6 +500,9 @@ def slot_selftest():
     out = []
     for items, html, should_fail in cases:
         if bool(slot_problems(items, vm, lambda it: html)) != should_fail: out.append(f"slot check {items}: expected {'fail' if should_fail else 'pass'}")
+    vt = {"t": {"video_id": "LO1Lor6cJqI", "youtube_live_at": "TBD"}}  # go-live TBD: date not compared, embedded id still checked
+    for html, should_fail in [('<div class="yt-facade" data-video-id="LO1Lor6cJqI"></div>', False), ('<div class="yt-facade" data-video-id="WX46HG8oaD8"></div>', True)]:
+        if bool(slot_problems([e("t", "2026-12-18T11:30:00-05:00", hold="x")], vt, lambda it: html)) != should_fail: out.append(f"slot check TBD {html}: expected {'fail' if should_fail else 'pass'}")
     return out
 
 # Dec 11, 2026 (Gemini Neon review of all 44 blog posts, Job 62). Template regressions that every other check missed:

@@ -1,5 +1,5 @@
 {
-  "_how_videos_map_to_posts": "Every blog post ships the same day as its YouTube video (Ryan's rule: one video per Mon/Thu 11:30 AM ET slot, the matching post the same day). This file is the source of truth for which video belongs to which scheduled post and when that video goes public on YouTube. A post can be HELD (hold key, VIDEO_ID_PENDING in its HTML) and still HAVE a mapped video: held means the embed is not in the page yet, not that there is no video. scripts/check_seo.py (schedule slots) fails if a mapped post's publish_at differs from its video's youtube_live_at, if a mapped post's page embeds a different video, or if two schedule entries share a slot (2099 'date TBD' placeholders excluded). Moving a post means moving its video too, or removing it here first with the reason. Source: lsa-youtube content calendar and Social Bot (Dec 15, 2026).",
+  "_how_videos_map_to_posts": "Every blog post ships the same day as its YouTube video (Ryan's rule: one video per Mon/Thu 11:30 AM ET slot, the matching post the same day). This file is the source of truth for which video belongs to which scheduled post and when that video goes public on YouTube. A post can be HELD (hold key, VIDEO_ID_PENDING in its HTML) and still HAVE a mapped video: held means the embed is not in the page yet, not that there is no video. scripts/check_seo.py (schedule slots) fails if a mapped post's publish_at differs from its video's youtube_live_at, if a mapped post's page embeds a different video, or if two schedule entries share a slot (2099 'date TBD' placeholders excluded). Moving a post means moving its video too, or removing it here first with the reason. Source: lsa-youtube content calendar and Social Bot (Dec 15, 2026). youtube_live_at \"TBD\" means the video's go-live date is not decided yet; the date comparison is skipped for that entry only (the embedded-ID check still runs).",
   "videos": {
     "hvac-local-services-ads-management": {
       "video_id": "WX46HG8oaD8",
@@ -46,6 +46,11 @@
       "video_id": "8L0HuRsrIKY",
       "youtube_live_at": "2027-01-21T11:30:00-05:00",
       "note": "Your Client Found the LSA Software Price. Here's Why Your Fee Still Holds. Scheduled by Social Bot, private until go-live; the page embeds it with the facade pattern and publishes at 11:30 AM ET with the video (check_live_youtube allows a 90 minute grace)."
+    },
+    "performance-max-message-leads-missing-extension": {
+      "video_id": "LO1Lor6cJqI",
+      "youtube_live_at": "TBD",
+      "note": "Social Bot's 60-second Short for this post (https://youtube.com/shorts/LO1Lor6cJqI). Go-live date not decided: Fri Dec 18, 2026 is pending Ryan's OK (y793f3wLha4 already holds Dec 18 on YouTube), fallback Mon Jan 25, 2027. Set youtube_live_at to the real go-live time when it is decided; TBD skips only the date comparison."
     }
   }
 }

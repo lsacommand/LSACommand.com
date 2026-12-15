@@ -43,10 +43,13 @@ for it in items:
     deps = sorted({m for m in re.findall(r'href="(?:https://lsacommand\.com)?/blog/([^/"#?]+)/', html) if m in waiting and m != Path(it["to"]).name})
     if deps:
         print("HELD (links to unpublished " + ", ".join(deps) + ")", it["from"]); keep.append(it); continue
-    misses = [p["file"] for p in it.get("patches", []) if p["find"] not in (ROOT/p["file"]).read_text()]
+    # Dec 15, 2026: a patch with an "optional" key (a reason) is applied only when its file and text exist; it never holds a post.
+    patch_ok = lambda p: (ROOT/p["file"]).exists() and p["find"] in (ROOT/p["file"]).read_text()
+    misses = [p["file"] for p in it.get("patches", []) if not p.get("optional") and not patch_ok(p)]
     if misses:
         print("HELD (PATCH MISS: live text changed in " + ", ".join(misses) + "; refresh the patch)", it["from"]); keep.append(it); continue
     for p in it.get("patches", []):
+        if p.get("optional") and not patch_ok(p): print("OPTIONAL PATCH SKIPPED", p["file"]); continue
         f = ROOT/p["file"]; f.write_text(f.read_text().replace(p["find"], p["replace"], 1)); changed.append(p["file"])
     for d in it.get("remove_dirs", []):
         if (ROOT/d).exists(): shutil.rmtree(ROOT/d); changed.append(d)
