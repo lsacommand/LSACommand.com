@@ -139,6 +139,30 @@
         "file": "blog/google-ads-call-tracking-bug/index.html",
         "find": "<li><a href=\"/blog/lsa-performance-max-migration-agencies/\">",
         "replace": "<li><a href=\"/blog/local-service-ads-phone-number/\">Local service ads phone number: why your number has an extension</a></li><li><a href=\"/blog/lsa-performance-max-migration-agencies/\">"
+      },
+      {
+        "file": "blog/performance-max-message-leads-missing-extension/index.html",
+        "find": "our local service ads phone number guide",
+        "replace": "our <a href=\"/blog/local-service-ads-phone-number/\">local service ads phone number</a> guide",
+        "optional": "Restores the link the Performance Max message leads post dropped while this post was unpublished; skipped if the file or text is missing."
+      },
+      {
+        "file": "blog/performance-max-message-leads-missing-extension/index.html",
+        "find": "<li><a href=\"/blog/lsa-lead-notifications/\">How to get Google LSA lead notifications</a></li></ul>",
+        "replace": "<li><a href=\"/blog/local-service-ads-phone-number/\">Local service ads phone number: why your number has an extension</a></li><li><a href=\"/blog/lsa-lead-notifications/\">How to get Google LSA lead notifications</a></li></ul>",
+        "optional": "Restores the related-reading link; skipped if the file or text is missing."
+      },
+      {
+        "file": "_scheduled/performance-max-message-leads-missing-extension/index.html",
+        "find": "our local service ads phone number guide",
+        "replace": "our <a href=\"/blog/local-service-ads-phone-number/\">local service ads phone number</a> guide",
+        "optional": "Restores the link the Performance Max message leads post dropped while this post was unpublished; skipped if the file or text is missing."
+      },
+      {
+        "file": "_scheduled/performance-max-message-leads-missing-extension/index.html",
+        "find": "<li><a href=\"/blog/lsa-lead-notifications/\">How to get Google LSA lead notifications</a></li></ul>",
+        "replace": "<li><a href=\"/blog/local-service-ads-phone-number/\">Local service ads phone number: why your number has an extension</a></li><li><a href=\"/blog/lsa-lead-notifications/\">How to get Google LSA lead notifications</a></li></ul>",
+        "optional": "Restores the related-reading link; skipped if the file or text is missing."
       }
     ]
   },
@@ -267,12 +291,13 @@
     "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 9, 2026). Date TBD (moved off Thu Jan 21, 2027 on Dec 15, 2026 because the LSA agency pricing post, with its video 8L0HuRsrIKY, took Jan 21; no electrician video is scheduled yet, so no slot is tied to it). To release: when Social Bot sends the electrician video ID and a video date, set publish_at to that Mon/Thu 11:30 ET slot, update the byline date, card date and datePublished (still showing Jan 21, 2027), then remove this key. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject, confirm the byline and card dates, then remove this key."
   },
   {
-    "publish_at": "2099-12-31T11:30:00-05:00",
+    "publish_at": "2026-12-18T11:30:00-05:00",
     "from": "_scheduled/performance-max-message-leads-missing-extension",
     "to": "blog/performance-max-message-leads-missing-extension",
     "sitemap": "/blog/performance-max-message-leads-missing-extension/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Performance Max</p><h3><a href=\"/blog/performance-max-message-leads-missing-extension/\">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></h3><p>About 28% of Performance Max message leads in LSA Command data (35 of 124, last 30 days) came in with only Google\u2019s number. Why it happens and how to get the full number.</p><p class=\"card-meta\"><time datetime=\"2027-01-14\">January 14, 2027</time> \u00b7 7 min read</p></article>",
-    "hold": "HELD, DATE TBD (Dec 15, 2026). Ryan approved this post on Dec 15, 2026; its 60-second video is being rendered and Ryan will approve the video's go-live date. The post goes live the same day as the video. 2099-12-31 is the schedule's 'date TBD, held' placeholder (same as lsa-lead-rating); it is not a slot. To release: add the video to _scheduled/video-map.json, set publish_at to the video's go-live time (a Mon/Thu 11:30 AM ET slot no other post holds), replace VIDEO_ID_PENDING (facade, noscript link and VideoObject, uploadDate = YouTube publish time), update the byline, article dates, card date and share-previews.json date (the page and card still say January 14, 2027 as a stand-in), then remove this key. It links to /blog/local-service-ads-phone-number/ (Dec 24), so it publishes only after that post is live."
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Performance Max</p><h3><a href=\"/blog/performance-max-message-leads-missing-extension/\">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></h3><p>About 28% of Performance Max message leads in LSA Command data (35 of 124, last 30 days) came in with only Google\u2019s number. Why it happens and how to get the full number.</p><p class=\"card-meta\"><time datetime=\"2026-12-18\">December 18, 2026</time> \u00b7 7 min read</p></article>",
+    "hold": "Awaiting Ryan's OK for a Friday extra post; if approved remove hold, else fall back to Mon Jan 25. Staged for Fri Dec 18, 2026 11:30 AM ET. Its Short LO1Lor6cJqI is already in the page (facade, noscript link, VideoObject); its YouTube go-live date is TBD (Social Bot: y793f3wLha4 already holds Dec 18 on YouTube). To release on Dec 18 (if Ryan approves): set video-map.json youtube_live_at for this post to the Short's real go-live time, set the VideoObject uploadDate to that time if later than the post, then delete this hold key and the off_cadence key stays as the record; the */15 Scheduled publish run posts it at 11:30 AM ET. If Ryan says no: Mon Jan 25 is held by google-ads-ad-schedule-business-profile-call-hours, so move that held post first, then set publish_at to 2027-01-25T11:30:00-05:00, update the page byline, datePublished/dateModified, uploadDate, card and share-previews dates, remove off_cadence, then delete this hold key. The link to /blog/local-service-ads-phone-number/ (Dec 24) is plain text for now; the phone-number entry's optional patches restore it when that post publishes.",
+    "off_cadence": "Fri Dec 18, 2026: one-off Friday extra post, staged Dec 15 pending Ryan's OK (blog cadence is Mon/Thu only)."
   },
   {
     "publish_at": "2099-12-31T11:30:00-05:00",
