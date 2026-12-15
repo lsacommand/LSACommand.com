@@ -703,7 +703,7 @@ PRICE_CONTEXT = re.compile(r"per\s+(?:month|mo\b|client|location)|/\s?(?:mo\b|mo
 PRICE_OK_CONTEXT = re.compile(r"threshold|budget|cost\s+per|per\s+booked|per\s+lead|per\s+job|illustration|Account\s+reaches|credit|charged|bid|retainer|management\s+fee|ad\s+spend", re.I)
 PRICE_200 = re.compile(r"(?:\$|&#36;|&dollar;|USD\s?)\s?200(?![\d,]|\.\d)(?!\s?(?:k\b|thousand))", re.I)
 PRICE_JSONLD_200 = re.compile(r'"(?:price|lowPrice|highPrice)"\s*:\s*"?200(?:\.0+)?"?(?![\d.])')
-PRICE_PER_CLIENT = re.compile(r"\$\s?175\s*(?:/\s?(?:mo(?:nth)?\b)|per\s+month|a\s+month|monthly)?\s*,?\s*(?:per|/|for\s+each|for\s+every)\s+client\b|\$\s?175[^<>\n]{0,12}\bper\s+client\b|per\s+client[^<>\n]{0,12}\$\s?175\b", re.I)
+PRICE_PER_CLIENT = re.compile(r"\$\s?175\s*(?:/\s?(?:mo(?:nth)?\b)|per\s+month|a\s+month|monthly)?\s*,?\s*(?:per|/|for\s+each|for\s+every)\s+client\b|\$\s?175[^<>\n]{0,12}\bper\s+client\b|per\s+client[^<>\n]{0,12}\$\s?175\b|>\s*Per client,? per month\s*<|One price per client\.", re.I)
 
 def price_problems(t):
     """(offset, label, text) for each retired price in t. Pure function so selftest can exercise it."""
@@ -731,7 +731,7 @@ def price_check():
 
 def price_selftest():
     must_flag = ["$200 per month per client", "Flat price: $200/month", "LSA Command is $200 a month", '"price": "200"', '"lowPrice":200', "just &#36;200 per month for every feature",
-                 "$175 per month per client", "$175/month per client", "Pricing is $175 per client, per month", "$200 per location per month", "The software costs $200."]
+                 "$175 per month per client", "$175/month per client", "Pricing is $175 per client, per month", "$200 per location per month", "The software costs $200.", '<p class="per">Per client, per month</p>']
     must_pass = ["$175 per month per location", "$175/month per location", "Account reaches $75 in charges: the card is charged and the threshold rises to $200",
                  "<td>$1,400</td><td>$6,080</td><td>$200</td>", "Cost per lead (illustration) $200 per booked job", "5 locations $875 per month", "10 locations $1,750 per month",
                  "a $1,200 per month retainer", "$2,200 per month", "One fee per client per month for management", '"price": "175"', '"price": "0"', "Your agency charges a management fee of $200 per client", "$20,000 per month"]
