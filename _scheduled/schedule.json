@@ -186,11 +186,11 @@
   },
   {
     "publish_at": "2027-01-14T11:30:00-05:00",
-    "from": "_scheduled/local-service-ads-eligibility",
-    "to": "blog/local-service-ads-eligibility",
-    "sitemap": "/blog/local-service-ads-eligibility/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-eligibility/\">Local Service Ads Eligibility: Check Your Client Against Google LSA Requirements in 1 Minute</a></h3><p>Local service ads eligibility in 1 minute: 5 questions from Google's own pages cover the Google LSA requirements, then Google's own check confirms it.</p><p class=\"card-meta\"><time datetime=\"2027-01-14\">January 14, 2027</time> \u00b7 8 min read</p></article>",
-    "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Thu Jan 14, 2027 11:30 AM ET. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
+    "from": "_scheduled/performance-max-message-leads-missing-extension",
+    "to": "blog/performance-max-message-leads-missing-extension",
+    "sitemap": "/blog/performance-max-message-leads-missing-extension/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Performance Max</p><h3><a href=\"/blog/performance-max-message-leads-missing-extension/\">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></h3><p>About 28% of Performance Max message leads in LSA Command data (35 of 124, last 30 days) came in with only Google\u2019s number. Why it happens and how to get the full number.</p><p class=\"card-meta\"><time datetime=\"2027-01-14\">January 14, 2027</time> \u00b7 7 min read</p></article>",
+    "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 15, 2026). Slot Thu Jan 14, 2027 11:30 AM ET, approved by Ryan on Dec 15, 2026 (35 of 124 Performance Max message leads, last 30 days before Dec 15). Moved here from the eligibility post, which now holds Thu Feb 11, 2027. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING (facade, noscript link and VideoObject), set VideoObject uploadDate to the YouTube publish time if later, confirm the byline and card dates (or pick an earlier open Mon/Thu slot and update both), then remove this key. The post links to /blog/local-service-ads-phone-number/ (Dec 24), so it publishes only after that post is live."
   },
   {
     "publish_at": "2027-01-18T11:30:00-05:00",
@@ -259,6 +259,14 @@
     "sitemap": "/blog/local-services-ads-credits/",
     "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-credits/\">Google Local Services Ads Credits: How to Read the Local Services Ads Credit Status on Every Lead</a></h3><p>Google local services ads credits, explained: the four charge statuses, the bonus credit decisions, and how to read the local services ads credit status on every lead.</p><p class=\"card-meta\"><time datetime=\"2027-02-08\">February 8, 2027</time> \u00b7 9 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Mon Feb 8, 2027 11:30 AM ET (moved from Jan 25 on Dec 9, 2026 so the schedule match post can take Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
+  },
+  {
+    "publish_at": "2027-02-11T11:30:00-05:00",
+    "from": "_scheduled/local-service-ads-eligibility",
+    "to": "blog/local-service-ads-eligibility",
+    "sitemap": "/blog/local-service-ads-eligibility/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-eligibility/\">Local Service Ads Eligibility: Check Your Client Against Google LSA Requirements in 1 Minute</a></h3><p>Local service ads eligibility in 1 minute: 5 questions from Google's own pages cover the Google LSA requirements, then Google's own check confirms it.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> \u00b7 8 min read</p></article>",
+    "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Thu Feb 11, 2027 (moved from Jan 14 on Dec 15, 2026 so the Performance Max message leads post, which Ryan approved, could take Jan 14) 11:30 AM ET. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
   },
   {
     "publish_at": "2099-12-31T11:30:00-05:00",
