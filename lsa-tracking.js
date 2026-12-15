@@ -114,7 +114,7 @@
       decorate(link, slug, position);
       send('book_cta_click', { cta_position: position, cta_location: where, post_slug: slug });
       try { window.sessionStorage.setItem('lsa-sticky-clicked', '1'); } catch (_) {}
-    } else if (AUDIT_PATTERN.test(href) && !/^\/audit\//.test(window.location.pathname)) {
+    } else if (AUDIT_PATTERN.test(href) && !/^\/audit(\/|$)/.test(window.location.pathname)) {
       var apos = positionOf(link, where);
       writeJSON(AUDIT_ORIGIN_KEY, { post_slug: slug, cta_position: apos, cta_location: where, ts: Date.now() });
       decorate(link, slug, apos);

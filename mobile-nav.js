@@ -13,7 +13,7 @@
     ['Case studies', '/case-studies/'], ['Industries', '/industries/'], ['Notes and notifications', '/lsa-notes-and-notifications/'],
     ['Free tools', '/tools/'], ['LSA Account Health Grader', '/tools/lsa-account-health-grader/'], ['Resources', '/resources/'], ['Blog', '/blog/']
   ];
-  var CTA_SEL = 'a.button, a.btn-primary, a.nav-button, a[data-cta="nav-book"], a[data-cta="header"], a[data-cta="nav-audit"]';
+  var CTA_SEL = 'a.button, a.btn-primary, a.nav-button, a[data-cta="nav-book"], a[data-cta="header"], a[data-cta="nav-audit"], a[data-cta$="-audit"], a[data-cta$="-start"]';
   function norm(p) { return (p || '').replace(/index\.html$/, '').replace(/([^\/])$/, '$1/'); }
   /* Desktop (1280px and wider): one extra link in the existing header nav, styled by copying a sibling link, so the grader is
    * reachable on every header variant without a markup change per page. Below 1280px it is hidden (the header would crowd). */
@@ -25,7 +25,10 @@
     if (!plain) return;
     var a = plain.cloneNode(false);
     a.setAttribute('href', href); a.removeAttribute('data-cta'); a.removeAttribute('aria-current'); a.textContent = 'LSA Account Health Grader';
-    a.className = (plain.className + ' mnav-desk').replace(/\b(hidden|sm:inline|md:inline|lg:inline|xl:inline)\b/g, '').replace(/\s+/g, ' ').trim() + ' mnav-desk';
+    if (norm(location.pathname) === href) a.setAttribute('aria-current', 'page');
+    a.className = (plain.className || '').split(/\s+/).filter(function (c) {
+      return c && c !== 'mnav-desk' && !/^(hidden|(sm|md|lg|xl):(inline|inline-block|inline-flex))$/.test(c);
+    }).concat('mnav-desk').join(' ');
     var tools = links.filter(function (l) { return l.getAttribute('href') === '/tools/'; })[0];
     var blog = links.filter(function (l) { return l.getAttribute('href') === '/blog/'; })[0];
     var after = tools || blog;
@@ -59,7 +62,7 @@
     if (ctaHref) {
       var c = document.createElement('a');
       c.className = 'mnav-cta'; c.setAttribute('href', ctaHref); c.textContent = cta.textContent.trim();
-      ['data-cta', 'target', 'rel'].forEach(function (k) { if (cta.hasAttribute(k)) c.setAttribute(k, cta.getAttribute(k)); });
+      ['data-cta', 'data-audit-app', 'target', 'rel'].forEach(function (k) { if (cta.hasAttribute(k)) c.setAttribute(k, cta.getAttribute(k)); });
       panel.appendChild(c);
     }
     var btn = document.createElement('button');

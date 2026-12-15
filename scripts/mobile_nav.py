@@ -42,10 +42,10 @@ def main():
             continue
         rel = p.relative_to(ROOT).as_posix()
         if apply:
-            if t.count("</head>") != 1:
+            if len(re.findall(r"</head>", t, re.I)) != 1:
                 skipped.append(rel); continue
             add = "".join("  " + tag + "\n" for name, tag in (("css", CSS_TAG), ("js", JS_TAG)) if name in need)
-            p.write_text(t.replace("</head>", add + "</head>", 1), encoding="utf-8")
+            p.write_text(re.sub(r"</head>", lambda m: add + m.group(0), t, count=1, flags=re.I), encoding="utf-8")
         todo.append((rel, need))
     print(("updated" if apply else "missing the mobile menu include:"), len(todo))
     if not apply:
