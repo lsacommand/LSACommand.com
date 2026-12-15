@@ -581,13 +581,13 @@ def mobile_nav_file_problems(js, css):
     out = []
     if not js.strip(): out.append("mobile-nav.js is missing or empty")
     else:
-        for need in ("aria-expanded", "aria-controls", "Escape", "data-mnav-own"):
+        for need in ("aria-expanded", "aria-controls", "aria-current", "Escape", "data-mnav-own", "createElement('nav')", "mnav-desk", "data-audit-app"):
             if need not in js: out.append(f"mobile-nav.js lost {need}")
         for pth in MOBILE_MENU_PATHS:
             if not re.search(r"""["']""" + re.escape(pth) + r"""["']""", js): out.append(f"mobile-nav.js menu no longer lists {pth}")
     if not css.strip(): out.append("mobile-nav.css is missing or empty")
     else:
-        for need in ("1023px", ".mnav-toggle", ".mnav-panel", ".mnav-scrim"):
+        for need in ("1023px", ".mnav-toggle", ".mnav-panel", ".mnav-scrim", "focus-visible", "mnav-header{z-index:90;background:#fff", "a.mnav-desk", ".site-header nav{flex-wrap:nowrap"):
             if need not in css: out.append(f"mobile-nav.css lost {need}")
     return out
 def mobile_nav_files():
@@ -656,10 +656,10 @@ def template_selftest():
         (updated_date_problems, '<p class="article-meta">Updated <time datetime="2026-12-03">Dec 3</time></p><script type="application/ld+json">{"@type": "BlogPosting", "datePublished": "2026-07-02T11:30:00-04:00", "dateModified": "2026-12-03T10:00:00-05:00"}</script>', False),
     ]
     out = [f"template check {getattr(fn, '__name__', 'fn')} {inp[:60]!r}: expected {'a problem' if want else 'no problem'}" for fn, inp, want in cases if bool(fn(inp)) != want]
-    good_js = "aria-expanded aria-controls Escape data-mnav-own " + " ".join("'" + x + "'" for x in MOBILE_MENU_PATHS)
-    good_css = "@media (max-width:1023px){.mnav-toggle{} .mnav-panel{} .mnav-scrim{}}"
+    good_js = "aria-expanded aria-controls aria-current Escape data-mnav-own createElement('nav') mnav-desk data-audit-app " + " ".join("'" + x + "'" for x in MOBILE_MENU_PATHS)
+    good_css = "@media (max-width:1023px){.mnav-toggle{} .mnav-panel{} .mnav-scrim{} :focus-visible{} html.mnav-open .mnav-header{z-index:90;background:#fff}} header nav a.mnav-desk{} .site-header nav{flex-wrap:nowrap}"
     for label, js_t, css_t, want in (("complete files", good_js, good_css, False), ("empty js", "", good_css, True), ("js lost Escape", good_js.replace("Escape", ""), good_css, True),
-                                      ("js lost /blog/", good_js.replace("'/blog/'", ""), good_css, True), ("css lost breakpoint", good_js, good_css.replace("1023px", ""), True), ("empty css", good_js, "", True)):
+                                      ("js lost /blog/", good_js.replace("'/blog/'", ""), good_css, True), ("js lost Grader path", good_js.replace("'/tools/lsa-account-health-grader/'", ""), good_css, True), ("js lost aria-current", good_js.replace("aria-current", ""), good_css, True), ("css lost opaque open header", good_js, good_css.replace(";background:#fff", ""), True), ("css lost 1280 one-row rule", good_js, good_css.replace("flex-wrap:nowrap", ""), True), ("css lost breakpoint", good_js, good_css.replace("1023px", ""), True), ("empty css", good_js, "", True)):
         if bool(mobile_nav_file_problems(js_t, css_t)) != want: out.append(f"mobile_nav_file_problems {label}: expected {'a problem' if want else 'no problem'}")
     got = []; parse_ld("x.html", '{"@type": "BlogPosting", "headline": "broken" "x"}', got.append)
     if not got: out.append("parse_ld did not report a broken JSON-LD block")
