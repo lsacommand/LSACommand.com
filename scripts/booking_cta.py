@@ -69,7 +69,7 @@ def top_block(slug):
             "<p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging responds instantly.</p>"
             '<p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p>'
             "<p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an "
-            "email copy. No passwords needed. $200 per month per client.</p></div>"
+            "email copy. No passwords needed. $175 per month per location.</p></div>"
             + link(slug, "top", AUDIT_LABEL) +
             "</aside>\n<!-- LSA-BOOK-CTA top END -->\n")
 
@@ -104,7 +104,7 @@ def end_block(slug, headline, with_bf):
             "<p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, "
             "plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p>"
             f'<p class="book-cta-proof">{PROOF_SHORT}</p>\n'
-            "<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>\n"
+            "<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $175 per month per location.</p>\n"
             + (BF if with_bf else "")
             + link(slug, "end", AUDIT_LABEL) + " " + book_link(slug, "end", "button button-ghost") +
             ' <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a>'
@@ -121,7 +121,7 @@ def sticky_block(slug):
             # sentence to screen readers, text extractors and answer engines (Neon blog review, Dec 10, 2026).
             '<span class="book-sticky-deal">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
             "\n<!-- BLACK-FRIDAY-OFFER END -->\n"
-            '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
+            '<span class="book-sticky-extra">Built for agencies only. $175 per month per location.</span></p>'
             + link(slug, "sticky", AUDIT_LABEL) +
             '<button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button>'
             "</div>\n<!-- LSA-BOOK-CTA sticky END -->\n")
