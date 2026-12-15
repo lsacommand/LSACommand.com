@@ -37,7 +37,7 @@ Preview: /p/TYrget09wRpWvB0SM22ebDR4/updates/ (index) and /p/TYrget09wRpWvB0SM22
 ## Publish steps for each edition (from the approved email draft)
 1. Get Ryan's approval of the email draft in his own words (direct or relayed verbatim by Grok Bot).
 2. Copy the approved email into the edition template; set slug /updates/<yyyy-mm>-<slug>/, title, meta, H1, date, byline "By the LSA Command Team".
-3. Scrub client names and numbers (above). Apply content rules: Google LSA only, notes and notifications (never alerts), no dashes, no bot wording, no Accelerate or Convertly, $200 per month per client with voice AI included.
+3. Scrub client names and numbers (above). Apply content rules: Google LSA only, notes and notifications (never alerts), no dashes, no bot wording, no Accelerate or Convertly, $175 per month per location with voice AI included.
 4. Add a Read more guide link per item, the header image, schema, and the new card on the /updates/ index.
 5. Run scripts/ocr_images.py and scripts/check_seo.py (0 problems); get 10/10 from the reviewer on the fixed rubric.
 6. Push a noindex /p/<token>/ preview, send Ryan a screenshot and link, and publish only after his approval, on a Monday or Thursday slot at 11:30 AM ET (counts toward the 2 posts per week limit unless Ryan says otherwise).
