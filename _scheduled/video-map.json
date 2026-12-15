@@ -1,0 +1,46 @@
+{
+  "_how_videos_map_to_posts": "Every blog post ships the same day as its YouTube video (Ryan's rule: one video per Mon/Thu 11:30 AM ET slot, the matching post the same day). This file is the source of truth for which video belongs to which scheduled post and when that video goes public on YouTube. A post can be HELD (hold key, VIDEO_ID_PENDING in its HTML) and still HAVE a mapped video: held means the embed is not in the page yet, not that there is no video. scripts/check_seo.py (schedule slots) fails if a mapped post's publish_at differs from its video's youtube_live_at, if a mapped post's page embeds a different video, or if two schedule entries share a slot (2099 'date TBD' placeholders excluded). Moving a post means moving its video too, or removing it here first with the reason. Source: lsa-youtube content calendar and Social Bot (Dec 15, 2026).",
+  "videos": {
+    "hvac-local-services-ads-management": {
+      "video_id": "WX46HG8oaD8",
+      "youtube_live_at": "2026-12-17T11:30:00-05:00"
+    },
+    "local-services-ads-updates": {
+      "video_id": "XOifhqq-1ew",
+      "youtube_live_at": "2026-12-21T11:30:00-05:00"
+    },
+    "local-service-ads-phone-number": {
+      "video_id": "qqHMAqer-zM",
+      "youtube_live_at": "2026-12-24T11:30:00-05:00"
+    },
+    "local-service-ads-examples": {
+      "video_id": "2g5Q37y0518",
+      "youtube_live_at": "2026-12-28T11:30:00-05:00"
+    },
+    "google-lsa-login": {
+      "video_id": "g3StmqbiOfE",
+      "youtube_live_at": "2026-12-31T11:30:00-05:00"
+    },
+    "download-local-services-ads-historical-reports": {
+      "video_id": "HiZ3vYJc4R0",
+      "youtube_live_at": "2027-01-04T11:30:00-05:00"
+    },
+    "google-local-services-ads-pay-per-lead": {
+      "video_id": "Yrfl1i3Tibw",
+      "youtube_live_at": "2027-01-07T11:30:00-05:00"
+    },
+    "local-services-ads-missed-calls": {
+      "video_id": "JZaqlb8QdjA",
+      "youtube_live_at": "2027-01-11T11:30:00-05:00"
+    },
+    "local-service-ads-eligibility": {
+      "video_id": "AcHbTlGufdw",
+      "youtube_live_at": "2027-01-14T11:30:00-05:00",
+      "note": "Dec 4 workshop long video (swapped from nYjY72GBisw per the Dec 9 calendar). The page still has VIDEO_ID_PENDING and the hold key, as before Dec 15; put AcHbTlGufdw in the facade, noscript link and VideoObject when releasing."
+    },
+    "google-lsa-weekly-lead-summary": {
+      "video_id": "FO4wQLv96C0",
+      "youtube_live_at": "2027-01-18T11:30:00-05:00"
+    }
+  }
+}

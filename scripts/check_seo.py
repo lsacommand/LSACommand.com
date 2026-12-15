@@ -454,6 +454,54 @@ def video_selftest():
         if fails != should_fail: out.append(f"video check {html[:50]!r} {it}: expected {'fail' if should_fail else 'pass'}")
     return out
 
+# Dec 15, 2026: a slot move (eligibility Jan 14 -> Feb 11) detached the post from its mapped video AcHbTlGufdw, because a held post
+# with VIDEO_ID_PENDING looked like a post with no video. _scheduled/video-map.json now records which video belongs to which post.
+# Fails when: two schedule entries claim the same slot (2099 "date TBD" placeholders excepted); a mapped post's publish_at differs from
+# its video's youtube_live_at; a mapped post's page embeds a different real video id; a mapped slug has no schedule entry and is not live.
+def slot_problems(items, vmap, html_of, live_slugs=()):
+    out, seen = [], {}
+    for it in items:
+        pa, slug = str(it.get("publish_at", "")), it.get("to", "").split("/")[-1]
+        if pa >= "2099": continue
+        if pa in seen: out.append(f"two posts claim the slot {pa}: {seen[pa]} and {slug}; one slot holds one post")
+        seen[pa] = slug
+    by_slug = {it.get("to", "").split("/")[-1]: it for it in items}
+    for slug, v in vmap.items():
+        it = by_slug.get(slug)
+        if it is None:
+            if slug not in live_slugs: out.append(f"video-map.json maps {v.get('video_id')} to {slug}, which is neither scheduled nor live")
+            continue
+        if str(it.get("publish_at")) != v.get("youtube_live_at"):
+            out.append(f"{slug} publish_at {it.get('publish_at')} is detached from its video {v.get('video_id')} (YouTube live {v.get('youtube_live_at')}); move both or update video-map.json")
+        ids = [i for i in YT_EMBED.findall(html_of(it)) if "PENDING" not in i]
+        if ids and v.get("video_id") not in ids: out.append(f"{slug} embeds {sorted(set(ids))} but video-map.json maps {v.get('video_id')}")
+    return out
+def schedule_slots():
+    sp, vp = ROOT/"_scheduled/schedule.json", ROOT/"_scheduled/video-map.json"
+    items = json.loads(sp.read_text()) if sp.exists() else []
+    vmap = json.loads(vp.read_text()).get("videos", {}) if vp.exists() else {}
+    def html_of(it):
+        f = ROOT/it.get("from", "")/"index.html"
+        return f.read_text(errors="replace") if f.exists() else ""
+    live = {p.name for p in (ROOT/"blog").iterdir() if p.is_dir()} if (ROOT/"blog").exists() else set()
+    probs = slot_problems(items, vmap, html_of, live)
+    for p in probs: err("schedule slots: " + p)
+    print(f"check_seo schedule slots: {len(items)} entries, {len(vmap)} mapped videos, {len(probs)} problems (shared slots, posts detached from their video)")
+def slot_selftest():
+    vm = {"a": {"video_id": "AcHbTlGufdw", "youtube_live_at": "2027-01-14T11:30:00-05:00"}}
+    e = lambda slug, pa, **k: dict({"to": "blog/" + slug, "publish_at": pa}, **k)
+    cases = [([e("a", "2027-01-14T11:30:00-05:00", hold="x")], "", False),
+             ([e("a", "2027-02-11T11:30:00-05:00", hold="x")], "", True),
+             ([e("a", "2027-01-14T11:30:00-05:00"), e("b", "2027-01-14T11:30:00-05:00")], "", True),
+             ([e("a", "2027-01-14T11:30:00-05:00"), e("b", "2099-12-31T11:30:00-05:00"), e("c", "2099-12-31T11:30:00-05:00")], "", False),
+             ([e("a", "2027-01-14T11:30:00-05:00")], '<div class="yt-facade" data-video-id="WX46HG8oaD8"></div>', True),
+             ([e("a", "2027-01-14T11:30:00-05:00")], '<div class="yt-facade" data-video-id="AcHbTlGufdw"></div>', False),
+             ([e("b", "2027-01-14T11:30:00-05:00")], "", True)]
+    out = []
+    for items, html, should_fail in cases:
+        if bool(slot_problems(items, vm, lambda it: html)) != should_fail: out.append(f"slot check {items}: expected {'fail' if should_fail else 'pass'}")
+    return out
+
 # Dec 11, 2026 (Gemini Neon review of all 44 blog posts, Job 62). Template regressions that every other check missed:
 # 1. Six posts carried an editor note "<!-- To embed after the video is live: replace the marker below with <figure ...><iframe ...> ... -->".
 #    Browsers hide it, but text extractors and answer engines end a comment at the first ">" and printed "and add VideoObject schema. -->".
@@ -653,6 +701,7 @@ def selftest():
     bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
     bad += image_selftest()
     bad += video_selftest()
+    bad += slot_selftest()
     bad += template_selftest()
     print("check_seo selftest:", "ok" if not bad else "FAILED: " + "; ".join(bad)); sys.exit(1 if bad else 0)
 
@@ -685,5 +734,5 @@ def image_selftest():
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims(); image_text(); page_guards(); scheduled_videos(); template_guards()
+    else: repo(); structured_data(); retired_claims(); image_text(); page_guards(); scheduled_videos(); schedule_slots(); template_guards()
     sys.exit(1 if errs else 0)
