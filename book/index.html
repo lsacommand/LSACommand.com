@@ -124,7 +124,12 @@
                 if (!wrap || !frame) return;
                 if (!window.LSA_CALENDAR_READY) { wrap.hidden = true; if (fallback) fallback.hidden = false; return; }
                 if (frame.getAttribute('src')) return;
-                frame.setAttribute('src', frameSrc());
+                function setSrc() { if (!frame.getAttribute('src')) frame.setAttribute('src', frameSrc()); }
+                // First visit from a referral link: give fpr.js up to 1.5 s to set its tracking cookie, so the booking record carries the visit id too.
+                var fromReferral = /[?&](fpr|via|fp_ref)=/.test(window.location.search), tries = 0;
+                if (fromReferral && !/(?:^|; )_fprom_tid=/.test(document.cookie)) {
+                    var wait = setInterval(function () { if (/(?:^|; )_fprom_tid=/.test(document.cookie) || ++tries > 15) { clearInterval(wait); setSrc(); } }, 100);
+                } else setSrc();
             }
             if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', load); else load();
         })();
