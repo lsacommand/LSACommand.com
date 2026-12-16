@@ -49,8 +49,8 @@
     },
     "performance-max-message-leads-missing-extension": {
       "video_id": "LO1Lor6cJqI",
-      "youtube_live_at": "TBD",
-      "note": "Social Bot's 60-second Short for this post (https://youtube.com/shorts/LO1Lor6cJqI). Go-live date not decided: Fri Dec 18, 2026 is pending Ryan's OK (y793f3wLha4 already holds Dec 18 on YouTube), fallback Mon Jan 25, 2027. Set youtube_live_at to the real go-live time when it is decided; TBD skips only the date comparison."
+      "youtube_live_at": "2026-12-18T11:30:00-05:00",
+      "note": "Social Bot's 60-second Short for this post (https://youtube.com/shorts/LO1Lor6cJqI). Goes live Fri Dec 18, 2026 at 11:30 AM ET with the post (Ryan approved Dec 16, 2026)."
     }
   }
 }
