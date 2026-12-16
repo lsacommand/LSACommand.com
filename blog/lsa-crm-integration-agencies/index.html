@@ -16,8 +16,8 @@
     <script src="/lsa-tracking.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Connect Google LSA to Client Management Software</title>
-  <meta name="description" content="Evaluate how Google Local Services Ads connects to your client software. Check account mapping, duplicate records, historical imports and human handoffs.">
+  <title>Google LSA CRM Integration for Agencies: GoHighLevel Guide</title>
+  <meta name="description" content="Set up a reliable LSA CRM integration for your agency. Map GoHighLevel sub-accounts, block duplicates, protect 30-second call speed, and sync PMax notes.">
   <link rel="canonical" href="https://lsacommand.com/blog/lsa-crm-integration-agencies/">
   <meta name="robots" content="index,follow">
   <meta property="og:type" content="article">
@@ -38,21 +38,31 @@
     {
       "@type": "BlogPosting",
       "@id": "https://lsacommand.com/blog/lsa-crm-integration-agencies/#article",
-      "headline": "Connecting Google Local Services Ads to Customer Relationship Management Software",
-      "description": "Evaluate how Google Local Services Ads connects to your client software. Check account mapping, duplicate records, historical imports and human handoffs.",
+      "headline": "Google LSA CRM Integration for Agencies: Connect GoHighLevel Without Losing Call Speed",
+      "description": "Set up a reliable LSA CRM integration for your agency. Map GoHighLevel sub-accounts, block duplicates, protect 30-second call speed, and sync PMax notes.",
       "url": "https://lsacommand.com/blog/lsa-crm-integration-agencies/",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://lsacommand.com/blog/lsa-crm-integration-agencies/"
       },
       "datePublished": "2026-07-27T11:30:00-04:00",
-      "dateModified": "2026-12-03T16:37:00-05:00",
+      "dateModified": "2026-12-16T11:30:00-05:00",
       "inLanguage": "en",
-      "author": {"@type": "Organization", "name": "LSA Command Team", "url": "https://lsacommand.com/author/lsa-command-team/"},
-      "image": {"@type": "ImageObject", "url": "https://lsacommand.com/images/og/blog-lsa-crm-integration-agencies.png", "width": 1200, "height": 630},
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-lsa-crm-integration-agencies.png",
+        "width": 1200,
+        "height": 630
+      },
       "publisher": {
         "@id": "https://lsacommand.com/#organization"
-      }
+      },
+      "name": "Google LSA CRM Integration for Agencies: Connect GoHighLevel Without Losing Call Speed"
     },
     {
       "@type": "BreadcrumbList",
@@ -72,8 +82,78 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Connecting Google Local Services Ads to Customer Relationship Management Software",
+          "name": "Google LSA CRM Integration for Agencies: Connect GoHighLevel Without Losing Call Speed",
           "item": "https://lsacommand.com/blog/lsa-crm-integration-agencies/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/lsa-crm-integration-agencies/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which CRM does LSA Command integrate with natively?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command integrates natively with GoHighLevel across your client book from one white-label agency workspace. It also writes AI call summaries, full transcripts, recording links, and Booked status directly into Google Local Services Ads and migrated Performance Max Lead Manager so clients have complete records even without opening a CRM."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an email-parser automation connect Google Local Services Ads to GoHighLevel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agencies sometimes rig email-parser automations to push LSA emails into GoHighLevel, but email-only pipes miss recordings, break when email formats change, and cannot write Booked status or 1-to-5 ratings back to Google. Worse, an email parser fires after a missed call hits voicemail, too late to prevent 20-second missed-call billing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Google Ads API automatically pull caller email addresses into a CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google Ads API v25 removed the legacy LocalServicesLead.ContactDetails.email field and added a phone extension field instead. Caller email addresses populate inside GoHighLevel only when the caller provides an email address during the phone call or message conversation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do agencies stop duplicate leads when syncing LSA to GoHighLevel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Match every incoming lead using both the client's 10-digit Google Ads customer ID and the unique Google Ads API lead ID rather than phone number alone. Deduplicate retried webhook deliveries so one call never spawns two opportunities while keeping genuine follow-up messages on the same lead visible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should agencies pause CRM automations before importing historical LSA leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Importing older LSA records builds reporting history, but active GoHighLevel workflows triggered by new contacts or pipeline entries will fire welcome texts and emails to homeowners who called months ago. Pause outbound triggers or use a silent import mode and test a small sample first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Google's Local Services Ads API work for healthcare clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google's Local Services campaigns API documentation confirms that healthcare-category lead data is restricted and unavailable through standard Local Services API resources. For supported home service and legal categories, agencies can sync lead identifiers, types, charge status, notes, and Performance Max campaign links via Google Ads API v26."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How did Google Ads API v26 and Performance Max affect CRM syncs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Migrated LSA accounts report as PERFORMANCE_MAX with local_services_enabled = true rather than legacy LOCAL_SERVICES campaigns. Google Ads API v26 added local_services_lead.campaign linkage for migrated accounts, and August 2026 Developer Policies require direct Google Cloud connections while banning proxy or wrapper APIs and hosted third-party MCP relays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if a client uses another field-service tool instead of GoHighLevel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command integrates natively with GoHighLevel only and does not claim native integration with other CRMs. However, every client still receives white-label text and email notifications with the direct callback number, street address, AI summary, transcript, and recording, plus notes and Booked status written directly into Google LSA and Performance Max."
+          }
         }
       ]
     }
@@ -85,8 +165,8 @@ fpr("init", {cid:"n3qq3oq1"});
 fpr("click");
 </script>
 <script src="https://cdn.firstpromoter.com/fpr.js" async></script>
-  <meta property="og:title" content="Connect Google LSA to Your CRM: What to Check First">
-  <meta property="og:description" content="Connecting Google Local Services Ads to client software? Check account mapping, duplicate records, historical imports and human handoffs first.">
+  <meta property="og:title" content="Google LSA CRM Integration for Agencies: GoHighLevel Guide">
+  <meta property="og:description" content="Set up a reliable LSA CRM integration for your agency. Map GoHighLevel sub-accounts, block duplicates, protect 30-second call speed, and sync PMax notes.">
   <meta property="og:image" content="https://lsacommand.com/images/og/blog-lsa-crm-integration-agencies.png">
   <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-lsa-crm-integration-agencies.png">
   <meta property="og:image:type" content="image/png">
@@ -94,8 +174,8 @@ fpr("click");
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Share image: Connect Google LSA to your CRM. Mapping, duplicates, imports and handoffs. Button: Read the guide.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Connect Google LSA to Your CRM: What to Check First">
-  <meta name="twitter:description" content="Connecting Google Local Services Ads to client software? Check account mapping, duplicate records, historical imports and human handoffs first.">
+  <meta name="twitter:title" content="Google LSA CRM Integration for Agencies: GoHighLevel Guide">
+  <meta name="twitter:description" content="Set up a reliable LSA CRM integration for your agency. Map GoHighLevel sub-accounts, block duplicates, protect 30-second call speed, and sync PMax notes.">
   <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-lsa-crm-integration-agencies.png">
   <meta name="twitter:image:alt" content="Share image: Connect Google LSA to your CRM. Mapping, duplicates, imports and handoffs. Button: Read the guide.">
   <link rel="stylesheet" href="/mobile-nav.css?v=2">
@@ -110,108 +190,123 @@ fpr("click");
     </div>
   </header>
   <main id="main" class="container">
-    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Connecting Google Local Services Ads to Customer Relationship Management Software</li></ol></nav>
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Google LSA CRM Integration for Agencies: Connect GoHighLevel Without Losing Call Speed</li></ol></nav>
     <article>
       <header class="article-header">
         <p class="eyebrow">Agency connection guide</p>
-        <h1 id="connecting-google-local-services-ads-to-customer-relationship-management-software">Local Services Ads CRM Integration: Connecting LSA to Your CRM</h1>
-        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-07-27">July 27, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-03">December 3, 2026</time> <span aria-hidden="true">·</span> 9 min read</p>
+        <h1>Google LSA CRM Integration for Agencies: Connect GoHighLevel Without Losing Call Speed</h1>
+        <p class="lede">A reliable LSA CRM integration pulls Google Local Services Ads leads through the Google Ads API into each client's CRM workspace, such as a GoHighLevel sub-account, without retyping. A clean agency setup maps accounts by 10-digit customer ID, blocks duplicate opportunities, keeps historical imports silent, and still answers calls live within 30 seconds.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-07-27">July 27, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-16">December 16, 2026</time> <span aria-hidden="true">·</span> 9 min read</p>
       </header>
       <div class="article-layout">
-        <aside class="contents" aria-label="In this article"><p class="contents-label">In this article</p><nav aria-label="Table of contents"><ol><li><a href="#define-what-the-integration-will-actually-do">Define what the Local Services Ads CRM integration will actually do</a></li>
-<li><a href="#map-the-client-account-before-mapping-the-contact">Map the client account before mapping the contact</a></li>
-<li><a href="#choose-one-place-to-record-the-business-outcome">Choose one place to record the business outcome</a></li>
-<li><a href="#keep-duplicate-events-from-becoming-duplicate-work">Keep duplicate events from becoming duplicate work</a></li>
-<li><a href="#separate-historical-imports-from-new-lead-responses">Separate historical imports from new-lead responses</a></li>
-<li><a href="#test-the-handoff-before-adding-more-clients">Test the LSA CRM integration handoff before adding more clients</a></li>
-<li><a href="#explore-the-connection-with-lsa-command">Explore the connection with LSA Command</a></li></ol></nav></aside>
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#why-does-passive-crm-sync-alone-still-lose-lsa-calls">Why does passive CRM sync alone still lose LSA calls?</a></li><li><a href="#what-should-an-lsa-crm-integration-send-to-gohighlevel-and-google">What should an LSA CRM integration send to GoHighLevel and Google?</a></li><li><a href="#how-do-agencies-map-gohighlevel-sub-accounts-prevent-duplicates-and-si">How do agencies map GoHighLevel sub-accounts, prevent duplicates, and silence imports?</a></li><li><a href="#how-does-a-verified-agency-gohighlevel-workflow-run-end-to-end">How does a verified agency GoHighLevel workflow run end to end?</a></li><li><a href="#how-should-agencies-test-an-lsa-crm-integration-before-scaling-across">How should agencies test an LSA CRM integration before scaling across clients?</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
         <div class="article-body">
-<p>Imagine an agency connecting Google Local Services Ads to a client's customer relationship management system. A lead appears, the integration looks successful, and everyone moves on. Then a second notification creates another opportunity. A client changes an outcome that never reaches the report. An old imported lead receives a new welcome message.</p>
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li><strong>Answer the phone before logging the CRM:</strong> Email-parser automations fire after voicemail; since October 1, 2026, missed business-hours calls over 20 seconds bill as valid leads, so 30-second live capture comes first.</li><li><strong>GoHighLevel is LSA Command's native CRM integration:</strong> LSA Command connects natively with GoHighLevel and writes AI summaries, transcripts, recordings, and <code>Booked</code> status into Google LSA and Performance Max.</li><li><strong>Follow 2026 Google Ads API rules:</strong> API v25 removed Google's legacy lead email field, API v26 added Performance Max campaign linkage, and August 2026 Developer Policies ban proxy APIs and hosted third-party MCP relays.</li><li><strong>Map, deduplicate, and silence imports:</strong> Key on 10-digit customer ID plus Google lead ID, preserve repeat messages on the same lead, and pause outbound workflows before importing old leads.</li></ul></aside>
+<h2 id="why-does-passive-crm-sync-alone-still-lose-lsa-calls">Why does passive CRM sync alone still lose LSA calls?</h2>
+<p>Agency owners in GoHighLevel communities report the same 60-day churn pattern: local clients cancel because "they just see more notifications and a CRM they don't log into." Operators running DIY automations warn that past five sub-accounts, custom webhooks and voice flows turn into a weekly maintenance burden.</p>
+<p>Worse, passive CRM sync fixes the wrong end of the funnel. As one plumber wrote online, tools love organizing jobs after they enter a system, while the real leak happens before that: capturing the first call. Under <a href="https://support.google.com/localservices/answer/7195435">how Local Services Ads leads work</a>, since October 1, 2026 Google can bill missed business-hours calls over <strong>20 seconds</strong>, including voicemail. And since Google retired the standalone LSA mobile app on January 6, 2025, default phone notifications arrive as bare emails with no audio or summary.</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Capability</th>
+<th style="text-align: left;">Email Parser Automation</th>
+<th style="text-align: left;">Native LSA API + GoHighLevel Workflow</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Call speed</strong></td>
+<td style="text-align: left;">Fires after voicemail (past 20s billing)</td>
+<td style="text-align: left;">100% of calls answered within 30 seconds, 24/7</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Message delivery</strong></td>
+<td style="text-align: left;">No check that SMS landed in Google</td>
+<td style="text-align: left;">AI messaging responds instantly and verifies via API</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Phone &amp; address</strong></td>
+<td style="text-align: left;">Often logs forwarding number + extension</td>
+<td style="text-align: left;">Direct callback number + street address from call</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Duplicates</strong></td>
+<td style="text-align: left;">Phone-only matching doubles opportunities</td>
+<td style="text-align: left;">Maps 10-digit Google CID + unique lead ID</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PMax write-back</strong></td>
+<td style="text-align: left;">None (one-way push)</td>
+<td style="text-align: left;">Writes summary, transcript, recording, and <code>Booked</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Surveys &amp; triage</strong></td>
+<td style="text-align: left;">None</td>
+<td style="text-align: left;">Automated 1-to-5 survey + High-value leads identified</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Multi-client scale</strong></td>
+<td style="text-align: left;">Fragile email-parser chains break past 5 sub-accounts</td>
+<td style="text-align: left;">One white-label agency board across all clients</td>
+</tr>
+</tbody>
+</table></div>
 <!-- LSA-BOOK-CTA top START -->
 <aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>100% of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-crm-integration-agencies&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
 <!-- LSA-BOOK-CTA top END -->
-<p>These are the details worth checking before you trust a Local Services Ads CRM integration across your client accounts.</p>
-<p>Start with one practical question: can your team follow an inquiry from its Google account to the correct client-system record, responsible person and final outcome? Use the workflow below to evaluate a connector, an automation or a software platform before expanding it.</p>
-<h2 id="define-what-the-integration-will-actually-do">Define what the Local Services Ads CRM integration will actually do</h2>
-<p>“Connected to Google” can mean several things. A system might retrieve lead records, create contacts in the client system, notify a team, update opportunities or submit lead-quality feedback. Treat each as a separate capability to verify.</p>
-<p>Google documents Local Services lead data in the Google Ads application programming interface, including lead identifiers, types, status and credit information. Availability has limitations; for example, healthcare-category lead data is not available through the documented Local Services resources. A documented interface field does not establish that a particular software product uses it. <a href="https://developers.google.com/google-ads/api/docs/campaigns/local-service-campaigns">See Google's Local Services resource documentation</a>.</p>
-<p>Write down the proposed flow before connecting a client:</p>
+<h2 id="what-should-an-lsa-crm-integration-send-to-gohighlevel-and-google">What should an LSA CRM integration send to GoHighLevel and Google?</h2>
+<p>Set clear expectations upfront: <strong>GoHighLevel is the CRM LSA Command integrates with natively.</strong> For clients who never log into a CRM or use another field tool, LSA Command still writes full AI summaries, transcripts, recording links, and <code>Booked</code> status into Google LSA and Performance Max (preserving audio past Google Lead Manager's <a href="https://support.google.com/google-ads/answer/17325352">30-day call recording retention window</a>), and sends white-label text and email notifications under your agency's logo, domain, and SMTP sender.</p>
+<p>Four current Google API facts govern agency connectors in late 2026:</p>
+<ol>
+<li><strong>No Google-supplied caller email:</strong> Per the <a href="https://developers.google.com/google-ads/api/docs/release-notes">Google Ads API release notes</a>, <strong>API v25 removed <code>LocalServicesLead.ContactDetails.email</code></strong> (adding a phone extension field). Email lands in GoHighLevel only when the caller shares it during intake.</li>
+<li><strong>Performance Max linkage in API v26:</strong> Released October 14, 2026, <a href="https://developers.google.com/google-ads/api/docs/performance-max/pmax-for-pay-per-lead">Performance Max for pay-per-lead API documentation</a> added <code>local_services_lead.campaign</code> and <code>LocalServicesPmaxCampaignSettings</code>. Connectors filtering only legacy <code>LOCAL_SERVICES</code> rows silently drop migrated <code>PERFORMANCE_MAX</code> (<code>local_services_enabled = true</code>) clients.</li>
+<li><strong>Healthcare restriction:</strong> Per <a href="https://developers.google.com/google-ads/api/docs/campaigns/local-service-campaigns">Local Services campaigns in the Google Ads API</a>, healthcare lead data is unavailable through standard Local Services API resources.</li>
+<li><strong>Direct Google Cloud policy:</strong> August 2026 Google Ads Developer Policies require direct Google Cloud Console connections and prohibit hosted third-party proxy/wrapper APIs and hosted third-party MCP relays. Accepting updated Local Services Terms still requires manual UI confirmation first.</li>
+</ol>
+<p>Separate pipeline stages from Google's native <a href="https://support.google.com/localservices/answer/6226265">marking Local Services Ads leads as booked</a> workflow (US and Canada, excluding partner-affiliates). Marking <code>Booked</code> keeps records clean without claiming it changes Google ranking or billing. See our guide to <a href="/blog/lsa-leads-to-gohighlevel/">sending LSA leads to GoHighLevel without retyping</a> and our <a href="/blog/local-services-ads-api/">Google Local Services Ads API guide</a>.</p>
+<p><strong>CRM sync alone does not catch missed calls.</strong> LSA Command answers 100% of calls within 30 seconds, AI messaging responds instantly, syncs tagged leads into GoHighLevel, and writes notes into Google Performance Max for $200 per month per client. Start a free <a href="/audit/">Missed Lead Audit</a> or call or text <code>989-712-4370</code>.</p>
+<h2 id="how-do-agencies-map-gohighlevel-sub-accounts-prevent-duplicates-and-si">How do agencies map GoHighLevel sub-accounts, prevent duplicates, and silence imports?</h2>
+<p>Most sync bugs happen because teams skip four guardrails:</p>
 <ul>
-<li>Which supported lead types enter the client system?</li>
-<li>Does the integration create a contact, an opportunity, a task or all three?</li>
-<li>Which system owns the first reply?</li>
-<li>Which changes move back to another system, and which remain local?</li>
-<li>Who sees a failed update, and who fixes it?</li>
+<li><strong>Map by 10-digit Google Ads customer ID:</strong> Never match on business name alone across multi-location brands. Track six fields per location: client/location, 10-digit Google CID, GoHighLevel sub-account, destination pipeline/stage, owner, and Google Ads account timezone (<code>local_services_lead</code> timestamps use the Google Ads timezone).</li>
+<li><strong>Deduplicate retries without hiding follow-ups:</strong> Key on <code>Customer ID + Google Lead ID</code>, not phone number alone. One lead can hold multiple conversations, and one homeowner can book two separate jobs a year apart. Retried webhooks must never spawn duplicate opportunities or welcome texts, while later messages stay visible.</li>
+<li><strong>Keep one outcome source of truth:</strong> Map four plain stages (<code>Needs follow-up</code>, <code>Booked</code>, <code>Not proceeding</code>, <code>Unknown</code>), never auto-mark <code>Unknown</code> lost after arbitrary days, and keep estimates separate from collected revenue. See <a href="/blog/lsa-reporting-software-agencies/">how to choose LSA reporting software for agencies</a>.</li>
+<li><strong>Silence workflows before historical imports:</strong> Pause new-contact and pipeline triggers (or use silent import mode) and run a small sample first so old leads never receive surprise welcome texts.</li>
 </ul>
-<p>Ask the provider to demonstrate the answers for your actual client-system configuration. If a step requires manual work, name it rather than describing the whole workflow as automatic.</p>
-<h2 id="map-the-client-account-before-mapping-the-contact">Map the client account before mapping the contact</h2>
-<p>Use the Google customer account and source lead identifier together to identify an inquiry. Google represents a Local Services lead within a customer-specific resource name. Its lead creation time also uses the Google Ads account's timezone. These details matter when mapping clients and comparing timestamps. <a href="https://developers.google.com/google-ads/api/fields/v26/local_services_lead">Review the documented lead fields</a>.</p>
-<p>For your own integration design, keep a short mapping record for each business:</p>
-<ul>
-<li>Client business and location.</li>
-<li>Google customer account identifier.</li>
-<li>Intended client-system account or workspace.</li>
-<li>Destination pipeline and initial stage.</li>
-<li>Person responsible for new inquiries.</li>
-<li>Reporting timezone and last successful synchronization.</li>
-</ul>
-<p>Have someone verify that record against the intended client before enabling the flow. A business name alone is a weak safeguard when an agency manages similar names or several locations.</p>
-<p>Contact matching needs a separate rule. One person might contact a business more than once, inquire about another service or already exist in its client management system. Decide when to attach activity to an existing contact and when to create a new opportunity. Do not equate “same phone number” with “same job.”</p>
-<h2 id="choose-one-place-to-record-the-business-outcome">Choose one place to record the business outcome</h2>
-<p>If the client already manages jobs in customer relationship management software, use that workflow as the starting point for outcome collection. Asking an intake team to update a second dashboard creates another place for records to disagree.</p>
-<p>A useful agency outcome model can be simple:</p>
-<ul>
-<li><strong>Needs follow-up:</strong> someone still owns the next action.</li>
-<li><strong>Booked:</strong> the client has confirmed the appointment or job under your agreed definition.</li>
-<li><strong>Not proceeding:</strong> the client has confirmed that the opportunity will not move forward.</li>
-<li><strong>Unknown:</strong> the outcome has not been verified.</li>
-</ul>
-<p>These are suggested internal labels, not a replacement for Google's own statuses. Map them deliberately to the client's existing stages. Keep a separate reason where it helps, such as customer declined or service not offered.</p>
-<p>Unknown should never become lost simply because an arbitrary number of days passed. Likewise, a request for an estimate should not become completed revenue because a call summary sounded positive.</p>
-<p>Google documents its native Mark Booked workflow for the United States and Canada, and notes that these instructions do not apply to partner-affiliate advertisers. That is distinct from changing a pipeline stage. Ask which action your integration actually performs and how a failed update is shown. <a href="https://support.google.com/localservices/answer/6226265?hl=en">Google explains marking leads as booked here</a>.</p>
-<h2 id="keep-duplicate-events-from-becoming-duplicate-work">Keep duplicate events from becoming duplicate work</h2>
-<p>A retry should not create another opportunity or send another welcome message.</p>
-<p>Ask for a controlled demonstration in which the same source event is processed twice. The expected result is one intended record in the client system, with enough activity history to explain the retry. Then test a genuinely new inquiry from the same contact so the duplicate safeguard does not suppress legitimate work.</p>
-<p>Deduplicate a repeated delivery, not every later event associated with that lead. Google documents that one lead can have several conversations. A later message or status change must remain visible even when its lead identifier is already known. <a href="https://developers.google.com/google-ads/api/docs/campaigns/local-service-campaigns">See the lead-to-conversation relationship</a>.</p>
-<p><strong>Example:</strong> A demonstration business receives an inquiry that matches an existing contact and creates one opportunity under the agency’s agreed rules. Replaying the same event should not create a second opportunity or send another welcome message. A later message on that inquiry should appear as new activity. If the same person submits a new inquiry for a different job, preserve it rather than suppressing it because the phone number matches. Whether it needs another opportunity depends on the client’s agreed workflow.</p>
-<p>Decide how conflicting updates are handled. If an account manager corrects a pipeline stage, should a later synchronization overwrite it? Which timestamp and source determine the current value? Your team should be able to inspect the answer rather than reconstruct it from several inboxes.</p>
-<p>Revenue needs the same discipline. Assign a stable job or opportunity identifier, distinguish an estimate from actual revenue, and specify whether your report uses booked, invoiced or collected amounts. Do not add the same job value once from the client system and again from a second imported record. Leave revenue unavailable when it has not been supplied; zero is a different statement.</p>
-<p>For the reporting side of this process, use our <a href="https://lsacommand.com/blog/lsa-reporting-software-agencies/">guide to evaluating Local Services Ads reporting software for agencies</a>.</p>
 <!-- LSA-BOOK-CTA mid START -->
 <aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account.</p><p>100% of calls answered within 30 seconds. AI messaging responds instantly.</p><p>Proof: Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% between December 2025 and April 2026 (<a href="/case-studies/">case studies</a>).</p><p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-crm-integration-agencies&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=lsa-crm-integration-agencies&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
 <!-- LSA-BOOK-CTA mid END -->
-<h2 id="separate-historical-imports-from-new-lead-responses">Separate historical imports from new-lead responses</h2>
-<p>Importing older records can help establish reporting history. It should not silently start conversations with people who contacted the business months ago.</p>
-<p>Before an import, identify every automation triggered by a new contact, pipeline entry, tag or field change. Ask the provider to show a safe import mode with outbound actions disabled, or another documented way to prevent historical records from entering new-lead campaigns.</p>
-<p>Then inspect a small, authorized sample. Check timestamps, client mapping, existing-contact matches and whether any notification or reply would fire. Approve the full import only after the sample behaves as intended.</p>
-<p>Keep customer data limited to what the workflow needs. Use synthetic records for demonstrations, keep credentials out of email, and have the authorized client approve access and any live communication changes.</p>
-<h2 id="test-the-handoff-before-adding-more-clients">Test the LSA CRM integration handoff before adding more clients</h2>
-<p>Use a supported test environment or authorized records, rather than creating fake consumer leads through live ads. Ask the person who will own the account to walk through these checks:</p>
+<h2 id="how-does-a-verified-agency-gohighlevel-workflow-run-end-to-end">How does a verified agency GoHighLevel workflow run end to end?</h2>
+<p>Follow this verified workflow built from LSA Command's documented GoHighLevel setup and published client data:</p>
 <ol>
-<li>A supported new lead reaches the correct client's system and responsible person. Using authorized synthetic demo records, open the resulting record and any shared output as the intended client role (not an agency administrator) and confirm only permitted data and actions are available. Include an unrelated demo record in the check; a filtered-looking screen alone is not proof of restricted access.</li>
-<li>Reprocessing the same event does not create a duplicate opportunity or reply.</li>
-<li>A later message on the same lead is retained, and a genuinely new inquiry from an existing contact remains visible as new work.</li>
-<li>An outcome correction is retained and appears in the agreed destination.</li>
-<li>A historical import does not activate outbound customer messages.</li>
-<li>A failed connection or update creates a visible issue with a named owner.</li>
-<li>Revenue is counted once, with its source and definition clear.</li>
-<li>Where automated replies are proposed, a human response in the agreed channel transfers ownership as intended. Check whether a pending automated reply is suppressed and what permits automation to resume. If the integration cannot detect that response, document the manual pause procedure and responsible person.</li>
+<li><strong>Fast capture:</strong> LSA Command answers 100% of calls within 30 seconds (24/7) and AI messaging responds instantly, verifying through the LSA API that SMS replies land in Google's thread (fixing the <strong>10 to 15% of SMS replies</strong> that fail to land in audited accounts).</li>
+<li><strong>Direct number and address capture:</strong> Instead of Google's forwarding number with an extension, LSA Command logs the caller's direct callback number from call tracking plus the street address, job details, and caller-provided email.</li>
+<li><strong>Three-way write with zero retyping:</strong> LSA Command writes the AI summary, transcript, recording link, and <code>Booked</code> status into Google LSA / Performance Max, sends white-label <a href="/lsa-notes-and-notifications/">LSA notes and notifications</a> with <strong>High-value leads identified</strong>, and pushes the tagged contact into GoHighLevel.</li>
+<li><strong>GoHighLevel smart list tip:</strong> Open Contacts, filter by your LSA lead tag, add the full address column, hide extra columns, and save a smart list called <strong>LSA leads</strong> sorted by date. For brand-new LSA accounts, after <strong>five leads</strong>, LSA Command drafts all three prompts (high-value rules, 1-to-5 survey, AI agent) for agency review.</li>
+<li><strong>Verified response turnaround:</strong> Across three anonymized pool contractor accounts (December 2025 to April 23, 2026) on <a href="/case-studies/">LSA Command case studies</a>, moving fast answers within 30 seconds from <strong>28% to 100%</strong> coincided with leads rising from <strong>38 to 147</strong> (<strong>3.9x</strong> from December; <strong>2.8x</strong> from November) and quality climbing from <strong>2.43 to 3.87 out of 5 (+59%)</strong>.</li>
 </ol>
-<p>Record the input event, expected record or activity, actual result, timestamp, tester, test role and any manual intervention. For a retry test, record both attempts and the final opportunity count; for a later-message test, confirm the new activity is present. For an import test, retain evidence that no outbound action ran. Use sanitized records, not customer screenshots containing private details.</p>
-<p>A successful login is not the same as a passing handoff test. Keep the affected automation paused until the client’s approver accepts a safe result.</p>
-<p>Treat self-service setup as a separate acceptance question. If a provider proposes unaided onboarding, have a representative agency owner complete the permitted setup without staff performing steps or explaining missing instructions. Record where help was needed. A working connection demonstrated by an administrator does not establish that an agency owner can set it up independently.</p>
-<p>Start your LSA CRM integration with one representative client, resolve the failures, and repeat the checks when another business has different routing or software requirements. Our <a href="https://lsacommand.com/blog/multi-account-lsa-software-agencies/">multi-account Local Services Ads software guide</a> covers the wider account-by-account rollout.</p>
-<h2 id="explore-the-connection-with-lsa-command">Explore the connection with LSA Command</h2>
-<p>The most useful demonstration starts with the handoff your agency needs to improve.</p>
-<p>If you want a guided evaluation, <a href="https://lsacommand.com/book/">book an LSA Command agency walkthrough</a>. Bring the name of your customer relationship management software, client count and a description of one lead-to-booking workflow, without passwords or unnecessary customer details. Ask to verify the supported integration, field mapping, manual steps and test process for that setup before deciding on fit.</p>
-<p>A clear demonstration should leave you knowing what works today, what still needs configuration and what your team would own after launch.</p>
+<h2 id="how-should-agencies-test-an-lsa-crm-integration-before-scaling-across">How should agencies test an LSA CRM integration before scaling across clients?</h2>
+<p>Validate one client first using authorized test records (never create fake leads through live ads), then roll out using our <a href="/blog/multi-account-lsa-software-agencies/">multi-account LSA software guide</a>:</p>
+<ol>
+<li><strong>Client-role isolation:</strong> Open the GoHighLevel contact and notifications as the client user to confirm zero cross-client leakage and zero third-party branding.</li>
+<li><strong>Retry test:</strong> Replay one lead event twice and confirm one opportunity and zero duplicate texts.</li>
+<li><strong>Follow-up message test:</strong> Send a later message on the same lead ID and confirm it attaches cleanly.</li>
+<li><strong>Silent import test:</strong> Run a small historical sample with outbound triggers paused and verify zero messages fire.</li>
+<li><strong>Takeover and callback check:</strong> Confirm human takeover pauses automation and contacts show direct callback numbers without forwarding extensions.</li>
+<li><strong>Failure owner and PMax check:</strong> Verify sync errors notify a named agency owner and confirm notes and <code>Booked</code> status appear in Google Ads Lead Manager (see <a href="/blog/local-services-ads-manager-account/">LSA manager account setup for agencies</a>).</li>
+</ol>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Which CRM does LSA Command integrate with natively?</summary><p>LSA Command integrates natively with GoHighLevel across your client book from one white-label agency workspace. It also writes AI call summaries, full transcripts, recording links, and Booked status directly into Google Local Services Ads and migrated Performance Max Lead Manager so clients have complete records even without opening a CRM.</p></details><details><summary>Can an email-parser automation connect Google Local Services Ads to GoHighLevel?</summary><p>Agencies sometimes rig email-parser automations to push LSA emails into GoHighLevel, but email-only pipes miss recordings, break when email formats change, and cannot write Booked status or 1-to-5 ratings back to Google. Worse, an email parser fires after a missed call hits voicemail, too late to prevent 20-second missed-call billing.</p></details><details><summary>Does the Google Ads API automatically pull caller email addresses into a CRM?</summary><p>No. Google Ads API v25 removed the legacy LocalServicesLead.ContactDetails.email field and added a phone extension field instead. Caller email addresses populate inside GoHighLevel only when the caller provides an email address during the phone call or message conversation.</p></details><details><summary>How do agencies stop duplicate leads when syncing LSA to GoHighLevel?</summary><p>Match every incoming lead using both the client's 10-digit Google Ads customer ID and the unique Google Ads API lead ID rather than phone number alone. Deduplicate retried webhook deliveries so one call never spawns two opportunities while keeping genuine follow-up messages on the same lead visible.</p></details><details><summary>Why should agencies pause CRM automations before importing historical LSA leads?</summary><p>Importing older LSA records builds reporting history, but active GoHighLevel workflows triggered by new contacts or pipeline entries will fire welcome texts and emails to homeowners who called months ago. Pause outbound triggers or use a silent import mode and test a small sample first.</p></details><details><summary>Does Google's Local Services Ads API work for healthcare clients?</summary><p>No. Google's Local Services campaigns API documentation confirms that healthcare-category lead data is restricted and unavailable through standard Local Services API resources. For supported home service and legal categories, agencies can sync lead identifiers, types, charge status, notes, and Performance Max campaign links via Google Ads API v26.</p></details><details><summary>How did Google Ads API v26 and Performance Max affect CRM syncs?</summary><p>Migrated LSA accounts report as PERFORMANCE_MAX with local_services_enabled = true rather than legacy LOCAL_SERVICES campaigns. Google Ads API v26 added local_services_lead.campaign linkage for migrated accounts, and August 2026 Developer Policies require direct Google Cloud connections while banning proxy or wrapper APIs and hosted third-party MCP relays.</p></details><details><summary>What if a client uses another field-service tool instead of GoHighLevel?</summary><p>LSA Command integrates natively with GoHighLevel only and does not claim native integration with other CRMs. However, every client still receives white-label text and email notifications with the direct callback number, street address, AI summary, transcript, and recording, plus notes and Booked status written directly into Google LSA and Performance Max.</p>
+<hr /></details></div>
 <!-- LSA-BOOK-CTA end START -->
 <section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>100% of calls answered within 30 seconds. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
 <p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
 <a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-crm-integration-agencies&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Run a free Competitor Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=lsa-crm-integration-agencies&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
 <!-- LSA-BOOK-CTA end END -->
-          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 100% of their clients’ Google Local Services Ads calls answered within 30 seconds, with lead notes and notifications on every lead.</p></aside><aside class="related" aria-label="Related guide"><p class="eyebrow">Keep evaluating</p><a href="/blog/lsa-reporting-software-agencies/">How to Choose LSA Reporting Software for Agencies <span aria-hidden="true">→</span></a></aside>
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 100% of their clients’ Google Local Services Ads calls answered within 30 seconds, with lead notes and notifications on every lead.</p></aside><aside class="related" aria-label="Related guide"><p class="eyebrow">Keep evaluating</p><a href="/blog/lsa-reporting-software-agencies/">How to Choose LSA Reporting Software for Agencies <span aria-hidden="true">→</span></a></aside>
           <p class="back-link"><a href="/blog/">← All agency guides</a></p>
+          </div>
           <!-- AUTO-RELATED START (scripts/seo_links.py) -->
           <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/multi-account-lsa-software-agencies/">How to Choose LSA Software for Multiple Client Accounts</a></li><li><a href="/blog/local-services-ads-software-for-agencies/">Local Services Ads Software for Agencies: What to Look For in 2026</a></li><li><a href="/blog/white-label-local-services-ads-agencies/">White-Label Google Local Services Ads Management for Agencies</a></li><li><a href="/blog/local-services-ads-management-pricing/">How to Price Local Services Ads Management for Your Clients</a></li><li><a href="/blog/lsa-reporting-software-agencies/">How to Choose LSA Reporting Software for Agencies</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
           <!-- AUTO-RELATED END -->
