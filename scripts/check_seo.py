@@ -7,7 +7,7 @@ Repo checks (default):  every blog/<slug>/ is in sitemap.xml, has a card on /blo
 Live checks (--live [slug ...]): the same facts on https://lsacommand.com after deploy, retried for up to 10 minutes.
   With no slugs it checks the newest post on /blog/. Usage: python3 scripts/check_seo.py [--publish] [--offline] [--selftest] [--live [slug ...]]
   --offline skips the YouTube publish date lookups (VideoObject uploadDate before the YouTube publish date only WARNs)."""
-import json, re, sys, time, urllib.request
+import html, json, re, sys, time, urllib.request
 from pathlib import Path
 ROOT = Path.cwd(); SITE = "https://lsacommand.com"; errs = []
 def err(m): errs.append(m); print("FAIL", m)
@@ -142,7 +142,7 @@ RETIRED_CLAIMS = [
     # Dec 16, 2026: the year-end agency offer ended and was removed sitewide. Edited posts re-introduced it as plain paragraphs (markers lost), so match the wording itself.
     (r"Year-end agency offer[:,.]|aria-label=\"Year-end agency offer|\b5 client locations live", "expired year-end agency offer"),
     # Dec 16, 2026: text scraped from the page chrome or editor notes must never land in a post body.
-    (r"<p>Book my walkthrough\u00d7</p>|\(Insert <code>|exact alt text from Section", "scraped page text or editor note in a post"),
+    (r"<p>Book my walkthrough\u00d7</p>|\(Insert <code>|exact alt text from Section|\((?:Keep|Insert|Add|Replace|Place) existing [^)]{0,80}\bhere\b|verified <code>alt</code> text from Edit", "scraped page text or editor note in a post"),
     (r"\brings?\s+(?:(?:your|their|the|its)\s+)?(?:(?:client|team|business)(?:'s|’s)\s+)?(?:(?:own\s+)?team|phones?)\s+first\b|\b(?:your|their|the|client(?:'s|’s)|business(?:'s|’s))\s+team\s+rings?\s+first\b|\bteam\s+rings?\s+first\b", "team rings first"),
     (r"(?<!from the )(?<!from )\bfirst\s+rings?\b(?!\s+to\b)|\bgets?\s+the\s+first\s+ring\b", "team gets the first ring"),
     (r"\b(?:10|ten)\s*(?:to|-|–)\s*(?:15|fifteen)\s*sec", "first 10 to 15 seconds"),
@@ -574,6 +574,24 @@ def updated_date_problems(html_text):
     return []
 _MN_COMMENT = re.compile(r"<!--.*?-->", re.S)
 MOBILE_MENU_PATHS = ("/agencies/", "/what-you-get/", "/pricing/", "/case-studies/", "/industries/", "/lsa-notes-and-notifications/", "/tools/", "/tools/lsa-account-health-grader/", "/resources/", "/blog/")
+# Dec 16, 2026: an automated edit pass left near-duplicate paragraphs in post bodies (the same paragraph two or three times).
+# Flags a <p> or <li> of 12+ words whose first 12 words repeat inside the article body. FAQ answers, Key takeaways, summary
+# and CTA asides, pull quotes, tables, related lists and figures are left out, since a takeaway or FAQ answer may restate the body on purpose.
+DUP_SKIP = re.compile(r'<(aside|section|details|dl|table|figure|nav|script|style)\b.*?</\1>|<div class="(?:faq|pull-quote)".*?</div>', re.S | re.I)
+def duplicate_paragraph_problems(html_text):
+    m = re.search(r'<div class="article-body">(.*?)</article>', html_text, re.S)
+    if not m: return []
+    body = DUP_SKIP.sub(" ", m.group(1))
+    seen, probs = {}, []
+    for blk in re.findall(r'<(?:p|li)\b[^>]*>(.*?)</(?:p|li)>', body, re.S | re.I):
+        words = re.sub(r"[^a-z0-9 ]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", blk)).lower().replace("\u2019", "'")).split()
+        if len(words) < 12: continue
+        k = " ".join(words[:12])
+        if k in seen and seen[k] == 1:
+            probs.append(f"duplicate paragraph in the article body: {' '.join(words[:12])!r}...")
+        seen[k] = seen.get(k, 0) + 1
+    return probs
+
 def mobile_nav_problems(html_text):
     """Every page with a site header must load the shared mobile menu (/mobile-nav.css + /mobile-nav.js). Dec 14, 2026: the Blog link was hidden on phones because the header had no menu; python3 scripts/mobile_nav.py --apply adds the include."""
     clean = _MN_COMMENT.sub("", html_text)
@@ -611,7 +629,7 @@ def template_guards():
         if f.suffix == ".html":
             probs += leaked_comment_problems(t) + updated_date_problems(t) + mobile_nav_problems(t)
             if "cdn.tailwindcss.com" in t: probs.append("page loads the Tailwind CDN script (slow on mobile); link a CSS file built by scripts/build_css.py instead")
-            if rel.startswith(("blog/", "_scheduled/")): probs += brand_anchor_problems(t)
+            if rel.startswith(("blog/", "_scheduled/")): probs += brand_anchor_problems(t) + duplicate_paragraph_problems(t)
             probs += [f"page references {u}, whose file name contains the word bot" for u in IMG_REF.findall(t) if bot_image_problems([u.split("?")[0]])]
         for pr in probs: hits += 1; e(f"{rel}: {pr}")
     for pr in mobile_nav_files(): hits += 1; err(pr)
@@ -623,10 +641,15 @@ def template_guards():
     imgs = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
             and re.search(r"\.(?:webp|png|jpe?g|gif|svg|avif)(?:\.b64)?$", p.name, re.I) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
     for pr in bot_image_problems([i[:-4] if i.endswith(".b64") else i for i in imgs]): hits += 1; err(pr)
-    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include, Tailwind CDN, stale built CSS and stale inline CSS)")
+    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, duplicate paragraphs, Updated dates, mobile menu include, Tailwind CDN, stale built CSS and stale inline CSS)")
 def template_selftest():
     """Cases are written out by hand: (function, input, should report a problem)."""
     cases = [
+        (duplicate_paragraph_problems, '<div class="article-body"><p>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours.</p><h2>X</h2><p>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours. Also check the bill.</p></div></article>', True),
+        (duplicate_paragraph_problems, '<div class="article-body"><p>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours.</p><p>A different paragraph that has plenty of words in it to pass the twelve word floor.</p></div></article>', False),
+        (duplicate_paragraph_problems, '<div class="article-body"><aside class="note-box key-takeaways"><ul><li>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours.</li></ul></aside><p>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours.</p><div class="faq"><details><summary>Q</summary><p>Google charges for a lead when the customer stays on the line for more than twenty seconds during hours.</p></details></div></div></article>', False),
+        (duplicate_paragraph_problems, '<div class="article-body"><p>Short line.</p><p>Short line.</p></div></article>', False),
+        (duplicate_paragraph_problems, '<div class="article-body"><p>A rescued call is an LSA call the business missed that LSA Command answered for it.</p><div class="pull-quote"><p>A rescued call is an LSA call the business missed that LSA Command answered for it.</p></div></div></article>', False),
         (leaked_comment_problems, '<p>Hi</p><!-- To embed: replace the marker below with <figure class="video"><iframe src="x"></iframe></figure> and add VideoObject schema. -->', True),
         (leaked_comment_problems, "<p>and add VideoObject schema. --></p>", True),
         (leaked_comment_problems, "<!-- YOUTUBE_EMBED: video-1 --><p>Fine</p><!-- LSA-BOOK-CTA top START -->", False),
@@ -749,7 +772,7 @@ def price_selftest():
 
 def selftest():
     """python3 scripts/check_seo.py --selftest : the Dec 9, 2026 call flow bans catch the retired wording and leave legitimate wording alone."""
-    must_flag = ["Call rings client's team, then no pickup, AI answers", "Set a call timeout of 10 seconds", "Redirect to AI when no one answers", "No answer? The AI agent picks up",
+    must_flag = ["<p><em>(Keep existing video-still image here with verified <code>alt</code> text from Edit 7 below.)</em></p>", "Year-end agency offer: get 5 client locations live", "Call rings client's team, then no pickup, AI answers", "Set a call timeout of 10 seconds", "Redirect to AI when no one answers", "No answer? The AI agent picks up",
                  "calls forwarded to the AI after 25 seconds", "overflow to the answering service after about 10 seconds", "a 15 second timeout before the AI answers", "the call rings the team first", "calls are forwarded to the AI after 20 seconds", "Under-30-second answer rate", "Calls answered under 30 seconds", "100% answered under 30 seconds", "Under 30s response", "answered in under 30 seconds", "Sub-30-second answers", "&lt;30s", "Set by the bot", "the LSA Command bot fills out the Lead Summary", "calls forwarded to the AI after 30 seconds", "Google may charge a missed call, and calls are forwarded to the AI after 20 seconds"]
     must_pass = ["Google can charge a missed call when the caller stays on the line more than 20 seconds.", "100% of calls are answered within 30 seconds.",
                  "The call rings out to voicemail. Inside business hours, after 20 seconds, it can be charged.", "The call is answered by the client's team or by the AI.",
