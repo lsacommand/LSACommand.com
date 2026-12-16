@@ -139,6 +139,10 @@ def structured_data():
 # (Ryan, Dec 4, 2026, 11:42 AM ET) and must never be listed here. Scans every HTML, SVG, JS, JSON, TXT and XML file,
 # including _scheduled/ posts and the /p/ shareable previews. The dispute pages themselves may still link to each other.
 RETIRED_CLAIMS = [
+    # Dec 16, 2026: the year-end agency offer ended and was removed sitewide. Edited posts re-introduced it as plain paragraphs (markers lost), so match the wording itself.
+    (r"Year-end agency offer[:,.]|aria-label=\"Year-end agency offer|\b5 client locations live", "expired year-end agency offer"),
+    # Dec 16, 2026: text scraped from the page chrome or editor notes must never land in a post body.
+    (r"<p>Book my walkthrough\u00d7</p>|\(Insert <code>|exact alt text from Section", "scraped page text or editor note in a post"),
     (r"\brings?\s+(?:(?:your|their|the|its)\s+)?(?:(?:client|team|business)(?:'s|’s)\s+)?(?:(?:own\s+)?team|phones?)\s+first\b|\b(?:your|their|the|client(?:'s|’s)|business(?:'s|’s))\s+team\s+rings?\s+first\b|\bteam\s+rings?\s+first\b", "team rings first"),
     (r"(?<!from the )(?<!from )\bfirst\s+rings?\b(?!\s+to\b)|\bgets?\s+the\s+first\s+ring\b", "team gets the first ring"),
     (r"\b(?:10|ten)\s*(?:to|-|–)\s*(?:15|fifteen)\s*sec", "first 10 to 15 seconds"),
@@ -613,10 +617,13 @@ def template_guards():
     for pr in mobile_nav_files(): hits += 1; err(pr)
     sys.path.insert(0, str(ROOT/"scripts")); import build_css  # built Tailwind CSS must match the classes on its pages
     for pr in build_css.problems(): hits += 1; err(pr)
+    import inline_home_css  # homepage inlines its first-screen CSS; the inline copies must match the built files
+    for page in inline_home_css.PAGES:
+        for pr in inline_home_css.problems(page, (ROOT/page).read_text(encoding="utf-8")): hits += 1; err(pr)
     imgs = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
             and re.search(r"\.(?:webp|png|jpe?g|gif|svg|avif)(?:\.b64)?$", p.name, re.I) and not p.relative_to(ROOT).as_posix().startswith(skip_p)]
     for pr in bot_image_problems([i[:-4] if i.endswith(".b64") else i for i in imgs]): hits += 1; err(pr)
-    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include, Tailwind CDN and stale built CSS)")
+    print(f"check_seo template guards: {len(served_text)} served text files, {len(imgs)} images, {hits} problems (leaked comments, phone numbers, bot image names, brand anchors, Updated dates, mobile menu include, Tailwind CDN, stale built CSS and stale inline CSS)")
 def template_selftest():
     """Cases are written out by hand: (function, input, should report a problem)."""
     cases = [

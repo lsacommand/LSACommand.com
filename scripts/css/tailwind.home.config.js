@@ -1,7 +1,11 @@
 // Tailwind build for the homepage. Same theme the page used with the Tailwind CDN script (3.4.17).
 // Rebuild after changing classes on these pages: python3 scripts/build_css.py
 module.exports = {
-  content: ['./index.html', './mobile-nav.js', './lightbox.js', './lsa-tracking.js'],
+  // index.html inlines this built CSS (scripts/inline_home_css.py); skip those <style data-inline> blocks so the scan only sees the page's own markup.
+  content: {
+      files: ['./index.html', './mobile-nav.js', './lightbox.js', './lsa-tracking.js'],
+      transform: { html: (c) => c.replace(/<style data-inline="[^"]*">[\s\S]*?<\/style>/g, '') },
+  },
   theme: {
       extend: {
           colors: {
