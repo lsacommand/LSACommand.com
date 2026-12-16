@@ -43,10 +43,7 @@ PROOF = ("Across three pool contractor accounts, leads answered within 30 second
          "between December 2025 and April 2026 (<a href=\"/case-studies/\">case studies</a>).")
 PROOF_SHORT = ("From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, "
                "December 2025 to April 2026 (<a href=\"/case-studies/\">case studies</a>).")
-BF = ("<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
-      "<p class=\"book-cta-offer\"><strong>Year-end agency offer:</strong> get 5 client locations live on LSA Command "
-      "by December 15, 2026, and the first month is free on every location you add before December 15.</p>\n"
-      "<!-- BLACK-FRIDAY-OFFER END -->\n")
+BF = ""  # The year-end agency offer ended (removed Dec 17, 2026).
 
 
 def link(slug, pos, label, cls="button"):
@@ -116,11 +113,6 @@ def sticky_block(slug):
     return ("<!-- LSA-BOOK-CTA sticky START -->\n"
             '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar">'
             '<p class="book-sticky-text"><strong>100% of your clients\' Google LSA calls answered within 30 seconds.</strong> '
-            "\n<!-- BLACK-FRIDAY-OFFER START (remove on 2026-12-16) -->\n"
-            # One offer sentence for every screen width (Dec 11, 2026). Two spans swapped by CSS read as a duplicated
-            # sentence to screen readers, text extractors and answer engines (Neon blog review, Dec 10, 2026).
-            '<span class="book-sticky-deal">Year-end agency offer: 5 client locations live by December 15, 2026. First month free on each one added before then.</span>'
-            "\n<!-- BLACK-FRIDAY-OFFER END -->\n"
             '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
             + link(slug, "sticky", AUDIT_LABEL) +
             '<button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button>'

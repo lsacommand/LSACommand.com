@@ -526,5 +526,11 @@
       "destination": "/blog/local-services-ads-lead-inbox/lsa-leads-lsa-command-fills-out-lead-summary.webp",
       "permanent": true
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "main": true,
+      "*": false
+    }
+  }
 }
