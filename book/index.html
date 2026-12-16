@@ -14,6 +14,12 @@
         });
     </script>
     <script src="/lsa-tracking.js" defer></script>
+    <!-- FirstPromoter referral tracking (account n3qq3oq1, same as the homepage). fpr.js loads async, so it never blocks the page. -->
+    <script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+    fpr("init", {cid:"n3qq3oq1"});
+    fpr("click");
+    </script>
+    <script src="https://cdn.firstpromoter.com/fpr.js" async></script>
     <script>
         // ===== BOOKING CALENDAR (Cal.com) =====================================
         // LSA_BOOKING_EMBED_URL: the calendar's widget URL. Swap this ONE line to change calendars.
@@ -56,30 +62,58 @@
                 url.searchParams.set('metadata[post_slug]', attr.post_slug);
                 url.searchParams.set('metadata[cta_position]', attr.cta_position);
                 UTM.forEach(function (k) { if (attr[k]) { url.searchParams.set(k, attr[k]); url.searchParams.set('metadata[' + k + ']', attr[k]); } });
+                // FirstPromoter: the referral partner's id (and tracking id when the cookie exists) ride on the booking, so a Cal.com webhook can credit the partner.
+                try {
+                    var fp = window.lsaFpRef ? window.lsaFpRef() : null;
+                    if (fp && fp.ref) url.searchParams.set('metadata[fpr_ref]', String(fp.ref).slice(0, 100));
+                    if (fp && fp.tid) url.searchParams.set('metadata[fpr_tid]', String(fp.tid).slice(0, 100));
+                } catch (_) {}
                 return url.toString();
             }
 
-            // 3. Confirmed booking: fire booking_complete + generate_lead once, then go to /booked/.
-            window.lsaBookingConfirmed = function (source) {
+            // 3. Confirmed booking: credit the referral partner (FirstPromoter), fire booking_complete + generate_lead once, then go to /booked/.
+            // The calendar's booking event does not carry the attendee's email, so the referral is sent with the booking id (uid).
+            // If the event ever includes the attendee (never the organizer), the email is sent too.
+            var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+            function attendeeEmail(data) {
+                try {
+                    var list = (data && (data.attendees || (data.booking && data.booking.attendees))) || [];
+                    for (var i = 0; i < list.length; i++) if (list[i] && EMAIL_RE.test(list[i].email || '')) return list[i].email;
+                    var r = data && data.booking && data.booking.responses, e = r && r.email;
+                    e = e && (e.value || e);
+                    if (typeof e === 'string' && EMAIL_RE.test(e)) return e;
+                } catch (_) {}
+                return '';
+            }
+            function fpPayload(data) {
+                var uid = data && (data.uid || (data.booking && data.booking.uid));
+                var p = { uid: 'cal-' + (uid || Math.floor(Date.now() / 60000)) };
+                var email = attendeeEmail(data);
+                if (email) p.email = email;
+                return p;
+            }
+            window.lsaBookingConfirmed = function (source, data) {
                 var last = readJSON(SENT_KEY);
                 var dup = last && Date.now() - last < 30 * 60 * 1000;
                 var params = { method: 'walkthrough_booking', booking_source: source };
                 Object.keys(attr).forEach(function (k) { params[k] = attr[k]; });
                 var next = '/booked/?post_slug=' + encodeURIComponent(attr.post_slug) + '&cta_position=' + encodeURIComponent(attr.cta_position) + '&tracked=1';
-                var gone = false;
+                var gone = false, gaDone = false, fpDone = false;
                 function go() { if (!gone) { gone = true; window.location.assign(next); } }
-                if (dup || typeof window.gtag !== 'function') { go(); return; }
+                function check() { if (gaDone && fpDone) go(); }
+                setTimeout(go, 1800);
+                if (typeof window.lsaFpReferral === 'function') window.lsaFpReferral(fpPayload(data), function () { fpDone = true; check(); }); else fpDone = true;
+                if (dup || typeof window.gtag !== 'function') { gaDone = true; check(); return; }
                 try { window.localStorage.setItem(SENT_KEY, JSON.stringify(Date.now())); } catch (_) {}
                 window.gtag('event', 'booking_complete', params);
-                window.gtag('event', 'generate_lead', Object.assign({ event_callback: go, event_timeout: 1500 }, params));
-                setTimeout(go, 1800);
+                window.gtag('event', 'generate_lead', Object.assign({ event_callback: function () { gaDone = true; check(); }, event_timeout: 1500 }, params));
             };
             window.addEventListener('message', function (event) {
                 var host = (event.origin || '').replace(/^https?:\/\//, '');
                 if (!/(^|\.)cal\.com$/.test(host)) return;
                 var d = event.data;
                 var t = d && d.detail && d.detail.type || d && d.type;
-                if (d && d.originator === 'CAL' && (t === 'bookingSuccessful' || t === 'bookingSuccessfulV2')) window.lsaBookingConfirmed('calendar_postmessage');
+                if (d && d.originator === 'CAL' && (t === 'bookingSuccessful' || t === 'bookingSuccessfulV2')) window.lsaBookingConfirmed('calendar_postmessage', (d.detail && d.detail.data) || d.data || null);
             });
 
             // 4. Load the calendar (or the fallback while the calendar is not LSA Command branded).
