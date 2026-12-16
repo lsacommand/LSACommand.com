@@ -20,7 +20,7 @@
         (function () {
             var target = new URL('https://lsacommand.com/book/');
             var here = new URLSearchParams(window.location.search);
-            ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+            ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fpr', 'via'].forEach(function (k) {
                 if (here.get(k)) target.searchParams.set(k, here.get(k));
             });
             var gone = false;

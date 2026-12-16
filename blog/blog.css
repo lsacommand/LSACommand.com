@@ -10,6 +10,11 @@ h1,h2,h3,.guide-card h2{font-family:Outfit,Inter,sans-serif}.blog-hero{backgroun
 .site-header nav{flex-wrap:wrap;justify-content:flex-end;row-gap:8px}
 @media(max-width:1100px){.header-inner{flex-wrap:wrap;padding:12px 0;row-gap:6px}.site-header nav{gap:18px}}
 @media(max-width:760px){.site-header nav .nav-extra{display:none}.site-header nav{justify-content:flex-start}}
+/* Sitewide header (desktop): one row from 1024px up, links never wrap inside themselves. Headlines balance their line breaks so no single word is left alone on a line. */
+@media(min-width:1024px){.header-inner{flex-wrap:nowrap}.site-header nav{flex-wrap:nowrap}.site-header nav>a,.site-header nav .button{white-space:nowrap}}
+@media(min-width:1024px) and (max-width:1100px){.header-inner{gap:16px}.site-header nav{gap:14px;font-size:.9rem}}
+h1,h2,h3{text-wrap:balance}.lede,.blog-hero p,.index-header>p:last-child{text-wrap:pretty}
+@media(min-width:1024px){.article-header h1{max-width:1080px}.blog-hero h1{max-width:1000px}}
 .site-footer .footer-contact{margin:0 auto 14px;font-size:.9rem;font-weight:700;color:var(--ink)}
 /* Product mockups (sample data) and shared commercial-page components. */
 .shot{margin:0 0 32px}.shot img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}

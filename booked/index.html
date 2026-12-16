@@ -14,6 +14,12 @@
         });
     </script>
     <script src="/lsa-tracking.js" defer></script>
+    <!-- FirstPromoter referral tracking (account n3qq3oq1, same as the homepage). fpr.js loads async, so it never blocks the page. -->
+    <script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+    fpr("init", {cid:"n3qq3oq1"});
+    fpr("click");
+    </script>
+    <script src="https://cdn.firstpromoter.com/fpr.js" async></script>
     <script>
         // Booking confirmed. Two ways to land here:
         //  1. /book/ saw the calendar's msgsndr-booking-complete message, fired booking_complete +
