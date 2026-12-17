@@ -1,0 +1,15 @@
+{
+  "_doc": "Single shared setting for the calls-answered claim baked into images (OG share cards, flowcharts, infographics). Every image generator in scripts/ reads it through scripts/site_claims.py; change the wording here once, then run scripts/claim_patch.py and scripts/og_card.py. Retired wording is detected with check_seo.py's CALLS_100 / CALLS_EVERY regexes, never listed here, so this file never trips the retired-claim scan.",
+  "decided": "Ryan, Dec 17, 2026, from Alex's 95.5% report",
+  "calls_answered": {
+    "full": "95%+ of calls answered within 30 seconds",
+    "sentence": "95%+ of calls answered within 30 seconds.",
+    "lsa": "95%+ of LSA calls answered within 30 seconds",
+    "og_footer": "Built for agencies. 95%+ of calls answered within 30 seconds."
+  },
+  "pending_not_live": {
+    "_doc": "Possible replacement Ryan may pick (via Grok Bot). NOT used by any generator until copied into calls_answered.",
+    "tagline": "24/7 AI answering, even when your team can't pick up",
+    "stat": "97.7% answered within 30 seconds when AI answers first"
+  }
+}
