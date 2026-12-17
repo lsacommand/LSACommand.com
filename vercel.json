@@ -46,6 +46,16 @@
       "permanent": true
     },
     {
+      "source": "/p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management",
+      "destination": "/blog/hvac-local-services-ads-management/",
+      "permanent": true
+    },
+    {
+      "source": "/p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management/",
+      "destination": "/blog/hvac-local-services-ads-management/",
+      "permanent": true
+    },
+    {
       "source": "/p/RITCzoOe34fRGR5nY02TBxRB/google-ads-call-tracking-bug",
       "destination": "/blog/google-ads-call-tracking-bug/",
       "permanent": true
