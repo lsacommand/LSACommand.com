@@ -1,0 +1,571 @@
+{
+ "_doc": "Hand-placed replacements for claim lines claim_patch.py cannot repaint on its own (the claim sits inside other copy or wraps over 2 to 3 lines). Keys are served image paths; box = [x0, y0, x1, y1] in image pixels (every OCR line whose centre falls inside is erased and replaced by new, once); align = left (default) or center. Written Dec 17, 2026 for Ryan's 97.7% wording.",
+ "_scheduled/google-lsa-login/google-lsa-login-flowchart-local-service-ads-login.webp": [
+  {
+   "box": [
+    560,
+    3375,
+    945,
+    3415
+   ],
+   "new": "97.7% answered in 30s",
+   "align": "center"
+  },
+  {
+   "box": [
+    600,
+    3420,
+    905,
+    3455
+   ],
+   "new": "when AI answers first*",
+   "align": "center"
+  }
+ ],
+ "_scheduled/local-services-ads-updates/local-services-ads-updates-lsa-lead-process-flowchart.webp": [
+  {
+   "box": [
+    1110,
+    582,
+    1430,
+    617
+   ],
+   "new": "97.7% answered in 30s",
+   "align": "center"
+  },
+  {
+   "box": [
+    1155,
+    620,
+    1390,
+    655
+   ],
+   "new": "when AI answers first*",
+   "align": "center"
+  }
+ ],
+ "_scheduled/lsa-agency-pricing/lsa-agency-pricing-flowchart.webp": [
+  {
+   "box": [
+    120,
+    772,
+    425,
+    808
+   ],
+   "new": "97.7% answered in 30s"
+  },
+  {
+   "box": [
+    120,
+    808,
+    360,
+    840
+   ],
+   "new": "when AI answers first*"
+  }
+ ],
+ "p/9p4aov6l5oR2rBbyqiUFVt0z/lsa-agency-pricing/lsa-agency-pricing-flowchart.webp": [
+  {
+   "box": [
+    120,
+    772,
+    425,
+    808
+   ],
+   "new": "97.7% answered in 30s"
+  },
+  {
+   "box": [
+    120,
+    808,
+    360,
+    840
+   ],
+   "new": "when AI answers first*"
+  }
+ ],
+ "blog/google-lsa-dashboard/google-lsa-dashboard-infographic.svg#raster0": [
+  {
+   "box": [
+    1160,
+    404,
+    1435,
+    432
+   ],
+   "new": "97.7% answered in 30s"
+  },
+  {
+   "box": [
+    1160,
+    434,
+    1375,
+    462
+   ],
+   "new": "when AI answers first*"
+  }
+ ],
+ "blog/how-to-dispute-google-lsa-leads/how-to-dispute-google-lsa-leads-infographic.svg#raster0": [
+  {
+   "box": [
+    1276,
+    842,
+    1446,
+    900
+   ],
+   "new": "97.7%",
+   "align": "center"
+  },
+  {
+   "box": [
+    1214,
+    910,
+    1510,
+    936
+   ],
+   "new": "of calls answered in 30s",
+   "align": "center"
+  },
+  {
+   "box": [
+    1300,
+    938,
+    1420,
+    966
+   ],
+   "new": "when AI answers first*",
+   "align": "center"
+  }
+ ],
+ "blog/local-services-ads-lead-inbox/local-services-ads-lead-inbox-lsa-leads-booked-flowchart.webp": [
+  {
+   "box": [
+    736,
+    560,
+    1034,
+    660
+   ],
+   "new": "97.7%"
+  },
+  {
+   "box": [
+    1057,
+    612,
+    1330,
+    648
+   ],
+   "new": "in 30s when AI answers first*"
+  },
+  {
+   "box": [
+    416,
+    1766,
+    716,
+    1800
+   ],
+   "new": "97.7% answered in 30s"
+  },
+  {
+   "box": [
+    418,
+    1802,
+    652,
+    1834
+   ],
+   "new": "when AI answers first*"
+  }
+ ],
+ "images/google-lsa-software-client-dashboard.webp": [
+  {
+   "box": [
+    283,
+    195,
+    1040,
+    225
+   ],
+   "new": "You received 46 real leads this period, up 21%. 97.7% of calls were answered within 30"
+  }
+ ],
+ "images/google-lsa-software-client-dashboard.svg#raster0": [
+  {
+   "box": [
+    283,
+    195,
+    1040,
+    225
+   ],
+   "new": "You received 46 real leads this period, up 21%. 97.7% of calls were answered within 30"
+  }
+ ],
+ "images/google-lsa-dashboard-lead-log-caller-address-800.webp": [
+  {
+   "box": [
+    140,
+    96,
+    522,
+    114
+   ],
+   "new": "You received 46 real leads this period, up 21%. 97.7% of calls were answered within 30"
+  }
+ ],
+ "blog/google-lsa-dashboard/google-lsa-dashboard-every-call-answered.svg#raster0": [
+  {
+   "box": [
+    107,
+    196,
+    846,
+    229
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly"
+  },
+  {
+   "box": [
+    643,
+    337,
+    775,
+    362
+   ],
+   "new": "97.7% answered"
+  },
+  {
+   "box": [
+    643,
+    362,
+    802,
+    384
+   ],
+   "new": "within 30s when"
+  },
+  {
+   "box": [
+    643,
+    385,
+    760,
+    409
+   ],
+   "new": "AI answers first*"
+  },
+  {
+   "box": [
+    351,
+    637,
+    947,
+    672
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*.",
+   "align": "center"
+  }
+ ],
+ "blog/local-service-ads-lead-calls-nobody-answers/local-service-ads-every-call-answered-within-30-seconds.svg#raster0": [
+  {
+   "box": [
+    115,
+    197,
+    855,
+    230
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly"
+  },
+  {
+   "box": [
+    662,
+    331,
+    792,
+    356
+   ],
+   "new": "97.7% answered"
+  },
+  {
+   "box": [
+    660,
+    356,
+    823,
+    379
+   ],
+   "new": "within 30s when"
+  },
+  {
+   "box": [
+    661,
+    379,
+    776,
+    403
+   ],
+   "new": "AI answers first*"
+  },
+  {
+   "box": [
+    467,
+    651,
+    812,
+    676
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*.",
+   "align": "center"
+  }
+ ],
+ "images/google-lsa-call-flow-ai-answers-missed-calls.webp": [
+  {
+   "box": [
+    175,
+    139,
+    523,
+    165
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*"
+  },
+  {
+   "box": [
+    735,
+    636,
+    905,
+    651
+   ],
+   "new": "or by the AI, so 97.7% of calls are"
+  },
+  {
+   "box": [
+    735,
+    652,
+    877,
+    672
+   ],
+   "new": "answered in 30s when AI answers first*"
+  }
+ ],
+ "images/google-lsa-call-flow-ai-answers-missed-calls.svg#raster0": [
+  {
+   "box": [
+    255,
+    203,
+    766,
+    240
+   ],
+   "new": "97.7% of calls answered within 30 seconds when AI answers first*"
+  },
+  {
+   "box": [
+    1070,
+    930,
+    1330,
+    958
+   ],
+   "new": "or by the AI, so 97.7% of calls are"
+  },
+  {
+   "box": [
+    1070,
+    958,
+    1290,
+    980
+   ],
+   "new": "answered in 30s when AI answers first*"
+  }
+ ],
+ "images/og-lsa-command.png": [
+  {
+   "box": [
+    70,
+    194,
+    1106,
+    285
+   ],
+   "new": "24/7 AI answering,"
+  },
+  {
+   "box": [
+    70,
+    284,
+    755,
+    370
+   ],
+   "new": "even when your team can't pick up."
+  }
+ ],
+ "images/og/blog-google-lsa-dashboard.png": [
+  {
+   "box": [
+    65,
+    424,
+    666,
+    462
+   ],
+   "new": "Plus 24/7 AI answering, even when your team can't pick up"
+  }
+ ],
+ "images/og/blog-local-service-ads-lead-calls-nobody-answers.png": [
+  {
+   "box": [
+    64,
+    368,
+    734,
+    406
+   ],
+   "new": "How agencies get 24/7 AI answering, even"
+  },
+  {
+   "box": [
+    65,
+    405,
+    234,
+    439
+   ],
+   "new": "when the team can't pick up"
+  }
+ ],
+ "images/og/blog-performance-max-negative-keywords-local-services-ads.png": [
+  {
+   "box": [
+    65,
+    540,
+    917,
+    580
+   ],
+   "new": "24/7 AI answering, even when your team can't pick up. Illustrative example"
+  }
+ ],
+ "images/og/lsa-ai-call-answering.png": [
+  {
+   "box": [
+    67,
+    224,
+    725,
+    286
+   ],
+   "new": "24/7 AI answering,"
+  },
+  {
+   "box": [
+    65,
+    293,
+    598,
+    354
+   ],
+   "new": "even when your team can't pick up."
+  },
+  {
+   "box": [
+    67,
+    366,
+    711,
+    399
+   ],
+   "new": "The AI answers when your team can't, day and night"
+  },
+  {
+   "box": [
+    102,
+    420,
+    570,
+    450
+   ],
+   "new": "Notes and notifications on every lead"
+  }
+ ],
+ "blog/local-service-ads-lead-calls-nobody-answers/local-service-ads-infographic.svg#raster0": [
+  {
+   "box": [
+    890,
+    830,
+    1040,
+    858
+   ],
+   "new": "97.7% answered"
+  },
+  {
+   "box": [
+    887,
+    858,
+    1107,
+    889
+   ],
+   "new": "within 30s when"
+  },
+  {
+   "box": [
+    887,
+    889,
+    990,
+    918
+   ],
+   "new": "AI answers first*"
+  }
+ ],
+ "images/google-lsa-call-flow-explained.webp": [
+  {
+   "box": [
+    519,
+    243,
+    635,
+    266
+   ],
+   "new": "97.7% answered"
+  },
+  {
+   "box": [
+    519,
+    266,
+    640,
+    282
+   ],
+   "new": "within 30s when"
+  },
+  {
+   "box": [
+    519,
+    282,
+    621,
+    305
+   ],
+   "new": "AI answers first*"
+  }
+ ],
+ "images/google-lsa-call-flow-explained.svg#raster0": [
+  {
+   "box": [
+    813,
+    381,
+    984,
+    409
+   ],
+   "new": "97.7% answered"
+  },
+  {
+   "box": [
+    811,
+    409,
+    1028,
+    440
+   ],
+   "new": "within 30s when"
+  },
+  {
+   "box": [
+    812,
+    440,
+    962,
+    469
+   ],
+   "new": "AI answers first*"
+  }
+ ],
+ "local-service-ads/local-service-ads-how-they-work.svg#raster0": [
+  {
+   "box": [
+    1219,
+    461,
+    1459,
+    484
+   ],
+   "new": "97.7% answered within 30s"
+  },
+  {
+   "box": [
+    1218,
+    484,
+    1289,
+    506
+   ],
+   "new": "when AI answers first*"
+  }
+ ]
+}

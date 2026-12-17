@@ -30,6 +30,10 @@ import html, json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from site_claims import claim  # shared calls-answered wording (scripts/site_claims.json)
+HEADLINE = claim("headline")
+PROOF_LINE = claim("proof")  # starred: the page carries claim("footnote") via scripts/claim_footnote.py
 BOOK = "https://lsacommand.com/book/"
 AUDIT = "https://lsacommand.com/audit/"
 AUDIT_LABEL = "Run a free Competitor Audit"
@@ -63,7 +67,7 @@ def top_block(slug):
     return ("<!-- LSA-BOOK-CTA top START -->\n"
             '<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article">'
             '<div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p>'
-            "<p><strong>95%+ of your clients' Google LSA calls answered within 30 seconds.</strong> AI messaging responds instantly.</p>"
+            f"<p><strong>{HEADLINE}</strong> {PROOF_LINE}. AI messaging responds instantly.</p>"
             '<p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p>'
             "<p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an "
             "email copy. No passwords needed. $200 per month per client.</p></div>"
@@ -78,14 +82,14 @@ def contact(pos, slug):
 
 def mid_block(slug, short=False):
     body = ("<p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy.</p>" if short else
-            "<p>95%+ of calls answered within 30 seconds. AI messaging responds instantly.</p>"
+            f"<p>{PROOF_LINE}. AI messaging responds instantly.</p>"
             f"<p>Proof: {PROOF}</p>"
             "<p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p>"
             "<p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. "
             "Then add the Missed Lead Audit to see that client's calls and messages.</p>")
     return ("<!-- LSA-BOOK-CTA mid START -->\n"
             '<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article">'
-            + ("<p class=\"book-cta-title\">Put this on every client's Google LSA account: 95%+ of calls answered within 30 seconds, with notes and notifications on every lead.</p>" if short else "<p class=\"book-cta-title\">Put this on every client's Google LSA account.</p>") + body +
+            + ("<p class=\"book-cta-title\">Put this on every client's Google LSA account: 24/7 AI answering, with notes and notifications on every lead.</p>" if short else "<p class=\"book-cta-title\">Put this on every client's Google LSA account.</p>") + body +
             "<p>" + link(slug, "mid", AUDIT_LABEL) +
             f' <span class="book-cta-alt">{contact("mid", slug)}</span></p>'
             "</aside>\n<!-- LSA-BOOK-CTA mid END -->\n")
@@ -96,7 +100,7 @@ def end_block(slug, headline, with_bf):
     return ("<!-- LSA-BOOK-CTA end START -->\n"
             f'<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="{html.escape(h, quote=True)}">'
             f"<h2>{h}</h2>"
-            "<p>95%+ of calls answered within 30 seconds. AI messaging responds instantly. Every lead gets notes and notifications, with High-value "
+            f"<p>{PROOF_LINE}. AI messaging responds instantly. Every lead gets notes and notifications, with High-value "
             "leads identified.</p>"
             "<p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, "
             "plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p>"
@@ -112,7 +116,7 @@ def end_block(slug, headline, with_bf):
 def sticky_block(slug):
     return ("<!-- LSA-BOOK-CTA sticky START -->\n"
             '<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar">'
-            '<p class="book-sticky-text"><strong>95%+ of your clients\' Google LSA calls answered within 30 seconds.</strong> '
+            f'<p class="book-sticky-text"><strong>{html.escape(HEADLINE, quote=False)}</strong> '
             '<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p>'
             + link(slug, "sticky", AUDIT_LABEL) +
             '<button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button>'

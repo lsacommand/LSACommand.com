@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="t d">
 <title id="t">Google LSA live call takeover flowchart: how a team member takes over an AI-answered Google LSA call</title>
-<desc id="d">Google LSA call answering with live call takeover. A customer calls from the Google LSA ad, LSA Command AI answers (95%+ of calls within 30 seconds), up to 3 team mobiles get a text with their own link, a team member taps Call me to take over, answers the callback and presses 1, the caller hears A team member is available. I'll connect you now, and everyone else sees that someone already picked up. If nobody accepts, the AI keeps handling the call, so voicemail never takes over.</desc>
+<desc id="d">Google LSA call answering with live call takeover. A customer calls from the Google LSA ad, LSA Command AI answers (97.7% of calls within 30 seconds when AI answers first), up to 3 team mobiles get a text with their own link, a team member taps Call me to take over, answers the callback and presses 1, the caller hears A team member is available. I'll connect you now, and everyone else sees that someone already picked up. If nobody accepts, the AI keeps handling the call, so voicemail never takes over.</desc>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e99"/></marker>
 <style>
@@ -27,7 +27,7 @@
 <rect x="440" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
 <circle cx="482" cy="242" r="22" fill="#0b6e99"/><text x="482" y="250" class="n" text-anchor="middle">2</text>
 <text x="464" y="306" class="bt">LSA Command AI</text><text x="464" y="338" class="bt">answers the call</text>
-<text x="464" y="374" class="bs">95%+ within 30 seconds, 24/7</text>
+<text x="464" y="374" class="bs">24/7 AI answering</text>
 <rect x="820" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
 <circle cx="862" cy="242" r="22" fill="#0b6e99"/><text x="862" y="250" class="n" text-anchor="middle">3</text>
 <text x="844" y="306" class="bt">Text to up to 3</text><text x="844" y="338" class="bt">team mobiles</text>

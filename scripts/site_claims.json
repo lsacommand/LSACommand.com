@@ -1,15 +1,18 @@
 {
-  "_doc": "Single shared setting for the calls-answered claim baked into images (OG share cards, flowcharts, infographics). Every image generator in scripts/ reads it through scripts/site_claims.py; change the wording here once, then run scripts/claim_patch.py and scripts/og_card.py. Retired wording is detected with check_seo.py's CALLS_100 / CALLS_EVERY regexes, never listed here, so this file never trips the retired-claim scan.",
-  "decided": "Ryan, Dec 17, 2026, from Alex's 95.5% report",
+  "_doc": "Single shared setting for the calls-answered claim (page copy, CTAs, OG share cards, flowcharts, infographics). Scripts read it through scripts/site_claims.py. Change wording here once, then run scripts/claim_footnote.py, scripts/claim_patch.py and scripts/og_card.py --sync. Retired wording is detected with check_seo.py's calls-claim regexes, never listed here.",
+  "decided": "Ryan, Dec 17, 2026, 1:05 PM ET (wording) and 1:17 PM ET (footnote: 3,418 of 3,497), via Grok Bot. Never round 97.7% up.",
   "calls_answered": {
-    "full": "95%+ of calls answered within 30 seconds",
-    "sentence": "95%+ of calls answered within 30 seconds.",
-    "lsa": "95%+ of LSA calls answered within 30 seconds",
-    "og_footer": "Built for agencies. 95%+ of calls answered within 30 seconds."
+    "headline": "24/7 AI answering, even when your team can't pick up.",
+    "headline_short": "24/7 AI answering",
+    "proof": "97.7% of calls answered within 30 seconds when AI answers first*",
+    "proof_plain": "97.7% of calls answered within 30 seconds when AI answers first",
+    "footnote": "*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.",
+    "og_footer": "Built for agencies. 24/7 AI answering, even when your team can't pick up."
   },
-  "pending_not_live": {
-    "_doc": "Possible replacement Ryan may pick (via Grok Bot). NOT used by any generator until copied into calls_answered.",
-    "tagline": "24/7 AI answering, even when your team can't pick up",
-    "stat": "97.7% answered within 30 seconds when AI answers first"
+  "_usage": {
+    "headline": "Hero and CTA headlines, social share images (OG cards, video thumbnails): no footnote can travel with a share image, so they never show the starred proof line.",
+    "proof": "Visible page copy, flowcharts and infographics. Any page that shows it must carry the footnote in small print (scripts/claim_footnote.py adds it; check_seo.py enforces it).",
+    "proof_plain": "Meta descriptions, alt text, JSON-LD and SVG titles, where an asterisk cannot point to a footnote.",
+    "footnote": "Small print under any page showing the starred proof line. Edit here, then run python3 scripts/claim_footnote.py to update every page."
   }
 }

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1694" viewBox="0 0 1200 1694" font-family="Inter, Segoe UI, Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
-<title id="t">How a Google Local Services Ads call for a mover gets answered within 30 seconds</title><desc id="d">Flowchart: Google Local Services Ads for movers. 1 A customer searches movers near me and taps Call on the moving company&#x27;s Local Services Ad. 2 LSA Command&#x27;s AI call answering picks up, so 95%+ of calls are answered within 30 seconds. 3 Notes on every lead with an AI summary, transcript, recording and rating. 4 High-value leads identified with text and email notifications. 5 Booked moves marked Booked in Google&#x27;s Lead Summary. Message leads: AI messaging responds instantly.</desc>
+<title id="t">How a Google Local Services Ads call for a mover gets answered within 30 seconds</title><desc id="d">Flowchart: Google Local Services Ads for movers. 1 A customer searches movers near me and taps Call on the moving company&#x27;s Local Services Ad. 2 LSA Command&#x27;s AI call answering picks up, so 97.7% of calls are answered within 30 seconds when AI answers first. 3 Notes on every lead with an AI summary, transcript, recording and rating. 4 High-value leads identified with text and email notifications. 5 Booked moves marked Booked in Google&#x27;s Lead Summary. Message leads: AI messaging responds instantly.</desc>
 <defs><marker id="ah" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#07243A"/></marker></defs>
 <rect width="1200" height="1694" fill="#F6FBFF"/>
 <rect x="0" y="0" width="1200" height="200" fill="#07243A"/>
@@ -14,12 +14,12 @@
 <line x1="600" y1="390" x2="600" y2="440" stroke="#07243A" stroke-width="4" marker-end="url(#ah)"/>
 <rect x="60" y="446" width="1080" height="190" rx="22" fill="#07243A" stroke="#07243A" stroke-width="3"/>
 <circle cx="104" cy="492" r="26" fill="#00AFC6"/><text x="104" y="501" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">2</text>
-<text x="148" y="502" font-size="30" font-weight="800" fill="#FFFFFF">95%+ of calls answered within 30 seconds</text>
+<text x="148" y="502" font-size="30" font-weight="800" fill="#FFFFFF">97.7% of calls answered within 30 seconds when AI answers first*</text>
 <text x="148" y="544" font-size="24" fill="#CFEFF5">LSA Command&#x27;s AI call answering picks up.</text>
 <text x="148" y="580" font-size="24" fill="#CFEFF5">It asks about the move date, size and addresses and offers a quote time.</text>
-<text x="148" y="616" font-size="24" fill="#CFEFF5">95%+ of calls get an answer, day and night.</text>
+<text x="148" y="616" font-size="24" fill="#CFEFF5">24/7 AI answering, even when your team can't pick up.</text>
 <line x1="600" y1="636" x2="600" y2="686" stroke="#07243A" stroke-width="4" marker-end="url(#ah)"/>
-<rect x="60" y="692" width="1080" height="96" rx="22" fill="#00AFC6"/><text x="600" y="754" text-anchor="middle" font-size="36" font-weight="900" fill="#07243A">95%+ of calls answered within 30 seconds</text>
+<rect x="60" y="692" width="1080" height="96" rx="22" fill="#00AFC6"/><text x="600" y="754" text-anchor="middle" font-size="31.9" font-weight="900" fill="#07243A">97.7% of calls answered within 30 seconds when AI answers first*</text>
 <line x1="600" y1="788" x2="600" y2="838" stroke="#07243A" stroke-width="4" marker-end="url(#ah)"/>
 <rect x="60" y="844" width="1080" height="190" rx="22" fill="#FFFFFF" stroke="#00AFC6" stroke-width="3"/>
 <circle cx="104" cy="890" r="26" fill="#00AFC6"/><text x="104" y="899" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">3</text>

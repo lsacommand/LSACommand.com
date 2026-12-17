@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Loads scripts/site_claims.json, the one shared setting for the calls-answered claim that image generators bake into pixels.
-Usage:  from site_claims import claim;  claim("full") -> "95%+ of calls answered within 30 seconds"
-Keys: full, sentence, lsa, og_footer (see the JSON). Run python3 scripts/site_claims.py to print the live values.
-Why (Dec 17, 2026): about 40 served images still showed "100% ..." in pixels after the text claim changed, because each image had
+Usage:  from site_claims import claim;  claim("proof") -> "97.7% of calls answered within 30 seconds when AI answers first*"
+Keys: headline, headline_short, proof, proof_plain, footnote, og_footer (see the JSON and its _usage notes). Run python3 scripts/site_claims.py to print the live values.
+Why (Dec 17, 2026): about 127 served images still showed the retired 100 percent claim in pixels after the text claim changed, because each image had
 the wording hardcoded in a one-off script. Every generator now reads it from here, so a wording change is one edit plus one regen run."""
 import json, sys
 from pathlib import Path
@@ -13,7 +13,7 @@ def claims():
     data = json.loads(PATH.read_text())
     return data["calls_answered"]
 
-def claim(key="full"):
+def claim(key="proof"):
     c = claims()
     if key not in c: raise KeyError(f"site_claims.json has no calls_answered.{key}; keys: {', '.join(sorted(c))}")
     return c[key]
