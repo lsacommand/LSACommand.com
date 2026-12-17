@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="t d">
+<title id="t">Google LSA live call takeover flowchart: how a team member takes over an AI-answered Google LSA call</title>
+<desc id="d">Google LSA call answering with live call takeover. A customer calls from the Google LSA ad, LSA Command AI answers (95%+ of calls within 30 seconds), up to 3 team mobiles get a text with their own link, a team member taps Call me to take over, answers the callback and presses 1, the caller hears A team member is available. I'll connect you now, and everyone else sees that someone already picked up. If nobody accepts, the AI keeps handling the call, so voicemail never takes over.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0b6e99"/></marker>
+<style>
+.h{font:800 50px Outfit,Inter,Arial,sans-serif;fill:#052536}
+.s{font:500 25px Inter,Arial,sans-serif;fill:#3b5b6e}
+.n{font:800 22px Inter,Arial,sans-serif;fill:#fff}
+.bt{font:700 25px Inter,Arial,sans-serif;fill:#052536}
+.bs{font:500 19px Inter,Arial,sans-serif;fill:#3b5b6e}
+.gt{font:700 22px Inter,Arial,sans-serif;fill:#0a5c3b}
+.gs{font:500 19px Inter,Arial,sans-serif;fill:#245c45}
+.ot{font:700 22px Inter,Arial,sans-serif;fill:#7a4b00}
+.os{font:500 19px Inter,Arial,sans-serif;fill:#6b4a12}
+.f{font:600 20px Inter,Arial,sans-serif;fill:#e6f4fb}
+</style>
+</defs>
+<rect width="1600" height="1100" fill="#ffffff"/>
+<text x="60" y="100" class="h">Google LSA live call takeover</text>
+<text x="60" y="146" class="s">How your client's team takes over an AI-answered Google LSA call from a phone, without losing the caller</text>
+<g>
+<rect x="60" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
+<circle cx="102" cy="242" r="22" fill="#0b6e99"/><text x="102" y="250" class="n" text-anchor="middle">1</text>
+<text x="84" y="306" class="bt">Customer calls</text><text x="84" y="338" class="bt">from the LSA ad</text>
+<text x="84" y="374" class="bs">Google Local Services Ads lead</text>
+<rect x="440" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
+<circle cx="482" cy="242" r="22" fill="#0b6e99"/><text x="482" y="250" class="n" text-anchor="middle">2</text>
+<text x="464" y="306" class="bt">LSA Command AI</text><text x="464" y="338" class="bt">answers the call</text>
+<text x="464" y="374" class="bs">95%+ within 30 seconds, 24/7</text>
+<rect x="820" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
+<circle cx="862" cy="242" r="22" fill="#0b6e99"/><text x="862" y="250" class="n" text-anchor="middle">3</text>
+<text x="844" y="306" class="bt">Text to up to 3</text><text x="844" y="338" class="bt">team mobiles</text>
+<text x="844" y="374" class="bs">Each person gets their own link</text>
+<rect x="1200" y="200" width="340" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
+<circle cx="1242" cy="242" r="22" fill="#0b6e99"/><text x="1242" y="250" class="n" text-anchor="middle">4</text>
+<text x="1224" y="306" class="bt">Tap "Call me to</text><text x="1224" y="338" class="bt">take over"</text>
+<text x="1224" y="374" class="bs">The live call page opens</text>
+<path d="M400 300H432" stroke="#0b6e99" stroke-width="4" marker-end="url(#a)"/>
+<path d="M780 300H812" stroke="#0b6e99" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1160 300H1192" stroke="#0b6e99" stroke-width="4" marker-end="url(#a)"/>
+<path d="M1370 400V432" stroke="#0b6e99" stroke-width="4" fill="none" marker-end="url(#a)"/>
+</g>
+<g>
+<rect x="1000" y="440" width="540" height="200" rx="20" fill="#f3f9fd" stroke="#bfdcec" stroke-width="2"/>
+<circle cx="1042" cy="482" r="22" fill="#0b6e99"/><text x="1042" y="490" class="n" text-anchor="middle">5</text>
+<text x="1024" y="546" class="bt">Answer the callback</text><text x="1024" y="578" class="bt">and press 1 to accept</text>
+<text x="1024" y="614" class="bs">Voicemail cannot press 1, so it cannot take over</text>
+<rect x="60" y="440" width="860" height="200" rx="20" fill="#e9f8f0" stroke="#9fd8b9" stroke-width="2"/>
+<circle cx="102" cy="482" r="22" fill="#12805a"/><text x="102" y="490" class="n" text-anchor="middle">6</text>
+<text x="84" y="540" class="gt">The caller hears: "A team member is available.</text><text x="84" y="570" class="gt">I'll connect you now."</text>
+<text x="84" y="604" class="gs">The AI stays with the caller until someone accepts, then connects</text>
+<text x="84" y="630" class="gs">the team member live. The caller is never dropped.</text>
+<path d="M1000 540H928" stroke="#0b6e99" stroke-width="4" marker-end="url(#a)"/>
+</g>
+<g>
+<rect x="60" y="700" width="460" height="230" rx="20" fill="#fff8e8" stroke="#f0d28c" stroke-width="2"/>
+<text x="84" y="752" class="ot">Two people tap at once?</text>
+<text x="84" y="790" class="os">The first person to press 1 gets the caller.</text>
+<text x="84" y="820" class="os">Every other link now shows that someone</text>
+<text x="84" y="850" class="os">already picked up.</text>
+<rect x="570" y="700" width="460" height="230" rx="20" fill="#fff8e8" stroke="#f0d28c" stroke-width="2"/>
+<text x="594" y="752" class="ot">Missed the callback?</text>
+<text x="594" y="790" class="os">Another team member can tap their own</text>
+<text x="594" y="820" class="os">link and take the call instead.</text>
+<rect x="1080" y="700" width="460" height="230" rx="20" fill="#fff8e8" stroke="#f0d28c" stroke-width="2"/>
+<text x="1104" y="752" class="ot">Nobody accepts?</text>
+<text x="1104" y="790" class="os">The AI keeps handling the call as usual,</text>
+<text x="1104" y="820" class="os">and the end-of-call summary notification</text>
+<text x="1104" y="850" class="os">still goes out. No voicemail drop.</text>
+</g>
+<rect x="0" y="990" width="1600" height="110" fill="#052536"/>
+<text x="60" y="1053" class="f">Google LSA call answering with live call takeover, by LSA Command</text>
+<text x="1540" y="1053" class="f" text-anchor="end">lsacommand.com</text>
+</svg>
