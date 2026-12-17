@@ -770,11 +770,55 @@ def price_selftest():
     bad += [f"price check wrongly flagged {t!r}: {price_problems(t)[0][1]}" for t in must_pass if price_problems(t)]
     return bad
 
+# Dec 17, 2026 (Ryan, based on Alex's 95.5% report): the calls-answered claim is "95%+ of calls answered within 30 seconds", never 100%.
+# This check fails the run in every live page, /p/ preview, _scheduled/ post, script and text file when a "100% of calls answered" claim or a
+# variant ("100% of client calls answered", "answers 100% of calls", "100% call answering", "every call answered within 30 seconds") comes back.
+# Case-study results stay allowed because they are measured figures ("went from 28% to 100%", "98% in March and 100% in April") and so do
+# unrelated uses of 100% (CSS widths, "rate 100% of leads"). YouTube chapter titles are skipped because they must match the video chapters.
+CALLS_100 = re.compile(r"(?<!% to )(?<!% and )(?<!% \u2192 )(?<!%> )(?<!Start at )(?<!Break )(?<![\d.])100\s?%(?=(?: of)?(?:\s+[\w'\u2019&;\\-]+){0,6}?\s+(?:calls?|answered)\b)", re.I)
+CALLS_EVERY = re.compile(r"\b(?:every|each)\s+(?:google\s+)?(?:lsa\s+)?calls?\s+(?:is\s+|gets\s+)?answered\s+within\s+30\s+seconds|\b(?:answers?|answering)\s+every\s+(?:google\s+)?(?:lsa\s+)?calls?\s+within\s+30\s+seconds", re.I)
+
+def calls_claim_problems(t):
+    """(offset, label, text) for each 100%-of-calls-answered claim in t. Pure function so selftest can exercise it."""
+    out = []
+    for rx, label in ((CALLS_100, "100% calls answered claim (say 95%+ of calls answered within 30 seconds)"), (CALLS_EVERY, "every-call-answered claim (say 95%+ of calls answered within 30 seconds)")):
+        for m in rx.finditer(t):
+            ls = t.rfind("\n", 0, m.start()) + 1; le = t.find("\n", m.end()); le = len(t) if le < 0 else le
+            if "youtube.com/watch" in t[ls:le] or '"@type": "Clip"' in t[ls:le]: continue
+            out.append((m.start(), label, m.group(0)))
+    return out
+
+def calls_claim_check():
+    skip_p = redirected_previews()
+    files = [p for p in ROOT.rglob("*") if p.is_file() and not ({".git", "node_modules"} & set(p.parts))
+             and p.suffix in (".html", ".svg", ".js", ".json", ".txt", ".xml", ".md", ".py")
+             and not p.relative_to(ROOT).as_posix().startswith(("scripts/check_seo", "scripts/image_text_manifest") + tuple(skip_p))]
+    hits = 0
+    for f in sorted(files):
+        rel = f.relative_to(ROOT).as_posix()
+        t = f.read_text(errors="replace")
+        for off, label, txt in calls_claim_problems(t):
+            hits += 1; err(f"{rel}:{t.count(chr(10), 0, off) + 1} {label}: {txt!r}")
+    print(f"check_seo calls claim: {len(files)} files scanned, {hits} problems")
+
+def calls_claim_selftest():
+    must_flag = ["100% of calls answered within 30 seconds", "LSA Command answers 100% of calls within 30 seconds.", "100% of calls are answered within 30 seconds", "100% of your clients' Google LSA calls answered within 30 seconds",
+                 "100% of client calls answered", "get 100% of their clients\u2019 Google Local Services Ads calls answered within 30 seconds", "answers 100% of calls", "Lock in 100% call answering within 30 seconds", "100% calls answered within 30 seconds",
+                 "Every call answered within 30 seconds", "With every call answered within 30 seconds", "Every Google LSA call is answered within 30 seconds", "LSA Command answers every call within 30 seconds", "answering every call within 30 seconds",
+                 "<strong>100% of LSA calls answered within 30 seconds</strong>", "100% of incoming calls answered", "answers 100% of incoming calls"]
+    must_pass = ["95%+ of calls answered within 30 seconds", "LSA Command answers 95%+ of calls within 30 seconds.", "leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026)", "then 98% in March and 100% in April.",
+                 "Rate 100% of leads within 30 days", ".results .compare-table{width:100%;border-collapse:collapse}", "Start at 100% if missed calls roll to voicemail during business hours.", "Break 100% of calls into three page-one buckets",
+                 "Answer every call fast", "Why answering every call matters", "we built LSA Command to answer every call and reply to message leads", "From 18% to 100% of LSA leads answered within 30 seconds", "100% satisfaction or your money back",
+                 '<a href="https://www.youtube.com/watch?v=abc&amp;t=6s">Every LSA call answered within 30 seconds</a>']
+    bad = [f"calls claim check missed {t!r}" for t in must_flag if not calls_claim_problems(t)]
+    bad += [f"calls claim check wrongly flagged {t!r}: {calls_claim_problems(t)[0][1]}" for t in must_pass if calls_claim_problems(t)]
+    return bad
+
 def selftest():
     """python3 scripts/check_seo.py --selftest : the Dec 9, 2026 call flow bans catch the retired wording and leave legitimate wording alone."""
     must_flag = ["<p><em>(Keep existing video-still image here with verified <code>alt</code> text from Edit 7 below.)</em></p>", "Year-end agency offer: get 5 client locations live", "Call rings client's team, then no pickup, AI answers", "Set a call timeout of 10 seconds", "Redirect to AI when no one answers", "No answer? The AI agent picks up",
                  "calls forwarded to the AI after 25 seconds", "overflow to the answering service after about 10 seconds", "a 15 second timeout before the AI answers", "the call rings the team first", "calls are forwarded to the AI after 20 seconds", "Under-30-second answer rate", "Calls answered under 30 seconds", "100% answered under 30 seconds", "Under 30s response", "answered in under 30 seconds", "Sub-30-second answers", "&lt;30s", "Set by the bot", "the LSA Command bot fills out the Lead Summary", "calls forwarded to the AI after 30 seconds", "Google may charge a missed call, and calls are forwarded to the AI after 20 seconds"]
-    must_pass = ["Google can charge a missed call when the caller stays on the line more than 20 seconds.", "100% of calls are answered within 30 seconds.",
+    must_pass = ["Google can charge a missed call when the caller stays on the line more than 20 seconds.", "95%+ of calls are answered within 30 seconds.",
                  "The call rings out to voicemail. Inside business hours, after 20 seconds, it can be charged.", "The call is answered by the client's team or by the AI.",
                  "AI messaging responds instantly to message leads.", "Calls are forwarded to your office number.",
                  "A call forwarded to voicemail after 20 seconds can still be charged as a lead.", "If the call rings out for more than 20 seconds Google may bill it.",
@@ -784,6 +828,7 @@ def selftest():
     bad = [t for t in must_flag if not hit(t)] + [t for t in must_pass if hit(t)]
     bad += image_selftest()
     bad += price_selftest()
+    bad += calls_claim_selftest()
     bad += video_selftest()
     bad += slot_selftest()
     bad += template_selftest()
@@ -818,5 +863,5 @@ def image_selftest():
 if __name__ == "__main__":
     if "--selftest" in sys.argv: selftest()
     if "--live" in sys.argv: live([a for a in sys.argv[sys.argv.index("--live") + 1:]])
-    else: repo(); structured_data(); retired_claims(); price_check(); image_text(); page_guards(); scheduled_videos(); schedule_slots(); template_guards()
+    else: repo(); structured_data(); retired_claims(); price_check(); calls_claim_check(); image_text(); page_guards(); scheduled_videos(); schedule_slots(); template_guards()
     sys.exit(1 if errs else 0)

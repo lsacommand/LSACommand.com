@@ -90,8 +90,8 @@ BOOK_SCRIPT = r'''<script src="/lsa-tracking.js" defer></script>
 BOOK_MAIN = '''<main id="main" class="container">
     <section class="book" id="book">
       <p class="eyebrow">30-minute walkthrough · built for agencies only</p>
-      <h1>100% of your clients' Google LSA calls answered within 30 seconds. See how in 30 minutes.</h1>
-      <p class="lede">100% of calls answered within 30 seconds. AI messaging responds instantly. Open one client's Google Local Services Ads account on a screen share and the LSA Command team audits it live, so no passwords change hands.</p>
+      <h1>95%+ of your clients' Google LSA calls answered within 30 seconds. See how in 30 minutes.</h1>
+      <p class="lede">95%+ of calls answered within 30 seconds. AI messaging responds instantly. Open one client's Google Local Services Ads account on a screen share and the LSA Command team audits it live, so no passwords change hands.</p>
       <div class="book-frame" id="lsa-booking-wrap">
         <h2 class="book-pick">Pick a time for your 30-minute walkthrough.</h2>
         <p class="book-pick-note">On the call, have one client's Google LSA account open to share on screen. You do not need it to book.</p>
