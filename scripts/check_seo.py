@@ -275,6 +275,9 @@ IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
     # the (?<!\d) guard keeps $1,175 or $2,175 from matching.
     (r"(?<!\d)175(?:per(?:month|mo\b|client|location)|month(?:per|\b))|(?<!\d)175\w{0,8}per(?:client|location)", "$175 price (the price is $200 per month per client)"),
     (r"(?<!\d)200\w{0,10}perlocation", "$200 priced per location (say per client)"),
+    # Dec 18, 2026: the Dec 16 removal took the year-end agency offer out of the page text but missed offer text baked
+    # into images (the pricing post infographic banner and the "BLACK FRIDAY OFFER" chapter label on its video stills).
+    (r"blackfriday|yearend(?:agency)?offer|locationslivebydecember15|firstmonthisfree", "expired Black Friday / year-end offer inside the image"),
     # Added Dec 9, 2026. Dashboard mockup items that are not approved features, and the rings-first call flow UI wording.
     (r"automateddisputeslog|disputesapprovedascredits|disputedleads|disputedtab|seedisputed|converteddisputed", "dispute dashboard item (retired)"),
     (r"monthlyperformancereport", "monthly performance report (retired daily and monthly summaries)"),
