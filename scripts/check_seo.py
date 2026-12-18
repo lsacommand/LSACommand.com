@@ -446,9 +446,9 @@ def scheduled_videos():
     for it in items:
         f = ROOT/it.get("from", "")/"index.html"
         html = f.read_text(errors="replace") if f.exists() else ""
-        if entry_held(it, html) or has_youtube(html): continue
+        if entry_held(it, html) or has_youtube(html) or it.get("video_optional"): continue
         bad += 1
-        err(f"{it.get('from')} (publish_at {it.get('publish_at')}) has no YouTube embed or data-youtube-id and is not held; add its video or set a hold key")
+        err(f"{it.get('from')} (publish_at {it.get('publish_at')}) has no YouTube embed or data-youtube-id and is not held; add its video, set a hold key, or set video_optional if it publishes without a video")
     print(f"check_seo scheduled videos: {len(items)} entries, {bad} problems (non-held posts with no YouTube video)")
 def video_selftest():
     """Cases are written out by hand: (entry, html, should fail)."""
@@ -461,10 +461,11 @@ def video_selftest():
              ({"publish_at": "2027-01-21T11:30:00-05:00", "hold": "HELD until the video exists"}, "<p>No video here.</p>", False),
              ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<div class="yt-facade" data-video-id="VIDEO_ID_PENDING"></div>', False),
              ({"publish_at": "2099-12-31T11:30:00-05:00"}, "<p>No video here.</p>", False),
-             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<img src="/blog/x/x-video-thumbnail.webp" alt="video">', True)]
+             ({"publish_at": "2027-01-21T11:30:00-05:00"}, '<img src="/blog/x/x-video-thumbnail.webp" alt="video">', True),
+             ({"publish_at": "2026-12-21T11:30:00-05:00", "video_optional": True}, "<p>No video here.</p>", False)]
     out = []
     for it, html, should_fail in cases:
-        fails = not (entry_held(it, html) or has_youtube(html))
+        fails = not (entry_held(it, html) or has_youtube(html) or it.get("video_optional"))
         if fails != should_fail: out.append(f"video check {html[:50]!r} {it}: expected {'fail' if should_fail else 'pass'}")
     return out
 
@@ -741,15 +742,23 @@ PRICE_175 = re.compile(r"(?:\$|&#36;|&dollar;|USD\s?)\s?175(?![\d,]|\.\d)(?!\s?(
 PRICE_JSONLD_175 = re.compile(r'"(?:price|lowPrice|highPrice)"\s*:\s*"?175(?:\.0+)?"?(?![\d.])')
 PRICE_PER_LOCATION = re.compile(r"\$\s?200[^<>\n]{0,25}\bper\s+location\b|\bper\s+location\b[^<>\n]{0,12}\$\s?200\b|>\s*Per location,? per month\s*<|One price per location\.", re.I)
 
-def price_problems(t):
-    """(offset, label, text) for each wrong price in t. Pure function so selftest can exercise it."""
+# Dec 18, 2026, 8:58 AM ET (Ryan, via Grok Bot): "Allow per location in the new articles". Blog posts, _scheduled/ posts and
+# /p/ previews may say "$200 per month per location". Every other page, including /pricing, keeps "$200 per month per client",
+# and $175 stays banned everywhere.
+PER_LOCATION_OK_DIRS = ("blog/", "_scheduled/", "p/")
+def per_location_allowed(rel): return str(rel).startswith(PER_LOCATION_OK_DIRS)
+
+def price_problems(t, rel=""):
+    """(offset, label, text) for each wrong price in t. Pure function so selftest can exercise it.
+    rel is the file path; per-location wording is allowed only in blog posts, _scheduled/ posts and /p/ previews."""
     out = []
     for m in PRICE_JSONLD_175.finditer(t): out.append((m.start(), "JSON-LD price of 175 (the price is 200)", m.group(0)))
     for m in PRICE_175.finditer(t):
         ctx = t[max(0, m.start() - 90):m.end() + 90]
         if PRICE_OK_CONTEXT.search(ctx) and not re.search(r"LSA\s+Command|per\s+month|/\s?mo", t[max(0, m.start() - 40):m.end() + 40], re.I): continue
         if PRICE_CONTEXT.search(t[max(0, m.start() - 70):m.end() + 70]): out.append((m.start(), "$175 price (the price is $200 per month per client)", m.group(0)))
-    for m in PRICE_PER_LOCATION.finditer(t): out.append((m.start(), "priced per location (say per client)", m.group(0)))
+    if not per_location_allowed(rel):
+        for m in PRICE_PER_LOCATION.finditer(t): out.append((m.start(), "priced per location (say per client; allowed only in blog posts, _scheduled/ posts and /p/ previews)", m.group(0)))
     return out
 
 def price_check():
@@ -761,18 +770,23 @@ def price_check():
     for f in sorted(files):
         rel = f.relative_to(ROOT).as_posix()
         t = f.read_text(errors="replace")
-        for off, label, txt in price_problems(t):
+        for off, label, txt in price_problems(t, rel):
             hits += 1; err(f"{rel}:{t.count(chr(10), 0, off) + 1} {label}: {txt!r}")
     print(f"check_seo price: {len(files)} files scanned, {hits} problems")
 
 def price_selftest():
     must_flag = ["$175 per month per client", "Flat price: $175/month", "LSA Command is $175 a month", '"price": "175"', '"lowPrice":175', "just &#36;175 per month for every feature",
-                 "$200 per month per location", "$200/month per location", "Pricing is $200 per location, per month", "The software costs $175.", '<p class="per">Per location, per month</p>', "One price per location. Everything included."]
+                 "The software costs $175."]
+    # Per-location wording: flagged outside articles (for example pricing/index.html), allowed in blog/, _scheduled/ and p/.
+    per_location = ["$200 per month per location", "$200/month per location", "Pricing is $200 per location, per month", '<p class="per">Per location, per month</p>', "One price per location. Everything included."]
     must_pass = ["$200 per month per client", "$200/month per client", "LSA Command costs $200 per month per client.", "Account reaches $75 in charges: the card is charged and the threshold rises to $200",
                  "<td>$1,400</td><td>$6,080</td><td>$200</td>", "Cost per lead (illustration) $175 per booked job", "5 clients $1,000 per month", "10 clients $2,000 per month",
                  "a $1,175 per month retainer", "$2,175 per month", "One fee per client per month for management", '"price": "200"', '"price": "0"', "Your agency charges a management fee of $175 per client", "$17,500 per month", "One price per client. Everything included."]
     bad = [f"price check missed {t!r}" for t in must_flag if not price_problems(t)]
     bad += [f"price check wrongly flagged {t!r}: {price_problems(t)[0][1]}" for t in must_pass if price_problems(t)]
+    bad += [f"price check missed per-location wording outside articles {t!r} ({rel})" for t in per_location for rel in ("pricing/index.html", "index.html", "") if not price_problems(t, rel)]
+    bad += [f"price check wrongly flagged per-location wording in an article {t!r} ({rel})" for t in per_location for rel in ("blog/x/index.html", "_scheduled/x/index.html", "p/tok/x/index.html") if price_problems(t, rel)]
+    bad += [f"price check missed $175 in an article ({rel})" for rel in ("blog/x/index.html", "_scheduled/x/index.html", "p/tok/x/index.html") if not price_problems("$175 per month per client", rel)]
     return bad
 
 # Dec 17, 2026, 1:05 PM ET (Ryan, via Grok Bot): the calls-answered claim is "97.7% of calls answered within 30 seconds when AI answers first*",
