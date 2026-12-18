@@ -1,0 +1,20 @@
+name: Remove superseded Pages artifacts
+on:
+  push:
+    branches: [codex/pages-artifact-cleanup-dec18]
+    paths: [.github/workflows/cleanup-pages-dec18.yml]
+permissions:
+  actions: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Delete only listed superseded Pages builds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          for id in 17234145500 17233477461 17209897174 17188432182 17175857481 17166448423 17159693506 17156858522 17156298490 17157318427 17151118615 17149759091 17150238418 17151153197 17151967024 17146495804 17142854947 17141118346 17140717534 17131928888 17133048492; do
+            gh api --method DELETE "repos/lsacommand/LSACommand.com/actions/artifacts/$id"
+          done
