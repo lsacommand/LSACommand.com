@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Target CPA Migration Trap: Google LSA to Performance Max</title>
+  <meta name="description" content="Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. Follow this Day 1 to Day 14 agency fix.">
+  <link rel="canonical" href="https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Target CPA Migration Trap: Google LSA to Performance Max">
+  <meta property="og:description" content="Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. Follow this Day 1 to Day 14 agency fix.">
+  <meta property="og:url" content="https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/">
+  <meta property="og:image" content="https://lsacommand.com/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/google-lsa-performance-max-target-cpa-migration-trap-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Target CPA migration trap: how an inflated Target CPA default cuts Google LSA leads after Performance Max migration">
+  <meta property="article:published_time" content="2026-12-24T11:30:00-05:00">
+  <meta property="article:modified_time" content="2026-12-24T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Target CPA Migration Trap: Google LSA to Performance Max">
+  <meta name="twitter:description" content="Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. Follow this Day 1 to Day 14 agency fix.">
+  <meta name="twitter:image" content="https://lsacommand.com/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/google-lsa-performance-max-target-cpa-migration-trap-og.png">
+  <meta name="twitter:image:alt" content="Target CPA migration trap: how an inflated Target CPA default cuts Google LSA leads after Performance Max migration">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/#main",
+      "url": "https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/",
+      "name": "The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max",
+      "headline": "The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max",
+      "description": "Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. Follow this Day 1 to Day 14 agency fix.",
+      "image": "https://lsacommand.com/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/google-lsa-performance-max-target-cpa-migration-trap-og.png",
+      "datePublished": "2026-12-24T11:30:00-05:00",
+      "dateModified": "2026-12-24T11:30:00-05:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/",
+      "keywords": "target cpa migration trap, google lsa performance max target cpa, lsa cost per lead after migration"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did my Google LSA cost per lead double or triple after moving to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Migrated accounts replace per-category max cost-per-lead caps with a single campaign-level Target CPA, often defaulted to the highest category bid. Combined with Google's August 17, 2026 Smart Bidding update for budget-limited campaigns, actual cost per lead drifts up toward that inflated target instead of beating it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Google's August 17, 2026 budget-limited Target CPA update affect migrated LSA campaigns?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before August 17, 2026, budget-limited campaigns often delivered actual CPAs well below their stated Target CPA. After the update, Google steers budget-limited campaigns closely toward the stated target, so an inflated default Target CPA buys fewer leads on the same daily budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I set my migrated Performance Max Target CPA too low?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you cut Target CPA sharply below real local auction costs, bidding can choke ad delivery to near-zero impressions. Start near your archived historical cost per lead and adjust in 10% to 15% weekly steps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do historical LSA reports transfer when Google migrates my account to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Historical LSA reporting does not automatically transfer into Google Ads. Export your 12 to 24 month lead CSV, monthly credit log, category cost per lead and book rate baseline, and targeting screenshots during the 14-day advance notice window."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I convert a legacy weekly LSA budget into a Google Ads Performance Max daily budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Divide your desired monthly ad spend by 30.4, Google Ads' monthly charging-limit multiplier. For example, a $3,000 monthly budget equals an average daily budget of $98.68 a day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should multi-trade home-service contractors split trades into separate migrated Performance Max campaigns?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when distinct trades have more than a 25% spread in historical cost per lead (such as electrical at $39 vs. plumbing at $57 or drain / sewer at $59) and each trade has at least $1,000 to $1,500 a month in dedicated spend to sustain bidding volume."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max",
+          "item": "https://lsacommand.com/blog/google-lsa-performance-max-target-cpa-migration-trap/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+<aside class="preview-banner" role="status">
+<p>Preview: not published yet. Scheduled for Thursday, December 24, 2026 at 11:30 AM ET. Suggestions welcome.</p>
+</aside>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max</h1>
+        <p class="lede">When a Google Local Services Ads account moves to Performance Max, one Target CPA setting can quietly double cost per lead. Here is how the Target CPA migration trap works and the Day 1 to Day 14 plan agencies use to fix it.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2026-12-24">December 24, 2026</time> <span aria-hidden="true">·</span> 6 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#quick-answer">Why lead costs spike after migration</a></li>
+<li><a href="#collision">The two-part 2026 collision</a></li>
+<li><a href="#worked-math">Worked math on a $3,000 budget</a></li>
+<li><a href="#baseline">4 baseline files to archive</a></li>
+<li><a href="#split">Splitting multi-trade campaigns</a></li>
+<li><a href="#budget">Weekly LSA budgets to daily budgets</a></li>
+<li><a href="#protocol">Day 1 to Day 14 recovery protocol</a></li>
+<li><a href="#answering">Why 30-second answering matters</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#book">See where your client stands</a></li></ol></nav></aside>
+        <div class="article-body">
+          <p id="answer">The Target CPA migration trap happens when a Google Local Services Ads account moves to Performance Max and its single campaign Target CPA is left near the highest category bid. Since Google's August 17, 2026 update, budget-limited campaigns steer toward that target instead of beating it, so the same budget can buy far fewer leads. Set Target CPA near the archived historical cost per lead on Day 1, then adjust in small weekly steps.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per location.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=google-lsa-performance-max-target-cpa-migration-trap&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+          <p class="disclosure"><strong>Note:</strong> the flowchart is an illustration of the process, not a screenshot of the app or of Google Ads. The worked math below is an illustration built on published benchmarks, not client data.</p>
+          <div class="video-with-infographic">
+          <figure class="infographic">
+            <a href="/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/target-cpa-migration-trap-flowchart.svg"><img src="/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/target-cpa-migration-trap-flowchart.svg" width="1200" height="1720" loading="lazy" decoding="async" alt="Target CPA migration trap flowchart: Google migrates a Local Services Ads account to Performance Max, category bid caps become one campaign Target CPA near the highest category bid, a budget-limited campaign steers toward that target and buys fewer leads, the agency archives baseline files, sets Target CPA near historical cost per lead, checks Day 1, 3, 7 and 14, and keeps LSA calls answered within 30 seconds." title="Target CPA migration trap flowchart"></a>
+            <figcaption>Target CPA migration trap flowchart: how an inflated Target CPA default cuts leads after a Google Local Services Ads account moves to Performance Max, and the agency steps that fix it. Illustrative process, not a screenshot.</figcaption>
+          </figure>
+          </div>
+
+          <p>Stop migrated Google Local Services Ads (LSA) accounts from burning the same monthly budget on half the leads by fixing one hidden bid setting on Day 1.</p>
+          <p>Across late 2026, Google expanded its Phase 2 migration of U.S. service-area businesses out of the standalone LSA dashboard and into Google Ads Performance Max pay-per-lead campaigns, with Phase 3 international rollouts continuing into 2027 (<a href="https://support.google.com/google-ads/answer/17213585" rel="noopener" target="_blank">Local Services Ads migration to Performance Max for pay-per-lead goals</a>).</p>
+          <p>On paper, the move sounds harmless: ads still show on Search and Maps, advertisers still do not bid on keywords (negative keywords still matter, and more so after migration), and billing remains pay-per-lead.</p>
+          <p>In real client accounts, however, agencies posting on Reddit (r/PPC and r/GoogleAds) have reported a painful surprise: cost per lead doubling or tripling within days of migration.</p>
+          <p>Here is the two-part 2026 collision behind those spikes, the 4 baseline files to export before the 14-day migration clock closes, and a Day 1 to Day 14 pacing plan to keep client lead volume steady.</p>
+
+          <h2 id="quick-answer">Quick Answer: Why Do Google LSA Lead Costs Spike After Performance Max Migration?</h2>
+          <p>Two 2026 Google Ads rules collide inside migrated LSA accounts. First, Google replaces legacy category-level max cost-per-lead caps with a single campaign-level <strong>Target CPA</strong>, often defaulted to the <strong>highest category bid</strong>. Second, Google's <strong>August 17, 2026 Smart Bidding update</strong> stopped budget-limited campaigns from beating their Target CPA, pushing actual cost per lead up toward that inflated target and cutting lead volume on the same budget.</p>
+
+          <h2 id="collision">The Two-Part 2026 Collision Most Agencies Miss</h2>
+          <p>Understanding why migrated accounts spike takes less than two minutes once you put both 2026 Google changes side by side:</p>
+          <ol class="howto-steps">
+            <li><strong>Part 1: legacy category max cost-per-lead caps collapse into one highest-bid Target CPA.</strong> In the old LSA dashboard, a multi-trade contractor could cap electrical leads at $42 and HVAC leads at $51, with plumbing or roofing leads higher. When Google migrates that account to Performance Max pay-per-lead, category-level bids disappear into <strong>one campaign-level Target CPA</strong> defaulted near the client's highest category bid. Unlike a max cost-per-lead ceiling, Target CPA is an average target, not a hard cap.</li>
+            <li><strong>Part 2: Google's August 17, 2026 budget-limited Target CPA update.</strong> Before August 17, 2026, campaigns marked "Limited by budget" routinely beat a loose Target CPA (for example, a $5 actual CPA on a $10 target). Starting August 17, 2026, Google updated Smart Bidding so budget-limited campaigns steer tightly <strong>toward the stated Target CPA</strong> instead of beating it. Spend stays within the budget, so the advertiser pays the same money for <strong>fewer conversions</strong>.</li>
+          </ol>
+          <p>Many home-service LSA accounts spend roughly <strong>$1,500 to $3,500 per month</strong> and often run into a "Limited by budget" status. Put an inflated highest-category Target CPA on a budget-limited campaign after August 17, 2026, and Google's bidding does exactly what the setting tells it to do: it bids up toward the high target until the budget buys far fewer leads.</p>
+
+          <h2 id="worked-math">Worked Math: What the Target CPA Migration Trap Does to a $3,000 a Month Contractor</h2>
+          <p>Look at a typical multi-trade contractor running a <strong>$3,000 a month</strong> budget (<strong>$98.68 a day</strong> using Google Ads' 30.4 monthly multiplier). Using published home-service benchmarks from <a href="https://searchlightdigital.io" rel="noopener" target="_blank">home-service Local Services Ads cost benchmarks</a> ($6.72M spend, 888 contractors, 126,650 leads), suppose this shop historically averaged a <strong>$50 blended cost per lead</strong> across electrical ($39), HVAC ($51) and plumbing ($57), with the benchmark <strong>43.9% book rate</strong>:</p>
+          <table class="data-table">
+            <caption>Target CPA migration trap: illustrated results on a $3,000 a month budget ($98.68 a day)</caption>
+            <thead><tr><th scope="col">Monthly metric</th><th scope="col">Legacy LSA (category caps, $50 blended cost per lead)</th><th scope="col">Migrated Performance Max default ($79 high-category Target CPA)</th><th scope="col">Severe multi-trade default ($100 high-bid Target CPA)</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Monthly ad spend</strong></td><td>$3,000</td><td>$3,000</td><td>$3,000</td></tr>
+              <tr><td><strong>Actual average cost per lead</strong></td><td><strong>$50</strong></td><td><strong>$79</strong> (+58%)</td><td><strong>$100</strong> (+100%)</td></tr>
+              <tr><td><strong>Charged leads per month</strong></td><td><strong>60 leads</strong></td><td><strong>38 leads</strong> (-22 leads)</td><td><strong>30 leads</strong> (-30 leads)</td></tr>
+              <tr><td><strong>Booked jobs (at 43.9% book rate)</strong></td><td><strong>~26 booked jobs</strong></td><td><strong>~17 booked jobs</strong> (-9 jobs)</td><td><strong>~13 booked jobs</strong> (-13 jobs)</td></tr>
+              <tr><td><strong>Cost per booked job (cost per lead / 0.439)</strong></td><td><strong>~$114</strong></td><td><strong>~$180</strong> (+58%)</td><td><strong>~$228</strong> (+100%)</td></tr>
+            </tbody>
+          </table>
+          <p>Not one extra dollar was spent, yet an unmonitored Target CPA default quietly erased <strong>9 to 13 booked jobs in a single month</strong>. In trades averaging <strong>$1,826 per ticket</strong> (same benchmarks), that single unchecked setting can cost a client about $16,000 to $23,000 in lost monthly revenue.</p>
+
+          <h2 id="baseline">Before the 14-Day Migration Clock Expires: Archive These 4 Baseline Files</h2>
+          <p>Google sends admins a <strong>14-day advance email notice</strong> plus dashboard banners before automatic migration runs. Because <strong>historical LSA reporting data does not transfer into Google Ads</strong> (<a href="https://support.google.com/google-ads/answer/17213585" rel="noopener" target="_blank">Performance Max campaigns for Local Services pay-per-lead goals</a>), archive four files the day that notice arrives:</p>
+          <ol class="howto-steps">
+            <li><strong>12 to 24 month lead CSV export:</strong> full call and message dates, job types, charge status and lead outcomes, so you keep year-over-year seasonality proof.</li>
+            <li><strong>Monthly automated credit log:</strong> historical credit rates under Google's automated credit system (<a href="https://support.google.com/localservices/answer/15100654" rel="noopener" target="_blank">automated Local Services Ads lead credits</a>).</li>
+            <li><strong>Trade-level cost per lead and book rate baseline:</strong> your exact historical cost per lead per category, so you know immediately what Target CPA to set on Day 1.</li>
+            <li><strong>Targeting, ZIP, job type and schedule screenshots:</strong> visual proof of every active service type, service-area ZIP code and LSA ad schedule before cutover.</li>
+          </ol>
+
+          <h2 id="split">How to Split Multi-Trade Campaigns Without Starving Lead Volume</h2>
+          <p>Published <a href="https://searchlightdigital.io" rel="noopener" target="_blank">home-service lead cost benchmarks</a> show wide cost-per-lead gaps across trades:</p>
+          <ul>
+            <li><strong>Electrical:</strong> $39 cost per lead (8.52x closed ROAS)</li>
+            <li><strong>HVAC:</strong> $51 cost per lead (9.55x closed ROAS)</li>
+            <li><strong>Plumbing:</strong> $57 cost per lead (6.85x closed ROAS)</li>
+            <li><strong>Drain / sewer:</strong> $59 cost per lead (5.50x closed ROAS)</li>
+            <li><strong>Roofing:</strong> not broken out in that trade table; cost per lead varies widely by metro and seasonal competition</li>
+          </ul>
+          <p>Use one simple rule to decide whether to split campaigns after migration:</p>
+          <ul>
+            <li><strong>Split into separate Performance Max pay-per-lead campaigns</strong> whenever two trades differ by <strong>more than 25% in historical cost per lead</strong> (for example, electrical and plumbing) <strong>and</strong> each trade has at least <strong>$1,000 to $1,500 a month</strong> in dedicated budget to feed bidding volume.</li>
+            <li><strong>Keep a single campaign for now</strong> only on smaller total budgets (under $1,500 a month), and manually set the campaign Target CPA right at your archived <strong>historical blended cost per lead</strong> rather than the highest category bid.</li>
+          </ul>
+          <p><strong>Critical floor warning:</strong> never slash Target CPA 40% below historical cost per lead overnight. Agency reports say that setting Target CPA below real auction prices can make migrated Performance Max campaigns stall at zero impressions.</p>
+
+          <h2 id="budget">Budget Math in Google Ads: Converting Weekly LSA Caps to Daily Average x 30.4</h2>
+          <p>Legacy LSA ran on weekly budgets. Migrated Performance Max campaigns run on Google Ads <strong>average daily budgets</strong>, where Google can spend up to 2x the daily average on peak days while capping monthly spend at <strong>daily budget x 30.4</strong> (<a href="https://support.google.com/google-ads/answer/6385083" rel="noopener" target="_blank">Google Ads average daily budgets</a>).</p>
+          <p>Convert client budgets cleanly before launch:</p>
+          <ul>
+            <li><strong>$2,000 a month target:</strong> $2,000 / 30.4 = $65.79 a day</li>
+            <li><strong>$3,000 a month target:</strong> $3,000 / 30.4 = $98.68 a day</li>
+            <li><strong>$5,000 a month target:</strong> $5,000 / 30.4 = $164.47 a day</li>
+          </ul>
+          <p>Double-check Google's automatic weekly-to-daily conversion on Day 1 (weekly budget / 7) to make sure it matches the client's true monthly budget. For more on bid settings, see <a href="/blog/lsa-maximize-conversions-vs-target-cpa/">Google LSA bidding: Maximize Conversions vs. Target CPA</a>.</p>
+
+          <h2 id="protocol">The Day 1, Day 3, Day 7 and Day 14 Agency Recovery Protocol</h2>
+          <p>Run these four quick checkpoints on every freshly migrated client account:</p>
+          <ul>
+            <li><strong>Day 1 (migration cutover check):</strong> confirm the campaign Target CPA matches your archived historical cost per lead (not the highest category bid), verify the monthly / 30.4 daily budget, check that the ad schedule matches live answering coverage, and confirm your reporting tracks the Google Ads lead charge statuses (Charged, Not charged, In review, Credited).</li>
+            <li><strong>Day 3 (spend leak and brand check):</strong> check lead volume and inspect the Search Intent filter for Direct Business Search spend. Google does not charge for returning customers who say they have used the business before, but if the campaign is paying full cost per lead on <strong>new-customer</strong> branded calls your client already gets organically, consider turning Direct Business Search off under Profile &amp; budget &gt; Settings.</li>
+            <li><strong>Day 7 (first cost per lead and book rate check):</strong> compare Week 1 actual cost per lead, answer rate and book rate against your archived pre-migration CSV. Check whether the campaign status reads "Limited by budget." If cost per lead crept above baseline while budget-limited, step Target CPA down by <strong>10% to 15%</strong> (not 40%).</li>
+            <li><strong>Day 14 (stabilization and multi-trade decision):</strong> if one high-cost trade is eating budget and distorting blended cost per lead, break it into its own campaign. If impressions stalled because Target CPA was set too low, nudge Target CPA up <strong>10%</strong> to unlock delivery.</li>
+          </ul>
+          <p>Want to see how a client's LSA account compares before or after migration? <a href="https://lsacommand.com/audit/?post_slug=google-lsa-performance-max-target-cpa-migration-trap&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> on one client: results on screen in about 2 minutes, plus an email copy.</p>
+
+          <h2 id="answering">Why 30-Second Call Answering Protects Every Post-Migration Account</h2>
+          <p>Fixing Target CPA stops Google from charging more per lead, but <strong>phone answer speed decides whether those leads actually book jobs</strong>.</p>
+          <p>Since October 1, 2026, Google charges for missed business-hours LSA calls when a caller stays on the line for more than 20 seconds (<a href="https://searchengineland.com/google-local-services-ads-will-charge-for-some-missed-calls-starting-oct-1-485798" rel="noopener" target="_blank">Google Local Services Ads missed call charges starting Oct. 1</a>, <a href="https://support.google.com/localservices/answer/7195435" rel="noopener" target="_blank">how Local Services Ads leads work</a>). A post-migration lead that goes unanswered costs twice: the budget is spent, and the missed call counts against responsiveness.</p>
+          <p><strong>LSA Command</strong> gives marketing agencies white-label Google LSA software for <strong>$200 per month per location</strong>, with no setup fee and every feature included (<a href="/pricing/">LSA Command pricing</a>). 24/7 AI answering, even when your team can't pick up: <strong>97.7% of calls answered within 30 seconds when AI answers first*</strong>. AI messaging responds instantly to message leads, every lead gets notes (AI summary, transcript and recording) added to Performance Max, booked calls are marked Booked in Google LSA, Google's 1 to 5 lead survey is filled out after every lead, and your client gets text and email notifications under your agency's logo.</p>
+          <p>The free <strong>LSA Budget Calculator</strong> and migration resources are at <a href="/resources/">LSA Command resources</a>, ready before your next client's 14-day migration notice lands.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>Why did my Google LSA cost per lead double or triple after moving to Performance Max?</summary><p>Migrated accounts replace per-category max cost-per-lead caps with a single campaign-level Target CPA, often defaulted to the highest category bid. Combined with Google's August 17, 2026 Smart Bidding update for budget-limited campaigns, actual cost per lead drifts up toward that inflated target instead of beating it.</p></details>
+            <details><summary>How does Google's August 17, 2026 budget-limited Target CPA update affect migrated LSA campaigns?</summary><p>Before August 17, 2026, budget-limited campaigns often delivered actual CPAs well below their stated Target CPA. After the update, Google steers budget-limited campaigns closely toward the stated target, so an inflated default Target CPA buys fewer leads on the same daily budget.</p></details>
+            <details><summary>What happens if I set my migrated Performance Max Target CPA too low?</summary><p>If you cut Target CPA sharply below real local auction costs, bidding can choke ad delivery to near-zero impressions. Start near your archived historical cost per lead and adjust in 10% to 15% weekly steps.</p></details>
+            <details><summary>Do historical LSA reports transfer when Google migrates my account to Performance Max?</summary><p>No. Historical LSA reporting does not automatically transfer into Google Ads. Export your 12 to 24 month lead CSV, monthly credit log, category cost per lead and book rate baseline, and targeting screenshots during the 14-day advance notice window.</p></details>
+            <details><summary>How do I convert a legacy weekly LSA budget into a Google Ads Performance Max daily budget?</summary><p>Divide your desired monthly ad spend by 30.4, Google Ads' monthly charging-limit multiplier. For example, a $3,000 monthly budget equals an average daily budget of $98.68 a day.</p></details>
+            <details><summary>Should multi-trade home-service contractors split trades into separate migrated Performance Max campaigns?</summary><p>Yes, when distinct trades have more than a 25% spread in historical cost per lead (such as electrical at $39 vs. plumbing at $57 or drain / sewer at $59) and each trade has at least $1,000 to $1,500 a month in dedicated spend to sustain bidding volume.</p></details>
+          </div>
+
+          <h2 id="sources">Sources</h2>
+          <ul class="sources">
+            <li><a href="https://support.google.com/google-ads/answer/17213585" rel="noopener" target="_blank">Local Services Ads migration to Performance Max for pay-per-lead goals</a></li>
+            <li><a href="https://support.google.com/google-ads/answer/6385083" rel="noopener" target="_blank">Google Ads average daily budgets</a></li>
+            <li><a href="https://support.google.com/localservices/answer/15100654?hl=en" rel="noopener" target="_blank">Automated Local Services Ads lead credits</a></li>
+            <li><a href="https://support.google.com/localservices/answer/7195435?hl=en" rel="noopener" target="_blank">How Local Services Ads leads work</a></li>
+            <li><a href="https://searchengineland.com/google-local-services-ads-will-charge-for-some-missed-calls-starting-oct-1-485798" rel="noopener" target="_blank">Google Local Services Ads missed call charges starting Oct. 1</a></li>
+            <li><a href="https://searchlightdigital.io" rel="noopener" target="_blank">Home-service Local Services Ads cost and book rate benchmarks</a></li>
+          </ul>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/lsa-performance-max-migration-agencies/">LSA Performance Max migration: 2026 agency playbook</a></li><li><a href="/blog/lsa-maximize-conversions-vs-target-cpa/">Google LSA bidding: Maximize Conversions vs. Target CPA</a></li><li><a href="/blog/local-services-ads-budget-bidding/">Google Local Services Ads budget and bidding guide</a></li><li><a href="/blog/local-services-ads-lead-inbox/">Local Services Ads lead inbox</a></li></ul></aside>
+
+          <div class="cta-box" id="book">
+<h2 id="price-and-next-step">See where your client stands on Google Local Services Ads.</h2>
+<p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+
+<p>Run a free Competitor Audit on one client: rank and competitors on screen in about 2 minutes, plus an email copy. No passwords needed. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" data-cta="article-footer-audit" data-cta-position="end" href="https://lsacommand.com/audit/?post_slug=google-lsa-performance-max-target-cpa-migration-trap&amp;cta_position=end">Run a free Competitor Audit</a> <a class="button button-ghost" data-cta="article-footer-book" data-cta-position="end" href="https://lsacommand.com/book/?post_slug=google-lsa-performance-max-target-cpa-migration-trap&amp;cta_position=end">Book a walkthrough</a></p>
+</div>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per location, voice AI included.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=google-lsa-performance-max-target-cpa-migration-trap&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>
