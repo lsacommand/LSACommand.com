@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GBP Notifications API Deadline: January 31, 2027 Pub/Sub Fix</title>
+  <meta name="description" content="GBP Notifications API deadline is January 31, 2027: re-save Pub/Sub notification settings in the same Google Cloud project, or delivery stops. Agency checklist.">
+  <link rel="canonical" href="https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="GBP Notifications API Deadline: January 31, 2027 Pub/Sub Fix">
+  <meta property="og:description" content="GBP Notifications API deadline is January 31, 2027: re-save Pub/Sub notification settings in the same Google Cloud project, or delivery stops. Agency checklist.">
+  <meta property="og:url" content="https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/">
+  <meta property="og:image" content="https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/gbp-notifications-api-january-31-2027-deadline-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GBP Notifications API deadline January 31, 2027: re-save Pub/Sub notification settings before delivery stops">
+  <meta property="article:published_time" content="2026-12-21T11:30:00-05:00">
+  <meta property="article:modified_time" content="2026-12-21T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GBP Notifications API Deadline: January 31, 2027 Pub/Sub Fix">
+  <meta name="twitter:description" content="GBP Notifications API deadline is January 31, 2027: re-save Pub/Sub notification settings in the same Google Cloud project, or delivery stops. Agency checklist.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/gbp-notifications-api-january-31-2027-deadline-og.png">
+  <meta name="twitter:image:alt" content="GBP Notifications API deadline January 31, 2027: re-save Pub/Sub notification settings before delivery stops">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/#main",
+      "url": "https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/",
+      "name": "GBP Notifications API Deadline: What to Fix Before January 31, 2027",
+      "headline": "GBP Notifications API Deadline: What to Fix Before January 31, 2027",
+      "description": "GBP Notifications API deadline is January 31, 2027: re-save Pub/Sub notification settings in the same Google Cloud project, or delivery stops. Agency checklist.",
+      "image": "https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/gbp-notifications-api-january-31-2027-deadline-og.png",
+      "datePublished": "2026-12-21T11:30:00-05:00",
+      "dateModified": "2026-12-21T11:30:00-05:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/",
+      "keywords": "gbp notifications api deadline, pubsub_topic_not_in_caller_project, google business profile notifications api"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When is the GBP Notifications API deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "January 31, 2027. Google extended it from December 15, 2026. From that date, Google Business Profile stops delivering notifications to existing Pub/Sub topics that have not been verified to belong to the same Google Cloud project as your OAuth 2.0 client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the deadline affect new notification settings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Same-project topic ownership is already enforced for new and updated configurations. The January 31, 2027 date applies to existing configurations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I fix PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Create the Pub/Sub topic in the same Google Cloud project that owns your OAuth 2.0 credentials, then re-save the setting with accounts.updateNotificationSetting and updateMask=pubsubTopic. If the system that reads the notifications runs in another project, follow Google's steps for receiving notifications in another Cloud project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the subscription that reads the topic stay in another project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Google's guide allows notification consumers to run in a different Google Cloud project. The rule is about which project owns the topic, not where the reader runs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I miss the January 31, 2027 deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google Business Profile stops delivering notifications to the unverified topic. Re-saving the setting with a topic in the caller's project restores delivery, but any profile changes in the gap will not have been sent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LSA Command use the GBP Notifications API?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSA Command focuses on Google Local Services Ads leads: it answers calls, responds to message leads, and adds notes and notifications for every lead. The deadline matters to agencies whose own tools or vendors monitor Business Profiles through the API."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GBP Notifications API Deadline: What to Fix Before January 31, 2027",
+          "item": "https://lsacommand.com/blog/gbp-notifications-api-january-31-2027-deadline/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">GBP Notifications API Deadline: What to Fix Before January 31, 2027</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA agency news</p>
+        <h1>GBP Notifications API Deadline: What to Fix Before January 31, 2027</h1>
+        <p class="lede">On January 31, 2027, Google Business Profile stops sending notifications to Pub/Sub topics outside the caller's Google Cloud project. Here is what the GBP Notifications API deadline means for agencies and the checklist to finish before it.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2026-12-21">December 21, 2026</time> <span aria-hidden="true">·</span> 6 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#quick-answer">What the January 31, 2027 deadline means</a></li>
+<li><a href="#what-changes">What changes on January 31, 2027</a></li>
+<li><a href="#error">What PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT means</a></li>
+<li><a href="#why-lsa">Why it matters for Google Local Services Ads</a></li>
+<li><a href="#checklist">Agency checklist before the deadline</a></li>
+<li><a href="#permissions">Pub/Sub setup details to check</a></li>
+<li><a href="#calls">Keep client LSA calls answered</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#book">See where your client stands</a></li></ol></nav></aside>
+        <div class="article-body">
+          <p id="answer">The GBP Notifications API deadline is January 31, 2027. From that date, Google Business Profile stops delivering notifications to any existing Cloud Pub/Sub topic that is not in the same Google Cloud project as the OAuth 2.0 client that set it up. Agencies that use these notifications to watch client profiles should re-save each setting before January 31, 2027, so profile changes on accounts tied to Google Local Services Ads keep reaching the team.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per location.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=gbp-notifications-api-january-31-2027-deadline&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+          <p class="disclosure"><strong>Note:</strong> the flowchart is an illustration of the process, not a screenshot of the app or of Google Cloud.</p>
+          <div class="video-with-infographic">
+          <figure class="infographic">
+            <a href="/blog/gbp-notifications-api-january-31-2027-deadline/gbp-notifications-api-deadline-pubsub-flowchart.svg"><img src="/blog/gbp-notifications-api-january-31-2027-deadline/gbp-notifications-api-deadline-pubsub-flowchart.svg" width="1200" height="1720" loading="lazy" decoding="async" alt="GBP Notifications API deadline flowchart: a change on a client Business Profile, Google Business Profile publishes it to the agency Pub/Sub topic, the check asks whether the topic is in the same Google Cloud project as the OAuth client, a yes keeps notifications flowing, a no means delivery stops on January 31, 2027 until the setting is re-saved, then the agency confirms a test notification arrives." title="GBP Notifications API deadline flowchart"></a>
+            <figcaption>GBP Notifications API deadline flowchart: how a profile change reaches an agency, and what happens on January 31, 2027 if the Pub/Sub topic is in a different Google Cloud project. Illustrative process, not a screenshot.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="quick-answer">Quick Answer: What Is the GBP Notifications API Deadline on January 31, 2027?</h2>
+          <p>Google's <a href="https://developers.google.com/my-business/content/notification-setup" rel="noopener" target="_blank">Business Profile real-time notifications setup guide</a> says same-project topic ownership is already enforced for new and updated configurations. Starting January 31, 2027, a date Google extended from December 15, 2026, Google Business Profile will stop delivering notifications to existing Pub/Sub topics that have not been verified to belong to the same Google Cloud project as your OAuth 2.0 client. To avoid an interruption, re-save existing configurations before January 31, 2027.</p>
+
+          <h2 id="what-changes">What Changes for the GBP Notifications API on January 31, 2027?</h2>
+          <p>The GBP Notifications API sends real-time notifications through Google Cloud Pub/Sub. When something happens on a Business Profile, such as a new or updated review, a media upload, a Google update or a location state change, Google publishes a message to the Pub/Sub topic named in that account's notification setting. Your own system, or a vendor's, reads the topic and acts on it.</p>
+          <p>The security update adds one rule: the topic must belong to the same Google Cloud project as the OAuth 2.0 client that calls the API. New and updated configurations already follow this rule. Older configurations get until January 31, 2027. After that, a topic that has not passed the same-project check simply stops receiving notifications. Nothing on the profile itself breaks, which is why the gap can go unnoticed: the notifications just stop arriving.</p>
+          <table class="data-table">
+            <caption>GBP Notifications API deadline: key dates and rules</caption>
+            <thead><tr><th scope="col">Item</th><th scope="col">What Google says</th></tr></thead>
+            <tbody>
+              <tr><td>New or updated configurations</td><td>Same-project topic ownership is already enforced</td></tr>
+              <tr><td>Existing configurations</td><td>Delivery stops on January 31, 2027 if the topic is not verified to be in the same project as the OAuth 2.0 client</td></tr>
+              <tr><td>Earlier deadline</td><td>December 15, 2026, extended to January 31, 2027</td></tr>
+              <tr><td>Fix</td><td>Re-save the setting with <code>accounts.updateNotificationSetting</code> (<code>updateMask=pubsubTopic</code>) using credentials from the project that owns the topic</td></tr>
+              <tr><td>Error on a mismatch</td><td><code>400 INVALID_ARGUMENT</code> (<code>PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT</code>)</td></tr>
+            </tbody>
+          </table>
+
+          <h2 id="error">What Does PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT Mean?</h2>
+          <p><code>PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT</code> means the Pub/Sub topic in the request belongs to a different Google Cloud project than the OAuth 2.0 client making the call. Google returns it as a <code>400 INVALID_ARGUMENT</code> error. It is the clearest sign that a configuration will not pass the same-project check.</p>
+          <p>Google's fix for this case is to receive notifications in another Cloud project: create the topic in the project that owns your OAuth credentials, then let the system that reads the messages subscribe from its own project. Google's setup steps say the same thing: create the topic in the same Google Cloud project that owns your OAuth 2.0 credentials, and if your notification consumers run in a different project, follow the cross-project instructions. In short, the topic moves to the caller's project, while the reader can stay where it is.</p>
+
+          <h2 id="why-lsa">Why Does the Deadline Matter for Agencies Managing Google Local Services Ads?</h2>
+          <p>Many agencies manage Google Local Services Ads and Google Business Profile for the same clients, because a client's LSA ads are tied to its Business Profile. A profile change, such as an edit Google suggests or a change in location state, can affect how that business shows up, and a suspended or changed profile can put the linked LSA at risk. Agencies that built monitoring on the GBP Notifications API depend on those messages arriving.</p>
+          <p>If a cross-project topic goes quiet on January 31, 2027, nobody gets an error on screen. The team simply stops hearing about profile changes until someone notices. For a book of client accounts, that is the kind of silent gap that turns into a client asking why nobody caught a problem. Checking the setup in January, while there is still time, is far cheaper than finding out in February.</p>
+          <div class="pull-quote"><p>A notification that stops arriving does not send an error. It just goes quiet.</p></div>
+
+          <h2 id="checklist">Agency Checklist: How to Prepare Before January 31, 2027</h2>
+          <ol class="howto-steps">
+            <li id="step-1"><strong>List every notification setting.</strong> For each Business Profile account you monitor, call <code>accounts.getNotificationSetting</code> and write down the Pub/Sub topic it uses.</li>
+            <li id="step-2"><strong>Compare projects.</strong> Check which Google Cloud project owns each topic and which project owns the OAuth 2.0 client that set it. Flag every pair that does not match.</li>
+            <li id="step-3"><strong>Ask your vendors.</strong> If a third-party tool receives these notifications for you, ask it to confirm in writing that its topics pass the same-project check before January 31, 2027.</li>
+            <li id="step-4"><strong>Re-save each setting.</strong> Call <code>accounts.updateNotificationSetting</code> with <code>updateMask=pubsubTopic</code>, using OAuth 2.0 credentials from the Google Cloud project that owns the topic.</li>
+            <li id="step-5"><strong>Fix any mismatch.</strong> If the call fails with <code>PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT</code>, create the topic in the caller's project and point any reader in another project at it, following Google's cross-project steps.</li>
+            <li id="step-6"><strong>Confirm delivery.</strong> Make a harmless profile change on a test listing and confirm the notification arrives. Repeat the check in the first week of February.</li>
+          </ol>
+          <p>Want to see how a client's LSA account looks from the outside while you work through the list? <a href="https://lsacommand.com/audit/?post_slug=gbp-notifications-api-january-31-2027-deadline&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> on one client: results on screen in about 2 minutes, plus an email copy.</p>
+
+          <h2 id="permissions">Pub/Sub Setup Details Worth Checking While You Are There</h2>
+          <p>Google's setup guide also asks you to give at least <code>pubsub.topics.publish</code> permission on the topic to <code>mybusiness-api-pubsub@system.gserviceaccount.com</code>, the Google service account that publishes the notifications. If that permission is missing, notifications cannot be delivered even when the project matches. While you re-save settings, confirm the permission is still in place on every topic, and confirm that each topic still has an active push or pull subscription reading from it.</p>
+
+          <h2 id="calls">Keep Client LSA Calls Answered While You Fix the Setup</h2>
+          <p>Profile monitoring tells you when something changes. It does not answer the phone. While your team works through the January checklist, every client's LSA calls and messages still need a fast response. LSA Command is built only for agencies that manage Google Local Services Ads: 24/7 AI answering, even when your team can't pick up, with 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly, every lead gets notes and notifications, and high-value leads are identified. It costs $200 per month per location. See <a href="/pricing/">LSA Command pricing</a> or the <a href="/blog/local-services-ads-api/">Google Local Services Ads API agency guide</a>.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>When is the GBP Notifications API deadline?</summary><p>January 31, 2027. Google extended it from December 15, 2026. From that date, Google Business Profile stops delivering notifications to existing Pub/Sub topics that have not been verified to belong to the same Google Cloud project as your OAuth 2.0 client.</p></details>
+            <details><summary>Does the deadline affect new notification settings?</summary><p>Same-project topic ownership is already enforced for new and updated configurations. The January 31, 2027 date applies to existing configurations.</p></details>
+            <details><summary>How do I fix PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT?</summary><p>Create the Pub/Sub topic in the same Google Cloud project that owns your OAuth 2.0 credentials, then re-save the setting with accounts.updateNotificationSetting and updateMask=pubsubTopic. If the system that reads the notifications runs in another project, follow Google's steps for receiving notifications in another Cloud project.</p></details>
+            <details><summary>Can the subscription that reads the topic stay in another project?</summary><p>Yes. Google's guide allows notification consumers to run in a different Google Cloud project. The rule is about which project owns the topic, not where the reader runs.</p></details>
+            <details><summary>What happens if I miss the January 31, 2027 deadline?</summary><p>Google Business Profile stops delivering notifications to the unverified topic. Re-saving the setting with a topic in the caller's project restores delivery, but any profile changes in the gap will not have been sent.</p></details>
+            <details><summary>Does LSA Command use the GBP Notifications API?</summary><p>LSA Command focuses on Google Local Services Ads leads: it answers calls, responds to message leads, and adds notes and notifications for every lead. The deadline matters to agencies whose own tools or vendors monitor Business Profiles through the API.</p></details>
+          </div>
+
+          <h2 id="sources">Sources</h2>
+          <ul class="sources">
+            <li><a href="https://developers.google.com/my-business/content/notification-setup" rel="noopener" target="_blank">Business Profile real-time notifications setup and the January 31, 2027 deadline</a></li>
+            <li><a href="https://support.google.com/business/answer/4569145?hl=en" rel="noopener" target="_blank">Fix suspended or disabled Business Profiles</a></li>
+            <li><a href="https://support.google.com/localservices/answer/7527305?hl=en" rel="noopener" target="_blank">How Local Services Ads ad ranking works</a></li>
+          </ul>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/local-services-ads-api/">Google Local Services Ads API: an agency guide</a></li><li><a href="/blog/local-services-ads-not-showing/">Local Services Ads not showing? 2026 fix-it checklist</a></li><li><a href="/blog/how-to-rank-higher-google-local-services-ads/">How to rank higher in Google Local Services Ads</a></li><li><a href="/blog/google-verified-badge/">Google Verified badge: what replaced Google Guaranteed</a></li></ul></aside>
+
+          <div class="cta-box" id="book">
+<h2 id="price-and-next-step">See where your client stands on Google Local Services Ads.</h2>
+<p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+
+<p>Run a free Competitor Audit on one client: rank and competitors on screen in about 2 minutes, plus an email copy. No passwords needed. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" data-cta="article-footer-audit" data-cta-position="end" href="https://lsacommand.com/audit/?post_slug=gbp-notifications-api-january-31-2027-deadline&amp;cta_position=end">Run a free Competitor Audit</a> <a class="button button-ghost" data-cta="article-footer-book" data-cta-position="end" href="https://lsacommand.com/book/?post_slug=gbp-notifications-api-january-31-2027-deadline&amp;cta_position=end">Book a walkthrough</a></p>
+</div>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per location, voice AI included.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=gbp-notifications-api-january-31-2027-deadline&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>
