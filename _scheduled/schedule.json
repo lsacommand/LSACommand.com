@@ -4,7 +4,7 @@
     "from": "_scheduled/google-local-services-ads-credit-approval-rate",
     "to": "blog/google-local-services-ads-credit-approval-rate",
     "sitemap": "/blog/google-local-services-ads-credit-approval-rate/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Data study</p><h3><a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads Credit Approval Rate: [CREDIT_DOLLARS_SHORT] Credited Back</a></h3><p>Google credited back [CREDIT_DOLLARS] across 129 accounts and approved 1,570 of 13,967 credit requests (11.2%). About 1 in 4 came back \"No credit, cap reached.\"</p><p class=\"card-meta\"><time datetime=\"2026-12-14\">December 14, 2026</time> \u00b7 10 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Data study</p><h3><a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads Credit Approval Rate: [CREDIT_DOLLARS_SHORT] Credited Back</a></h3><p>Google credited back [CREDIT_DOLLARS] across 129 accounts and approved 1,570 of 13,967 credit requests (11.2%). About 1 in 4 came back \"No credit, cap reached.\"</p><p class=\"card-meta\"><time datetime=\"2026-12-14\">December 14, 2026</time> · 10 min read</p></article>",
     "patches": [
       {
         "file": "industries/roofers/index.html",
@@ -24,12 +24,12 @@
       {
         "file": "blog/google-local-services-ads-for-lawyers/index.html",
         "find": "<h2 id=\"how-legal-lsa-ads-rank\">How legal LSA ads rank</h2>",
-        "replace": "<h2 id=\"legal-lsa-credit-requests\">Google Local Services Ads for lawyers: credit requests by practice area</h2>\n<p>LSA Command\u2019s credit data shows how often Google approved credit requests on legal leads from Google Local Services Ads for lawyers over the 365 days ending December 8, 2026:</p>\n<ul><li><strong>Estate lawyers:</strong> 8.5% (313 of 3,675 credit requests, 12 accounts)</li><li><strong>Family lawyers:</strong> 12.6% (159 of 1,259, 4 accounts)</li><li><strong>Immigration lawyers:</strong> 14.6% (103 of 704, 5 accounts)</li><li><strong>Personal injury lawyers:</strong> 13.6% (58 of 425, 8 accounts)</li></ul>\n<p>Across all trades in the same report, Google approved 11.2% (1,570 of 13,967). Every figure is the share of credit requests approved, not the share of all leads credited. Estate lawyers had more credit requests than any other trade and one of the lowest approval rates.</p>\n<p>That ties back to intake. A legal lead that is the wrong matter type, or that reaches no one, is expensive, and Google approved fewer than 1 in 6 requests in every legal category above. Switch on only the practice areas the firm actually takes. Google decides every credit, and LSA Command does not offer dispute help. The full trade table and method are in our <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">LSA lead credit approval rate</a> study.</p>\n<h2 id=\"how-legal-lsa-ads-rank\">How legal LSA ads rank</h2>"
+        "replace": "<h2 id=\"legal-lsa-credit-requests\">Google Local Services Ads for lawyers: credit requests by practice area</h2>\n<p>LSA Command’s credit data shows how often Google approved credit requests on legal leads from Google Local Services Ads for lawyers over the 365 days ending December 8, 2026:</p>\n<ul><li><strong>Estate lawyers:</strong> 8.5% (313 of 3,675 credit requests, 12 accounts)</li><li><strong>Family lawyers:</strong> 12.6% (159 of 1,259, 4 accounts)</li><li><strong>Immigration lawyers:</strong> 14.6% (103 of 704, 5 accounts)</li><li><strong>Personal injury lawyers:</strong> 13.6% (58 of 425, 8 accounts)</li></ul>\n<p>Across all trades in the same report, Google approved 11.2% (1,570 of 13,967). Every figure is the share of credit requests approved, not the share of all leads credited. Estate lawyers had more credit requests than any other trade and one of the lowest approval rates.</p>\n<p>That ties back to intake. A legal lead that is the wrong matter type, or that reaches no one, is expensive, and Google approved fewer than 1 in 6 requests in every legal category above. Switch on only the practice areas the firm actually takes. Google decides every credit, and LSA Command does not offer dispute help. The full trade table and method are in our <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">LSA lead credit approval rate</a> study.</p>\n<h2 id=\"how-legal-lsa-ads-rank\">How legal LSA ads rank</h2>"
       },
       {
         "file": "blog/google-local-services-ads-for-lawyers-case-study/index.html",
-        "find": "<p>Juris Digital\u2019s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google\u2019s billing rules is different from a qualified inquiry under a firm\u2019s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>",
-        "replace": "<p>Juris Digital\u2019s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google\u2019s billing rules is different from a qualified inquiry under a firm\u2019s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>\n<p>Credits do not close that gap either. In LSA Command\u2019s credit data, Google approved 8.5% of estate lawyers\u2019 credit requests, against 11.2% across all trades. The rates by practice area are in our guide to <a href=\"/blog/google-local-services-ads-for-lawyers/#legal-lsa-credit-requests\">Google Local Services Ads for lawyers</a>, and the full table is in the <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads credit approval rate</a> study.</p>"
+        "find": "<p>Juris Digital’s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google’s billing rules is different from a qualified inquiry under a firm’s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>",
+        "replace": "<p>Juris Digital’s guide to <a href=\"https://jurisdigital.com/guides/lsa-vs-ppc-law-firm/\">LSA vs PPC for law firms</a> explains that a valid LSA lead under Google’s billing rules is different from a qualified inquiry under a firm’s acceptance criteria, so a billed lead does not establish that someone is a suitable prospective client.</p>\n<p>Credits do not close that gap either. In LSA Command’s credit data, Google approved 8.5% of estate lawyers’ credit requests, against 11.2% across all trades. The rates by practice area are in our guide to <a href=\"/blog/google-local-services-ads-for-lawyers/#legal-lsa-credit-requests\">Google Local Services Ads for lawyers</a>, and the full table is in the <a href=\"/blog/google-local-services-ads-credit-approval-rate/\">Google Local Services Ads credit approval rate</a> study.</p>"
       },
       {
         "file": "local-service-ads/index.html",
@@ -114,14 +114,14 @@
     "from": "_scheduled/local-services-ads-updates",
     "to": "blog/local-services-ads-updates",
     "sitemap": "/blog/local-services-ads-updates/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-updates/\">Local Services Ads Updates and News for 2026: Every Change and What Agencies Should Do</a></h3><p>Local services ads updates for 2026, dated and sourced: the Google Ads move, missed call charges, report downloads and more local services ads news.</p><p class=\"card-meta\"><time datetime=\"2027-01-25\">January 25, 2027</time> \u00b7 10 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-updates/\">Local Services Ads Updates and News for 2026: Every Change and What Agencies Should Do</a></h3><p>Local services ads updates for 2026, dated and sourced: the Google Ads move, missed call charges, report downloads and more local services ads news.</p><p class=\"card-meta\"><time datetime=\"2027-01-25\">January 25, 2027</time> · 10 min read</p></article>"
   },
   {
     "publish_at": "2027-01-28T11:30:00-05:00",
     "from": "_scheduled/local-service-ads-phone-number",
     "to": "blog/local-service-ads-phone-number",
     "sitemap": "/blog/local-service-ads-phone-number/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-phone-number/\">Local Service Ads Phone Number: Why Your Local Service Ads Number Has an Extension</a></h3><p>The local service ads phone number on your ad is a Google forwarding number, and the local service ads number on a lead can carry an extension. Here is the fix.</p><p class=\"card-meta\"><time datetime=\"2027-01-28\">January 28, 2027</time> \u00b7 9 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-phone-number/\">Local Service Ads Phone Number: Why Your Local Service Ads Number Has an Extension</a></h3><p>The local service ads phone number on your ad is a Google forwarding number, and the local service ads number on a lead can carry an extension. Here is the fix.</p><p class=\"card-meta\"><time datetime=\"2027-01-28\">January 28, 2027</time> · 9 min read</p></article>",
     "patches": [
       {
         "file": "blog/google-ads-call-tracking-bug/index.html",
@@ -169,21 +169,21 @@
     "from": "_scheduled/local-service-ads-examples",
     "to": "blog/local-service-ads-examples",
     "sitemap": "/blog/local-service-ads-examples/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-examples/\">Local Service Ads Examples: 5 Annotated Local Services Ads Examples for 2026</a></h3><p>Local service ads examples for a plumber, HVAC, roofer, lawyer and real estate agent. Annotated local services ads examples show what top ads share in 2026.</p><p class=\"card-meta\"><time datetime=\"2026-12-28\">December 28, 2026</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-examples/\">Local Service Ads Examples: 5 Annotated Local Services Ads Examples for 2026</a></h3><p>Local service ads examples for a plumber, HVAC, roofer, lawyer and real estate agent. Annotated local services ads examples show what top ads share in 2026.</p><p class=\"card-meta\"><time datetime=\"2026-12-28\">December 28, 2026</time> · 9 min read</p></article>"
   },
   {
     "publish_at": "2026-12-31T11:30:00-05:00",
     "from": "_scheduled/google-lsa-login",
     "to": "blog/google-lsa-login",
     "sitemap": "/blog/google-lsa-login/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-login/\">Google LSA Login: Where Your Local Service Ads Login Goes in 2026</a></h3><p>Google LSA login in late 2026: where to sign in, which Google account to use, the local service ads login after the move into Google Ads, and fixes for access problems.</p><p class=\"card-meta\"><time datetime=\"2026-12-31\">December 31, 2026</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-login/\">Google LSA Login: Where Your Local Service Ads Login Goes in 2026</a></h3><p>Google LSA login in late 2026: where to sign in, which Google account to use, the local service ads login after the move into Google Ads, and fixes for access problems.</p><p class=\"card-meta\"><time datetime=\"2026-12-31\">December 31, 2026</time> · 9 min read</p></article>"
   },
   {
     "publish_at": "2027-01-04T11:30:00-05:00",
     "from": "_scheduled/download-local-services-ads-historical-reports",
     "to": "blog/download-local-services-ads-historical-reports",
     "sitemap": "/blog/download-local-services-ads-historical-reports/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/download-local-services-ads-historical-reports/\">How to Download Local Services Ads Historical Reports (and What Google Local Services Ads Reports Leave Out)</a></h3><p>How to download Local Services Ads historical reports before migration: what Google Local Services Ads reports include, what they skip, and a backup checklist.</p><p class=\"card-meta\"><time datetime=\"2027-01-04\">January 4, 2027</time> \u00b7 9 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/download-local-services-ads-historical-reports/\">How to Download Local Services Ads Historical Reports (and What Google Local Services Ads Reports Leave Out)</a></h3><p>How to download Local Services Ads historical reports before migration: what Google Local Services Ads reports include, what they skip, and a backup checklist.</p><p class=\"card-meta\"><time datetime=\"2027-01-04\">January 4, 2027</time> · 9 min read</p></article>",
     "patches": [
       {
         "file": "blog/business-registration-check-google-lsa-migration/index.html",
@@ -197,28 +197,28 @@
     "from": "_scheduled/google-local-services-ads-pay-per-lead",
     "to": "blog/google-local-services-ads-pay-per-lead",
     "sitemap": "/blog/google-local-services-ads-pay-per-lead/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-local-services-ads-pay-per-lead/\">Google Local Services Ads Pay Per Lead: What Gets Charged, and the 2026 Payment Model</a></h3><p>Google Local Services Ads pay per lead explained: what gets charged, the 20-second missed call rule, and the Google Local Services Ads payment model in 2026.</p><p class=\"card-meta\"><time datetime=\"2027-01-07\">January 7, 2027</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-local-services-ads-pay-per-lead/\">Google Local Services Ads Pay Per Lead: What Gets Charged, and the 2026 Payment Model</a></h3><p>Google Local Services Ads pay per lead explained: what gets charged, the 20-second missed call rule, and the Google Local Services Ads payment model in 2026.</p><p class=\"card-meta\"><time datetime=\"2027-01-07\">January 7, 2027</time> · 9 min read</p></article>"
   },
   {
     "publish_at": "2027-01-11T11:30:00-05:00",
     "from": "_scheduled/local-services-ads-missed-calls",
     "to": "blog/local-services-ads-missed-calls",
     "sitemap": "/blog/local-services-ads-missed-calls/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-missed-calls/\">Local Services Ads Missed Calls: Where LSA Missed Calls Happen and Why Callers Hang Up</a></h3><p>Local services ads missed calls: Marchex found 6.2% of about 170,000 LSA calls failed to connect. See where LSA missed calls happen and the fix for each.</p><p class=\"card-meta\"><time datetime=\"2027-01-11\">January 11, 2027</time> \u00b7 9 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-missed-calls/\">Local Services Ads Missed Calls: Where LSA Missed Calls Happen and Why Callers Hang Up</a></h3><p>Local services ads missed calls: Marchex found 6.2% of about 170,000 LSA calls failed to connect. See where LSA missed calls happen and the fix for each.</p><p class=\"card-meta\"><time datetime=\"2027-01-11\">January 11, 2027</time> · 9 min read</p></article>"
   },
   {
     "publish_at": "2027-01-14T11:30:00-05:00",
     "from": "_scheduled/local-service-ads-eligibility",
     "to": "blog/local-service-ads-eligibility",
     "sitemap": "/blog/local-service-ads-eligibility/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-eligibility/\">Local Service Ads Eligibility: Check Your Client Against Google LSA Requirements in 1 Minute</a></h3><p>Local service ads eligibility in 1 minute: 5 questions from Google's own pages cover the Google LSA requirements, then Google's own check confirms it.</p><p class=\"card-meta\"><time datetime=\"2027-01-14\">January 14, 2027</time> \u00b7 8 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-eligibility/\">Local Service Ads Eligibility: Check Your Client Against Google LSA Requirements in 1 Minute</a></h3><p>Local service ads eligibility in 1 minute: 5 questions from Google's own pages cover the Google LSA requirements, then Google's own check confirms it.</p><p class=\"card-meta\"><time datetime=\"2027-01-14\">January 14, 2027</time> · 8 min read</p></article>"
   },
   {
     "publish_at": "2027-01-18T11:30:00-05:00",
     "from": "_scheduled/google-lsa-weekly-lead-summary",
     "to": "blog/google-lsa-weekly-lead-summary",
     "sitemap": "/blog/google-lsa-weekly-lead-summary/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA Weekly Lead Summary: Every Lead Rated, So High Value Leads Stand Out</a></h3><p>Google LSA weekly lead summary: every lead rated high or low value, so high value leads stand out. See how LSA Command shows the reason for each rating.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 6 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-weekly-lead-summary/\">Google LSA Weekly Lead Summary: Every Lead Rated, So High Value Leads Stand Out</a></h3><p>Google LSA weekly lead summary: every lead rated high or low value, so high value leads stand out. See how LSA Command shows the reason for each rating.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> · 6 min read</p></article>",
     "patches": [
       {
         "file": "blog/google-ads-call-tracking-bug/index.html",
@@ -232,14 +232,14 @@
     "from": "_scheduled/lsa-agency-pricing",
     "to": "blog/lsa-agency-pricing",
     "sitemap": "/blog/lsa-agency-pricing/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-agency-pricing/\">LSA Agency Pricing: Your Client Found the $200 Software Price. Here's Why Your Fee Still Holds</a></h3><p>A client found the $200 per month per client LSA software price. Here is how agencies show why the management fee still holds, with a side-by-side breakdown.</p><p class=\"card-meta\"><time datetime=\"2027-01-21\">January 21, 2027</time> \u00b7 6 min read</p></article>"
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-agency-pricing/\">LSA Agency Pricing: Your Client Found the $200 Software Price. Here's Why Your Fee Still Holds</a></h3><p>A client found the $200 per month per client LSA software price. Here is how agencies show why the management fee still holds, with a side-by-side breakdown.</p><p class=\"card-meta\"><time datetime=\"2027-01-21\">January 21, 2027</time> · 6 min read</p></article>"
   },
   {
     "publish_at": "2027-02-15T11:30:00-05:00",
     "from": "_scheduled/google-ads-ad-schedule-business-profile-call-hours",
     "to": "blog/google-ads-ad-schedule-business-profile-call-hours",
     "sitemap": "/blog/google-ads-ad-schedule-business-profile-call-hours/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-ads-ad-schedule-business-profile-call-hours/\">Ad Schedule in Google Ads, Business Profile Hours and Call Hours: Why They Must Match</a></h3><p>Your ad schedule in Google Ads, your Google Business Profile hours and your call flow hours should match. See how LSA Command flags each difference for LSA clients.</p><p class=\"card-meta\"><time datetime=\"2027-02-15\">February 15, 2027</time> \u00b7 7 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-ads-ad-schedule-business-profile-call-hours/\">Ad Schedule in Google Ads, Business Profile Hours and Call Hours: Why They Must Match</a></h3><p>Your ad schedule in Google Ads, your Google Business Profile hours and your call flow hours should match. See how LSA Command flags each difference for LSA clients.</p><p class=\"card-meta\"><time datetime=\"2027-02-15\">February 15, 2027</time> · 7 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (every post ships with its video). Slot Mon Feb 15, 2027 11:30 AM ET (set Dec 9, 2026 with Social Bot for Jan 25; moved Dec 17, 2026 when Ryan moved local-services-ads-updates to Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING (facade, noscript link and VideoObject), set VideoObject uploadDate to the YouTube publish time if later, confirm the byline and card dates, then remove this key.",
     "patches": [
       {
@@ -264,7 +264,7 @@
     "from": "_scheduled/lsa-marketing-for-plumbing-companies",
     "to": "blog/lsa-marketing-for-plumbing-companies",
     "sitemap": "/blog/lsa-marketing-for-plumbing-companies/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA Marketing for Plumbing Companies: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for plumbers before frozen pipe season, with sources.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> \u00b7 8 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-marketing-for-plumbing-companies/\">LSA Marketing for Plumbing Companies: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for plumbers before frozen pipe season, with sources.</p><p class=\"card-meta\"><time datetime=\"2027-02-11\">February 11, 2027</time> · 8 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 9, 2026). Nominal slot Thu Feb 11, 2027 11:30 AM ET (moved from Jan 28 on Dec 17, 2026 when Ryan moved local-service-ads-phone-number to Jan 28). No video is planned yet. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject, confirm the byline and card dates, then remove this key.",
     "patches": [
       {
@@ -279,7 +279,7 @@
     "from": "_scheduled/after-hours-call-answering-local-services-ads",
     "to": "blog/after-hours-call-answering-local-services-ads",
     "sitemap": "/blog/after-hours-call-answering-local-services-ads/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/after-hours-call-answering-local-services-ads/\">After Hours Call Answering for Google LSA: See Every Rescued Call</a></h3><p>After hours call answering for Google LSA: LSA Command answers 97.7% of calls within 30 seconds when AI answers first, 24/7, and tags each call the business missed as Rescued, with the reason.</p><p class=\"card-meta\"><time datetime=\"2027-02-01\">February 1, 2027</time> \u00b7 6 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/after-hours-call-answering-local-services-ads/\">After Hours Call Answering for Google LSA: See Every Rescued Call</a></h3><p>After hours call answering for Google LSA: LSA Command answers 97.7% of calls within 30 seconds when AI answers first, 24/7, and tags each call the business missed as Rescued, with the reason.</p><p class=\"card-meta\"><time datetime=\"2027-02-01\">February 1, 2027</time> · 6 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (every post ships with its video). Slot Mon Feb 1, 2027 11:30 AM ET, set Dec 9, 2026 with Social Bot. To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING (facade, noscript link and VideoObject), set VideoObject uploadDate to the YouTube publish time if later, confirm the byline and card dates, then remove this key."
   },
   {
@@ -287,7 +287,7 @@
     "from": "_scheduled/local-services-ads-credits",
     "to": "blog/local-services-ads-credits",
     "sitemap": "/blog/local-services-ads-credits/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-credits/\">Google Local Services Ads Credits: How to Read the Local Services Ads Credit Status on Every Lead</a></h3><p>Google local services ads credits, explained: the four charge statuses, the bonus credit decisions, and how to read the local services ads credit status on every lead.</p><p class=\"card-meta\"><time datetime=\"2027-02-08\">February 8, 2027</time> \u00b7 9 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-services-ads-credits/\">Google Local Services Ads Credits: How to Read the Local Services Ads Credit Status on Every Lead</a></h3><p>Google local services ads credits, explained: the four charge statuses, the bonus credit decisions, and how to read the local services ads credit status on every lead.</p><p class=\"card-meta\"><time datetime=\"2027-02-08\">February 8, 2027</time> · 9 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (Ryan's rule: every post ships with its video). Nominal slot Mon Feb 8, 2027 11:30 AM ET (moved from Jan 25 on Dec 9, 2026 so the schedule match post can take Jan 25). To release: Social Bot sends the video ID, replace VIDEO_ID_PENDING, set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline and card dates, then remove this key."
   },
   {
@@ -295,7 +295,7 @@
     "from": "_scheduled/electrician-lsa-marketing",
     "to": "blog/electrician-lsa-marketing",
     "sitemap": "/blog/electrician-lsa-marketing/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/electrician-lsa-marketing/\">Electrician LSA Marketing: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for electrical contractors: verification, job types, EV charger demand and every call answered.</p><p class=\"card-meta\"><time datetime=\"2027-01-21\">January 21, 2027</time> \u00b7 7 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/electrician-lsa-marketing/\">Electrician LSA Marketing: A 10-Point Checklist for Agencies</a></h3><p>A 10-point checklist for agencies running Google Local Services Ads for electrical contractors: verification, job types, EV charger demand and every call answered.</p><p class=\"card-meta\"><time datetime=\"2027-01-21\">January 21, 2027</time> · 7 min read</p></article>",
     "hold": "HELD until the matching YouTube video exists (every post ships with its video; added Dec 9, 2026). Date TBD (moved off Thu Jan 21, 2027 on Dec 15, 2026 because the LSA agency pricing post, with its video 8L0HuRsrIKY, took Jan 21; no electrician video is scheduled yet, so no slot is tied to it). To release: when Social Bot sends the electrician video ID and a video date, set publish_at to that Mon/Thu 11:30 ET slot, update the byline date, card date and datePublished (still showing Jan 21, 2027), then remove this key. To release: add the YouTube embed (yt-facade with data-video-id) and VideoObject, confirm the byline and card dates, then remove this key."
   },
   {
@@ -303,7 +303,7 @@
     "from": "_scheduled/performance-max-message-leads-missing-extension",
     "to": "blog/performance-max-message-leads-missing-extension",
     "sitemap": "/blog/performance-max-message-leads-missing-extension/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Performance Max</p><h3><a href=\"/blog/performance-max-message-leads-missing-extension/\">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></h3><p>About 28% of Performance Max message leads in LSA Command data (35 of 124, last 30 days) came in with only Google\u2019s number. Why it happens and how to get the full number.</p><p class=\"card-meta\"><time datetime=\"2026-12-18\">December 18, 2026</time> \u00b7 7 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Performance Max</p><h3><a href=\"/blog/performance-max-message-leads-missing-extension/\">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></h3><p>About 28% of Performance Max message leads in LSA Command data (35 of 124, last 30 days) came in with only Google’s number. Why it happens and how to get the full number.</p><p class=\"card-meta\"><time datetime=\"2026-12-18\">December 18, 2026</time> · 7 min read</p></article>",
     "off_cadence": "Fri Dec 18, 2026: one-off Friday extra post, staged Dec 15 pending Ryan's OK (blog cadence is Mon/Thu only)."
   },
   {
@@ -311,7 +311,7 @@
     "from": "_scheduled/lsa-lead-rating",
     "to": "blog/lsa-lead-rating",
     "sitemap": "/blog/lsa-lead-rating/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-lead-rating/\">Google Local Services Ads Lead Rating: AI Lead Scoring, and You Stay in Control</a></h3><p>A Google Local Services Ads lead rating tells Google which leads fit. See how AI lead scoring rates every lead, holds ratings for review and logs approvals.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> \u00b7 9 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/lsa-lead-rating/\">Google Local Services Ads Lead Rating: AI Lead Scoring, and You Stay in Control</a></h3><p>A Google Local Services Ads lead rating tells Google which leads fit. See how AI lead scoring rates every lead, holds ratings for review and logs approvals.</p><p class=\"card-meta\"><time datetime=\"2027-01-18\">January 18, 2027</time> · 9 min read</p></article>",
     "hold": "HELD until the stuck-rating bug in Lead Ratings is fixed and confirmed. Nominal slot Mon Jan 18, 2027 11:30 AM ET. To release: set publish_at to the chosen Mon/Thu 11:30 ET slot, update the byline date and card date if needed, replace VIDEO_ID_PENDING, then remove this key."
   },
   {
@@ -319,7 +319,7 @@
     "from": "_scheduled/gbp-notifications-api-january-31-2027-deadline",
     "to": "blog/gbp-notifications-api-january-31-2027-deadline",
     "sitemap": "/blog/gbp-notifications-api-january-31-2027-deadline/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">LSA agency news</p><h3><a href=\"/blog/gbp-notifications-api-january-31-2027-deadline/\">GBP Notifications API Deadline: What to Fix Before January 31, 2027</a></h3><p>The GBP Notifications API deadline is January 31, 2027. Re-save Pub/Sub notification settings in the same Google Cloud project before delivery stops, with a checklist for agencies.</p><p class=\"card-meta\"><time datetime=\"2026-12-21\">December 21, 2026</time> \u00b7 6 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">LSA agency news</p><h3><a href=\"/blog/gbp-notifications-api-january-31-2027-deadline/\">GBP Notifications API Deadline: What to Fix Before January 31, 2027</a></h3><p>The GBP Notifications API deadline is January 31, 2027. Re-save Pub/Sub notification settings in the same Google Cloud project before delivery stops, with a checklist for agencies.</p><p class=\"card-meta\"><time datetime=\"2026-12-21\">December 21, 2026</time> · 6 min read</p></article>",
     "video_optional": true
   },
   {
@@ -327,7 +327,55 @@
     "from": "_scheduled/google-lsa-performance-max-target-cpa-migration-trap",
     "to": "blog/google-lsa-performance-max-target-cpa-migration-trap",
     "sitemap": "/blog/google-lsa-performance-max-target-cpa-migration-trap/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-performance-max-target-cpa-migration-trap/\">The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max</a></h3><p>The Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. The Day 1 to Day 14 agency fix.</p><p class=\"card-meta\"><time datetime=\"2026-12-24\">December 24, 2026</time> \u00b7 9 min read</p></article>",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-performance-max-target-cpa-migration-trap/\">The Target CPA Migration Trap: Why Google LSA Lead Costs Spike After Performance Max</a></h3><p>The Target CPA migration trap: after Google LSA moves to Performance Max, a highest-bid Target CPA can double cost per lead. The Day 1 to Day 14 agency fix.</p><p class=\"card-meta\"><time datetime=\"2026-12-24\">December 24, 2026</time> · 9 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-01T11:30:00-05:00",
+    "from": "_scheduled/google-lsa-reserve-with-google-booking-partners",
+    "to": "blog/google-lsa-reserve-with-google-booking-partners",
+    "sitemap": "/blog/google-lsa-reserve-with-google-booking-partners/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-reserve-with-google-booking-partners/\">Reserve with Google's 500+ Booking Partners: How Agencies Audit Auto-Enabled Google LSA Booking Links</a></h3><p>Reserve with Google booking partners grew from 20 to 500+ on Google LSA, and paid booking leads can switch on automatically. Use this 5-minute agency audit.</p><p class=\"card-meta\"><time datetime=\"2027-03-01\">March 1</time> · 8 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-04T11:30:00-05:00",
+    "from": "_scheduled/gbp-suspensions-video-verification-google-lsa",
+    "to": "blog/gbp-suspensions-video-verification-google-lsa",
+    "sitemap": "/blog/gbp-suspensions-video-verification-google-lsa/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/gbp-suspensions-video-verification-google-lsa/\">GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses</a></h3><p>A suspended GBP, a rejected truck video, an EIN prompt, or an expired COI can pause client Google LSAs overnight. Follow this agency compliance SOP to get ads live.</p><p class=\"card-meta\"><time datetime=\"2027-03-04\">March 4</time> · 10 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-08T11:30:00-05:00",
+    "from": "_scheduled/google-have-ai-check-pricing-local-services-ads",
+    "to": "blog/google-have-ai-check-pricing-local-services-ads",
+    "sitemap": "/blog/google-have-ai-check-pricing-local-services-ads/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-have-ai-check-pricing-local-services-ads/\">Google's \"Have AI Check Pricing\" (\"Ask for Me\"): How Agencies Answer Google's AI Calls Without Losing Local Jobs</a></h3><p>Google's \"Have AI check pricing\" voice AI calls local businesses for pricing and availability. Win AI comparison summaries with 30-second answering, or opt out safely.</p><p class=\"card-meta\"><time datetime=\"2027-03-08\">March 8</time> · 8 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-11T11:30:00-05:00",
+    "from": "_scheduled/gbp-4-day-suggest-an-edit-rule-google-lsa",
+    "to": "blog/gbp-4-day-suggest-an-edit-rule-google-lsa",
+    "sitemap": "/blog/gbp-4-day-suggest-an-edit-rule-google-lsa/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/gbp-4-day-suggest-an-edit-rule-google-lsa/\">The 4-Day GBP \"Suggest an Edit\" Rule: How Agencies Catch Unwanted Edits and Protect Synced Google LSA</a></h3><p>Google gives owners 4 days to reject flagged GBP edits before they go live. Protect synced Google LSA accounts from unwanted hour, name, and closure edits with this agency SOP.</p><p class=\"card-meta\"><time datetime=\"2027-03-11\">March 11</time> · 8 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-15T11:30:00-05:00",
+    "from": "_scheduled/google-business-profile-late-2026-updates-google-lsa",
+    "to": "blog/google-business-profile-late-2026-updates-google-lsa",
+    "sitemap": "/blog/google-business-profile-late-2026-updates-google-lsa/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">LSA agency news</p><h3><a href=\"/blog/google-business-profile-late-2026-updates-google-lsa/\">Late-2026 Google Business Profile AI and API Updates That Affect Your Paid Google LSA Volume</a></h3><p>Google's late-2026 Business Profile updates, from the Collected Info tab to Messenger chat links and safer holiday hours, now shape paid Google LSA results. Agency SOP inside.</p><p class=\"card-meta\"><time datetime=\"2027-03-15\">March 15</time> · 7 min read</p></article>",
+    "video_optional": true
+  },
+  {
+    "publish_at": "2027-03-18T11:30:00-05:00",
+    "from": "_scheduled/google-lsa-compliance-2027-ai-photos-call-recording",
+    "to": "blog/google-lsa-compliance-2027-ai-photos-call-recording",
+    "sitemap": "/blog/google-lsa-compliance-2027-ai-photos-call-recording/",
+    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/google-lsa-compliance-2027-ai-photos-call-recording/\">Google LSA Compliance in 2027: AI Photo Bans and Call Recording Rules for Agencies</a></h3><p>Google LSA compliance in 2027: Google's AI photo ban in the EU and New York, LSA photo file rules, and US call recording and consent duties. An agency Day 0 checklist.</p><p class=\"card-meta\"><time datetime=\"2027-03-18\">March 18</time> · 7 min read</p></article>",
     "video_optional": true
   }
 ]
