@@ -46,6 +46,16 @@
       "permanent": true
     },
     {
+      "source": "/p/c_bN15c2KSJa1QPaTjtSDQBU/performance-max-message-leads-missing-extension",
+      "destination": "/blog/performance-max-message-leads-missing-extension/",
+      "permanent": true
+    },
+    {
+      "source": "/p/c_bN15c2KSJa1QPaTjtSDQBU/performance-max-message-leads-missing-extension/",
+      "destination": "/blog/performance-max-message-leads-missing-extension/",
+      "permanent": true
+    },
+    {
       "source": "/p/IX5Xtv3SmYdSB2WP7FJ9lMrb/hvac-local-services-ads-management",
       "destination": "/blog/hvac-local-services-ads-management/",
       "permanent": true
