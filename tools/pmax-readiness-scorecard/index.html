@@ -1,0 +1,1000 @@
+[... earlier output omitted: 398 lines, 12283 characters dropped from the start ...]
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .q-card.priority-one .q-num {
+      background: var(--orange);
+    }
+
+    .q-title {
+      font-family: "Outfit", "Inter", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .q-meta {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .weight-pill {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      color: var(--teal-dark);
+      background: #E7F8FA;
+      border: 1px solid #C2EAF0;
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
+    .priority-pill {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--white);
+      background: var(--orange);
+      border-radius: 999px;
+      padding: 3px 9px;
+      white-space: nowrap;
+    }
+
+    .q-desc {
+      font-size: 13.5px;
+      color: var(--slate);
+      margin-left: 36px;
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .q-controls {
+      margin-left: 36px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .opt-btn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--frost);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.14s ease;
+    }
+
+    .opt-btn:hover {
+      border-color: var(--teal);
+      background: #EAF9FB;
+    }
+
+    .opt-btn[aria-pressed="true"].opt-yes {
+      background: #E6F9F2;
+      border-color: var(--mint-dark);
+      color: #085A43;
+      box-shadow: inset 0 0 0 1px var(--mint-dark);
+    }
+
+    .opt-btn[aria-pressed="true"].opt-partial {
+      background: var(--amber-bg);
+      border-color: var(--amber);
+      color: #8A5100;
+      box-shadow: inset 0 0 0 1px var(--amber);
+    }
+
+    .opt-btn[aria-pressed="true"].opt-no {
+      background: var(--red-bg);
+      border-color: var(--red);
+      color: #9E1F2C;
+      box-shadow: inset 0 0 0 1px var(--red);
+    }
+
+    .opt-pts {
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.78;
+    }
+
+    /* Sticky results column */
+    .results-col {
+      position: sticky;
+      top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .score-panel {
+      background: var(--navy);
+      color: var(--white);
+      border-radius: 20px;
+      padding: 22px 22px 20px;
+      box-shadow: 0 16px 36px rgba(7, 36, 58, 0.18);
+    }
+
+    .score-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .gauge-box {
+      position: relative;
+      width: 116px;
+      height: 116px;
+      flex-shrink: 0;
+    }
+
+    .gauge-svg {
+      transform: rotate(-90deg);
+      display: block;
+    }
+
+    .gauge-bg {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.14);
+      stroke-width: 11;
+    }
+
+    .gauge-fg {
+      fill: none;
+      stroke: var(--cyan);
+      stroke-width: 11;
+      stroke-linecap: round;
+      transition: stroke-dashoffset 0.35s ease, stroke 0.25s ease;
+    }
+
+    .gauge-center {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gauge-num {
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 900;
+      font-size: 32px;
+      line-height: 1;
+      color: var(--white);
+    }
+
+    .gauge-denom {
+      font-size: 11px;
+      font-weight: 700;
+      color: #9CC0D3;
+      margin-top: 3px;
+    }
+
+    .grade-info {
+      flex: 1;
+    }
+
+    .grade-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--cyan);
+      margin-bottom: 4px;
+    }
+
+    .grade-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+
+    .grade-letter {
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 900;
+      font-size: 34px;
+      line-height: 1;
+      padding: 4px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+    }
+
+    .grade-title {
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 19px;
+      line-height: 1.15;
+    }
+
+    .grade-summary {
+      font-size: 13px;
+      color: #C7DDE8;
+      line-height: 1.4;
+    }
+
+    .breakdown-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .stat-mini {
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 10px;
+      padding: 8px 10px;
+      text-align: center;
+    }
+
+    .stat-mini strong {
+      display: block;
+      font-family: "Outfit", Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 900;
+    }
+
+    .stat-mini span {
+      font-size: 11px;
+      color: #B4CEDD;
+      font-weight: 600;
+    }
+
+    /* Priority fixes */
+    .fixes-panel {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+    }
+
+    .fixes-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .fixes-head h2 {
+      font-family: "Outfit", Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .copy-btn {
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--teal-dark);
+      background: #E8F9FB;
+      border: 1px solid #BFEBF1;
+      border-radius: 8px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: #D5F3F7;
+    }
+
+    .fix-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .fix-item {
+      background: var(--frost);
+      border: 1.5px solid #DFECF2;
+      border-left: 5px solid var(--orange);
+      border-radius: 12px;
+      padding: 11px 12px;
+    }
+
+    .fix-item.fix-rank-2 {
+      border-left-color: var(--teal);
+    }
+
+    .fix-item.fix-rank-3 {
+      border-left-color: var(--navy);
+    }
+
+    .fix-item.fix-ok {
+      border-left-color: var(--mint-dark);
+      background: #F1FCF7;
+      border-color: #C5EEDB;
+    }
+
+    .fix-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .fix-name {
+      font-weight: 800;
+      font-size: 13.5px;
+      color: var(--navy);
+    }
+
+    .fix-pts {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--orange);
+      background: var(--orange-bg);
+      border-radius: 999px;
+      padding: 2px 8px;
+      white-space: nowrap;
+    }
+
+    .fix-action {
+      font-size: 12.5px;
+      color: var(--slate);
+      line-height: 1.38;
+      font-weight: 500;
+    }
+
+    /* Proof & CTA panel */
+    .cta-panel {
+      background: linear-gradient(180deg, #EAF9FC 0%, #FFFFFF);
+      border: 2px solid #AEE3EC;
+      border-radius: 18px;
+      padding: 18px 18px 16px;
+    }
+
+    .proof-badge {
+      background: var(--white);
+      border: 1.5px solid #CBEAF0;
+      border-radius: 12px;
+      padding: 11px 13px;
+      margin-bottom: 14px;
+    }
+
+    .proof-headline {
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 14.5px;
+      color: var(--navy);
+      margin-bottom: 3px;
+    }
+
+    .proof-stat {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--teal-dark);
+    }
+
+    .proof-foot {
+      font-size: 11px;
+      color: var(--slate);
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .cta-btn {
+      display: block;
+      text-align: center;
+      text-decoration: none;
+      font-family: "Outfit", Arial, sans-serif;
+      font-weight: 800;
+      font-size: 16px;
+      color: var(--white);
+      background: linear-gradient(90deg, #FF7A1A 0%, #E85D04);
+      border-radius: 12px;
+      padding: 13px 16px;
+      box-shadow: 0 8px 20px rgba(255, 122, 26, 0.28);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 11px 24px rgba(255, 122, 26, 0.34);
+    }
+
+    .cta-sub {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--navy);
+      text-align: center;
+      font-weight: 600;
+    }
+
+    .cta-sub a {
+      color: var(--teal-dark);
+      text-decoration: none;
+      font-weight: 800;
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 24px;
+      padding-top: 16px;
+      border-top: 1.5px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--slate);
+      font-weight: 600;
+    }
+
+    .footer .brand {
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .footer .brand span {
+      color: var(--teal);
+    }
+  
+#pmax-scorecard { padding: 8px 0 36px; max-width: 1120px; margin: 0 auto; }
+#pmax-scorecard .shell { max-width: 100%; padding: 0; margin: 0; }
+.tool-faq { max-width: 1120px; margin: 32px auto 0; padding: 28px; background: #ffffff; border: 1px solid #d9e6ef; border-radius: 16px; }
+.tool-faq h2 { font-family: Outfit, Inter, sans-serif; color: #07243A; margin: 0 0 18px; font-size: 24px; }
+.tool-faq details { border-top: 1px solid #e6f0f6; padding: 14px 0; }
+.tool-faq summary { font-weight: 700; color: #07243A; cursor: pointer; }
+.tool-faq p { margin: 10px 0 0; color: #365063; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/#everything">Features</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a class="button" data-cta="header-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free tools</a></li><li aria-current="page">PMax readiness scorecard</li></ol></nav>
+    <div id="pmax-scorecard">
+
+  <div class="shell">
+    <div class="card-frame">
+      <div class="inner">
+        
+
+        <section class="hero">
+          <h1>60-Second <span class="hl">LSA-to-Performance Max</span> Readiness Scorecard</h1>
+          <p>Grade any Local Services Ads account from A to F before Google migrates it into Performance Max. Identify missed-call billing leaks, prompt gaps, and your top 3 priority fixes in under a minute.</p>
+        </section>
+
+        <div class="toolbar">
+          <div class="progress-wrap">
+            <span class="progress-label" id="progressLabel">0 of 10 answered</span>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="progressFill"></div>
+            </div>
+          </div>
+          <div class="preset-group">
+            <button type="button" class="preset-btn" data-preset="typical">Sample: At-Risk Account</button>
+            <button type="button" class="preset-btn" data-preset="ready">Sample: Ready Account</button>
+            <button type="button" class="preset-btn" data-preset="reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="layout">
+          <section class="q-list" id="questionList" aria-label="Readiness questions"></section>
+
+          <aside class="results-col" aria-live="polite">
+            <div class="score-panel">
+              <div class="score-top">
+                <div class="gauge-box">
+                  <svg class="gauge-svg" width="116" height="116" viewBox="0 0 116 116">
+                    <circle class="gauge-bg" cx="58" cy="58" r="48"></circle>
+                    <circle class="gauge-fg" id="gaugeRing" cx="58" cy="58" r="48" stroke-dasharray="301.59" stroke-dashoffset="301.59"></circle>
+                  </svg>
+                  <div class="gauge-center">
+                    <div class="gauge-num" id="scoreNum">0</div>
+                    <div class="gauge-denom">of 100</div>
+                  </div>
+                </div>
+                <div class="grade-info">
+                  <div class="grade-kicker">Live Readiness Grade</div>
+                  <div class="grade-row">
+                    <span class="grade-letter" id="gradeLetter">--</span>
+                    <span class="grade-title" id="gradeTitle">Start the Scorecard</span>
+                  </div>
+                  <p class="grade-summary" id="gradeSummary">Select Yes, Partial, or No on the 10 checks to calculate your live Performance Max readiness score.</p>
+                </div>
+              </div>
+              <div class="breakdown-bar">
+                <div class="stat-mini">
+                  <strong id="countYes">0</strong>
+                  <span>Ready (Yes)</span>
+                </div>
+                <div class="stat-mini">
+                  <strong id="countPartial">0</strong>
+                  <span>Partial</span>
+                </div>
+                <div class="stat-mini">
+                  <strong id="countNo">0</strong>
+                  <span>At Risk (No)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="fixes-panel">
+              <div class="fixes-head">
+                <h2>Top 3 Priority Fixes</h2>
+                <button type="button" class="copy-btn" id="copyBtn">Copy Summary</button>
+              </div>
+              <div class="fix-list" id="fixList"></div>
+            </div>
+
+            <div class="cta-panel">
+              <div class="proof-badge">
+                <div class="proof-headline">24/7 AI answering, even when your team can't pick up</div>
+                <div class="proof-headline" style="font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:16px;color:#ffffff;margin-bottom:4px;">24/7 AI answering, even when your team can't pick up.</div>
+          <div class="proof-stat">97.7% of calls answered within 30 seconds when AI answers first*</div>
+                <div class="proof-foot">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</div>
+              </div>
+              <a class="cta-btn" id="pmax-audit-cta" data-cta="pmax-scorecard-audit" href="/audit/?source=pmax-scorecard&score=50&grade=C">Get Your Free LSA Audit &rarr;</a>
+              <div class="cta-sub">
+                $200 per month per client | Questions? Call <a href="tel:+19897124370">989-712-4370</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <footer class="footer">
+          <div>Prepared by <span class="brand">The LSA Command team</span> | Built for agencies and local service businesses</div>
+          <div class="brand">lsacommand.com <span>|</span> 989-712-4370</div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  
+    </div>
+    <section class="tool-faq" aria-labelledby="pmax-faq-heading">
+      <h2 id="pmax-faq-heading">Frequently asked questions</h2>
+      <details open>
+        <summary>What does the LSA to Performance Max Readiness Scorecard check?</summary>
+        <p>It evaluates 10 migration guardrails: historical data backups, 24/7 call answering speed, unanswered-call charge audits, daily budget math, negative keywords, Google Business Profile edit freezes, message lead routing, Target CPA thresholds, and GoHighLevel or notification sync.</p>
+      </details>
+      <details>
+        <summary>Why do negative keywords matter more under Performance Max?</summary>
+        <p>Legacy Local Services Ads relied mainly on job-type toggles. Under Performance Max, Google Ads matches broader local queries, so <a href="/blog/performance-max-negative-keywords-local-services-ads/">Performance Max negative keywords</a> are essential to prevent wasted ad spend.</p>
+      </details>
+      <details>
+        <summary>What should agencies do next after scoring an account?</summary>
+        <p>Tackle the top three priority fixes shown on your scorecard, model the revenue impact of missed calls in our <a href="/tools/lsa-roi-calculator/">LSA ROI Calculator</a>, and click <a href="/audit/">Get Your Free LSA Audit</a> to inspect live competitor visibility.</p>
+      </details>
+    </section>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Free tools"><a href="/tools/lsa-roi-calculator/">LSA ROI calculator</a><a href="/tools/pmax-readiness-scorecard/">PMax readiness scorecard</a><a href="/tools/lsa-missed-call-calculator/">Missed-call cost calculator</a><a href="/tools/lsa-agency-margin-calculator/">Agency LSA margin calculator</a><a href="/tools/lsa-budget-calculator/">LSA budget calculator</a><a href="/tools/lsa-account-health-grader/">LSA account health grader</a></nav>
+    <nav aria-label="Features"><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/lsa-service-area/">Service area targeting</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a href="/resources/">Resources</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>&copy; 2026 LSA Command. All rights reserved. Google and Google Local Service Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+  <script>
+
+    (function () {
+      const QUESTIONS = [
+        {
+          id: "prompts",
+          priorityOne: true,
+          weight: 16,
+          title: "Days 1 to 3 Survey & High-Value Lead Prompts Configured",
+          desc: "Have you set up post-call survey prompts and high-value lead prompts so Performance Max receives clean job-quality signals from day one?",
+          fixTitle: "Configure Days 1 to 3 Survey & High-Value Lead Prompts",
+          fixAction: "Set up survey and high-value lead prompts immediately in Days 1 to 3 so Google's automated bidding optimizes for booked high-margin jobs instead of low-intent calls."
+        },
+        {
+          id: "export",
+          weight: 10,
+          title: "14-Day Historical LSA Data Exported",
+          desc: "Have you downloaded historical LSA lead logs, call recordings, and cost-per-lead CSVs before the 14-day migration warning window expires?",
+          fixTitle: "Export Historical LSA Leads & Call Recordings Now",
+          fixAction: "Download your pre-migration CSV baselines and call logs before the 14-day cutoff so you can benchmark Performance Max lead cost week over week."
+        },
+        {
+          id: "ai_answering",
+          weight: 12,
+          title: "24/7 AI Call Answering Within 30 Seconds Active",
+          desc: "Are incoming LSA calls answered within 30 seconds around the clock, even when your front desk or team can't pick up?",
+          fixTitle: "Turn On 24/7 AI Call Answering Within 30 Seconds",
+          fixAction: "Deploy 24/7 AI call answering so every caller reaches a live voice within 30 seconds instead of hitting voicemail or bouncing to the next competitor."
+        },
+        {
+          id: "billing_leakage",
+          weight: 10,
+          title: "Unanswered-Call Billing Leakage Monitored",
+          desc: "Are you tracking Charge Status and missed-call spend so unanswered calls billed at bid value do not quietly drain your budget?",
+          fixTitle: "Audit Unanswered-Call Billing & Charge Status Weekly",
+          fixAction: "Review Goals > Conversions > Leads every week to spot unanswered-call charges and plug speed-to-lead gaps before wasted spend compounds."
+        },
+        {
+          id: "budget_math",
+          weight: 8,
+          title: "Weekly-to-Daily Budget Checked Against Historical Average",
+          desc: "Have you checked your daily budget conversion (weekly budget divided by 7) and 30.4x monthly spend cap against your historical average?",
+          fixTitle: "Verify Weekly-to-Daily Budget Math & 30.4x Cap",
+          fixAction: "Confirm your new daily budget matches your historical weekly spend divided by 7, and avoid panic-adjusting budgets every 48 hours during the 14-day ramp."
+        },
+        {
+          id: "neg_keywords",
+          weight: 10,
+          title: "Negative Keyword Hygiene Routine Set Up in PMax",
+          desc: "LSA is not simply keywordless: negative keywords still apply and matter more in Performance Max. Do you have a weekly routine to exclude out-of-scope queries?",
+          fixTitle: "Start a Weekly PMax Negative Keyword Routine",
+          fixAction: "Log irrelevant services, competitor names, and DIY queries every week and add negative keywords so Performance Max stops paying for off-target searches."
+        },
+        {
+          id: "gbp_freeze",
+          weight: 10,
+          title: "GBP Edit Freeze & Pause Guardrails Active",
+          desc: "Have you locked down sensitive Google Business Profile edits (name, address, primary category) and prevented unnecessary campaign pauses during migration?",
+          fixTitle: "Enforce a 14-Day GBP Edit Freeze & Pause Guardrail",
+          fixAction: "Freeze sensitive GBP profile changes and keep campaigns enabled through the two-week ramp so you do not trigger re-verification or reset learning."
+        },
+        {
+          id: "message_leads",
+          weight: 8,
+          title: "Message Lead Instant Response Enabled",
+          desc: "Do incoming LSA message and SMS leads receive an instant automated response and qualification sequence within 60 seconds?",
+          fixTitle: "Automate Instant Message Lead Replies",
+          fixAction: "Connect instant SMS/message lead responses so prospects who text instead of calling are engaged and booked before they message three other providers."
+        },
+        {
+          id: "crm_sync",
+          weight: 8,
+          title: "Lead Notification Emails & GoHighLevel Sync Verified",
+          desc: "Have you tested live call and message routing, notification email recipients, and GoHighLevel or webhook sync inside Google Ads after migration?",
+          fixTitle: "Test Lead Notifications & GoHighLevel Sync End-to-End",
+          fixAction: "Send a test lead check, confirm notification emails are not landing in spam, and verify every charged lead writes cleanly into GoHighLevel or your lead tracker."
+        },
+        {
+          id: "target_cpa",
+          weight: 8,
+          title: "Target CPA 15-Leads/Month Threshold Checked",
+          desc: "Have you verified whether this location clears the 15-leads/month volume threshold before turning on Target CPA bidding?",
+          fixTitle: "Check the 15-Leads/Month Threshold Before Target CPA",
+          fixAction: "Keep lower-volume locations on Maximize Leads until they reliably clear 15 qualified leads per month, then test Target CPA against booked-job ROI."
+        }
+      ];
+
+      const answers = {};
+      const CIRCUMFERENCE = 2 * Math.PI * 48;
+
+      const qListEl = document.getElementById("questionList");
+      const progressLabelEl = document.getElementById("progressLabel");
+      const progressFillEl = document.getElementById("progressFill");
+      const gaugeRingEl = document.getElementById("gaugeRing");
+      const scoreNumEl = document.getElementById("scoreNum");
+      const gradeLetterEl = document.getElementById("gradeLetter");
+      const gradeTitleEl = document.getElementById("gradeTitle");
+      const gradeSummaryEl = document.getElementById("gradeSummary");
+      const countYesEl = document.getElementById("countYes");
+      const countPartialEl = document.getElementById("countPartial");
+      const countNoEl = document.getElementById("countNo");
+      const fixListEl = document.getElementById("fixList");
+      const copyBtnEl = document.getElementById("copyBtn");
+
+      if (new URLSearchParams(window.location.search).get("embed") === "1") {
+        document.body.classList.add("embed-mode");
+      }
+
+
+      let scStarted = false;
+      let scCompleteFired = false;
+      const pmaxAuditCta = document.getElementById("pmax-audit-cta");
+      function trackEvent(name, params) {
+        if (typeof window.gtag === "function") {
+          params.page_path = window.location.pathname;
+          params.transport_type = "beacon";
+          window.gtag("event", name, params);
+        }
+      }
+      if (pmaxAuditCta) {
+        pmaxAuditCta.addEventListener("click", () => {
+          trackEvent("audit_cta_click", {
+            tool_name: "pmax_readiness_scorecard",
+            score: Number(scoreNumEl.textContent) || 0,
+            grade: gradeLetterEl.textContent || ""
+          });
+        });
+      }
+
+      function renderQuestions() {
+        qListEl.innerHTML = QUESTIONS.map((q, idx) => {
+          const priorityBadge = q.priorityOne
+            ? '<span class="priority-pill">Priority #1 (Days 1 to 3)</span>'
+            : "";
+          const half = q.weight / 2;
+          return (
+            '<article class="q-card' + (q.priorityOne ? " priority-one" : "") + '" data-qid="' + q.id + '">' +
+              '<div class="q-head">' +
+                '<div class="q-title-wrap">' +
+                  '<span class="q-num">' + (idx + 1) + '</span>' +
+                  '<h3 class="q-title">' + q.title + '</h3>' +
+                '</div>' +
+                '<div class="q-meta">' +
+                  priorityBadge +
+                  '<span class="weight-pill">' + q.weight + ' pts</span>' +
+                '</div>' +
+              '</div>' +
+              '<p class="q-desc">' + q.desc + '</p>' +
+              '<div class="q-controls" role="group" aria-label="' + q.title + '">' +
+                '<button type="button" class="opt-btn opt-yes" data-qid="' + q.id + '" data-val="yes" aria-pressed="false">Yes <span class="opt-pts">(+' + q.weight + ')</span></button>' +
+                '<button type="button" class="opt-btn opt-partial" data-qid="' + q.id + '" data-val="partial" aria-pressed="false">Partial <span class="opt-pts">(+' + half + ')</span></button>' +
+                '<button type="button" class="opt-btn opt-no" data-qid="' + q.id + '" data-val="no" aria-pressed="false">No <span class="opt-pts">(0)</span></button>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join("");
+      }
+
+      function getGradeInfo(score, answeredCount) {
+        if (answeredCount === 0) {
+          return {
+            letter: "--",
+            color: "#04D9EB",
+            title: "Start the Scorecard",
+            summary: "Select Yes, Partial, or No on the 10 checks to calculate your live Performance Max readiness score."
+          };
+        }
+        if (score >= 90) {
+          return {
+            letter: "A",
+            color: "#38D9A9",
+            title: "Migration-Ready",
+            summary: "Strong foundation. Your prompts, call answering, and PMax guardrails are in place. Keep monitoring Charge Status weekly."
+          };
+        }
+        if (score >= 80) {
+          return {
+            letter: "B",
+            color: "#04D9EB",
+            title: "Mostly Ready",
+            summary: "Good shape overall, with a few high-leverage gaps left to tighten before or during the 14-day Performance Max ramp."
+          };
+        }
+        if (score >= 65) {
+          return {
+            letter: "C",
+            color: "#F5B731",
+            title: "Moderate Exposure",
+            summary: "Workable baseline, but unanswered calls or missing prompts will inflate cost per booked job until fixed."
+          };
+        }
+        if (score >= 50) {
+          return {
+            letter: "D",
+            color: "#FF7A1A",
+            title: "High Leakage Risk",
+            summary: "Significant risk of paying for unanswered calls and training Performance Max on weak signals. Fix your top 3 items first."
+          };
+        }
+        return {
+          letter: "F",
+          color: "#FF5A67",
+          title: "Critical Migration Risk",
+          summary: "Urgent action needed before migration. Without Days 1 to 3 prompts and 24/7 call answering, Performance Max spend will leak fast."
+        };
+      }
+
+      function updateUI() {
+        let score = 0;
+        let answered = 0;
+        let yesCount = 0;
+        let partialCount = 0;
+        let noCount = 0;
+
+        QUESTIONS.forEach((q) => {
+          const val = answers[q.id];
+          const card = qListEl.querySelector('.q-card[data-qid="' + q.id + '"]');
+          card.classList.remove("answered-yes", "answered-partial", "answered-no");
+
+          card.querySelectorAll(".opt-btn").forEach((btn) => {
+            btn.setAttribute("aria-pressed", btn.dataset.val === val ? "true" : "false");
+          });
+
+          if (val === "yes") {
+            score += q.weight;
+            answered += 1;
+            yesCount += 1;
+            card.classList.add("answered-yes");
+          } else if (val === "partial") {
+            score += q.weight / 2;
+            answered += 1;
+            partialCount += 1;
+            card.classList.add("answered-partial");
+          } else if (val === "no") {
+            answered += 1;
+            noCount += 1;
+            card.classList.add("answered-no");
+          }
+        });
+
+        const pctWidth = Math.round((answered / QUESTIONS.length) * 100);
+        progressLabelEl.textContent = answered + " of " + QUESTIONS.length + " answered";
+        progressFillEl.style.width = pctWidth + String.fromCharCode(37);
+
+        scoreNumEl.textContent = String(score);
+        const offset = CIRCUMFERENCE * (1 - score / 100);
+        gaugeRingEl.style.strokeDashoffset = offset.toFixed(2);
+
+        const grade = getGradeInfo(score, answered);
+        gaugeRingEl.style.stroke = grade.color;
+        gradeLetterEl.textContent = grade.letter;
+        gradeLetterEl.style.color = grade.color;
+        gradeTitleEl.textContent = grade.title;
+        gradeSummaryEl.textContent = grade.summary;
+
+        countYesEl.textContent = String(yesCount);
+        countPartialEl.textContent = String(partialCount);
+        countNoEl.textContent = String(noCount);
+
+        renderFixes(answered);
+        if (pmaxAuditCta) {
+          pmaxAuditCta.href = "/audit/?source=pmax-scorecard&score=" + encodeURIComponent(score) + "&grade=" + encodeURIComponent(grade.letter);
+        }
+        notifyParentHeight();
+      }
+
+      function renderFixes(answered) {
+        if (answered === 0) {
+          const topDefaults = QUESTIONS.slice(0, 3);
+          fixListEl.innerHTML = topDefaults.map((q, idx) => (
+            '<div class="fix-item fix-rank-' + (idx + 1) + '">' +
+              '<div class="fix-top">' +
+                '<span class="fix-name">#' + (idx + 1) + ' ' + q.fixTitle + '</span>' +
+                '<span class="fix-pts">Up to +' + q.weight + ' pts</span>' +
+              '</div>' +
+              '<p class="fix-action">' + q.fixAction + '</p>' +
+            '</div>'
+          )).join("");
+          return;
+        }
+
+        const gaps = QUESTIONS.map((q, idx) => {
+          const val = answers[q.id];
+          const earned = val === "yes" ? q.weight : val === "partial" ? q.weight / 2 : 0;
+          const lost = q.weight - earned;
+          return { q, idx, val, lost };
+        }).filter((item) => item.lost > 0);
+
+        gaps.sort((a, b) => {
+          if (b.lost !== a.lost) return b.lost - a.lost;
+          return a.idx - b.idx;
+        });
+
+        if (gaps.length === 0) {
+          fixListEl.innerHTML =
+            '<div class="fix-item fix-ok">' +
+              '<div class="fix-top">' +
+                '<span class="fix-name">All 10 Checks Passed</span>' +
+                '<span class="fix-pts" style="color:#085A43;background:#E6F9F2;">Grade A</span>' +
+              '</div>' +
+              '<p class="fix-action">Your account covers every major LSA-to-Performance Max guardrail. Request a free missed-lead audit to verify live call recordings and weekly negative keyword hygiene.</p>' +
+            '</div>';
+          return;
+        }
+
+        fixListEl.innerHTML = gaps.slice(0, 3).map((item, rank) => (
+          '<div class="fix-item fix-rank-' + (rank + 1) + '">' +
+            '<div class="fix-top">' +
+              '<span class="fix-name">#' + (rank + 1) + ' ' + item.q.fixTitle + '</span>' +
+              '<span class="fix-pts">+' + item.lost + ' pts</span>' +
+            '</div>' +
+            '<p class="fix-action">' + item.q.fixAction + '</p>' +
+          '</div>'
+        )).join("");
+      }
+
+      function applyPreset(name) {
+        if (name === "reset") {
+          Object.keys(answers).forEach((k) => delete answers[k]);
+        } else if (name === "typical") {
+          const map = {
+            prompts: "no",
+            export: "no",
+            ai_answering: "no",
+            billing_leakage: "partial",
+            budget_math: "yes",
+            neg_keywords: "no",
+            gbp_freeze: "partial",
+            message_leads: "partial",
+            crm_sync: "yes",
+            target_cpa: "yes"
+          };
+          Object.assign(answers, map);
+        } else if (name === "ready") {
+          const map = {
+            prompts: "yes",
+            export: "yes",
+            ai_answering: "yes",
+            billing_leakage: "yes",
+            budget_math: "yes",
+            neg_keywords: "partial",
+            gbp_freeze: "yes",
+            message_leads: "yes",
+            crm_sync: "yes",
+            target_cpa: "yes"
+          };
+          Object.assign(answers, map);
+        }
+        updateUI();
+      }
+
+      function notifyParentHeight() {
+        if (window.parent && window.parent !== window) {
+          const h = document.documentElement.scrollHeight;
+          window.parent.postMessage({ type: "lsa-scorecard-resize", height: h }, "*");
+        }
+      }
+
+      qListEl.addEventListener("click", (e) => {
+        const btn = e.target.closest(".opt-btn");
+        if (!btn) return;
+        if (!scStarted) {
+          scStarted = true;
+          trackEvent("tool_start", { tool_name: "pmax_readiness_scorecard" });
+        }
+        answers[btn.dataset.qid] = btn.dataset.val;
+        updateUI();
+        if (!scCompleteFired) {
+          scCompleteFired = true;
+          trackEvent("tool_used", { tool_name: "pmax_readiness_scorecard", interaction: "score", score: Number(scoreNumEl.textContent) || 0 });
+        }
+      });
+
+      document.querySelectorAll(".preset-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyPreset(btn.dataset.preset));
+      });
+
+      copyBtnEl.addEventListener("click", () => {
+        const score = scoreNumEl.textContent;
+        const letter = gradeLetterEl.textContent;
+        const title = gradeTitleEl.textContent;
+        const fixes = Array.from(fixListEl.querySelectorAll(".fix-name")).map((el) => "- " + el.textContent).join("\n");
+        const text =
+          "LSA-to-Performance Max Readiness Scorecard\n" +
+          "Score: " + score + "/100 (Grade " + letter + ": " + title + ")\n" +
+          "Top Priority Fixes:\n" + fixes + "\n" +
+          "Get Your Free LSA Audit: https://lsacommand.com/audit/ | 989-712-4370 | The LSA Command team";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            copyBtnEl.textContent = "Copied!";
+            setTimeout(() => { copyBtnEl.textContent = "Copy Summary"; }, 1800);
+          });
+        }
+      });
+
+      window.addEventListener("resize", notifyParentHeight);
+      renderQuestions();
+      updateUI();
+    })();
+  
+  <\/script>
+</body>
+</html>

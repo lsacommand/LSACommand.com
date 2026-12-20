@@ -1,0 +1,1000 @@
+[... earlier output omitted: 211 lines, 8192 characters dropped from the start ...]
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-weight: 900;
+    font-size: 34px;
+    line-height: 1.12;
+    letter-spacing: -0.8px;
+    color: var(--navy);
+  }
+
+  .hero-copy h1 .accent {
+    color: var(--teal);
+  }
+
+  .hero-copy p {
+    margin-top: 8px;
+    font-size: 15.5px;
+    color: var(--slate);
+    max-width: 820px;
+    font-weight: 500;
+  }
+
+  /* Presets */
+  .presets-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+  }
+
+  .presets-label {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--slate);
+    margin-right: 4px;
+  }
+
+  .preset-btn {
+    appearance: none;
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+  }
+
+  .preset-btn:hover {
+    border-color: var(--teal);
+    color: var(--teal-dark);
+    background: var(--teal-soft);
+  }
+
+  .preset-btn.active {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+  }
+
+  /* Main 2-column grid */
+  .calc-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
+    gap: 24px;
+    align-items: start;
+  }
+
+  .panel {
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 10px 28px rgba(7, 36, 58, 0.05);
+  }
+
+  .panel-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .panel-title {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--navy);
+    white-space: nowrap;
+  }
+
+  .illustrative-tag {
+    font-size: 10.5px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: var(--teal-dark);
+    background: var(--teal-soft);
+    border: 1px solid var(--teal-border);
+    border-radius: 8px;
+    padding: 4px 9px;
+    white-space: nowrap;
+  }
+
+  /* Input controls */
+  .control-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 13px 14px;
+    background: var(--frost);
+    border: 1.5px solid var(--border-soft);
+    border-radius: 14px;
+    margin-bottom: 12px;
+  }
+
+  .control-group:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .control-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .control-label {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .control-hint {
+    font-size: 11.5px;
+    color: var(--slate);
+    font-weight: 500;
+  }
+
+  .num-wrap {
+    display: inline-flex;
+    align-items: center;
+    background: var(--white);
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    padding: 4px 10px;
+    gap: 3px;
+    flex: 0 0 auto;
+  }
+
+  .num-wrap:focus-within {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 3px rgba(0, 175, 198, 0.16);
+  }
+
+  .num-affix {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--slate);
+  }
+
+  .num-input {
+    width: 72px;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--navy);
+    text-align: right;
+  }
+
+  .num-input::-webkit-outer-spin-button,
+  .num-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type="range"] {
+    -webkit-appearance: none;
+    appearance: none;
+    align-self: stretch;
+    height: 7px;
+    border-radius: 999px;
+    background: #D7E9F0;
+    outline: none;
+    cursor: pointer;
+  }
+
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--navy);
+    border: 3px solid var(--teal-bright);
+    box-shadow: 0 2px 8px rgba(7, 36, 58, 0.25);
+    cursor: pointer;
+  }
+
+  input[type="range"]::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--navy);
+    border: 3px solid var(--teal-bright);
+    box-shadow: 0 2px 8px rgba(7, 36, 58, 0.25);
+    cursor: pointer;
+  }
+
+  .range-bounds {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--slate);
+  }
+
+  /* Outputs Panel */
+  .hero-loss-card {
+    background: linear-gradient(135deg, #07243A 0, #0D3554 99%);
+    color: var(--white);
+    border-radius: 18px;
+    padding: 22px 22px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-loss-card::after {
+    content: "";
+    position: absolute;
+    right: -36px;
+    top: -36px;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(4, 217, 235, 0.24) 0, rgba(4, 217, 235, 0) 70%);
+    pointer-events: none;
+  }
+
+  .loss-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+  .loss-top > div:first-child {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .loss-kicker {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--teal-bright);
+  }
+
+  .loss-amount {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1.04;
+    letter-spacing: -1.2px;
+    margin-top: 6px;
+    color: var(--white);
+  }
+
+  .loss-sub {
+    margin-top: 6px;
+    font-size: 13px;
+    color: #BFD7E6;
+    font-weight: 500;
+  }
+
+  .annual-chip {
+    flex: 0 0 auto;
+    background: rgba(255, 122, 26, 0.16);
+    border: 1.5px solid rgba(255, 122, 26, 0.55);
+    border-radius: 14px;
+    padding: 10px 14px;
+    text-align: right;
+    min-width: 164px;
+  }
+
+  .annual-chip .lbl {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #FFB27A;
+  }
+
+  .annual-chip .val {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--white);
+    margin-top: 2px;
+  }
+
+  /* Visual bar comparison */
+  .bar-compare {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .bar-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .bar-label {
+    width: 142px;
+    flex: 0 0 142px;
+    color: #D7E8F3;
+  }
+
+  .bar-track {
+    flex: 1 1 auto;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .bar-fill-loss {
+    height: 10px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #FF7A1A 0, #FFA35C 99%);
+    width: 96%;
+    transition: width 0.2s ease;
+  }
+
+  .bar-fill-cost {
+    height: 10px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #04D9EB 0, #38D9A9 99%);
+    min-width: 8px;
+    transition: width 0.2s ease;
+  }
+
+  .bar-val {
+    width: 82px;
+    flex: 0 0 82px;
+    text-align: right;
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-weight: 800;
+    color: var(--white);
+  }
+
+  /* 3 KPI boxes */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+  }
+
+  .kpi-box {
+    background: var(--frost);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 14px 13px;
+  }
+
+  .kpi-box.upside {
+    background: var(--mint-soft);
+    border-color: #9EE8CF;
+  }
+
+  .kpi-box .k-lbl {
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+
+  .kpi-box.upside .k-lbl {
+    color: var(--mint-dark);
+  }
+
+  .kpi-box .k-val {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--navy);
+    margin-top: 5px;
+    line-height: 1.1;
+  }
+
+  .kpi-box.upside .k-val {
+    color: var(--mint-dark);
+  }
+
+  .kpi-box .k-sub {
+    margin-top: 4px;
+    font-size: 11.5px;
+    color: var(--slate);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  /* Verified proof badge */
+  .proof-card {
+    margin-top: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: linear-gradient(90deg, var(--teal-soft) 0, var(--mint-soft) 99%);
+    border: 1.5px solid var(--teal-border);
+    border-left: 6px solid var(--teal);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+
+  .proof-stat {
+    flex: 0 0 auto;
+    background: var(--navy);
+    color: var(--teal-bright);
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 900;
+    line-height: 1;
+    padding: 12px 14px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  .proof-stat small {
+    display: block;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-top: 4px;
+  }
+
+  .proof-copy .p-head {
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 14.5px;
+    font-weight: 800;
+    color: var(--navy);
+  }
+
+  .proof-copy .p-body {
+    font-size: 12.5px;
+    color: var(--ink);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+
+  /* PMax callout */
+  .pmax-note {
+    margin-top: 12px;
+    background: var(--orange-soft);
+    border: 1.5px solid var(--orange-border);
+    border-left: 6px solid var(--orange);
+    border-radius: 12px;
+    padding: 11px 14px;
+    font-size: 12.5px;
+    color: var(--navy);
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .pmax-note strong {
+    color: var(--orange-dark);
+    font-weight: 800;
+  }
+
+  /* CTA row */
+  .cta-row {
+    margin-top: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    flex: 1 1 auto;
+    background: linear-gradient(90deg, var(--teal) 0, var(--teal-dark) 99%);
+    color: var(--white);
+    text-decoration: none;
+    font-family: Outfit, Inter, Arial, sans-serif;
+    font-size: 14.5px;
+    font-weight: 800;
+    padding: 12px 15px;
+    border-radius: 12px;
+    white-space: nowrap;
+    box-shadow: 0 8px 20px rgba(0, 175, 198, 0.28);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(0, 175, 198, 0.36);
+  }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    color: var(--navy);
+    border: 1.5px solid var(--border);
+    text-decoration: none;
+    font-family: Inter, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 12px 13px;
+    border-radius: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--teal);
+    background: var(--teal-soft);
+  }
+
+  /* Footer & Footnote */
+  .calc-footer {
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1.5px solid var(--border-soft);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 11.5px;
+    color: var(--slate);
+    line-height: 1.45;
+  }
+
+  .footnote {
+    max-width: 760px;
+    font-weight: 500;
+  }
+
+  .footer-brand {
+    font-weight: 800;
+    color: var(--navy);
+    white-space: nowrap;
+  }
+
+  .footer-brand span {
+    color: var(--teal);
+    margin: 0 5px;
+  }
+
+  @media (max-width: 900px) {
+    .calc-shell {
+      margin: 12px;
+      padding: 22px 18px 20px 26px;
+    }
+    .calc-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .kpi-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .hero-copy h1 {
+      font-size: 27px;
+    }
+    .loss-top {
+      flex-wrap: wrap;
+    }
+    .loss-amount {
+      font-size: 38px;
+    }
+  }
+
+#lsa-roi-calculator { padding: 12px 0 36px; max-width: 1120px; margin: 0 auto; }
+#lsa-roi-calculator .hero-copy { margin-bottom: 20px; }
+#lsa-roi-calculator .hero-copy h1 { font-size: clamp(28px, 3.6vw, 40px); }
+.tool-faq { max-width: 1120px; margin: 32px auto 0; padding: 28px; background: #ffffff; border: 1px solid #d9e6ef; border-radius: 16px; }
+.tool-faq h2 { font-family: Outfit, Inter, sans-serif; color: #07243A; margin: 0 0 18px; font-size: 24px; }
+.tool-faq details { border-top: 1px solid #e6f0f6; padding: 14px 0; }
+.tool-faq summary { font-weight: 700; color: #07243A; cursor: pointer; }
+.tool-faq p { margin: 10px 0 0; color: #365063; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/#everything">Features</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a class="button" data-cta="header-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free tools</a></li><li aria-current="page">LSA ROI calculator</li></ol></nav>
+    <div class="calc-shell" id="lsa-roi-calculator">
+
+  
+
+  <section class="hero-copy">
+    <h1>How Much Revenue Are <span class="accent">Missed LSA Calls</span> Costing You?</h1>
+    <p>Model your monthly missed-call revenue leakage and compare it against $200 per month per client for 24/7 AI answering, before Google's LSA-to-Performance Max rollout charges you for unanswered calls.</p>
+  </section>
+
+  <div class="presets-bar" role="group" aria-label="Industry presets">
+    <span class="presets-label">Quick Presets:</span>
+    <button type="button" class="preset-btn" data-preset="home">Home Service (1 Loc)</button>
+    <button type="button" class="preset-btn" data-preset="legal">Law Firm (1 Loc)</button>
+    <button type="button" class="preset-btn active" data-preset="agency3">Agency Portfolio (3 Locs)</button>
+    <button type="button" class="preset-btn" data-preset="agency10">Multi-Location (10 Locs)</button>
+  </div>
+
+  <div class="calc-grid">
+    <!-- Left: Inputs -->
+    <section class="panel" aria-label="Calculator inputs">
+      <div class="panel-title-row">
+        <h2 class="panel-title">Your LSA Call &amp; Deal Inputs</h2>
+      </div>
+
+      <div class="control-group">
+        <div class="control-top">
+          <div>
+            <label class="control-label" for="calls-num">Monthly LSA Calls (per location)</label>
+            <div class="control-hint">Inbound Google LSA phone leads per location</div>
+          </div>
+          <div class="num-wrap">
+            <input id="calls-num" class="num-input" type="number" min="10" max="500" step="5" value="120">
+          </div>
+        </div>
+        <input id="calls-range" type="range" min="10" max="500" step="5" value="120" aria-label="Monthly LSA Calls per location">
+        <div class="range-bounds"><span>10 calls</span><span>500 calls</span></div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-top">
+          <div>
+            <label class="control-label" for="missed-num">% Calls Missed / Unanswered</label>
+            <div class="control-hint">After-hours, voicemail, busy lines, or slow pickup</div>
+          </div>
+          <div class="num-wrap">
+            <input id="missed-num" class="num-input" type="number" min="5" max="60" step="1" value="25">
+            <span class="num-affix">%</span>
+          </div>
+        </div>
+        <input id="missed-range" type="range" min="5" max="60" step="1" value="25" aria-label="Percent Calls Missed or Unanswered">
+        <div class="range-bounds"><span>5%</span><span>60%</span></div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-top">
+          <div>
+            <label class="control-label" for="value-num">Average Customer / Case Value</label>
+            <div class="control-hint">Average revenue per booked job or signed client</div>
+          </div>
+          <div class="num-wrap">
+            <span class="num-affix">$</span>
+            <input id="value-num" class="num-input" type="number" min="150" max="15000" step="50" value="1200">
+          </div>
+        </div>
+        <input id="value-range" type="range" min="150" max="10000" step="50" value="1200" aria-label="Average Customer or Case Value">
+        <div class="range-bounds"><span>$150</span><span>$10,000+</span></div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-top">
+          <div>
+            <label class="control-label" for="close-num">Lead-to-Customer Close Rate</label>
+            <div class="control-hint">Share of answered LSA calls that become paying clients</div>
+          </div>
+          <div class="num-wrap">
+            <input id="close-num" class="num-input" type="number" min="5" max="75" step="1" value="30">
+            <span class="num-affix">%</span>
+          </div>
+        </div>
+        <input id="close-range" type="range" min="5" max="75" step="1" value="30" aria-label="Lead-to-Customer Close Rate">
+        <div class="range-bounds"><span>5%</span><span>75%</span></div>
+      </div>
+
+      <div class="control-group">
+        <div class="control-top">
+          <div>
+            <label class="control-label" for="locs-num">Number of Locations</label>
+            <div class="control-hint">LSA Command flat pricing: $200 per month per client</div>
+          </div>
+          <div class="num-wrap">
+            <input id="locs-num" class="num-input" type="number" min="1" max="50" step="1" value="3">
+          </div>
+        </div>
+        <input id="locs-range" type="range" min="1" max="50" step="1" value="3" aria-label="Number of Locations">
+        <div class="range-bounds"><span>1 location</span><span>50 locations</span></div>
+      </div>
+    </section>
+
+    <!-- Right: Live Outputs -->
+    <section class="panel" aria-label="Estimated ROI outputs" aria-live="polite">
+      <div class="panel-title-row">
+        <h2 class="panel-title">Your Live ROI Breakdown</h2>
+        <span class="illustrative-tag">Illustrative estimate based on your inputs</span>
+      </div>
+
+      <div class="hero-loss-card">
+        <div class="loss-top">
+          <div>
+            <div class="loss-kicker">Estimated Monthly Revenue Lost to Missed Calls</div>
+            <div class="loss-amount" id="out-monthly-loss">$32,400</div>
+            <div class="loss-sub" id="out-missed-detail">90 missed calls/mo across 3 locations (27.0 lost jobs/cases)</div>
+          </div>
+          <div class="annual-chip">
+            <div class="lbl">Annualized Loss</div>
+            <div class="val" id="out-annual-loss">$388,800/yr</div>
+          </div>
+        </div>
+
+        <div class="bar-compare">
+          <div class="bar-row">
+            <span class="bar-label">Missed-Call Leakage</span>
+            <div class="bar-track"><div class="bar-fill-loss" id="bar-loss"></div></div>
+            <span class="bar-val" id="bar-loss-val">$32,400</span>
+          </div>
+          <div class="bar-row">
+            <span class="bar-label">LSA Command Cost</span>
+            <div class="bar-track"><div class="bar-fill-cost" id="bar-cost"></div></div>
+            <span class="bar-val" id="bar-cost-val">$600</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="k-lbl">Monthly Investment</div>
+          <div class="k-val" id="out-investment">$600/mo</div>
+          <div class="k-sub" id="out-investment-sub">$200/month x 3 locations</div>
+        </div>
+        <div class="kpi-box upside">
+          <div class="k-lbl">Est. Net Monthly Upside</div>
+          <div class="k-val" id="out-net-upside">+$31,055</div>
+          <div class="k-sub" id="out-upside-sub">Modeled with 97.7% AI answering*, net of cost</div>
+        </div>
+        <div class="kpi-box">
+          <div class="k-lbl">Break-Even Calls Needed</div>
+          <div class="k-val" id="out-breakeven">2 calls/mo</div>
+          <div class="k-sub" id="out-breakeven-sub">Only 0.5 closed deal(s) to cover cost</div>
+        </div>
+      </div>
+
+      <div class="proof-card">
+        <div class="proof-stat">
+          97.7%*
+          <small>In 30 Sec</small>
+        </div>
+        <div class="proof-copy">
+          <div class="p-head">24/7 AI answering, even when your team can't pick up</div>
+          <div class="p-body">97.7% of calls answered within 30 seconds when AI answers first*</div>
+        </div>
+      </div>
+
+      <div class="pmax-note">
+        <strong>Performance Max Watchout:</strong> As Google transitions LSA into Performance Max, unanswered calls can still trigger bid-based charges. Day 1 to 3 readiness starts with setting up prompts for surveys and high-value leads alongside 24/7 AI answering.
+      </div>
+
+      <div class="cta-row">
+        <a class="btn-primary" id="roi-audit-cta" data-cta="roi-calculator-audit" href="/audit/?source=roi-calculator&locs=3&missed=25">
+          Get Your Free LSA Audit &rarr;
+        </a>
+        <a class="btn-secondary" href="tel:9897124370">Call 989-712-4370</a>
+        <button type="button" class="btn-secondary" id="copy-summary-btn">Copy Summary</button>
+      </div>
+    </section>
+  </div>
+
+  <footer class="calc-footer">
+    <div class="footnote">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026. All revenue, upside, and break-even figures are modeled estimates based solely on your inputs and are not guarantees of performance.</div>
+    <div class="footer-brand">
+      The LSA Command team <span>|</span> lsacommand.com/audit/ <span>|</span> 989-712-4370
+    </div>
+  </footer>
+
+    </div>
+    <section class="tool-faq" aria-labelledby="roi-faq-heading">
+      <h2 id="roi-faq-heading">Frequently asked questions</h2>
+      <details open>
+        <summary>How does the Google LSA ROI calculator estimate missed-call cost?</summary>
+        <p>It multiplies monthly LSA calls per location by your missed-call rate, close rate, average customer value, and number of locations, then compares that modeled leakage against $200 per month per client for 24/7 AI answering.</p>
+      </details>
+      <details>
+        <summary>Why do unanswered LSA calls cost more under Performance Max?</summary>
+        <p>As Local Services Ads migrate into Google Ads Performance Max, unanswered phone calls can still draw charges based on bid value. Answering fast protects both ad spend and booked jobs. Also pair this with our <a href="/tools/pmax-readiness-scorecard/">PMax Readiness Scorecard</a> and <a href="/blog/google-local-services-ads-cost/">Google Local Services Ads cost guide</a>.</p>
+      </details>
+      <details>
+        <summary>What happens when I click Get Your Free LSA Audit?</summary>
+        <p>You go straight to the <a href="/audit/">free LSA audit page</a>, where you can check your client's live visibility, answering gaps, and competitor standing in about two minutes.</p>
+      </details>
+    </section>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Free tools"><a href="/tools/lsa-roi-calculator/">LSA ROI calculator</a><a href="/tools/pmax-readiness-scorecard/">PMax readiness scorecard</a><a href="/tools/lsa-missed-call-calculator/">Missed-call cost calculator</a><a href="/tools/lsa-agency-margin-calculator/">Agency LSA margin calculator</a><a href="/tools/lsa-budget-calculator/">LSA budget calculator</a><a href="/tools/lsa-account-health-grader/">LSA account health grader</a></nav>
+    <nav aria-label="Features"><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/lsa-service-area/">Service area targeting</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/tools/">Free tools</a><a href="/blog/">Blog</a><a href="/resources/">Resources</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>&copy; 2026 LSA Command. All rights reserved. Google and Google Local Service Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+  <script>
+
+(function () {
+  var PRICE_PER_LOC = 200;
+  var AI_ANSWER_RATE = 0.977;
+
+  var PRESETS = {
+    home:     { calls: 100, missed: 28, value: 850,  close: 35, locs: 1  },
+    legal:    { calls: 80,  missed: 25, value: 4500, close: 20, locs: 1  },
+    agency3:  { calls: 120, missed: 25, value: 1200, close: 30, locs: 3  },
+    agency10: { calls: 110, missed: 26, value: 1100, close: 30, locs: 10 }
+  };
+
+  var fields = [
+    { key: "calls",  num: document.getElementById("calls-num"),  range: document.getElementById("calls-range"),  min: 1,   max: 5000  },
+    { key: "missed", num: document.getElementById("missed-num"), range: document.getElementById("missed-range"), min: 1,   max: 95    },
+    { key: "value",  num: document.getElementById("value-num"),  range: document.getElementById("value-range"),  min: 50,  max: 50000 },
+    { key: "close",  num: document.getElementById("close-num"),  range: document.getElementById("close-range"),  min: 1,   max: 95    },
+    { key: "locs",   num: document.getElementById("locs-num"),   range: document.getElementById("locs-range"),   min: 1,   max: 250   }
+  ];
+
+  var outMonthlyLoss    = document.getElementById("out-monthly-loss");
+  var outAnnualLoss     = document.getElementById("out-annual-loss");
+  var outMissedDetail   = document.getElementById("out-missed-detail");
+  var outInvestment     = document.getElementById("out-investment");
+  var outInvestmentSub  = document.getElementById("out-investment-sub");
+  var outNetUpside      = document.getElementById("out-net-upside");
+  var outUpsideSub      = document.getElementById("out-upside-sub");
+  var outBreakeven      = document.getElementById("out-breakeven");
+  var outBreakevenSub   = document.getElementById("out-breakeven-sub");
+  var barLoss           = document.getElementById("bar-loss");
+  var barCost           = document.getElementById("bar-cost");
+  var barLossVal        = document.getElementById("bar-loss-val");
+  var barCostVal        = document.getElementById("bar-cost-val");
+  var copyBtn           = document.getElementById("copy-summary-btn");
+  var presetBtns        = document.querySelectorAll(".preset-btn");
+
+  var latestSummary = "";
+
+  function fmtCurrency(n) {
+    var abs = Math.round(Math.abs(n));
+    return (n < 0 ? "-$" : "$") + abs.toLocaleString("en-US");
+  }
+
+  function clamp(val, min, max) {
+    if (isNaN(val)) return min;
+    return Math.min(Math.max(val, min), max);
+  }
+
+  function getValues() {
+    return {
+      calls:  clamp(parseFloat(fields[0].num.value), fields[0].min, fields[0].max),
+      missed: clamp(parseFloat(fields[1].num.value), fields[1].min, fields[1].max),
+      value:  clamp(parseFloat(fields[2].num.value), fields[2].min, fields[2].max),
+      close:  clamp(parseFloat(fields[3].num.value), fields[3].min, fields[3].max),
+      locs:   clamp(Math.round(parseFloat(fields[4].num.value)), fields[4].min, fields[4].max)
+    };
+  }
+
+  function render() {
+    var v = getValues();
+    var totalCalls = v.calls * v.locs;
+    var missedCalls = totalCalls * (v.missed / 100);
+    var lostDeals = missedCalls * (v.close / 100);
+    var monthlyLoss = lostDeals * v.value;
+    var annualLoss = monthlyLoss * 12;
+
+    var monthlyInvestment = v.locs * PRICE_PER_LOC;
+    var recoverableRev = monthlyLoss * AI_ANSWER_RATE;
+    var netMonthlyUpside = recoverableRev - monthlyInvestment;
+
+    var revPerAnsweredCall = (v.close / 100) * v.value;
+    var breakEvenCalls = revPerAnsweredCall > 0 ? Math.max(1, Math.ceil(monthlyInvestment / revPerAnsweredCall)) : 1;
+    var breakEvenDeals = v.value > 0 ? (monthlyInvestment / v.value) : 0;
+
+    outMonthlyLoss.textContent = fmtCurrency(monthlyLoss);
+    outAnnualLoss.textContent = fmtCurrency(annualLoss) + "/yr";
+    outMissedDetail.textContent =
+      Math.round(missedCalls).toLocaleString("en-US") + " missed calls/mo across " +
+      v.locs + (v.locs === 1 ? " location" : " locations") + " (" +
+      lostDeals.toFixed(1) + " lost jobs/cases)";
+
+    outInvestment.textContent = fmtCurrency(monthlyInvestment) + "/mo";
+    outInvestmentSub.textContent = "$200/month x " + v.locs + (v.locs === 1 ? " location" : " locations");
+
+    outNetUpside.textContent = (netMonthlyUpside >= 0 ? "+" : "") + fmtCurrency(netMonthlyUpside);
+    outUpsideSub.textContent = "Modeled with 97.7% AI answering*, net of " + fmtCurrency(monthlyInvestment);
+
+    outBreakeven.textContent = breakEvenCalls.toLocaleString("en-US") + (breakEvenCalls === 1 ? " call/mo" : " calls/mo");
+    outBreakevenSub.textContent = "Only " + breakEvenDeals.toFixed(1) + " closed deal(s) to cover cost";
+
+    var maxBar = Math.max(monthlyLoss, monthlyInvestment, 1);
+    var lossPct = Math.max(6, Math.min(98, (monthlyLoss / maxBar) * 98));
+    var costPct = Math.max(3, Math.min(98, (monthlyInvestment / maxBar) * 98));
+    barLoss.style.width = lossPct.toFixed(1) + "%";
+    barCost.style.width = costPct.toFixed(1) + "%";
+    barLossVal.textContent = fmtCurrency(monthlyLoss);
+    barCostVal.textContent = fmtCurrency(monthlyInvestment);
+
+    latestSummary = [
+      "LSA Command Missed-Call & PMax ROI Estimate (Illustrative estimate based on your inputs)",
+      "Inputs: " + v.calls + " calls/loc/mo | " + v.missed + "% missed | $" + v.value.toLocaleString("en-US") + " avg value | " + v.close + "% close rate | " + v.locs + " location(s)",
+      "Estimated Monthly Revenue Lost: " + fmtCurrency(monthlyLoss) + " (" + fmtCurrency(annualLoss) + "/yr)",
+      "Monthly LSA Command Investment: " + fmtCurrency(monthlyInvestment) + "/mo ($200 per month per client)",
+      "Estimated Net Monthly Upside (at 97.7% AI answer rate*): " + (netMonthlyUpside >= 0 ? "+" : "") + fmtCurrency(netMonthlyUpside) + "/mo",
+      "Break-Even Calls Needed: " + breakEvenCalls + " answered call(s)/mo",
+      "*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.",
+      "Get Your Free LSA Audit: https://lsacommand.com/audit/ | 989-712-4370 | The LSA Command team"
+    ].join("\n");
+
+    postHeight();
+  }
+
+  function postHeight() {
+    if (window.parent && window.parent !== window) {
+      var h = document.documentElement.scrollHeight;
+      window.parent.postMessage({ type: "lsa-roi-calc-height", height: h }, "*");
+    }
+  }
+
+  fields.forEach(function (f) {
+    f.range.addEventListener("input", function () {
+      f.num.value = f.range.value;
+      clearActivePresets();
+      render();
+    });
+    f.num.addEventListener("input", function () {
+      var val = parseFloat(f.num.value);
+      if (!isNaN(val)) {
+        f.range.value = clamp(val, parseFloat(f.range.min), parseFloat(f.range.max));
+      }
+      clearActivePresets();
+      render();
+    });
+  });
+
+  function clearActivePresets() {
+    presetBtns.forEach(function (b) { b.classList.remove("active"); });
+  }
+
+  presetBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var p = PRESETS[btn.getAttribute("data-preset")];
+      if (!p) return;
+      clearActivePresets();
+      btn.classList.add("active");
+      fields.forEach(function (f) {
+        f.num.value = p[f.key];
+        f.range.value = clamp(p[f.key], parseFloat(f.range.min), parseFloat(f.range.max));
+      });
+      render();
+    });
+  });
+
+  copyBtn.addEventListener("click", function () {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(latestSummary).then(function () {
+        copyBtn.textContent = "Copied!";
+        setTimeout(function () { copyBtn.textContent = "Copy Summary"; }, 1800);
+      });
+    } else {
+      copyBtn.textContent = "Ready to Share";
+      setTimeout(function () { copyBtn.textContent = "Copy Summary"; }, 1800);
+    }
+  });
+
+  window.addEventListener("resize", postHeight);
+  render();
+})();
+
+  <\/script>
+</body>
+</html>
