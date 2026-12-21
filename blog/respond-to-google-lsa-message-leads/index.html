@@ -1,1 +1,414 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/respond-to-google-lsa-message-leads/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Respond to Google LSA Message Leads</title>
+  <meta name="description" content="How to respond to Google LSA message leads fast in 2026: response-time math, reply templates, why SMS drops happen, and PMax message settings.">
+  <link rel="canonical" href="https://lsacommand.com/blog/respond-to-google-lsa-message-leads/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/respond-to-google-lsa-message-leads/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/respond-to-google-lsa-message-leads/#main",
+      "url": "https://lsacommand.com/blog/respond-to-google-lsa-message-leads/",
+      "name": "How to Respond to Google LSA Message Leads (2026 Guide)",
+      "headline": "How to Respond to Google LSA Message Leads (2026 Guide)",
+      "description": "How to respond to Google LSA message leads fast in 2026: 90-day badge math, copy-paste scripts, why 10 to 15% of SMS replies fail, and PMax settings.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-06-29T11:30:00-04:00",
+      "dateModified": "2026-12-20T16:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-respond-to-google-lsa-message-leads.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/respond-to-google-lsa-message-leads/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/respond-to-google-lsa-message-leads/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How fast should you reply to an LSA message lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reply within two to five minutes, not hours. Because Google lets shoppers broadcast one message lead to up to four local businesses at once, the first clear reply usually books the job. Fast daytime replies also earn Google's \"typically replies in minutes\" label after two or more message leads in 90 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did my customer never receive my LSA message reply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Replies texted from a phone route back to Google through an anonymized SMS proxy bridge. Your phone shows Delivered, yet in accounts LSA Command audits, 10 to 15% of SMS replies fail to land inside Google's thread. Check threads inside Google Ads or use software that verifies delivery via the LSA API."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Google calculate LSA message response time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google averages message response time over a rolling 90-day window during listed business hours, defaulting to 7:00 AM to 9:00 PM when hours are unset. Recent leads carry heavier weight than older ones, and response-time labels appear once an account logs two or more message leads inside that 90-day window."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do Google LSA message leads have a 20-second grace period before billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google's October 1, 2026 20-second threshold applies only to missed phone calls during business hours. Valid message leads bill immediately when a qualifying customer inquiry arrives, whether or not anyone replies. Letting paid messages sit overnight or drop over an SMS relay wastes ad spend right away."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are Local Services Ads message leads worth turning on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when your agency guarantees replies within minutes and confirms delivery inside Google's thread. Google states message leads typically cost less than phone calls, capturing homeowners messaging from work. Keep message leads turned off only when nobody monitors inquiries fast enough to beat competing shops."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do you reply to LSA message leads now that the mobile app is retired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google permanently shut down the standalone Local Services Ads mobile app on January 6, 2025. Teams now reply inside the desktop or mobile browser dashboard, inside Google Ads Lead Manager after Performance Max migration (set to email, text, or both), or via white-label software with a one-tap phone takeover link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you call a homeowner who sent an LSA message lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Message leads let you call back using Google's forwarding number and unique lead extension, or the customer's direct phone number if shared in the chat. Calling fast closes urgent jobs quickly, but still post a brief reply inside the LSA thread so Google logs a fast message response time."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does Google keep LSA message history after migrating to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Local Services Ads accounts migrated into Google Ads Performance Max, Google retains call recordings and sensitive conversation history inside Lead Manager for only up to 30 days under its data privacy policies. Agencies should archive message threads and lead notes externally so client proof survives past day 30."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Respond to Google LSA Message Leads (2026 Guide)",
+          "item": "https://lsacommand.com/blog/respond-to-google-lsa-message-leads/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <meta property="og:title" content="How to Respond to Google LSA Message Leads">
+  <meta property="og:description" content="How to respond to Google LSA message leads fast in 2026: response-time math, reply templates, why SMS drops happen, and PMax message settings.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-respond-to-google-lsa-message-leads.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-respond-to-google-lsa-message-leads.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Make sure your LSA replies arrive. Speed, wording and the replies in minutes badge. Button: Read the guide.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Respond to Google LSA Message Leads">
+  <meta name="twitter:description" content="How to respond to Google LSA message leads fast in 2026: response-time math, reply templates, why SMS drops happen, and PMax message settings.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-respond-to-google-lsa-message-leads.png">
+  <meta name="twitter:image:alt" content="Share image: Make sure your LSA replies arrive. Speed, wording and the replies in minutes badge. Button: Read the guide.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">How to Respond to Google LSA Message Leads (2026 Guide)</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Contractor guides</p>
+        <h1>How to Respond to Google LSA Message Leads (2026 Guide)</h1>
+        <p class="lede">Respond to Google LSA message leads within two to five minutes, confirm the exact job requested, ask one qualifying question, and offer a clear next step. Because Google lets homeowners broadcast one message to up to four businesses at once and 10 to 15% of SMS replies silently fail, agencies must verify delivery via API.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-06-29">June 29, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-20">December 20, 2026</time></p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#how-fast-should-agencies-reply-to-google-lsa-message-leads">How Fast Should Agencies Reply to Google LSA Message Leads?</a></li><li><a href="#what-should-your-first-reply-to-an-lsa-message-lead-say">What Should Your First Reply to an LSA Message Lead Say?</a></li><li><a href="#why-do-10-to-15-of-lsa-message-replies-never-reach-the-customer">Why Do 10 to 15% of LSA Message Replies Never Reach the Customer?</a></li><li><a href="#what-does-a-silent-sms-drop-actually-cost-an-agency-client">What Does a Silent SMS Drop Actually Cost an Agency Client?</a></li><li><a href="#how-do-lsa-message-leads-work-after-migrating-to-performance-max">How Do LSA Message Leads Work After Migrating to Performance Max?</a></li><li><a href="#should-agencies-turn-google-lsa-message-leads-on-or-off-for-clients">Should Agencies Turn Google LSA Message Leads On or Off for Clients?</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Google bills valid message leads immediately with zero 20-second grace period, and consumers can broadcast one inquiry to up to four providers at once.</li><li>Google averages message reply speed over a rolling 90-day window during business hours (defaulting to 7:00 AM to 9:00 PM if unset), unlocking the "typically replies in minutes" label after two or more message leads.</li><li>In accounts LSA Command audits, 10 to 15% of SMS message replies never land in the Google LSA thread even when the sender's phone shows Delivered.</li><li>Turning message leads on pays off only when replies land in minutes with verified delivery; slow replies waste lower-cost leads and drag down ad rank.</li></ul></aside>
+<h2 id="how-fast-should-agencies-reply-to-google-lsa-message-leads">How Fast Should Agencies Reply to Google LSA Message Leads?</h2>
+<p>Contractor forums are blunt about message leads: <em>"The message leads are sent to 4 companies at the same time. I shut that down because it was not converting at all,"</em> and <em>"A message at 9pm turns into a callback at 8am and by then they've got someone else coming."</em></p>
+<p>Three 2026 Google mechanics drive that pain:</p>
+<ol>
+<li><strong>Message Fanout creates a four-shop race.</strong> Consumers can send one inquiry to up to four local businesses at once (tagged as a multi-business inquiry), and Google shifted from flat discounts to dynamic value-based pricing tied to booking probability and sharing (Google does not publish the exact pricing formula). Whoever replies clearly first wins.</li>
+<li><strong>Zero 20-second grace period.</strong> Unlike missed calls under <a href="https://support.google.com/localservices/answer/7195435">how Local Services Ads leads work</a>, valid message leads bill immediately when a qualifying inquiry arrives, even without a reply.</li>
+<li><strong>Rolling 90-day response-time math.</strong> Per <a href="https://support.google.com/localservices/answer/6224859">manage Local Services Ads leads and jobs</a> and <a href="https://support.google.com/localservices/answer/7527305">how Local Services Ads ad ranking works</a>, Google averages message reply speed over a rolling <strong>90-day window</strong> during business hours (defaulting to <strong>7:00 AM to 9:00 PM</strong> if unset), weighted toward recent leads. After <strong>two or more message leads</strong> in 90 days, Google displays labels such as "typically replies in minutes."</li>
+</ol>
+<p>Even when shoppers ghost after a one-minute reply, fast answers protect responsiveness (see <a href="/blog/how-to-rank-higher-google-local-services-ads/">how to rank higher in Google Local Services Ads</a> and <a href="/blog/google-lsa-phone-response-score/">what Google measures instead of a phone response score</a>). Because Google's <a href="https://support.google.com/google-ads/answer/17326561">Local Services Ads leads and profile quality in Google Ads</a> guide notes message leads typically cost less than calls (though not always), fixing speed usually beats shutting messaging off.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Get Your Free LSA Audit</a></aside>
+<div class="callout" style="margin:20px 0;padding:18px 20px;background:#f0faff;border-left:4px solid #00AFC6;border-radius:10px;"><p style="margin:0 0 8px;"><strong>Want to see what slow responses cost your clients?</strong> Model monthly missed-lead revenue in our <a href="/tools/lsa-roi-calculator/">Google LSA ROI Calculator</a>, and verify your PMax messaging setup with the <a href="/tools/pmax-readiness-scorecard/">PMax Readiness Scorecard</a>.</p></div>
+<!-- LSA-BOOK-CTA top END -->
+<h2 id="what-should-your-first-reply-to-an-lsa-message-lead-say">What Should Your First Reply to an LSA Message Lead Say?</h2>
+<p>Contractors routinely get vague one-liners like <em>"need estimate"</em> with a first name only. Long essays or robotic greetings lose real homeowners, while chasing empty inquiries wastes desk time. Hit four beats in under 45 words: confirm the job, ask one qualifying question (ZIP or symptom), offer one clear next step, and include a direct phone number.</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Trade</th>
+<th style="text-align: left;">Copy-Paste First Reply Template (Under 45 Words)</th>
+<th style="text-align: left;">Why It Works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Plumbing</strong></td>
+<td style="text-align: left;">"Hi [Name], we can help with your [water heater / leak] today. What is your address or ZIP, and is water actively leaking? We have a slot at [Time], or call [Direct Phone]."</td>
+<td style="text-align: left;">Confirms urgency, verifies ZIP</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>HVAC</strong></td>
+<td style="text-align: left;">"Hi [Name], sorry your [AC / furnace] is acting up. What is your ZIP and is it running at all? We can dispatch [Today / Tomorrow] or talk now at [Direct Phone]."</td>
+<td style="text-align: left;">Filters DIY inquiries fast</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Roofing</strong></td>
+<td style="text-align: left;">"Hi [Name], happy to inspect your roof for a clear estimate. What is the address, and is there an active leak or storm damage? Reply here or call [Direct Phone]."</td>
+<td style="text-align: left;">Screens "need estimate" leads</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Law Firm</strong></td>
+<td style="text-align: left;">"Hi [Name], thanks for reaching out about your [case type] matter. What city are you in, and when did this happen? Share a good time for intake or dial [Direct Phone]."</td>
+<td style="text-align: left;">Confirms jurisdiction and fit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="why-do-10-to-15-of-lsa-message-replies-never-reach-the-customer">Why Do 10 to 15% of LSA Message Replies Never Reach the Customer?</h2>
+<p>Even fast teams lose message leads silently. Since Google retired the standalone Local Services Ads mobile app on January 6, 2025, teams reply through the browser inbox, email, or an SMS proxy bridge.</p>
+<p>When a client texts back, that reply routes through Google's anonymized SMS proxy and shows "Delivered" on the phone. Yet in accounts LSA Command audits, <strong>10 to 15% of SMS replies never land inside the Google LSA thread</strong>. Four causes drive drops:</p>
+<ol>
+<li><strong>Carrier SMS-to-proxy drops:</strong> Carrier handoffs drop proxy texts while showing Delivered.</li>
+<li><strong>Email alias mismatches or out-of-office loops:</strong> Secondary mailboxes break thread matching.</li>
+<li><strong>Multi-admin collisions:</strong> Client staff and agency tools replying separately overwrite threads.</li>
+<li><strong>Closed inactive relays:</strong> Late replies bounce after Google closes an inactive proxy thread.</li>
+</ol>
+<p>Nobody catches dropped texts without opening each lead inside Google. That is why <a href="/lsa-message-leads/">LSA Command message lead response</a> replies instantly 24/7, verifies the actual LSA thread via API, pushes dropped replies through the API, and shows the exact count of recovered messages. Clients can jump in from a one-tap takeover link in their white-label text or email notification (see <a href="/blog/lsa-lead-notifications/">Google LSA lead notifications by text</a>).</p>
+<h2 id="what-does-a-silent-sms-drop-actually-cost-an-agency-client">What Does a Silent SMS Drop Actually Cost an Agency Client?</h2>
+<p>Show clients real math built strictly from verified 2026 numbers:</p>
+<ul>
+<li><strong>SearchLight Digital's</strong> <a href="https://searchlightdigital.io/google-local-service-ads-cost-per-lead-by-trade-2026/">2026 home service LSA cost per lead benchmark</a> ($6.72M spend, 888 contractors, 126,650 leads) reports <strong>$51 average HVAC CPL</strong>, <strong>$57 plumbing</strong>, <strong>$39 electrical</strong>, and <strong>$53 blended home services</strong> (~43% to 44.5% book rate, <strong>$121 average cost per booked job</strong>). Google notes message leads typically cost less than phone leads, though not always.</li>
+<li><strong>LSA Command audit findings:</strong> <strong>10 to 15% of SMS replies silently drop</strong>, and <strong>10 to 15% of paid leads show no owner response</strong>.</li>
+</ul>
+<p><strong>Worked example (40 message leads in a 90-day window):</strong></p>
+<p>At a 10 to 15% silent SMS drop rate, <strong>4 to 6 paid message leads never receive a reply</strong> in that 90-day window even though the contractor thinks they texted back. Google billed every lead immediately (zero 20-second buffer), and those unrecorded replies drag the 90-day badge from minutes to hours. <em>(Illustrative math built from audited drop rates and published 2026 benchmarks; actual CPL and close rates vary.)</em></p>
+<p>For live-account recovery proof, see the published <a href="/case-studies/pool-contractor-c/">Pool Contractor C case study</a> (one of three anonymized pool accounts using 97.7% calls answered within 30 seconds when AI answers first*, instant API-verified messaging, and 1-to-5 Google ratings):</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Month</th>
+<th style="text-align: left;">Monthly LSA Leads</th>
+<th style="text-align: left;">Answered Within 30s</th>
+<th style="text-align: left;">Lead Quality (Out of 5)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Nov 2025</strong></td>
+<td style="text-align: left;">15</td>
+<td style="text-align: left;">20.00%</td>
+<td style="text-align: left;">2.60</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Dec 2025</strong></td>
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">27.27%</td>
+<td style="text-align: left;">2.45</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Jan 2026</strong></td>
+<td style="text-align: left;">28</td>
+<td style="text-align: left;">67.86%</td>
+<td style="text-align: left;">3.36</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Feb 2026</strong></td>
+<td style="text-align: left;">36</td>
+<td style="text-align: left;">88.89%</td>
+<td style="text-align: left;">3.11</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Mar 2026</strong></td>
+<td style="text-align: left;">49</td>
+<td style="text-align: left;">97.96%</td>
+<td style="text-align: left;">3.69</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Apr 2026 (Through Apr 23)</strong></td>
+<td style="text-align: left;">48</td>
+<td style="text-align: left;">100.00%</td>
+<td style="text-align: left;">4.19</td>
+</tr>
+</tbody>
+</table></div>
+<p>Across all three pool contractor accounts combined (December 2025 to April 23, 2026), calls answered within 30 seconds rose from <strong>28% to 100%</strong>, monthly leads grew from <strong>38 to 147</strong> (<strong>3.9x</strong> from December; <strong>2.8x</strong> from November for seasonality), and lead quality climbed from <strong>2.43 to 3.87 out of 5 (+59%)</strong> (<a href="/case-studies/">LSA Command case studies</a>; Pool Contractor B also ran a separate rapid lead-engagement tool).</p>
+<blockquote>
+<p>** (verify <code>/audit/</code> cutover before publish): Check your client's real message response time today.**
+Run a free <a href="/audit/">Missed Lead Audit or competitor audit</a> to see whether messaging is enabled, average response time, 30-second answer rate, or check competitors with name and email only.</p>
+</blockquote>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account: 24/7 AI answering, with notes and notifications on every lead.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Get Your Free LSA Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="how-do-lsa-message-leads-work-after-migrating-to-performance-max">How Do LSA Message Leads Work After Migrating to Performance Max?</h2>
+<p>Under <a href="https://support.google.com/google-ads/answer/17213585">Local Services Ads transition to Performance Max</a>, migrated accounts bring three operational rules:</p>
+<ol>
+<li><strong>Flexible delivery toggles:</strong> Route messages to email, text, or both inside Google Ads settings, and trim MCC defaults so every agency user does not get flooded.</li>
+<li><strong>30-day Lead Manager deletion:</strong> Per <a href="https://support.google.com/google-ads/answer/17325352">call recording retention after Local Services migration</a>, Google retains sensitive conversation history and call recordings in Lead Manager for only <strong>up to 30 days</strong>. Archive threads externally.</li>
+<li><strong>Automated credits and 1-to-5 surveys:</strong> Manual credit requests are gone. Per <a href="https://support.google.com/localservices/answer/15100654">automated Local Services Ads lead credits</a>, submit Google's 1-to-5 survey within 30 days on spam or wrong-fit messages to train models and potentially earn bonus credits up to your cap (Google decides every credit; "job type not serviced" and "geo not serviced" credits are gone).</li>
+</ol>
+<p>See rollout steps in <a href="/blog/lsa-multiple-clients-performance-max-agencies/">managing LSA for multiple clients after Performance Max</a> and <a href="/blog/lsa-missed-call-charges/">Google LSA missed-call charges</a>.</p>
+<h2 id="should-agencies-turn-google-lsa-message-leads-on-or-off-for-clients">Should Agencies Turn Google LSA Message Leads On or Off for Clients?</h2>
+<p>Use this decision matrix on every client account instead of guessing:</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Client Setup</th>
+<th style="text-align: left;">Recommendation</th>
+<th style="text-align: left;">Expected Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Instant 24/7 AI messaging + API delivery check</strong></td>
+<td style="text-align: left;"><strong>Turn ON</strong></td>
+<td style="text-align: left;">Wins 4-shop fanout speed races, protects "typically replies in minutes" badge, captures lower-CPL daytime and 9:00 PM leads</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Dedicated CSR watching browser inbox live</strong></td>
+<td style="text-align: left;"><strong>Turn ON (desk hours)</strong></td>
+<td style="text-align: left;">Works if replies land under 5 minutes and staff check threads; watch after-hours lag</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Owner texting between jobs / no coverage</strong></td>
+<td style="text-align: left;"><strong>Keep OFF until covered</strong></td>
+<td style="text-align: left;">Prevents paying for unreturned messages, 10 to 15% dropped SMS replies, and 90-day rank drag</td>
+</tr>
+</tbody>
+</table></div>
+<p>LSA Command pairs instant 24/7 AI messaging and API verification with <a href="/lsa-ai-call-answering/">Google LSA AI call answering</a> (97.7% of calls answered within 30 seconds when AI answers first*), white-label text and email notifications, <strong>High-value leads identified</strong>, a <strong>weekly lead summary</strong>, lead notes in Google LSA and Performance Max, and native <strong>GoHighLevel</strong> integration. Built for marketing agencies only at <strong>$200 per month per client</strong> (voice AI included, no setup fee, 14-day money-back promise).</p>
+<blockquote>
+<p>** (verify <code>/audit/</code> cutover before publish): Stop losing paid LSA message leads to silent SMS drops.**
+Run a free <a href="/audit/">Missed Lead Audit or competitor audit</a>, explore <a href="/agencies/">LSA Command for agencies</a> and <a href="/pricing/">agency pricing</a>, or call or text <strong>989-712-4370</strong>.</p>
+</blockquote>
+
+<h2 id="related-message-guides">Related guides for agency lead response</h2>
+<p>Message leads behave differently once an account migrates into Google Ads. Check our breakdown of <a href="/blog/performance-max-message-leads-missing-extension/">Performance Max message leads missing extensions</a>, review why <a href="/blog/google-lsa-message-leads-missing-phone-number/">Google LSA message leads sometimes arrive without a phone number</a>, and see where your inbox lives in our <a href="/blog/google-lsa-dashboard/">Google LSA dashboard guide</a>. For full automation, see how <a href="/lsa-message-leads/">LSA Command instant message lead response</a> replies immediately 24/7.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>How fast should you reply to an LSA message lead?</summary><p>Reply within two to five minutes, not hours. Because Google lets shoppers broadcast one message lead to up to four local businesses at once, the first clear reply usually books the job. Fast daytime replies also earn Google's "typically replies in minutes" label after two or more message leads in 90 days.</p></details><details><summary>Why did my customer never receive my LSA message reply?</summary><p>Replies texted from a phone route back to Google through an anonymized SMS proxy bridge. Your phone shows Delivered, yet in accounts LSA Command audits, 10 to 15% of SMS replies fail to land inside Google's thread. Check threads inside Google Ads or use software that verifies delivery via the LSA API.</p></details><details><summary>How does Google calculate LSA message response time?</summary><p>Google averages message response time over a rolling 90-day window during listed business hours, defaulting to 7:00 AM to 9:00 PM when hours are unset. Recent leads carry heavier weight than older ones, and response-time labels appear once an account logs two or more message leads inside that 90-day window.</p></details><details><summary>Do Google LSA message leads have a 20-second grace period before billing?</summary><p>No. Google's October 1, 2026 20-second threshold applies only to missed phone calls during business hours. Valid message leads bill immediately when a qualifying customer inquiry arrives, whether or not anyone replies. Letting paid messages sit overnight or drop over an SMS relay wastes ad spend right away.</p></details><details><summary>Are Local Services Ads message leads worth turning on?</summary><p>Yes, when your agency guarantees replies within minutes and confirms delivery inside Google's thread. Google states message leads typically cost less than phone calls, capturing homeowners messaging from work. Keep message leads turned off only when nobody monitors inquiries fast enough to beat competing shops.</p></details><details><summary>Where do you reply to LSA message leads now that the mobile app is retired?</summary><p>Google permanently shut down the standalone Local Services Ads mobile app on January 6, 2025. Teams now reply inside the desktop or mobile browser dashboard, inside Google Ads Lead Manager after Performance Max migration (set to email, text, or both), or via white-label software with a one-tap phone takeover link.</p></details><details><summary>Can you call a homeowner who sent an LSA message lead?</summary><p>Yes. Message leads let you call back using Google's forwarding number and unique lead extension, or the customer's direct phone number if shared in the chat. Calling fast closes urgent jobs quickly, but still post a brief reply inside the LSA thread so Google logs a fast message response time.</p></details><details><summary>How long does Google keep LSA message history after migrating to Performance Max?</summary><p>On Local Services Ads accounts migrated into Google Ads Performance Max, Google retains call recordings and sensitive conversation history inside Lead Manager for only up to 30 days under its data privacy policies. Agencies should archive message threads and lead notes externally so client proof survives past day 30.</p></details></div>
+<!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Get Your Free LSA Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 97.7% of their clients’ Google Local Services Ads calls answered within 30 seconds when AI answers first*, with lead notes and notifications on every lead.</p></aside><aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-message-leads/">Message lead response</a></li><li><a href="/lsa-ai-call-answering/">AI call answering</a></li><li><a href="/blog/lsa-lead-notifications/">How to get Google LSA lead notifications</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/performance-max-message-leads-missing-extension/">Performance Max Message Leads Missing the Extension? Why It Happens and How to Fix It</a></li><li><a href="/blog/hvac-local-services-ads-management/">HVAC Local Services Ads Management: 10 Mistakes Agencies Make (and the Fix)</a></li><li><a href="/blog/google-lsa-message-leads-missing-phone-number/">Why Google LSA Message Lead Notifications Miss the Customer's Phone Number</a></li><li><a href="/blog/google-local-services-ads-cost/">How Much Do Google Local Services Ads Cost?</a></li><li><a href="/blog/how-to-rank-higher-google-local-services-ads/">How to Rank Higher in Google Local Services Ads</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=respond-to-google-lsa-message-leads&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Get Your Free LSA Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>

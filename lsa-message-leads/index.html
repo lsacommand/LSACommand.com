@@ -1,1 +1,202 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/lsa-message-leads/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Never Miss a Google LSA Message Lead | LSA Command</title>
+  <meta name="description" content="AI messaging responds instantly to Google LSA message leads, then verifies each reply through the LSA API and re-sends any that never reached the customer.">
+  <link rel="canonical" href="https://lsacommand.com/lsa-message-leads/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/lsa-message-leads/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lsacommand.com/lsa-message-leads/#main",
+      "url": "https://lsacommand.com/lsa-message-leads/",
+      "name": "Answer 100% of Your Google LSA Message Leads",
+      "headline": "Answer 100% of Your Google LSA Message Leads",
+      "description": "AI messaging responds instantly to Google LSA message leads, then verifies each reply through the LSA API and re-sends any that never reached the customer.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "LSA Command message lead fallback for Google Local Services Ads",
+      "description": "AI messaging responds instantly to Google LSA message leads, then verifies each reply through the LSA API and re-sends any that never reached the customer.",
+      "thumbnailUrl": "https://lsacommand.com/images/og-lsa-command.png",
+      "uploadDate": "2026-10-30T11:30:00-04:00",
+      "duration": "PT12S",
+      "contentUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3FBaderAd23sqqiU6EqWQQkx6fA/hf_20261030_154332_c594f400-88e4-4ce4-bceb-2af28f855915.mp4",
+      "embedUrl": "https://lsacommand.com/lsa-message-leads/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/lsa-message-leads/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why would a reply to an LSA message lead not be delivered?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Replies travel back to Google over an SMS bridge. A share of them never reach the LSA thread even though your phone shows them as delivered. Without checking the thread through the LSA API, there’s no way to know."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to let the AI answer my messages?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You can answer messages yourself and LSA Command will still verify that every reply reached the customer, re-sending any that drop."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast does LSA Command reply to a new message lead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The AI responds instantly, around the clock."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Answer 100% of Your Google LSA Message Leads",
+          "item": "https://lsacommand.com/lsa-message-leads/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <meta property="og:title" content="Answer 100% of Your Google LSA Message Leads">
+  <meta property="og:description" content="AI responds instantly to Google LSA message leads, verifies each reply through the LSA API and re-sends any that never reached the customer.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/lsa-message-leads.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/lsa-message-leads.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Every LSA message, answered instantly. Replies verified, and re-sent if they never arrive. Button: See message replies.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Answer 100% of Your Google LSA Message Leads">
+  <meta name="twitter:description" content="AI responds instantly to Google LSA message leads, verifies each reply through the LSA API and re-sends any that never reached the customer.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/lsa-message-leads.png">
+  <meta name="twitter:image:alt" content="Share image: Every LSA message, answered instantly. Replies verified, and re-sent if they never arrive. Button: See message replies.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Answer 100% of Your Google LSA Message Leads</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Message lead response</p>
+        <h1>Answer 100% of Your Google LSA Message Leads</h1>
+        <p class="lede">Your phone says “delivered,” but in the accounts we audit, 10 to 15% of replies to LSA message leads never reach the customer. LSA Command checks every thread through the LSA API and re-sends anything that drops.</p>
+        
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#the-hidden-problem-with-lsa-message-leads">The hidden problem with LSA message leads</a></li><li><a href="#how-the-lsa-api-fallback-works">How the LSA API fallback works</a></li><li><a href="#protect-the-replies-in-minutes-badge">Protect the “replies in minutes” badge</a></li><li><a href="#what-the-client-sees">What the client sees for every message lead</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <figure class="video"><video src="https://d8j0ntlcm91z4.cloudfront.net/user_3FBaderAd23sqqiU6EqWQQkx6fA/hf_20261030_154332_c594f400-88e4-4ce4-bceb-2af28f855915.mp4" controls muted playsinline preload="metadata" poster="/images/og-lsa-command.png" aria-label="LSA Command message lead fallback for Google Local Services Ads"></video><figcaption>LSA Command message lead fallback for Google Local Services Ads</figcaption></figure>
+          <div class="approved-copy">
+<h2 id="the-hidden-problem-with-lsa-message-leads">The hidden problem with LSA message leads</h2>
+
+<p>When a homeowner messages you through Google Local Services Ads, your reply goes back to Google over SMS. Your phone, or any off-the-shelf AI agent, shows the reply as “delivered.”</p>
+<p>But in the accounts we audit, <strong>10 to 15% of those replies never land in the LSA lead thread</strong> and never reach the customer. This happens to replies from people and from generic AI bots alike. The only way to see it is to log into LSA and open each lead, so most businesses never find out.</p>
+<p>Every dropped reply is a paid lead that went cold. It also counts against your responsiveness, which is part of <a href="/blog/how-to-rank-higher-google-local-services-ads/">how LSA ranking works</a>.</p>
+<h2 id="how-the-lsa-api-fallback-works">How the LSA API fallback works</h2>
+
+<ol>
+<li><strong>Reply fast.</strong> LSA Command’s AI answers new message leads instantly, day or night. You can also reply yourself; you’re backed up either way.</li>
+<li><strong>Verify the thread.</strong> Because LSA Command is built on the LSA API, it checks the actual lead thread after every reply, not just the SMS delivery receipt.</li>
+<li><strong>Force it through.</strong> If a reply hasn’t landed within minutes, LSA Command pushes it into the thread through the API.</li>
+<li><strong>Count it.</strong> Every recovered message appears in your dashboard as an exact count, not an estimate.</li>
+</ol>
+<h2 id="protect-the-replies-in-minutes-badge">Protect the “replies in minutes” badge</h2>
+
+<p>Fast, consistent replies help earn Google’s <em>“typically replies in minutes”</em> label on your listing. Slow ones can show customers that you reply in hours instead. A 90% response rate and a 100% response rate look similar on paper, but the gap is real paid leads that never got a reply.</p>
+<h2 id="what-the-client-sees">What the client sees for every message lead</h2>
+<figure class="shot"><img src="/images/google-lsa-high-value-leads-identified.svg" width="1600" height="1307" loading="lazy" decoding="async" alt="Leads list under the agency's logo showing 6 High-value leads identified, including message leads marked AI responded instantly, each with a Google LSA rating and an AI performance score (sample data)"><figcaption>The leads list in a client dashboard. Sample data.</figcaption></figure>
+<p>Each message lead shows in the client dashboard with its reply status, lead notes, a Google LSA rating and an AI performance score. A text and an email notification go to the client, your agency, or both, and the best leads carry the "High-value leads identified" label. <a href="/lsa-notes-and-notifications/">See notes and notifications</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Why would a reply to an LSA message lead not be delivered?</summary><p>Replies travel back to Google over an SMS bridge. A share of them never reach the LSA thread even though your phone shows them as delivered. Without checking the thread through the LSA API, there’s no way to know.</p></details><details><summary>Do I have to let the AI answer my messages?</summary><p>No. You can answer messages yourself and LSA Command will still verify that every reply reached the customer, re-sending any that drop.</p></details><details><summary>How fast does LSA Command reply to a new message lead?</summary><p>The AI responds instantly, around the clock.</p></details></div>
+<section class="cta-box"><h2>Run a free Competitor Audit on one client.</h2><p>Rank and competitors on screen in about 2 minutes, plus an email copy. No passwords needed. Rather talk now? <a href="tel:+19897124370" data-cta="message-leads-call">Call 989-712-4370</a> or <a href="sms:+19897124370" data-cta="message-leads-call-text">text 989-712-4370</a>.</p><p><strong>LSA Command is sold only to marketing agencies</strong>, at $200 per month per client. Own a business? Ask your agency about it. <a href="/pricing/">See pricing</a>.</p><a class="button button-lg" href="https://lsacommand.com/audit/" data-cta="message-leads-cta-audit">Run a free Competitor Audit</a> <a class="button button-lg" href="https://lsacommand.com/book/" data-cta="message-leads-cta">Book a walkthrough</a></section><aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-notes-and-notifications/">Notes and notifications</a></li><li><a href="/lsa-ai-call-answering/">AI call answering</a></li><li><a href="/industries/hvac/">HVAC</a></li><li><a href="/industries/plumbers/">Plumbers</a></li></ul></aside>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>
