@@ -12,7 +12,7 @@ const site = 'https://lsacommand.com';
     await page.exposeFunction('record', name => events.push(name));
     await page.route('**/*', route => {
       const url = new URL(route.request().url());
-      if (url.origin === site &amp;&amp; ['/audit/', '/book/', '/booked/', '/lsa-tracking.js'].includes(url.pathname)) {
+      if (url.origin === site && ['/audit/', '/book/', '/booked/', '/lsa-tracking.js'].includes(url.pathname)) {
         return route.fulfill({path:path.join(root, url.pathname, url.pathname.endsWith('/') ? 'index.html' : '')});
       }
       if (url.origin === 'https://cal.com') return route.fulfill({contentType:'text/html',body:'<body>Mock calendar</body>'});

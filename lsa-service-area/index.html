@@ -1,1 +1,201 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/lsa-service-area/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google LSA Service Area Targeting by Zip Code | LSA Command</title>
+  <meta name="description" content="Choose the cities, counties and zip codes for a Google Local Services Ads account, push them to LSA, and track the LSA rank in every city served.">
+  <link rel="canonical" href="https://lsacommand.com/lsa-service-area/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/lsa-service-area/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lsacommand.com/lsa-service-area/#main",
+      "url": "https://lsacommand.com/lsa-service-area/",
+      "name": "Google LSA Service Area Targeting by City, County & Zip Code",
+      "headline": "Google LSA Service Area Targeting by City, County & Zip Code",
+      "description": "Choose the cities, counties and zip codes for a Google Local Services Ads account, push them to LSA, and track the LSA rank in every city served.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "name": "LSA Command service area targeting for Google Local Services Ads",
+      "description": "Choose the cities, counties and zip codes for a Google Local Services Ads account, push them to LSA, and track the LSA rank in every city served.",
+      "thumbnailUrl": "https://lsacommand.com/images/og-lsa-command.png",
+      "uploadDate": "2026-10-30T11:30:00-04:00",
+      "duration": "PT12S",
+      "contentUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3FBaderAd23sqqiU6EqWQQkx6fA/hf_20261030_154332_cb3e5992-b0cc-4938-b0b6-12eeccd3351e.mp4",
+      "embedUrl": "https://lsacommand.com/lsa-service-area/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/lsa-service-area/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I target specific zip codes in Google Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LSA lets you choose service areas by city, county, and zip code. LSA Command makes it fast to build that list and push it to your account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will a bigger service area get me more LSA leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can, but proximity is a ranking factor, so far-away areas usually rank lower and may bring poorer-fit jobs. The goal is the most profitable footprint, not the biggest one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know where I rank in each city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The LSA Command Rank Tracker shows your current LSA position on every city in your service area, tracked on your main keyword."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Google LSA Service Area Targeting by City, County & Zip Code",
+          "item": "https://lsacommand.com/lsa-service-area/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <meta property="og:title" content="Google LSA Service Area Targeting by Zip Code">
+  <meta property="og:description" content="Pick the cities, counties and zip codes for each Google LSA account, push them to LSA and track the client's rank in every city served.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/lsa-service-area.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/lsa-service-area.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Target LSA by zip code, track every city. Cities, counties and zips pushed straight to LSA. Button: See zip targeting.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google LSA Service Area Targeting by Zip Code">
+  <meta name="twitter:description" content="Pick the cities, counties and zip codes for each Google LSA account, push them to LSA and track the client's rank in every city served.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/lsa-service-area.png">
+  <meta name="twitter:image:alt" content="Share image: Target LSA by zip code, track every city. Cities, counties and zips pushed straight to LSA. Button: See zip targeting.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Google LSA Service Area Targeting by City, County &amp; Zip Code</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Service area targeting</p>
+        <h1>Google LSA Service Area Targeting by City, County & Zip Code</h1>
+        <p class="lede">Pick every profitable city, county, and zip code, push it to Google Local Services Ads in seconds, and see your current LSA rank pinned on every city you serve.</p>
+        
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#why-your-lsa-service-area-decides-your-lead-quality">Why your LSA service area decides your lead quality</a></li><li><a href="#build-the-exact-footprint-you-want">Build the exact footprint you want</a></li><li><a href="#your-real-lsa-rank-on-every-city-you-serve">Your real LSA rank on every city you serve</a></li><li><a href="#see-what-the-area-produces">See what the service area produces</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <figure class="video"><video src="https://d8j0ntlcm91z4.cloudfront.net/user_3FBaderAd23sqqiU6EqWQQkx6fA/hf_20261030_154332_cb3e5992-b0cc-4938-b0b6-12eeccd3351e.mp4" controls muted playsinline preload="metadata" poster="/images/og-lsa-command.png" aria-label="LSA Command service area targeting for Google Local Services Ads"></video><figcaption>LSA Command service area targeting for Google Local Services Ads</figcaption></figure>
+          <div class="approved-copy">
+<h2 id="why-your-lsa-service-area-decides-your-lead-quality">Why your LSA service area decides your lead quality</h2>
+
+<p>Google shows Local Services Ads to people searching inside the areas you choose, and closeness to the customer is one of the main ranking factors. If your area is too small, you miss profitable jobs. If it’s too loose, you pay for leads 50 minutes away.</p>
+<p>Setting it up by hand in the LSA dashboard is slow, especially for contractors who serve dozens of towns. Many accounts end up with duplicate areas, missing suburbs, or old zones nobody remembers adding.</p>
+<h2 id="build-the-exact-footprint-you-want">Build the exact footprint you want</h2>
+
+<ul>
+<li><strong>Find every profitable area.</strong> The service area tool lists every city, county, and zip code in your region so you can include the ones you want and exclude the ones you don’t.</li>
+<li><strong>Clean up duplicates.</strong> Overlapping and duplicate areas are found and removed in one click.</li>
+<li><strong>Push it to LSA instantly.</strong> No manual entry. Your finished service area uploads straight to your Google LSA account through the API.</li>
+<li><strong>See what each change produced.</strong> Every service-area change is logged and compared against lead volume, so you know whether an expansion actually paid off.</li>
+</ul>
+<h2 id="your-real-lsa-rank-on-every-city-you-serve">Your real LSA rank on every city you serve</h2>
+
+<p>The LSA Command Rank Tracker drops a numbered pin on each city in your service area, showing your current Local Services position there for your main keyword. Your home base is tracked weekly and your whole area monthly. Rank-over-time charts show whether faster response and more reviews are moving you up.</p>
+<h2 id="see-what-the-area-produces">See what the service area produces</h2>
+<figure class="shot"><img src="/images/google-lsa-software-client-dashboard.svg" width="1600" height="528" loading="lazy" decoding="async" alt="Google LSA software for agencies, client dashboard. Client dashboard under the agency's logo showing 46 real leads, 18 message leads, 97.7% of calls answered within 30 seconds when AI answers first, lead quality 4.6 out of 5 and 6 high-value leads identified (sample data)"><figcaption>The client dashboard. Sample data.</figcaption></figure>
+<p>A service area is only right if the leads from it are worth having. Each client dashboard shows lead volume and lead quality for the period, and every lead carries lead notes, so you can tell whether a newly added city is sending real jobs. The best ones are labeled "High-value leads identified", and text and email notifications go to the client and your agency as leads come in. <a href="/lsa-notes-and-notifications/">See notes and notifications</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Can I target specific zip codes in Google Local Services Ads?</summary><p>Yes. LSA lets you choose service areas by city, county, and zip code. LSA Command makes it fast to build that list and push it to your account.</p></details><details><summary>Will a bigger service area get me more LSA leads?</summary><p>It can, but proximity is a ranking factor, so far-away areas usually rank lower and may bring poorer-fit jobs. The goal is the most profitable footprint, not the biggest one.</p></details><details><summary>How do I know where I rank in each city?</summary><p>The LSA Command Rank Tracker shows your current LSA position on every city in your service area, tracked on your main keyword.</p></details></div>
+<section class="cta-box"><h2>Run a free Competitor Audit on one client.</h2><p>Rank and competitors on screen in about 2 minutes, plus an email copy. No passwords needed. Rather talk now? <a href="tel:+19897124370" data-cta="service-area-call">Call 989-712-4370</a> or <a href="sms:+19897124370" data-cta="service-area-call-text">text 989-712-4370</a>.</p><p><strong>LSA Command is sold only to marketing agencies</strong>, at $200 per month per client. Own a business? Ask your agency about it. <a href="/pricing/">See pricing</a>.</p><a class="button button-lg" href="https://lsacommand.com/audit/" data-cta="service-area-cta-audit">Run a free Competitor Audit</a> <a class="button button-lg" href="https://lsacommand.com/book/" data-cta="service-area-cta">Book a walkthrough</a></section><aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-notes-and-notifications/">Notes and notifications</a></li><li><a href="/lsa-ai-call-answering/">AI call answering</a></li><li><a href="/lsa-message-leads/">Message lead response</a></li><li><a href="/industries/hvac/">HVAC</a></li><li><a href="/industries/plumbers/">Plumbers</a></li></ul></aside>
+          </div>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>
