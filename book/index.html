@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>
+        // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+        (function () {
+            var flag = new URLSearchParams(location.search).get('lsa_test');
+            try {
+                if (flag === '0') sessionStorage.removeItem('lsa_test');
+                if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+                if (flag === null) flag = sessionStorage.getItem('lsa_test');
+            } catch (_) {}
+            if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+        })();
+    </script>
     <!-- Google tag (gtag.js): LSA Command -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-CSQW3SMTL4', {
             // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
@@ -34,7 +46,7 @@
         // ===========================================================================================
         (function () {
             var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-            var SENT_KEY = 'lsa-booking-sent';
+            var seen = new Set();
             function readJSON(k) { try { return JSON.parse(window.localStorage.getItem(k) || 'null'); } catch (_) { return null; } }
 
             // 1. Attribution for this booking: URL params first, then what lsa-tracking.js saved.
@@ -85,16 +97,16 @@
                 } catch (_) {}
                 return '';
             }
-            function fpPayload(data) {
-                var uid = data && (data.uid || (data.booking && data.booking.uid));
-                var p = { uid: 'cal-' + (uid || Math.floor(Date.now() / 60000)) };
+            function confirmed(data, uid) {
+                if (seen.has(uid)) return;
+                seen.add(uid);
+                var key = 'lsa-booking-sent:' + uid;
+                if (readJSON(key)) return;
+                try { window.localStorage.setItem(key, 'true'); } catch (_) {}
+                var source = 'calendar_postmessage';
+                var referral = { uid: 'cal-' + uid };
                 var email = attendeeEmail(data);
-                if (email) p.email = email;
-                return p;
-            }
-            window.lsaBookingConfirmed = function (source, data) {
-                var last = readJSON(SENT_KEY);
-                var dup = last && Date.now() - last < 30 * 60 * 1000;
+                if (email) referral.email = email;
                 var params = { method: 'walkthrough_booking', booking_source: source };
                 Object.keys(attr).forEach(function (k) { params[k] = attr[k]; });
                 var next = '/booked/?post_slug=' + encodeURIComponent(attr.post_slug) + '&cta_position=' + encodeURIComponent(attr.cta_position) + '&tracked=1';
@@ -102,18 +114,32 @@
                 function go() { if (!gone) { gone = true; window.location.assign(next); } }
                 function check() { if (gaDone && fpDone) go(); }
                 setTimeout(go, 1800);
-                if (typeof window.lsaFpReferral === 'function') window.lsaFpReferral(fpPayload(data), function () { fpDone = true; check(); }); else fpDone = true;
-                if (dup || typeof window.gtag !== 'function') { gaDone = true; check(); return; }
-                try { window.localStorage.setItem(SENT_KEY, JSON.stringify(Date.now())); } catch (_) {}
+                if (typeof window.lsaFpReferral === 'function') window.lsaFpReferral(referral, function () { fpDone = true; check(); }); else fpDone = true;
+                if (typeof window.gtag !== 'function') { gaDone = true; check(); return; }
                 window.gtag('event', 'booking_complete', params);
                 window.gtag('event', 'generate_lead', Object.assign({ event_callback: function () { gaDone = true; check(); }, event_timeout: 1500 }, params));
             };
             window.addEventListener('message', function (event) {
-                var host = (event.origin || '').replace(/^https?:\/\//, '');
-                if (!/(^|\.)cal\.com$/.test(host)) return;
+                var frame = document.getElementById('lsa-booking-frame');
+                if (!frame || event.source !== frame.contentWindow || event.origin !== new URL(window.LSA_BOOKING_EMBED_URL).origin) return;
                 var d = event.data;
-                var t = d && d.detail && d.detail.type || d && d.type;
-                if (d && d.originator === 'CAL' && (t === 'bookingSuccessful' || t === 'bookingSuccessfulV2')) window.lsaBookingConfirmed('calendar_postmessage', (d.detail && d.detail.data) || d.data || null);
+                if (!d) return;
+                var detail = d.detail || d;
+                // The embed SDK uses CAL:<namespace>:<action> on the wire.
+                var action = /^CAL:[^:]*:(bookingSuccessful(?:V2)?)$/.exec(d.fullType || '');
+                if (!action && (d.originator !== 'CAL' || (detail.type !== 'bookingSuccessful' && detail.type !== 'bookingSuccessfulV2'))) return;
+                var data = detail.data || d.data;
+                var booking = data && (data.booking || data);
+                if (!booking || typeof booking.uid !== 'string' || !/^[a-zA-Z0-9_-]{1,160}$/.test(booking.uid)) return;
+                if (String(booking.status).toUpperCase() !== 'ACCEPTED' || booking.rescheduledFromUid || data.isReschedule) return;
+                if (window['ga-disable-G-CSQW3SMTL4'] || data.isTest || booking.isTest) {
+                    window.location.assign('/booked/?lsa_test=1');
+                    return;
+                }
+                // Serialize duplicate messages across tabs when Web Locks are available.
+                function report() { confirmed(data, booking.uid); }
+                if (navigator.locks) navigator.locks.request('lsa-booking:' + booking.uid, report).catch(report);
+                else report();
             });
 
             // 4. Load the calendar (or the fallback while the calendar is not LSA Command branded).

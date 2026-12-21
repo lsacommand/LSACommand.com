@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>
+        // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+        (function () {
+            var flag = new URLSearchParams(location.search).get('lsa_test');
+            try {
+                if (flag === '0') sessionStorage.removeItem('lsa_test');
+                if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+                if (flag === null) flag = sessionStorage.getItem('lsa_test');
+            } catch (_) {}
+            if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+        })();
+    </script>
     <!-- Google tag (gtag.js): LSA Command -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-CSQW3SMTL4', {
             // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
@@ -21,31 +33,8 @@
     </script>
     <script src="https://cdn.firstpromoter.com/fpr.js" async></script>
     <script>
-        // Booking confirmed. Two ways to land here:
-        //  1. /book/ saw the calendar's msgsndr-booking-complete message, fired booking_complete +
-        //     generate_lead, and sent the visitor here with tracked=1.
-        //  2. The calendar's own confirmation redirect (set to https://lsacommand.com/booked/ in
-        //     LeadConnector). That can load this page inside the calendar iframe, so break out first.
-        // Either way, booking_complete + generate_lead fire at most once per 30 minutes.
-        (function () {
-            if (window.top !== window.self) { try { window.top.location.replace(window.location.href); return; } catch (_) {} }
-            var KEY = 'lsa-booking-sent';
-            var last = null;
-            try { last = JSON.parse(window.localStorage.getItem(KEY) || 'null'); } catch (_) {}
-            if (last && Date.now() - last < 30 * 60 * 1000) return;
-            try { window.localStorage.setItem(KEY, JSON.stringify(Date.now())); } catch (_) {}
-            var q = new URLSearchParams(window.location.search), origin = null, first = null;
-            try { origin = JSON.parse(window.localStorage.getItem('lsa-book-origin') || 'null'); first = JSON.parse(window.localStorage.getItem('lsa-first-touch-v2') || 'null'); } catch (_) {}
-            var params = {
-                method: 'walkthrough_booking',
-                booking_source: 'booked_page',
-                post_slug: q.get('post_slug') || (origin && origin.post_slug) || 'unknown',
-                cta_position: q.get('cta_position') || (origin && origin.cta_position) || 'unknown'
-            };
-            ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) { var v = q.get(k) || (first && first[k]); if (v) params[k] = String(v).slice(0, 100); });
-            gtag('event', 'booking_complete', params);
-            gtag('event', 'generate_lead', params);
-        })();
+        // A visit alone cannot prove a booking. Only the calendar on /book/ reports it.
+        if (window.top !== window.self) { try { window.top.location.replace(window.location.href); } catch (_) {} }
     </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">

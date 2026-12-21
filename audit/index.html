@@ -1,11 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>
+        // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+        (function () {
+            var flag = new URLSearchParams(location.search).get('lsa_test');
+            try {
+                if (flag === '0') sessionStorage.removeItem('lsa_test');
+                if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+                if (flag === null) flag = sessionStorage.getItem('lsa_test');
+            } catch (_) {}
+            if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+        })();
+    </script>
     <!-- Google tag (gtag.js), LSA Command -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', 'G-CSQW3SMTL4', {
             // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.

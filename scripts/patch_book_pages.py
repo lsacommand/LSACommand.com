@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""One-time (safe to re-run) rewrite of /book/, /booked/ and /discovery/ for the booking KPI.
-Run before scripts/booking_cta.py.  python3 scripts/patch_book_pages.py"""
+"""Retired one-time LeadConnector migration. Do not overwrite the Cal.com pages."""
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -184,4 +183,5 @@ def discovery():
     p.write_text(t)
 
 
-book(); booked(); discovery(); print("book pages patched")
+if __name__ == "__main__":
+    print("Skipping retired LeadConnector migration. Maintain Cal.com pages directly.")

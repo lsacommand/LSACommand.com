@@ -16,8 +16,8 @@
  *   audit_cta_click : a visitor clicks a primary CTA to /audit/.  params: cta_position, cta_location, post_slug
  *   audit_start_click : on /audit/, a visitor clicks through to the Competitor Audit in the app.
  *                       params: cta_location, origin_post_slug, origin_cta_position (from the last audit_cta_click)
- * Events sent from /book/ and /booked/ (see those pages):
- *   generate_lead + booking_complete : a booking is confirmed (mark generate_lead as a key event).
+ * Events sent only from /book/:
+ *   generate_lead + booking_complete : one confirmed booking. Count only booking_complete as a booking KPI.
  *
  * FirstPromoter (referral partners, account n3qq3oq1):
  *   - /book/, /booked/ and /audit/ load fpr.js in their own <head> so a referral click that lands there sets the cookie.
