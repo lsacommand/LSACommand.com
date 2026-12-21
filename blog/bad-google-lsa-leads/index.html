@@ -1,1 +1,389 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/bad-google-lsa-leads/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bad Google LSA Leads: Why They Happen and How to Fix Them</title>
+  <meta name="description" content="Getting bad Google LSA leads now that manual credit requests are gone? Fix job types, ZIP codes, PMax negative keywords, 1 to 5 ratings, and missed calls.">
+  <link rel="canonical" href="https://lsacommand.com/blog/bad-google-lsa-leads/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/bad-google-lsa-leads/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    figure.video{margin:0 0 2rem}
+    figure.video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/bad-google-lsa-leads/#main",
+      "url": "https://lsacommand.com/blog/bad-google-lsa-leads/",
+      "name": "Bad Google LSA Leads: Why They Happen and How Agencies Fix Them in 2026",
+      "headline": "Bad Google LSA Leads: Why They Happen and How Agencies Fix Them in 2026",
+      "description": "Getting bad Google LSA leads now that manual credit requests are gone? Fix job types, ZIP codes, PMax negative keywords, 1 to 5 ratings, and missed calls.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-07-06T11:30:00-04:00",
+      "dateModified": "2026-12-16T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-bad-google-lsa-leads.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/bad-google-lsa-leads/"
+      },
+      "video": {
+        "@id": "https://lsacommand.com/blog/bad-google-lsa-leads/#video"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://lsacommand.com/blog/bad-google-lsa-leads/#video",
+      "name": "Google Ended Manual LSA Disputes: How Lead Credits Work Now",
+      "description": "Google moved most manual LSA dispute work to automated lead credits. This video covers which Local Services Ads leads usually qualify for a credit, which no longer do (job type not serviced and geo not serviced), why to fix job types and service area first, and how LSA Command scores every lead, writes notes and fills out Google's lead feedback survey. Google decides every credit.",
+      "thumbnailUrl": ["https://lsacommand.com/blog/bad-google-lsa-leads/bad-google-lsa-leads-lead-credits-video-thumbnail.webp"],
+      "uploadDate": "2026-12-12T23:00:00-05:00",
+      "duration": "PT1M35S",
+      "contentUrl": "https://www.youtube.com/watch?v=ZolAGCdaa68",
+      "url": "https://www.youtube.com/watch?v=ZolAGCdaa68",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/ZolAGCdaa68",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/bad-google-lsa-leads/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Google credit bad Google LSA leads in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for eligible invalid leads such as spam, automated calls, wrong numbers, and 15-day duplicates. Google filters obvious junk at contact and reassesses charged leads automatically over roughly 30 days. However, Google permanently ended credits for job type not serviced and geo not serviced leads, and Google decides every credit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is manual credit requests gone from Google Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google retired manual credit requests starting in July 2024 and replaced it with automated machine-learning reviews plus the 1-to-5 Rate this lead survey. Instead of filing individual tickets, agencies submit accurate survey feedback within 30 days to train matching models and earn eligible feedback bonus credits."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can agencies add negative keywords to stop bad LSA leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not inside the legacy standalone LSA dashboard. Once Google migrates an account into Google Ads as a Performance Max campaign with pay-per-lead goals, agencies can add up to 10,000 campaign-level negative keywords and shared lists on Search inventory alongside tight job types and ZIP codes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you stop getting LSA leads outside your client's service area?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because Google no longer credits geo not serviced leads, tighten the client's service area to profitable cities and ZIP codes rather than wide metro radii. Proximity is also a core ranking signal, and on migrated Performance Max accounts you can add out-of-area town names as campaign-level negative keywords."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does rating bad LSA leads as dissatisfied hurt ranking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Giving honest 1-to-5 feedback on genuine spam, automated calls, or wrong numbers does not penalize ad rank. Google states that survey feedback helps train its matching models. What hurts ranking is missing phone calls, keeping sloppy job types open, and letting booking rates fall."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did a credited LSA lead still show up on the monthly invoice?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Even after Google changes a lead's Charge Status to Credited, the original lead charge stays printed on the monthly PDF invoice. Google posts approved lead credits separately to the account balance. Agencies should reconcile Charge Status and balance credits together before sending client reports."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you get a credit for a missed LSA call billed past 20 seconds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Almost never. Since October 1, 2026, Google's billing rules treat an unanswered call during listed business hours lasting more than 20 seconds as a valid billable lead, including calls hitting voicemail. Prevent the charge by matching ad hours to coverage or answering 97.7% of calls within 30 seconds when AI answers first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why are existing customers triggering paid LSA charges?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google turns Direct Business Search on by default so ads show on exact company-name searches. Although Google uses a returning-customer prompt, existing clients often miss it and still trigger paid charges. Audit Search intent in lead reports and disable Direct Business Search when organic listings already capture brand searches cleanly."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bad Google LSA Leads: Why They Happen and How Agencies Fix Them in 2026",
+          "item": "https://lsacommand.com/blog/bad-google-lsa-leads/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <meta property="og:title" content="Bad Google LSA Leads: Why They Happen and How to Fix Them">
+  <meta property="og:description" content="Getting bad Google LSA leads now that manual credit requests are gone? Fix job types, ZIP codes, PMax negative keywords, 1 to 5 ratings, and missed calls.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-bad-google-lsa-leads.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-bad-google-lsa-leads.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Stop paying for bad LSA leads. Spam, wrong numbers, out of area calls: causes and fixes. Button: Get the fixes.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bad Google LSA Leads: Why They Happen and How to Fix Them">
+  <meta name="twitter:description" content="Getting bad Google LSA leads now that manual credit requests are gone? Fix job types, ZIP codes, PMax negative keywords, 1 to 5 ratings, and missed calls.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-bad-google-lsa-leads.png">
+  <meta name="twitter:image:alt" content="Share image: Stop paying for bad LSA leads. Spam, wrong numbers, out of area calls: causes and fixes. Button: Get the fixes.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Bad Google LSA Leads: Why They Happen and How Agencies Fix Them in 2026</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Contractor guides</p>
+        <h1>Bad Google LSA Leads: Why They Happen and How Agencies Fix Them in 2026</h1>
+        <p class="lede">Bad Google LSA leads usually come from four sources: spam calls, checked job types your client does not offer, overly wide service areas, and slow call pickup that makes real leads look dead. Because Google ended manual credit requests and stopped crediting wrong-job or out-of-area calls, agencies must fix settings, negative keywords, ratings, and speed upfront.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-07-06">July 6, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-16">December 16, 2026</time></p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#what-causes-bad-google-lsa-leads-in-2026">What causes bad Google LSA leads in 2026?</a></li><li><a href="#how-do-agencies-get-credits-now-that-manual-credit-requests-are-gone">How do agencies get credits now that manual credit requests are gone?</a></li><li><a href="#can-negative-keywords-stop-bad-leads-in-performance-max">Can negative keywords stop bad leads in Performance Max?</a></li><li><a href="#why-do-missed-calls-look-like-bad-google-lsa-leads">Why do missed calls look like bad Google LSA leads?</a></li><li><a href="#what-is-the-four-step-agency-workflow-to-fix-bad-leads">What is the four-step agency workflow to fix bad leads?</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+        <figure class="video" id="watch">
+          <div class="yt-facade" data-video-id="ZolAGCdaa68" data-no-zoom>
+            <img src="/blog/bad-google-lsa-leads/bad-google-lsa-leads-lead-credits-video-thumbnail.webp" alt="Video thumbnail for Google Ended Manual LSA Disputes: How Lead Credits Work Now: a step titled Fix settings first, with Job types and Service area cards." title="Google Ended Manual LSA Disputes: How Lead Credits Work Now" width="1280" height="720" decoding="async" fetchpriority="high">
+            <button type="button" class="yt-play" aria-label="Play video: Google Ended Manual LSA Disputes: How Lead Credits Work Now"><svg viewBox="0 0 68 48" width="68" height="48" aria-hidden="true"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.2 34 .2 34 .2S12.8.2 7.5 1.7a8.5 8.5 0 0 0-6 6C0 13 0 24 0 24s0 11 1.5 16.3a8.5 8.5 0 0 0 6 6C12.8 47.8 34 47.8 34 47.8s21.2 0 26.5-1.5a8.5 8.5 0 0 0 6-6C68 35 68 24 68 24s0-11-1.5-16.3z" fill="#07243A"/><path d="M45 24 27 14v20" fill="#FFD60A"/></svg></button>
+            <noscript><a href="https://www.youtube.com/watch?v=ZolAGCdaa68" rel="noopener" target="_blank">Watch on YouTube: Google Ended Manual LSA Disputes: How Lead Credits Work Now</a></noscript>
+          </div>
+          <figcaption>Watch: <a href="https://www.youtube.com/watch?v=ZolAGCdaa68" rel="noopener" target="_blank">Google Ended Manual LSA Disputes: How Lead Credits Work Now</a> (1 min 35 sec).</figcaption>
+        </figure>
+          
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li><strong>Manual credit requests are gone:</strong> Google replaced manual credit requests with automated AI reviews, a 30-day reassessment window, and the 1-to-5 "Rate this lead" survey. Google decides every credit.</li><li><strong>No wrong-job or out-of-area credits:</strong> Google ended credits for "job type not serviced" and "geo not serviced" leads, so sloppy settings burn budget without refunds.</li><li><strong>Negatives unlock after migration:</strong> Legacy LSA dashboards do not support negative keywords, while migrated Performance Max campaigns support up to 10,000 campaign-level negatives on Search.</li><li><strong>Missed calls look like bad leads:</strong> Since October 1, 2026, Google can bill missed business-hours calls over 20 seconds, including voicemail.</li></ul></aside>
+<h2 id="what-causes-bad-google-lsa-leads-in-2026">What causes bad Google LSA leads in 2026?</h2>
+<p>Contractors are furious in 2026, and agencies take the heat. Across HVAC, pest control, roofing, and legal forums, owners report residential HVAC shops billed $150 to $240 for commercial work they do not offer, pest shops billed $80 a call for raccoons and squirrels, and law firms paying for outside-practice calls with no manual credit request option left.</p>
+<p>Most bad leads come from five sources:</p>
+<ol>
+<li><strong>Spam, automated calls, and wrong numbers:</strong> Paid tracking lines attract junk. Google filters many at contact, while others need automated review or 1-star ratings.</li>
+<li><strong>Checked job types your client does not want:</strong> Catch-all subtypes pull low-margin or unoffered calls Google will not refund.</li>
+<li><strong>Overly wide ZIP codes:</strong> Fringe towns pull long-drive calls that hurt close rates and dilute proximity rank.</li>
+<li><strong>Existing customers via Direct Business Search:</strong> Under <a href="https://support.google.com/localservices/answer/10542385">Direct Business Search in Local Services Ads</a>, ads show on company-name searches by default. Returning customers often miss the prompt and trigger paid charges, and common names can pull out-of-area calls.</li>
+<li><strong>Slow callbacks on real buyers:</strong> Calling back four hours later reaches a homeowner who already hired a competitor, so the client blames lead quality instead of speed.</li>
+</ol>
+<p>Under Google's policy on <a href="https://support.google.com/localservices/answer/15100654">automated Local Services Ads lead credits</a>, here is what qualifies for a credit versus what agencies must prevent upstream:</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Lead Scenario</th>
+<th style="text-align: left;">2026 Google Credit Policy</th>
+<th style="text-align: left;">Agency Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Spam, automated calls, sales pitches</strong></td>
+<td style="text-align: left;"><strong>Eligible</strong> (<code>Not charged</code> or credited)</td>
+<td style="text-align: left;">Rate 1 star (<code>SPAM</code>) within 30 days</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Wrong number or disconnected</strong></td>
+<td style="text-align: left;"><strong>Eligible</strong></td>
+<td style="text-align: left;">Rate 1 star (<code>WRONG_NUMBER</code>) within 30 days</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Same caller billed twice in 15 days</strong></td>
+<td style="text-align: left;"><strong>Not billed / Eligible</strong></td>
+<td style="text-align: left;">Log Lead IDs; escalate systemic bugs via Google Help</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Job type not serviced</strong></td>
+<td style="text-align: left;"><strong>NOT eligible (discontinued)</strong></td>
+<td style="text-align: left;">Uncheck job types; add Performance Max negatives</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Geo not serviced (out of area)</strong></td>
+<td style="text-align: left;"><strong>NOT eligible (discontinued)</strong></td>
+<td style="text-align: left;">Tighten ZIPs; add town negatives on migrated accounts</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Missed call &gt; 20s (business hours)</strong></td>
+<td style="text-align: left;"><strong>NOT eligible (billed valid)</strong></td>
+<td style="text-align: left;">Answer 97.7% of calls within 30 seconds when AI answers first*; align ad hours</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Price shopper / unbooked valid lead</strong></td>
+<td style="text-align: left;"><strong>NOT eligible</strong></td>
+<td style="text-align: left;">Rate neutrally; coach client intake</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Healthcare, tax, EMEA accounts</strong></td>
+<td style="text-align: left;"><strong>Excluded from credits</strong></td>
+<td style="text-align: left;">Set expectations upfront; focus on settings and speed</td>
+</tr>
+</tbody>
+</table></div>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=bad-google-lsa-leads&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+<h2 id="how-do-agencies-get-credits-now-that-manual-credit-requests-are-gone">How do agencies get credits now that manual credit requests are gone?</h2>
+<p>Agency owners say automated credits feel like "yelling into the void" since Google retired manual credit requests in July 2024 and carried that system into Performance Max pay-per-lead accounts.</p>
+<p>Every lead carries one of four <code>Charge Status</code> labels: <code>Not charged</code>, <code>Charged</code>, <code>In review</code>, or <code>Credited</code>. Google reassesses charged leads automatically and generally posts approved credits to the account balance within <strong>30 days</strong>. Warn clients upfront: even after a lead turns <code>Credited</code>, the original charge stays on the monthly PDF invoice while the credit posts to the <strong>account balance</strong>.</p>
+<p>Submit Google's 1-to-5 <strong>"Rate this lead"</strong> survey within 30 days (manually or via the <a href="https://developers.google.com/google-ads/api/reference/rpc/latest/LocalServicesLeadService#provideleadfeedback">Google Ads API ProvideLeadFeedback service</a>). Accurate ratings train matching models and can earn feedback bonus credits up to each account's cap (<code>FAIL_OVER_THRESHOLD</code>). Rate good leads 5 stars too, and never tag valid price shoppers as spam. <strong>Google decides every credit</strong>, and no agency or tool can guarantee a refund.</p>
+<h2 id="can-negative-keywords-stop-bad-leads-in-performance-max">Can negative keywords stop bad leads in Performance Max?</h2>
+<p>Legacy standalone LSA dashboards have <strong>zero negative keyword support</strong>. Once an account moves into Google Ads under the <a href="https://support.google.com/google-ads/answer/17213585">Local Services Ads transition to Performance Max</a>, positive targeting stays keywordless, while negative keywords unlock.</p>
+<p>Per Google's docs on <a href="https://support.google.com/google-ads/answer/15726455">negative keywords in Performance Max campaigns</a> and <a href="https://support.google.com/google-ads/answer/2453972">negative keyword match behavior</a>, migrated accounts support up to <strong>10,000 campaign-level negatives</strong>, <strong>1,000 account-level negatives</strong>, and <strong>20 shared lists</strong> (5,000 terms each). Watch three guardrails:</p>
+<ul>
+<li><strong>Search and Shopping only:</strong> Google documents PMax negatives for Search and Shopping inventory; whether negatives or Brand Exclusions filter Google Maps placements on migrated pay-per-lead accounts is not confirmed in Google docs.</li>
+<li><strong>No close variants:</strong> Blocking <code>job</code> will not block <code>jobs</code>. Add singular and plural pairs explicitly, and use Brand Exclusions for brand names.</li>
+<li><strong>Mine real bad transcripts:</strong> LSA Command's 3-step workflow (<code>Settings &gt; Negative Keywords</code>) pulls unwanted phrases from real call and message transcripts, imports existing Google Ads negatives, scores suggestions 0 to 100, and sends approved terms to Performance Max. See our <a href="/blog/performance-max-negative-keywords-local-services-ads/">Performance Max negative keywords for LSA</a> guide.</li>
+</ul>
+<p><strong>Turn bad-lead complaints into proof.</strong> LSA Command answers 97.7% of calls within 30 seconds when AI answers first*, AI messaging responds instantly, rates every lead 1 to 5, writes notes into Google LSA and Performance Max, and identifies High-value leads for $200 per month per client. Start a free <a href="/audit/">Missed Lead Audit</a> or call or text <code>989-712-4370</code>.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account: 24/7 AI answering, with notes and notifications on every lead.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=bad-google-lsa-leads&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=bad-google-lsa-leads&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="why-do-missed-calls-look-like-bad-google-lsa-leads">Why do missed calls look like bad Google LSA leads?</h2>
+<p>Half the time a client tells an agency "your leads are garbage," the leads were real buyers. The owner was in an attic, crawlspace, or on a roof. The call hit voicemail, and a callback four hours later reached someone who already hired a rival.</p>
+<p>In 2026, missed calls hit three ways. Under <a href="https://support.google.com/localservices/answer/7195435">how Local Services Ads leads work</a>, since October 1, 2026 Google can bill missed business-hours calls lasting over <strong>20 seconds</strong>, including voicemail. Under <a href="https://support.google.com/localservices/answer/7527305">how Local Services Ads ad ranking works</a>, missed calls can hurt responsiveness and visibility. Message leads carry <strong>no 20-second grace period</strong>, and Message Fanout broadcasts one inquiry to up to four businesses at once, punishing slow replies.</p>
+<h3>Real worked example: when "bad lead quality" was actually a response-speed problem</h3>
+<p>Look at verified numbers from external studies and LSA Command's published accounts:</p>
+<ol>
+<li><strong>The hidden answering gap:</strong> Invoca's <a href="https://www.invoca.com/blog/see-how-much-missed-sales-calls-cost-home-services-businesses">home services missed sales calls study</a> found contractors miss <strong>27%</strong> of calls (under <strong>3%</strong> leave voicemail). A 2026 industry <a href="https://www.servicetitan.com/blog/google-lsa-change-contractors-stay-ahead">Google LSA missed-call billing analysis</a> found <strong>65.9%</strong> of abandoned LSA calls reach 20 seconds. In accounts LSA Command audits, <strong>10 to 15% of paid leads show no owner response</strong>, and <strong>10 to 15% of SMS replies never land in the Google LSA thread</strong> without API checks.</li>
+<li><strong>Verified multi-account turnaround:</strong> Across three anonymized pool contractor accounts (December 2025 to April 23, 2026) on our <a href="/case-studies/">LSA Command case studies</a> page, raising calls answered within 30 seconds from <strong>28% to 100%</strong> coincided with combined monthly leads rising from <strong>38 to 147</strong> (<strong>3.9x</strong> from December; <strong>2.8x</strong> from November for seasonality) and lead quality climbing from <strong>2.43 to 3.87 out of 5 (+59%)</strong>.</li>
+<li><strong>Single-account breakdown (Pool Contractor A):</strong> On <a href="/case-studies/pool-contractor-a/">Pool Contractor A's case study</a>, fast answers jumped from <strong>18% to 100%</strong>, monthly leads rose from <strong>17 to 56 (3.3x)</strong>, and lead quality climbed from <strong>2.35 to 4.13 out of 5</strong>, turning "bad leads" into booked jobs without manual credit requests.</li>
+</ol>
+<p>Estimate lost revenue in our <a href="/tools/lsa-missed-call-calculator/">LSA missed call calculator</a>, audit billed misses in <a href="/blog/lsa-missed-call-charges/">Google LSA missed call charges</a>, and read <a href="/blog/local-service-ads-lead-calls-nobody-answers/">what happens when nobody answers an LSA call</a>.</p>
+<h2 id="what-is-the-four-step-agency-workflow-to-fix-bad-leads">What is the four-step agency workflow to fix bad leads?</h2>
+<p>Run this monthly agency loop on every client account:</p>
+<ol>
+<li><strong>Tighten settings monthly:</strong> Uncheck unprofitable jobs, trim fringe ZIPs via <a href="/lsa-service-area/">LSA service area targeting</a>, test disabling Direct Business Search (<code>Profile &amp; budget &gt; Settings &gt; Direct business search</code>) if repeat callers burn budget, and review auto-enabled Reserve with Google booking links (500+ partners as of August 2026). See our <a href="/blog/local-services-ads-optimization-checklist/">Google LSA optimization checklist</a>.</li>
+<li><strong>Harvest Performance Max negatives from transcripts:</strong> Every two weeks on migrated accounts, add singular and plural exclusions from bad calls and apply Brand Exclusions for unwanted brands.</li>
+<li><strong>Guarantee fast answering and verified messaging:</strong> Pair <a href="/lsa-ai-call-answering/">LSA AI call answering</a> (97.7% of calls answered within 30 seconds when AI answers first*, 24/7) with <a href="/lsa-message-leads/">LSA message lead verification</a> via API.</li>
+<li><strong>Automate 1-to-5 ratings, notes, and proof:</strong> Rate 100% of leads within 30 days, write summaries, transcripts, and recordings into Google LSA and Performance Max via white-label <a href="/lsa-notes-and-notifications/">LSA notes and notifications</a> with High-value leads identified, and deliver a weekly lead summary.</li>
+</ol>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Does Google credit bad Google LSA leads in 2026?</summary><p>Yes, for eligible invalid leads such as spam, automated calls, wrong numbers, and 15-day duplicates. Google filters obvious junk at contact and reassesses charged leads automatically over roughly 30 days. However, Google permanently ended credits for job type not serviced and geo not serviced leads, and Google decides every credit.</p></details><details><summary>Why is manual credit requests gone from Google Local Services Ads?</summary><p>Google retired manual credit requests starting in July 2024 and replaced it with automated machine-learning reviews plus the 1-to-5 Rate this lead survey. Instead of filing individual tickets, agencies submit accurate survey feedback within 30 days to train matching models and earn eligible feedback bonus credits.</p></details><details><summary>Can agencies add negative keywords to stop bad LSA leads?</summary><p>Not inside the legacy standalone LSA dashboard. Once Google migrates an account into Google Ads as a Performance Max campaign with pay-per-lead goals, agencies can add up to 10,000 campaign-level negative keywords and shared lists on Search inventory alongside tight job types and ZIP codes.</p></details><details><summary>How do you stop getting LSA leads outside your client's service area?</summary><p>Because Google no longer credits geo not serviced leads, tighten the client's service area to profitable cities and ZIP codes rather than wide metro radii. Proximity is also a core ranking signal, and on migrated Performance Max accounts you can add out-of-area town names as campaign-level negative keywords.</p></details><details><summary>Does rating bad LSA leads as dissatisfied hurt ranking?</summary><p>No. Giving honest 1-to-5 feedback on genuine spam, automated calls, or wrong numbers does not penalize ad rank. Google states that survey feedback helps train its matching models. What hurts ranking is missing phone calls, keeping sloppy job types open, and letting booking rates fall.</p></details><details><summary>Why did a credited LSA lead still show up on the monthly invoice?</summary><p>Even after Google changes a lead's Charge Status to Credited, the original lead charge stays printed on the monthly PDF invoice. Google posts approved lead credits separately to the account balance. Agencies should reconcile Charge Status and balance credits together before sending client reports.</p></details><details><summary>Can you get a credit for a missed LSA call billed past 20 seconds?</summary><p>Almost never. Since October 1, 2026, Google's billing rules treat an unanswered call during listed business hours lasting more than 20 seconds as a valid billable lead, including calls hitting voicemail. Prevent the charge by matching ad hours to coverage or answering 97.7% of calls within 30 seconds when AI answers first*.</p></details><details><summary>Why are existing customers triggering paid LSA charges?</summary><p>Google turns Direct Business Search on by default so ads show on exact company-name searches. Although Google uses a returning-customer prompt, existing clients often miss it and still trigger paid charges. Audit Search intent in lead reports and disable Direct Business Search when organic listings already capture brand searches cleanly.</p>
+<hr /></details></div>
+<!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=bad-google-lsa-leads&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Run a free Competitor Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=bad-google-lsa-leads&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 97.7% of their clients’ Google Local Services Ads calls answered within 30 seconds when AI answers first*, with lead notes and notifications on every lead.</p></aside><aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-notes-and-notifications/">Notes and notifications</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/hvac-local-services-ads-management/">HVAC Local Services Ads Management: 10 Mistakes Agencies Make (and the Fix)</a></li><li><a href="/blog/performance-max-negative-keywords-local-services-ads/">Negative Keywords for Performance Max: Let Real Bad Leads Pick Them</a></li><li><a href="/blog/local-services-ads-vs-google-ads/">Local Services Ads vs. Google Search Ads: Which Should Contractors Use?</a></li><li><a href="/blog/google-local-services-ads-cost/">How Much Do Google Local Services Ads Cost?</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=bad-google-lsa-leads&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+<script>(function(){document.querySelectorAll('.yt-facade').forEach(function(f){var b=f.querySelector('.yt-play');if(!b)return;b.addEventListener('click',function(){var id=f.getAttribute('data-video-id');if(!id)return;var i=document.createElement('iframe');i.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0';i.title="Google Ended Manual LSA Disputes: How Lead Credits Work Now";i.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';i.setAttribute('allowfullscreen','');i.referrerPolicy='strict-origin-when-cross-origin';f.appendChild(i);b.remove();i.focus();});});})();</script>
+</body>
+</html>
