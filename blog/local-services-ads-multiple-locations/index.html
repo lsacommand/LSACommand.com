@@ -1,1 +1,308 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/local-services-ads-multiple-locations/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Services Ads for Multiple Locations (2026 Guide)</title>
+  <meta name="description" content="Run Local Services Ads for multiple locations without overlapping bids or suspensions. Territory splits, franchise rules, PMax setup, and verification.">
+  <link rel="canonical" href="https://lsacommand.com/blog/local-services-ads-multiple-locations/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/local-services-ads-multiple-locations/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>.table-wrap{overflow-x:auto;margin:1.25rem 0}.table-wrap .compare{margin:0}.video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:16px;display:block;background:#050505}.article-body h3{margin:1.6rem 0 .4rem;font-size:1.15rem}mark.needs-confirm{background:#fff3cd;padding:0 .2em;border-radius:4px}</style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/local-services-ads-multiple-locations/#main",
+      "url": "https://lsacommand.com/blog/local-services-ads-multiple-locations/",
+      "name": "Local Services Ads for Multiple Locations (2026 Guide)",
+      "headline": "Local Services Ads for Multiple Locations (2026 Guide)",
+      "description": "Run Local Services Ads for multiple locations without overlapping bids or suspensions. Territory splits, franchise rules, PMax setup, and verification.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-10-05T11:30:00-04:00",
+      "dateModified": "2026-12-16T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-local-services-ads-multiple-locations.png",
+        "width": 1200,
+        "height": 630
+      },
+      "keywords": "local services ads multiple locations, lsa franchise, local services ads multi-location, google local services ads multiple locations agency, lsa multiple accounts locations",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/local-services-ads-multiple-locations/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/local-services-ads-multiple-locations/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can one business run Local Services Ads for multiple locations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google documents that when a business has multiple locations serving the same area, only the highest ranking ad shows for a search. Each advertised location should be a real, distinct location with a verified Business Profile. Confirm your client’s specific setup with Google support before building."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will more LSA accounts for the same area get a client more leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google shows only the top-ranked ad when a business’s locations overlap, and its LSA requirements prohibit creating multiple or duplicate accounts to get more traffic."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should franchises run Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each franchisee is usually its own advertiser, with its own verification and account. Leads can’t be passed between businesses under Google’s rules. An agency can manage all of them from one manager account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do business details for each LSA location come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For accounts created from a Google Business Profile, the business name, address and location type come from that profile and are edited there. After the move to Performance Max, name, address and hours sync one way from the Business Profile to Google Ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I create new LSA campaigns for new locations in Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet, according to Google. It says to keep using g.co/localservices to set up additional campaigns or local accounts while pay-per-lead campaign creation comes to Google Ads later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can two locations under the same brand share one phone number on Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Give each location its own dedicated phone line answered by the team that actually fulfills jobs in that territory. Google's Local Services Ads policy prohibits selling or passing leads to other businesses, and sharing one overwhelmed line across branches causes missed business-hours calls that trigger 20-second billing charges and lower ad rank."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local Services Ads for Multiple Locations (2026 Guide)",
+          "item": "https://lsacommand.com/blog/local-services-ads-multiple-locations/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <meta property="og:title" content="Local Services Ads for Multiple Locations (2026 Guide)">
+  <meta property="og:description" content="Run Local Services Ads for multiple locations without overlapping bids or suspensions. Territory splits, franchise rules, PMax setup, and verification.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-local-services-ads-multiple-locations.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-local-services-ads-multiple-locations.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: LSA for multi location clients. The overlap rule, duplicate account risk and a checklist. Button: Read the guide.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Services Ads for Multiple Locations (2026 Guide)">
+  <meta name="twitter:description" content="Run Local Services Ads for multiple locations without overlapping bids or suspensions. Territory splits, franchise rules, PMax setup, and verification.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-local-services-ads-multiple-locations.png">
+  <meta name="twitter:image:alt" content="Share image: LSA for multi location clients. The overlap rule, duplicate account risk and a checklist. Button: Read the guide.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Local Services Ads for Multiple Locations (2026 Guide)</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Agency guides</p>
+        <h1>Local Services Ads for Multiple Locations (2026 Guide)</h1>
+        <p class="lede">Yes, a business can run Local Services Ads for multiple locations, provided each location is a real, distinct branch with its own verified Google Business Profile, phone line, and verification checks. If two locations target the same ZIP codes, Google shows only the highest-ranking ad, so agencies must split territories cleanly without overlap.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-10-05">October 5, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-16">December 16, 2026</time> <span aria-hidden="true">·</span> 7 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#what-google-says">What Are Google's Rules for Local Services Ads Across Multiple Locations?</a></li><li><a href="#overlap">How Do Agencies Stop Multiple Locations From Overlapping?</a></li><li><a href="#franchises">How Do Franchise Local Services Ads Accounts Differ From Branches?</a></li><li><a href="#verification">How Does Verification Work Across Multiple Locations?</a></li><li><a href="#pmax">What Changes for Multi-Location Accounts After Performance Max?</a></li><li><a href="#checklist">What Is the Agency Setup Checklist for Multi-Location LSA?</a></li><li><a href="#where-lsa-command-fits">Where LSA Command fits</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Every advertised location must be a real, distinct branch with its own verified Google Business Profile; duplicate accounts for the same area violate policy.</li><li>Split cities and ZIP codes cleanly with zero overlap because Google shows only one highest-ranking ad when a business's locations compete for the same query.</li><li>Each branch needs its own dedicated phone line answered within 30 seconds so missed business-hours calls over 20 seconds do not drain branch budgets.</li><li>Franchises usually require one separate advertiser account and verification per franchisee, linked under your agency's Google Ads manager account.</li></ul></aside>
+<p>Multi-location clients look like fast agency growth until overlapping ZIP codes drop leads to zero, a Google Business Profile mismatch pauses a branch overnight, or reporting across five or more branches eats every Monday morning. This guide reflects Google's December 2026 documentation and flags the exact franchise edge cases to confirm with Google Support before you launch.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-multiple-locations&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+<aside class="related agency-callout" aria-label="For agencies"><p class="eyebrow">For agency owners</p><p>Running LSA for a client with several locations means more leads to answer and more accounts to report on. LSA Command answers, rates and reports every lead for every location, under your agency’s brand.</p><a class="button" href="/agencies/" data-cta="article-callout-agencies">See how agencies run LSA Command</a></aside>
+<h2 id="what-google-says">What Are Google's Rules for Local Services Ads Across Multiple Locations?</h2>
+<p>Overlapping locations do not multiply exposure. Under <a href="https://support.google.com/localservices/answer/7527305?hl=en">how Google ranks Local Services Ads across multiple locations</a>, if a business has multiple locations serving the same geographic area, Google shows only the highest-ranking ad for a search.</p>
+<p>Duplicate accounts to grab traffic are prohibited. Google's <a href="https://support.google.com/localservices/answer/6245891?hl=en">Local Services Ads duplicate account and lead-fulfillment requirements</a> list creating multiple or duplicate accounts to capture extra traffic or bypass policy actions as a violation.</p>
+<p>Business details come from the Business Profile. Per <a href="https://support.google.com/localservices/answer/15683105?hl=en">Google Business Profile and Local Services Ads sync rules</a>, business name, address, and location type pull from the linked profile and are edited there.</p>
+<p>The same one-way sync applies after migration. Under <a href="https://support.google.com/google-ads/answer/17213585?hl=en">Performance Max campaigns with pay-per-lead goals transition rules</a>, business name, address, and hours sync one way from Google Business Profile to Google Ads, and a significant name or storefront address edit triggers a verification review that can pause the campaign for one to two days.</p>
+<p>Put together: every location you advertise should be a real, distinct location with its own verified Business Profile. Adding accounts for the same area doesn’t buy more visibility, and it can look like the duplicate-account behavior Google prohibits.</p>
+<h2 id="overlap">How Do Agencies Stop Multiple Locations From Overlapping?</h2>
+<p>Because Google shows only the top-ranked ad when locations overlap, two locations bidding on the same towns compete with each other, not with the competition. Before setting up, map each location’s service area:</p>
+<p>Assign each city or ZIP code to one branch following <a href="https://support.google.com/localservices/answer/12491364?hl=en">setting Local Services Ads service areas</a>, noting category exceptions where Google restricts area selection.</p>
+<p>Google’s requirements say leads must be fulfilled by the business or its vetted technicians, and can’t be passed to other businesses. (Source: <a href="https://support.google.com/localservices/answer/6245891?hl=en">Local Services Ads lead fulfillment requirements</a>.)</p>
+<p>Google's <a href="https://support.google.com/localservices/answer/6245891?hl=en">Local Services Ads lead-fulfillment policy</a> requires leads to be fulfilled by the advertised business or its vetted technicians, never passed to other businesses. Each branch also needs live pickup: under <a href="https://support.google.com/localservices/answer/7195435?hl=en">how Local Services Ads leads work</a>, Google can bill unanswered business-hours calls lasting over 20 seconds (see <a href="/blog/lsa-missed-call-charges/">Google LSA missed-call charges</a>), and missed calls drag down that branch's ranking.</p>
+<p>Our <a href="/lsa-service-area/">service area targeting</a> page covers the mechanics of ZIP and city targeting.</p>
+<h2 id="franchises">How Do Franchise Local Services Ads Accounts Differ From Branches?</h2>
+<p>A franchise network is usually several independent businesses under one brand, not one business with several branches. That matters for an LSA franchise setup:</p>
+<p>Insert this 4-column table directly under the H2:</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Setup Factor</th>
+<th style="text-align: left;">Multi-Location Branches (1 Legal Entity)</th>
+<th style="text-align: left;">Franchise Network (Independent Franchisees)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Ownership</strong></td>
+<td style="text-align: left;">One company owns each branch GBP and account</td>
+<td style="text-align: left;">Each franchisee is its own separate advertiser</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Verification &amp; Licenses</strong></td>
+<td style="text-align: left;">Per-location checks, licenses, and staff rosters</td>
+<td style="text-align: left;">Independent licenses, insurance, and checks per franchisee</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Lead Routing</strong></td>
+<td style="text-align: left;">Dedicated phone line per branch territory</td>
+<td style="text-align: left;">Never route or sell leads from one franchisee to another</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Billing &amp; MCC</strong></td>
+<td style="text-align: left;">Consolidated or per-branch under agency MCC</td>
+<td style="text-align: left;">Separate accounts linked under one agency MCC</td>
+</tr>
+</tbody>
+</table></div>
+<p>Leads cannot be routed from one franchisee to another: Google prohibits selling or passing leads to other businesses and requires customer communications to match the business name in the ad. Under the <a href="https://support.google.com/adspolicy/answer/6086450?hl=en">Google Ads third-party policy for agencies</a>, keep every advertiser in its own separate account linked under your manager account.</p>
+<p>Confirm with Google support how the specific franchise’s LSA structure should be set up before you build. Ownership and licensing details vary, and Google decides what counts as a separate business.</p>
+<h2 id="verification">How Does Verification Work Across Multiple Locations?</h2>
+<p>Under <a href="https://support.google.com/localservices/answer/6226575?hl=en">Local Services Ads screening and verification requirements</a>, an owner running more than one location under the same name submits business and owner background checks plus business and employee licenses for each location, covering employees, contractors, and subcontractors who visit customer properties. Also track the <a href="/blog/local-services-ads-not-eligible-verification/">30-day verification deadline and Not Eligible shutoff</a> for new pay-per-lead campaigns, and never edit one branch's Business Profile address to borrow another location's verification.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account.</p><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p>Proof: Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% between December 2025 and April 2026 (<a href="/case-studies/">case studies</a>).</p><p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-multiple-locations&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=local-services-ads-multiple-locations&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="pmax">What Changes for Multi-Location Accounts After Performance Max?</h2>
+<p>Google is migrating LSA into Google Ads in three phases (August 2026, late 2026, and 2027). For multi-location clients, five rules apply:</p>
+<p>Locations may migrate on different dates. Plan reporting that covers both legacy LSA accounts and migrated Performance Max accounts simultaneously.</p>
+<p>New campaigns still start in Local Services. In the Google Ads UI, new accounts still start at <code>g.co/localservices</code> before linking to your manager account (Google Ads API v26 added programmatic creation via <code>LocalServicesPmaxCampaignSettings</code>, though accepting updated Local Services Terms still requires manual UI confirmation first).</p>
+<p>Separate campaigns keep separate bids. Because vertical-level target CPA merges into one campaign-level target, split high-ticket installs (such as HVAC) from lower-CPL repairs (such as plumbing) into separate campaigns per branch so one target does not starve the other.</p>
+<p>Save each location's reports. Historical LSA performance reports do not transfer to Google Ads; export 12 months before each branch moves.</p>
+<p>Add negative keywords to stop border bleed. Once migrated into Google Ads, each campaign supports up to 10,000 <a href="https://support.google.com/google-ads/answer/15726455?hl=en">negative keywords in Performance Max campaigns</a> on Search inventory to block out-of-territory town names.</p>
+<h2 id="checklist">What Is the Agency Setup Checklist for Multi-Location LSA?</h2>
+<ol>
+<li>List every location with its address, Business Profile and whether customers visit it.</li>
+<li>Confirm each location is a real, distinct business location with a verified Business Profile.</li>
+<li>Map service areas so no two locations target the same towns.</li>
+<li>Assign job types per location.</li>
+<li>Give each location its own lead phone line and its own people to answer it.</li>
+<li>Plan verification and background checks for every location’s customer-facing staff.</li>
+<li>Connect all accounts to your manager account. See our <a href="/blog/local-services-ads-manager-account/">manager account guide</a>.</li>
+<li>Decide who pays for each location. See our <a href="/blog/google-local-services-ads-billing/">LSA billing guide</a>.</li>
+<li>Report each location separately, then roll up for the owner.</li>
+</ol>
+<h2 id="where-lsa-command-fits">Where LSA Command fits</h2>
+<p>LSA Command answers 97.7% of calls within 30 seconds when AI answers first* and replies to message leads instantly for every location, writes lead notes into Google LSA and Performance Max, submits Google's 1-to-5 lead survey, and sends white-label notifications and weekly lead summaries under your agency's brand for <a href="/pricing/">$200 per month per client</a> (voice AI included, no setup fee, 14-day money-back promise). See <a href="/agencies/">LSA Command for agencies</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Can one business run Local Services Ads for multiple locations?</summary><p>Google documents that when a business has multiple locations serving the same area, only the highest ranking ad shows for a search. Each advertised location should be a real, distinct location with a verified Business Profile. Confirm your client’s specific setup with Google support before building.</p></details><details><summary>Will more LSA accounts for the same area get a client more leads?</summary><p>No. Google shows only the top-ranked ad when a business’s locations overlap, and its LSA requirements prohibit creating multiple or duplicate accounts to get more traffic.</p></details><details><summary>How should franchises run Local Services Ads?</summary><p>Each franchisee is usually its own advertiser, with its own verification and account. Leads can’t be passed between businesses under Google’s rules. An agency can manage all of them from one manager account.</p></details><details><summary>Where do business details for each LSA location come from?</summary><p>For accounts created from a Google Business Profile, the business name, address and location type come from that profile and are edited there. After the move to Performance Max, name, address and hours sync one way from the Business Profile to Google Ads.</p></details><details><summary>Can I create new LSA campaigns for new locations in Google Ads?</summary><p>Not yet, according to Google. It says to keep using g.co/localservices to set up additional campaigns or local accounts while pay-per-lead campaign creation comes to Google Ads later.</p></details><details><summary>Can two locations under the same brand share one phone number on Local Services Ads?</summary><p>No. Give each location its own dedicated phone line answered by the team that actually fulfills jobs in that territory. Google's Local Services Ads policy prohibits selling or passing leads to other businesses, and sharing one overwhelmed line across branches causes missed business-hours calls that trigger 20-second billing charges and lower ad rank.</p></details></div>
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 97.7% of their clients’ Google Local Services Ads calls answered within 30 seconds when AI answers first*, with lead notes and notifications on every lead.</p></aside><!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-multiple-locations&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Run a free Competitor Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=local-services-ads-multiple-locations&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/blog/local-services-ads-manager-account/">How to manage client LSA from a manager account</a></li><li><a href="/agencies/">LSA Command for agencies</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/multi-account-lsa-software-agencies/">How to Choose LSA Software for Multiple Client Accounts</a></li><li><a href="/blog/lsa-multiple-clients-performance-max-agencies/">Managing LSA for Multiple Clients After Performance Max (Agency Setup)</a></li><li><a href="/blog/local-services-ads-not-showing/">Local Services Ads Not Showing? Work Through This Checklist</a></li><li><a href="/blog/local-services-ads-background-check-verification/">Google Local Services Ads Background Check and Verification: The Agency Checklist</a></li><li><a href="/blog/local-services-ads-categories/">Google Local Services Ads Categories: The 2026 Eligibility List for Agencies</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-multiple-locations&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>

@@ -1,1 +1,290 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/local-services-ads-manager-account/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google LSA Manager Account: Multi-Location Setup</title>
+  <meta name="description" content="Set up a Google LSA manager account for multi-location clients: link customer IDs, assign access roles, protect ownership, and prep for PMax.">
+  <link rel="canonical" href="https://lsacommand.com/blog/local-services-ads-manager-account/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/local-services-ads-manager-account/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>.table-wrap{overflow-x:auto;margin:1.25rem 0}.table-wrap .compare{margin:0}</style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/local-services-ads-manager-account/#main",
+      "url": "https://lsacommand.com/blog/local-services-ads-manager-account/",
+      "name": "Local Services Ads Manager Account Setup Guide for Agencies",
+      "headline": "Local Services Ads Manager Account Setup Guide for Agencies",
+      "description": "Set up a Local Services Ads manager account for your agency. Link client IDs, assign access levels, settle ownership in writing, and prep for PMax.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-08-10T11:30:00-04:00",
+      "dateModified": "2026-12-20T16:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-local-services-ads-manager-account.png",
+        "width": 1200,
+        "height": 630
+      },
+      "keywords": "local service ads manager account, google ads manager account, google local service ads manager account, local services ads agency, manage local services ads for clients, link local services ads to mcc",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/local-services-ads-manager-account/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/local-services-ads-manager-account/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you link Local Services Ads to a Google Ads manager account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every LSA account has a Google Ads customer ID. Send a link request from your manager account (Sub-account settings › Link existing account), and the client accepts it from Admin › Access and security › Managers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I create the manager account inside Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google says manager accounts for LSA are set up and edited in Google Ads, not in Local Services Ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does linking a client’s LSA account give my agency ownership?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Linking gives your manager account access; ownership is a separate grant the client’s admin has to make. Agree on ownership, billing and what happens at offboarding in your contract."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which access level lets someone change the LSA budget?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only Administrative access can edit bidding and budget and manage users. Standard users can work leads and edit the profile but can’t change budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should agencies do before an LSA account migrates into Google Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Export each account’s reporting history, because it doesn’t carry over. Make sure Google’s migration notices reach your team, and recheck budgets and bid targets after the move."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why did a migrated Local Services Ads account disappear from my manager account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When Google migrates a Local Services Ads account into Google Ads as a Performance Max campaign, the legacy LSA dashboard redirects to Google Ads and historical performance reports do not carry over. If the migrated campaign is missing from your manager view, confirm your manager account holds Administrative access on the linked Google Ads customer ID."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many Local Services Ads accounts can one agency manage without a manager account?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google caps standard Google Ads accounts tied to a single email address at 20. Once an agency manages multiple client Local Services Ads accounts, linking each 10-digit customer ID under one Google Ads manager account prevents login sprawl, enables consolidated billing options, and routes Performance Max migration notices to your team."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local Services Ads Manager Account Setup Guide for Agencies",
+          "item": "https://lsacommand.com/blog/local-services-ads-manager-account/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <meta property="og:title" content="Google LSA Manager Account: Multi-Location Setup">
+  <meta property="og:description" content="Set up a Google LSA manager account for multi-location clients: link customer IDs, assign access roles, protect ownership, and prep for PMax.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-local-services-ads-manager-account.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-local-services-ads-manager-account.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Every client LSA under one manager account. Linking, access levels and account ownership. Button: Read the guide.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google LSA Manager Account: Multi-Location Setup">
+  <meta name="twitter:description" content="Set up a Google LSA manager account for multi-location clients: link customer IDs, assign access roles, protect ownership, and prep for PMax.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-local-services-ads-manager-account.png">
+  <meta name="twitter:image:alt" content="Share image: Every client LSA under one manager account. Linking, access levels and account ownership. Button: Read the guide.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Local Services Ads Manager Account Setup Guide for Agencies</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Agency guides</p>
+        <h1>Local Services Ads Manager Account Setup Guide for Agencies</h1>
+        <p class="lede">A Local Services Ads manager account is a Google Ads manager account (MCC) linked to each client's 10-digit LSA customer ID. Agencies create it inside Google Ads, request access via Sub-account settings, and have the client approve the link. One login then controls client access levels, billing visibility, and Performance Max migration notices.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-08-10">August 10, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-20">December 20, 2026</time> <span aria-hidden="true">·</span> 7 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#what-a-manager-account-is-and-isnt">What Is a Local Services Ads Manager Account?</a></li><li><a href="#how-to-link-a-clients-lsa-account">How Do You Link a Client to Your Local Services Ads Manager Account?</a></li><li><a href="#pick-the-right-access-level-for-each-person">Which LSA Access Level Should Each Person Get?</a></li><li><a href="#decide-who-owns-the-account-in-writing">Who Should Own the Client's Local Services Ads Account?</a></li><li><a href="#get-ready-for-the-move-into-google-ads">How Does the Performance Max Migration Change Manager Accounts?</a></li><li><a href="#run-the-portfolio-not-just-the-accounts">How Should Agencies Monitor an LSA Portfolio Every Week?</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Create and edit your Local Services Ads manager account inside Google Ads, then link each client's 10-digit customer ID through Sub-account settings.</li><li>Linking a client account gives access, not ownership; put account ownership, payment control, and offboarding terms in writing before launch.</li><li>Only Administrative access can change bids and budgets; assign Standard to intake staff, Billing-only to bookkeepers, and Read-only to QA.</li><li>Confirm your manager account holds Administrative access before Performance Max migration so you receive the 14-day notice and export 12 months of history.</li></ul></aside>
+<p>Most agencies start running Local Services Ads by having each client add an employee's Gmail address. That breaks the moment a staff member leaves, a declined card pauses ads silently, or a client forwards what agency managers call the "email of doom" announcing their account is moving into Performance Max.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-manager-account&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Get Your Free LSA Audit</a></aside>
+<div class="callout" style="margin:20px 0;padding:18px 20px;background:#f0faff;border-left:4px solid #00AFC6;border-radius:10px;"><p style="margin:0 0 8px;"><strong>Managing multiple locations ahead of migration?</strong> Run the 60-second <a href="/tools/pmax-readiness-scorecard/">LSA to Performance Max Readiness Scorecard</a> on your client accounts, or model multi-location call leakage in the <a href="/tools/lsa-roi-calculator/">Google LSA ROI Calculator</a>.</p></div>
+<!-- LSA-BOOK-CTA top END -->
+<h2 id="what-a-manager-account-is-and-isnt">What Is a Local Services Ads Manager Account?</h2>
+<p>Under <a href="https://support.google.com/google-ads/answer/6139186?hl=en">Google Ads manager account setup and account limits</a>, Google caps standard Google Ads accounts tied to a single email address at 20 and recommends a manager account for agencies managing multiple clients.</p>
+
+<p>Per Google's guide on <a href="https://support.google.com/localservices/answer/7652468?hl=en">managing Local Services Ads with a manager account</a>, linking an LSA account to a manager account is also required for features like consolidated monthly billing. See our guide to <a href="/blog/google-local-services-ads-billing/">Google Local Services Ads billing setup for agencies</a> for invoice options.</p>
+
+<p>Per <a href="https://support.google.com/google-ads/answer/7459601?hl=en">linking existing accounts to a Google Ads manager account</a>, linking does not alter account history or the client's existing access, and the client can unlink at any time. Pending invitations can be withdrawn under Sent link requests.</p>
+
+<p>For LSA specifically, Google says manager accounts are set up and edited in Google Ads; they can’t be created or changed from inside Local Services Ads. Linking an LSA account to a manager account is also <strong>required for features like consolidated monthly billing</strong>. Source: <a href="https://support.google.com/localservices/answer/7652468?hl=en">manage access to a Local Services Ads account</a> (Local Services Help)</p>
+<p>What a manager link doesn’t do: it doesn’t make you the owner of the client’s account. Google treats ownership as a separate grant the client’s admin has to make. More on why that matters below.</p>
+<h2 id="how-to-link-a-clients-lsa-account">How Do You Link a Client to Your Local Services Ads Manager Account?</h2>
+<p>Linking needs two sides: a request from your manager account and an acceptance from the client’s account.</p>
+<ol><li><strong>Get the client’s customer ID.</strong> Every LSA account has a Google Ads customer ID, the 10-digit number shown in the account.</li><li><strong>Send the link request.</strong> In your manager account, go to Sub-account settings, click the plus button, choose <strong>Link existing account</strong>, enter the customer ID (one per line if you’re linking several), preview, then send. Source: <a href="https://support.google.com/google-ads/answer/6139186?hl=en">manager accounts (MCC)</a> (Google Ads Help)</li><li><strong>Have the client accept.</strong> Users on the client account get an email invitation. They can also accept from <strong>Admin › Access and security › Managers</strong>, under the link request.</li><li><strong>Confirm.</strong> Once the client accepts, you get a confirmation email and the account appears under your manager account.</li></ol>
+<p>Google notes that linking an existing account doesn’t change its history or the original advertiser’s access, and the client can unlink at any time. Pending requests can be withdrawn from the Sent link requests view. Source: <a href="https://support.google.com/google-ads/answer/7459601?hl=en">link client accounts to a manager account</a> (Google Ads Help)</p>
+<h2 id="pick-the-right-access-level-for-each-person">Which LSA Access Level Should Each Person Get?</h2>
+<p>LSA has five account access levels, and only one of them can change bids and budget. Per Google’s help center:</p>
+<div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Access level</th><th scope="col">What it allows</th></tr></thead>
+<tbody>
+<tr><td>Email-only</td><td>Receives reports and notification emails</td></tr>
+<tr><td>Billing-only</td><td>Views and edits billing information</td></tr>
+<tr><td>Read-only</td><td>Views leads, profile, settings and users; can reply to lead notification emails and messages</td></tr>
+<tr><td>Standard</td><td>Everything in Read-only plus billing, editing the business profile, replying to leads in the account and adding email-only users</td></tr>
+<tr><td>Administrative</td><td>Everything, including <strong>editing bidding and budget</strong> and managing users and access</td></tr>
+</tbody></table></div>
+<p>Users with administrative access to a manager account can manage any part of the linked account and its campaigns. Source: <a href="https://support.google.com/localservices/answer/7652468?hl=en">LSA account access settings</a> (Local Services Help)</p>
+<p>A sensible default for agencies:</p>
+<ul><li><strong>Your agency:</strong> administrative access through the manager account, so budget and bid changes go through you.</li><li><strong>The owner:</strong> administrative access on their own account. It’s their business.</li><li><strong>The client’s office or intake staff:</strong> Standard, so they can work leads but not budgets.</li><li><strong>The bookkeeper:</strong> Billing-only.</li><li><strong>Anyone who just needs the numbers:</strong> Email-only.</li></ul>
+<p>Billing access is controlled separately in the Google payments profile, so make sure someone on your team can see payment notifications. A declined card is one of the most common reasons an account quietly stops; see <a href="/blog/local-services-ads-not-showing/">Local Services Ads not showing</a>.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account.</p><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p>Proof: Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% between December 2025 and April 2026 (<a href="/case-studies/">case studies</a>).</p><p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-manager-account&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Get Your Free LSA Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=local-services-ads-manager-account&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="decide-who-owns-the-account-in-writing">Who Should Own the Client's Local Services Ads Account?</h2>
+<p>This is the conversation agencies avoid and then regret.</p>
+<p>The argument: it is the client's business identity, verification is tied to their Business Profile, and contractors talk openly about feeling locked in when an agency owns their account. Giving the client ownership while keeping Administrative access through your manager account builds trust and avoids offboarding credit request. For clients with multiple branches, also review <a href="/blog/local-services-ads-multiple-locations/">setting up Local Services Ads for multiple locations</a>.</p>
+<p>Either model can work. What doesn’t work is leaving it undecided. Put these in the contract:</p>
+<ul><li>Who owns the LSA account and the Google Ads account it lives in.</li><li>Whose payment method pays for leads, and who sees billing notifications.</li><li>What happens to access, reporting and history if the relationship ends.</li><li>Who is responsible for verification steps only the owner can complete. Our <a href="/blog/local-services-ads-background-check-verification/">verification checklist</a> lists them.</li></ul>
+<h2 id="get-ready-for-the-move-into-google-ads">How Does the Performance Max Migration Change Manager Accounts?</h2>
+<p>Google is migrating Local Services Ads into Google Ads as <a href="https://support.google.com/google-ads/answer/17213585?hl=en">Performance Max campaigns with pay-per-lead goals</a> in three waves: select US home and storefront categories starting August 2026, service-area businesses and custom setups in late 2026, and non-US accounts plus remaining categories in 2027. For agencies needing help during a transition, Google publishes migration support contact details directly on that transition guide.</p>
+<p>For an agency managing a portfolio, six verified migration rules affect daily manager-account operations:</p>
+<p>Notice goes to the account administrator 14 days before the migration date, followed by a 7-day reminder and completion notice. If only the client holds admin email access, your team will miss it. Also check notification toggles immediately after migration because Google opts every account user and direct manager into lead emails by default.</p>
+<p>Our <a href="/blog/google-local-services-ads-performance-max/">Performance Max migration guide</a> has the full checklist.</p>
+<h2 id="run-the-portfolio-not-just-the-accounts">How Should Agencies Monitor an LSA Portfolio Every Week?</h2>
+<p>Once every client is linked under one Google Ads manager account, a few habits keep the portfolio clean:</p>
+<p>Report on outcomes, not just raw lead counts. Under <a href="https://support.google.com/localservices/answer/7195435?hl=en">how Local Services Ads leads work</a>, Google has billed unanswered business-hours calls lasting over 20 seconds since October 1, 2026. Clients cancel when reports fail to answer one question: did the phone ring and get answered? A manager account shows spend and leads, not who picked up or booked the job. Our guide to <a href="/blog/lsa-reporting-software-agencies/">LSA reporting software for agencies</a> covers what to report.</p>
+<p>That response gap is where <a href="/agencies/">white-label LSA software built for agencies</a> fits. LSA Command runs at <a href="/pricing/">flat $200 per client per month pricing</a> (voice AI included, no setup fee, 14-day money-back promise): 97.7% of calls answered within 30 seconds when AI answers first*, instant AI messaging, lead notes and notifications on every lead, 1-to-5 Google lead surveys submitted automatically, and High-value leads identified under your agency's brand. One pool contractor, <a href="/case-studies/pool-contractor-a/">Pool Contractor A</a>, grew monthly leads 3.3x after moving to calls answered within 30 seconds.</p>
+
+<h2 id="negative-keywords-manager-accounts">Shared negative keywords across multi-location accounts under Performance Max</h2>
+<p>When client locations move from legacy LSA into Google Ads Performance Max, job-type checkboxes no longer block every irrelevant local search. Agencies managing multiple accounts through a manager login should maintain shared <a href="/blog/performance-max-negative-keywords-local-services-ads/">Performance Max negative keyword lists</a> by vertical to stop wasted spend across every location. For day-to-day lead handling, see our <a href="/blog/google-lsa-dashboard/">Google LSA dashboard guide</a>, review trade rules in <a href="/blog/local-services-ads-categories/">Google Local Services Ads categories and eligibility</a>, and bookmark <a href="/blog/google-local-services-ads-support/">Google Local Services Ads support contact options</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>Can you link Local Services Ads to a Google Ads manager account?</summary><p>Yes. Every LSA account has a Google Ads customer ID. Send a link request from your manager account (Sub-account settings › Link existing account), and the client accepts it from Admin › Access and security › Managers.</p></details><details><summary>Do I create the manager account inside Local Services Ads?</summary><p>No. Google says manager accounts for LSA are set up and edited in Google Ads, not in Local Services Ads.</p></details><details><summary>Does linking a client’s LSA account give my agency ownership?</summary><p>No. Linking gives your manager account access; ownership is a separate grant the client’s admin has to make. Agree on ownership, billing and what happens at offboarding in your contract.</p></details><details><summary>Which access level lets someone change the LSA budget?</summary><p>Only Administrative access can edit bidding and budget and manage users. Standard users can work leads and edit the profile but can’t change budget.</p></details><details><summary>What should agencies do before an LSA account migrates into Google Ads?</summary><p>Export each account’s reporting history, because it doesn’t carry over. Make sure Google’s migration notices reach your team, and recheck budgets and bid targets after the move.</p></details><details><summary>Why did a migrated Local Services Ads account disappear from my manager account?</summary><p>When Google migrates a Local Services Ads account into Google Ads as a Performance Max campaign, the legacy LSA dashboard redirects to Google Ads and historical performance reports do not carry over. If the migrated campaign is missing from your manager view, confirm your manager account holds Administrative access on the linked Google Ads customer ID.</p></details><details><summary>How many Local Services Ads accounts can one agency manage without a manager account?</summary><p>Google caps standard Google Ads accounts tied to a single email address at 20. Once an agency manages multiple client Local Services Ads accounts, linking each 10-digit customer ID under one Google Ads manager account prevents login sprawl, enables consolidated billing options, and routes Performance Max migration notices to your team.</p></details></div>
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 97.7% of their clients’ Google Local Services Ads calls answered within 30 seconds when AI answers first*, with lead notes and notifications on every lead.</p></aside><!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-manager-account&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Get Your Free LSA Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=local-services-ads-manager-account&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/blog/multi-account-lsa-software-agencies/">LSA software for multiple client accounts</a></li><li><a href="/blog/google-local-services-ads-performance-max/">LSA is moving to Performance Max</a></li><li><a href="/blog/lsa-reporting-software-agencies/">LSA reporting software for agencies</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/local-services-ads-api/">The Google Local Services Ads API: What Agencies Can Automate in 2026</a></li><li><a href="/blog/lsa-vs-google-ads-for-agencies/">LSA vs. Google Ads: What Agencies Should Recommend to Each Client</a></li><li><a href="/blog/local-services-ads-not-eligible-verification/">LSA Verification After Performance Max: The 30-Day Deadline and the Day-31 Shutoff</a></li><li><a href="/blog/local-services-ads-optimization-checklist/">Google Local Services Ads Optimization: The Checklist We Run on Every Client Account</a></li><li><a href="/blog/multi-account-lsa-software-agencies/">How to Choose LSA Software for Multiple Client Accounts</a></li><li><a href="/blog/lsa-crm-integration-agencies/">Connecting Google Local Services Ads to Customer Relationship Management Software</a></li><li><a href="/blog/google-lsa-dashboard/">Google LSA Dashboard: Where the Lead Inbox Lives, and the Agency Layer on Top</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-manager-account&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Get Your Free LSA Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>

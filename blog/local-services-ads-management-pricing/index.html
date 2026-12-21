@@ -1,1 +1,301 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/local-services-ads-management-pricing/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Services Ads Management Pricing for Agencies (2026)</title>
+  <meta name="description" content="Set Google Local Services Ads management pricing in 2026: compare 5 agency models, 3 service tiers, gross margin math, and Google third-party fee rules.">
+  <link rel="canonical" href="https://lsacommand.com/blog/local-services-ads-management-pricing/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/local-services-ads-management-pricing/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>.table-wrap{overflow-x:auto;margin:1.25rem 0}.table-wrap .compare{margin:0}.article-body h3{margin:1.6rem 0 .4rem;font-size:1.15rem}mark.needs-confirm{background:#fff3cd;padding:0 .2em;border-radius:4px}.agency-callout{margin:0 0 1.75rem}.agency-callout p{margin:0 0 .75rem}.agency-callout .button{margin-top:.25rem}</style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/local-services-ads-management-pricing/#main",
+      "url": "https://lsacommand.com/blog/local-services-ads-management-pricing/",
+      "name": "Local Services Ads Management Pricing for Agencies (2026)",
+      "headline": "Local Services Ads Management Pricing for Agencies (2026)",
+      "description": "Set Google Local Services Ads management pricing in 2026: compare 5 agency models, 3 service tiers, gross margin math, and Google third-party fee rules.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-08-20T11:30:00-04:00",
+      "dateModified": "2026-12-16T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-local-services-ads-management-pricing.png",
+        "width": 1200,
+        "height": 630
+      },
+      "keywords": "local services ads management pricing, lsa management fee, how to price local services ads management, local service ads agency pricing, how much to charge for local services ads, white label lsa pricing",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/local-services-ads-management-pricing/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/local-services-ads-management-pricing/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How should an agency charge for Local Services Ads management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most agencies, a flat monthly fee per LSA account works best, tiered by scope, with ad spend paid separately to Google and an optional setup fee for new accounts. It scales with the work rather than with the client’s budget."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is percent of ad spend a good model for LSA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can be for large, growing budgets, but it’s awkward for LSA. Better lead quality and credits can lower spend, so your fee drops when you do good work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I mark up LSA leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can charge per lead, but it’s still a management fee under Google’s third-party policy. Disclose it in writing before the first purchase, show it on every invoice, and report Google’s cost exactly, without your fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should an LSA management package include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At minimum: setup and verification help, budget and bidding, service area and job types, weekly checks and a monthly report. Higher tiers add lead rating, reviews, recording archives and, most valuable, answering every call and message lead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LSA Command cost an agency per client?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agency pricing is $200 per month per client, as listed on our agency signup page. You set your own price to your clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do agencies upgrade existing retainer clients to a higher LSA tier without churn?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never raise an existing client's retainer without proof. Run a free Missed Lead Audit on their account first to show how many paid calls went unanswered or waited past 30 seconds and what those misses cost. When the client sees their own lost-lead math, adding a Full Response tier pays for itself."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local Services Ads Management Pricing for Agencies (2026)",
+          "item": "https://lsacommand.com/blog/local-services-ads-management-pricing/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <meta property="og:title" content="Local Services Ads Management Pricing for Agencies (2026)">
+  <meta property="og:description" content="Set Google Local Services Ads management pricing in 2026: compare 5 agency models, 3 service tiers, gross margin math, and Google third-party fee rules.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-local-services-ads-management-pricing.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-local-services-ads-management-pricing.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Price LSA management for real margin. Flat, per location, percent of spend or per lead. Button: See the margin math.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Services Ads Management Pricing for Agencies (2026)">
+  <meta name="twitter:description" content="Set Google Local Services Ads management pricing in 2026: compare 5 agency models, 3 service tiers, gross margin math, and Google third-party fee rules.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-local-services-ads-management-pricing.png">
+  <meta name="twitter:image:alt" content="Share image: Price LSA management for real margin. Flat, per location, percent of spend or per lead. Button: See the margin math.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Local Services Ads Management Pricing for Agencies (2026)</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Agency guides</p>
+        <h1>Local Services Ads Management Pricing for Agencies (2026)</h1>
+        <p class="lede">Most agencies set Google Local Services Ads management pricing as a flat monthly fee per account (tiered by scope) plus optional setup, with ad spend paid directly to Google. Percent-of-spend breaks on LSA because better lead ratings lower spend. Agencies earn the highest margin on a Full Response tier covering 30-second call answering and reporting.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-08-20">August 20, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-16">December 16, 2026</time> <span aria-hidden="true">·</span> 9 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#start-with-your-cost-to-serve">Start with your cost to serve</a></li><li><a href="#the-five-pricing-models">The five Local Services Ads management pricing models</a></li><li><a href="#which-model-fits-lsa-best">Which Local Services Ads Management Pricing Model Fits Best?</a></li><li><a href="#what-to-include-at-each-tier">What Should Each LSA Management Tier Include?</a></li><li><a href="#margins-the-math-on-one-client">Margins: the math on one client</a></li><li><a href="#how-to-present-lsa-pricing-to-a-client">How to present LSA pricing to a client</a></li><li><a href="#googles-rules-on-management-fees">What Are Google's Rules on LSA Management Fees?</a></li><li><a href="#where-lsa-command-fits-in-your-pricing">Where LSA Command fits in your pricing</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Flat monthly per-account pricing aligns agency incentives better than percent-of-spend on Google Local Services Ads.</li><li>Clients push back on high fees unless you cover real operational work: intake QA, 1-to-5 lead ratings, Performance Max migration, and 30-second answering.</li><li>Separate Google ad spend from your management fee on every invoice to satisfy Google's third-party fee disclosure rules.</li><li>Run a Missed Lead Audit before proposing a higher retainer to an existing client so lost-call math justifies the upgrade without churn.</li></ul></aside>
+<p>Pricing LSA like Google Search Ads leaves agencies either underpaid for real intake work or defending a 25% of ad spend fee to skeptical owners who expect weekly lead audits, lead screening, and live call coverage. Below is your cost-to-serve floor, the five pricing models, a three-tier agency menu, worked gross margin math, and Google's third-party fee disclosure rules.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-management-pricing&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Get Your Free LSA Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+<aside class="related agency-callout" aria-label="For agencies"><p class="eyebrow">For agency owners</p><p>Need the lead-response layer to make your LSA price worth paying? LSA Command runs it for every client under your brand, at a flat per-client cost you can build into your price.</p><a class="button" href="/agencies/">See how agencies run LSA Command</a></aside>
+
+<h2 id="start-with-your-cost-to-serve">Start with your cost to serve</h2>
+<p>Before you pick a model, work out what one client costs you each month. For LSA, that’s usually:</p>
+<ul><li><strong>Management time:</strong> weekly checks on budget, bids, service area and lead flow; monthly reporting; client calls.</li>
+<li><strong>Lead response:</strong> whoever answers calls and replies to message leads when the client doesn’t. This is often the biggest cost, and the one most quotes leave out.</li>
+<li><strong>Software:</strong> call answering, notifications, reporting and any tools you use across accounts.</li>
+<li><strong>Onboarding:</strong> sign-up, verification and the Business Profile link. Front-loaded and often slow, because some steps only the owner can complete.</li>
+<li><strong>Change overhead:</strong> this year that means the move into Google Ads, missed-call billing and the new credit rules.</li></ul>
+<p>Then use a simple floor:</p>
+<p><strong>Minimum monthly fee = (hours per month × your loaded hourly cost + tools per client) ÷ (1 − your target margin)</strong></p>
+<p>If a price doesn’t clear that floor at your real hours, no model will save it.</p>
+<h2 id="the-five-pricing-models">The five Local Services Ads management pricing models</h2>
+<div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Model</th><th scope="col">How it works</th><th scope="col">Works when</th><th scope="col">LSA-specific trap</th></tr></thead>
+<tbody>
+<tr><td>Flat monthly retainer</td><td>One fee per client per month</td><td>Scope is clear and similar across clients</td><td>Scope creep, unless response coverage is defined</td></tr>
+<tr><td>Per location or per account</td><td>A fee for each LSA account or service location</td><td>Multi-location clients</td><td>Locations in one account can still mean one campaign’s worth of work</td></tr>
+<tr><td>Percent of ad spend</td><td>A share of what the client pays Google</td><td>Large budgets that keep growing</td><td>Better lead quality and credits can lower spend, so your fee drops when you do good work</td></tr>
+<tr><td>Per lead</td><td>A fee or markup on each lead</td><td>Clients who only want to pay for results</td><td>Charge status can change after the lead arrives, and fee disclosure rules still apply</td></tr>
+<tr><td>Setup fee plus retainer</td><td>One-time onboarding fee, then a monthly fee</td><td>New accounts that need verification work</td><td>A big setup fee slows the yes; a small one doesn’t cover a slow verification</td></tr>
+</tbody></table></div>
+<h3>Why percent of spend is awkward for LSA</h3>
+<p>After migration, Google converts the weekly budget into a daily average (weekly budget divided by 7) under the <a href="https://support.google.com/google-ads/answer/17213585?hl=en">Local Services Ads transition to Performance Max</a>, so spend-based invoices need extra explaining.</p>
+<h3>Why per-lead pricing needs care</h3>
+<p>Under <a href="https://support.google.com/localservices/answer/7195435?hl=en">how Local Services Ads leads work</a>, Google marks each lead with a charge status and reassesses charged leads automatically for up to 30 days (with no manual credit request option). If you bill per lead, invoice only leads Google actually charged after that window, or reconcile credits on the next bill.</p>
+<h2 id="which-model-fits-lsa-best">Which Local Services Ads Management Pricing Model Fits Best?</h2>
+<p>For most agencies, the cleanest structure for LSA is:</p>
+<ol><li><strong>Ad spend paid by the client to Google</strong>, on the client’s own payment method or through your consolidated billing, shown as its own line.</li>
+<li><strong>A flat monthly fee per LSA account</strong>, tiered by how much of the job you take on.</li>
+<li><strong>An optional one-time setup fee</strong> for new accounts that still need sign-up and verification.</li></ol>
+<p>A flat per-account fee matches how the work behaves: it scales with the number of accounts and how much lead response you cover, not with the size of the client’s budget. It also keeps your incentive simple. You get paid to make every lead count, not to make the budget bigger.</p>
+<h2 id="what-to-include-at-each-tier">What Should Each LSA Management Tier Include?</h2>
+<p>Define tiers by scope, not by budget. A three-tier menu works for most books:</p>
+<div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Tier</th><th scope="col">What’s included</th></tr></thead>
+<tbody>
+<tr><td><strong>Essentials</strong></td><td>Setup help and verification follow-up, budget and bid strategy, service area and job types, weekly account check, monthly report with Google’s cost data</td></tr>
+<tr><td><strong>Managed</strong></td><td>Everything in Essentials, plus lead rating and credit tracking, Business Profile change log, monthly call recording archive, migration handling</td></tr>
+<tr><td>Full response</td><td>Everything in Managed, plus 97.7% of calls answered within 30 seconds when AI answers first*, instant replies to every message lead, and white-label lead notes and notifications to the client</td></tr>
+</tbody></table></div><p>The Full Response tier is where agencies keep clients past month three. Since October 1, 2026, Google can bill missed business-hours calls lasting over 20 seconds under its <a href="/blog/lsa-missed-call-charges/">20-second missed-call billing rule</a>, so Essentials-only retainers churn fast when phones hit voicemail. Putting live 30-second answering into its own tier justifies your highest monthly fee.</p>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account.</p><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p>Proof: Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% between December 2025 and April 2026 (<a href="/case-studies/">case studies</a>).</p><p>Every lead gets notes and notifications, with High-value leads identified, plus a weekly lead summary.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-management-pricing&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Get Your Free LSA Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=local-services-ads-management-pricing&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="margins-the-math-on-one-client">Margins: the math on one client</h2>
+<p>Here’s the floor formula with example inputs. <strong>These numbers are made up to show the math. They aren’t a benchmark, and your hours and rates will differ.</strong></p>
+<div class="table-wrap"><table class="compare">
+<thead><tr><th scope="col">Line</th><th scope="col">Example</th></tr></thead>
+<tbody>
+<tr><td>Fee you charge (Full response tier)</td><td>$700 / month</td></tr>
+<tr><td>Management time: 3 hours × $40 loaded cost</td><td>− $120</td></tr>
+<tr><td>Lead-response software (LSA Command agency price)</td><td>− $200</td></tr>
+<tr><td><strong>Gross margin</strong></td><td><strong>$380 / month (54%)</strong></td></tr>
+</tbody></table></div>
+<p>Run the same math with your own hours and retainer fees in our <a href="/tools/lsa-agency-margin-calculator/">free LSA agency margin calculator</a> before you quote. Two things move gross margin most: real monthly management hours per account and whether lead response runs on software or payroll.</p>
+<h2 id="how-to-present-lsa-pricing-to-a-client">How to present LSA pricing to a client</h2>
+<p>Set expectations for the move into Google Ads. Per Google's <a href="https://support.google.com/google-ads/answer/17213585?hl=en">Performance Max pay-per-lead migration timeline</a>, allow up to two weeks after migration for performance to ramp back to stable levels.</p>
+<p>Sell the response promise, not the dashboard. "Every lead gets answered within 30 seconds" is easier to buy than "we optimize your bids."</p>
+<p>Lead with missed-call math on existing retainers. Raising a flat retainer out of nowhere triggers churn even when ROI is strong. Bake the $200 software line into new proposals on day one, and for existing clients run a free <a href="/audit/">Missed Lead Audit</a> first so they see exact unanswered calls before you propose upgrading to Full Response.</p>
+<p>Clients often ask what LSA itself will cost them. Our <a href="/blog/google-local-services-ads-cost/">LSA cost guide</a> covers what drives the price per lead.</p>
+<h2 id="googles-rules-on-management-fees">What Are Google's Rules on LSA Management Fees?</h2>
+<p>Google's <a href="https://support.google.com/adspolicy/answer/16489093?hl=en">third-party fee transparency and invoice requirements</a> apply to any agency buying ads for clients. Build your pricing so it passes them:</p>
+<p>Google's <a href="https://support.google.com/adspolicy/answer/6086450?hl=en">third-party honesty and expected-results policy</a> also requires honest claims about costs and outcomes. Never promise a lead count or guaranteed lead credits you cannot control.</p>
+<h2 id="where-lsa-command-fits-in-your-pricing">Where LSA Command fits in your pricing</h2>
+<p>LSA Command is the lead-response layer behind the Full response tier, run under your agency’s brand. 97.7% of calls are answered within 30 seconds when AI answers first*, AI messaging responds instantly to message leads, every lead is rated back to Google, and the client gets an instant text and email for every lead.</p>
+<p>Agency pricing is $200 per month per client, voice AI included, as listed on our <a href="/pricing/">LSA Command pricing page</a>. You set your own retail price. Every feature is included with no setup fee and a 14-day money-back promise. Sold exclusively to marketing agencies.</p>
+<p>How much does LSA Command cost an agency per client? Agency pricing is $200 per month per client, voice AI included, with no setup fee and a 14-day money-back promise, as listed on our LSA Command pricing page. Every feature is included and you set your own client price.</p>
+<p><a href="/agencies/"><strong>See how the agency partner model works →</strong></a> For the bigger picture on offering LSA as a service, read <a href="/blog/white-label-local-services-ads-agencies/">white-label LSA management for agencies</a>.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>How should an agency charge for Local Services Ads management?</summary><p>For most agencies, a flat monthly fee per LSA account works best, tiered by scope, with ad spend paid separately to Google and an optional setup fee for new accounts. It scales with the work rather than with the client’s budget.</p></details><details><summary>Is percent of ad spend a good model for LSA?</summary><p>It can be for large, growing budgets, but it’s awkward for LSA. Better lead quality and credits can lower spend, so your fee drops when you do good work.</p></details><details><summary>Can I mark up LSA leads?</summary><p>You can charge per lead, but it’s still a management fee under Google’s third-party policy. Disclose it in writing before the first purchase, show it on every invoice, and report Google’s cost exactly, without your fees.</p></details><details><summary>What should an LSA management package include?</summary><p>At minimum: setup and verification help, budget and bidding, service area and job types, weekly checks and a monthly report. Higher tiers add lead rating, reviews, recording archives and, most valuable, answering every call and message lead.</p></details><details><summary>How much does LSA Command cost an agency per client?</summary><p>Agency pricing is $200 per month per client, as listed on our agency signup page. You set your own price to your clients.</p></details><details><summary>How do agencies upgrade existing retainer clients to a higher LSA tier without churn?</summary><p>Never raise an existing client's retainer without proof. Run a free Missed Lead Audit on their account first to show how many paid calls went unanswered or waited past 30 seconds and what those misses cost. When the client sees their own lost-lead math, adding a Full Response tier pays for itself.</p></details></div>
+<aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The <strong>LSA Command Team</strong> builds LSA Command, which helps marketing agencies get 97.7% of their clients’ Google Local Services Ads calls answered within 30 seconds when AI answers first*, with lead notes and notifications on every lead.</p></aside><!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-management-pricing&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Get Your Free LSA Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=local-services-ads-management-pricing&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/agencies/">LSA Command for agencies</a></li><li><a href="/blog/white-label-local-services-ads-agencies/">White-label LSA management for agencies</a></li><li><a href="/blog/google-local-services-ads-cost/">How much do Local Services Ads cost?</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/white-label-local-services-ads-agencies/">White-Label Google Local Services Ads Management for Agencies</a></li><li><a href="/blog/lsa-command-pricing-explained/">LSA Command Pricing Explained: What $200 per Client Covers</a></li><li><a href="/blog/lsa-crm-integration-agencies/">Connecting Google Local Services Ads to Customer Relationship Management Software</a></li><li><a href="/blog/hvac-local-services-ads-management/">HVAC Local Services Ads Management: 10 Mistakes Agencies Make (and the Fix)</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=local-services-ads-management-pricing&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Get Your Free LSA Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>
