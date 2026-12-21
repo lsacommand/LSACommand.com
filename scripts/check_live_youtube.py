@@ -32,7 +32,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path.cwd()
 SKIP_DIRS = {".git", "_scheduled", "node_modules", "p"}
 ID_RE = re.compile(
-    r"(?:youtube(?:-nocookie)?\.com/(?:embed/|watch\?v=)|youtu\.be/|data-(?:video|youtube)-id=\")([A-Za-z0-9_-]{11})"
+    r"(?:youtube(?:-nocookie)?\.com/(?:embed/|shorts/|watch\?v=)|youtu\.be/|data-(?:video|youtube)-id=\")([A-Za-z0-9_-]{11})"
 )
 OEMBED = "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={id}&format=json"
 UA = "LSACommand-seo-check/1.0 (+https://lsacommand.com/)"
@@ -118,6 +118,28 @@ def _iso(dt):
     return None if dt is None else dt.isoformat()
 
 
+
+def missing_body_players():
+    """Return live pages that declare a YouTube VideoObject but have no visible player in <body>."""
+    missing = []
+    for p in live_html_files():
+        text = p.read_text(errors="replace")
+        if '"VideoObject"' not in text:
+            continue
+        # Only check VideoObjects pointing at YouTube
+        if not re.search(r'"embedUrl"\s*:\s*"https://www\.youtube(?:-nocookie)?\.com/embed/[A-Za-z0-9_-]{11}"', text):
+            continue
+        body = text.split("<body", 1)[1] if "<body" in text else text
+        has_player = (
+            bool(re.search(r'<iframe[^>]+youtube', body, re.I))
+            or 'class="yt-facade"' in body
+            or bool(re.search(r'data-youtube-id="[A-Za-z0-9_-]{11}"', body))
+        )
+        if not has_player:
+            missing.append(p.as_posix())
+    return missing
+
+
 def main(now=None):
     if now is None:
         now = datetime.now(ET)
@@ -167,7 +189,12 @@ def main(now=None):
                 print(f"  /{it['page']}  id={it['id']}  oEmbed HTTP {it['status']}")
         else:
             print("check_live_youtube: no live page embeds a private or unavailable YouTube video")
-    return 1 if failed else 0
+    missing_players = missing_body_players()
+    if missing_players:
+        print(f"check_live_youtube: {len(missing_players)} live page(s) have a YouTube VideoObject with no visible player in <body>:")
+        for mp in missing_players:
+            print(f"  /{mp}")
+    return 1 if (failed or missing_players) else 0
 
 
 if __name__ == "__main__":
