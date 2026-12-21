@@ -1,1 +1,377 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/blog/lsa-lead-notifications/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google LSA Lead Notifications by Text for Agencies (2026)</title>
+  <meta name="description" content="Google retired the LSA app, leaving bare phone-lead emails. See how agencies send white-label Google LSA lead notifications by text with call recordings.">
+  <link rel="canonical" href="https://lsacommand.com/blog/lsa-lead-notifications/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:url" content="https://lsacommand.com/blog/lsa-lead-notifications/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/lsa-lead-notifications/#main",
+      "url": "https://lsacommand.com/blog/lsa-lead-notifications/",
+      "name": "Google LSA Lead Notifications by Text for Agencies (2026)",
+      "headline": "Google LSA Lead Notifications by Text for Agencies (2026)",
+      "description": "Google retired the LSA app, leaving bare phone-lead emails. See how agencies send white-label Google LSA lead notifications by text with call recordings.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "datePublished": "2026-03-26T11:30:00-04:00",
+      "dateModified": "2026-12-16T11:30:00-05:00",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://lsacommand.com/images/og/blog-lsa-lead-notifications.png",
+        "width": 1200,
+        "height": 630
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://lsacommand.com/blog/lsa-lead-notifications/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lsacommand.com/blog/lsa-lead-notifications/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What happened to the Google Local Services Ads mobile app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google permanently shut down the standalone Local Services Ads iOS and Android mobile app on January 6, 2025. Advertisers manage legacy accounts in the mobile or desktop browser and migrated accounts inside Google Ads Lead Manager, where default phone-lead notifications arrive as bare emails with no recording or summary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you get Google LSA lead notifications by text message?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google offers basic US SMS notifications for message leads, and migrated Performance Max accounts allow email, text, or both for messages. However, Google does not send native text notifications for phone leads. Agencies send dependable text and email phone-lead notifications through the Google Ads API using white-label LSA software."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do carrier email-to-SMS gateways fail for LSA lead notifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Carrier gateways like @vtext.com and @txt.att.net throttle bulk traffic, delay delivery, truncate messages, and are being sunset by major carriers. Even when a text arrives, it carries only Google's bare email text with no recording, transcript, or job summary, leaving contractors guessing who called and what they needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does a Google LSA lead show a forwarding number with an extension?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google assigns anonymized Google Forwarding Numbers and unique lead extensions to track response times, protect privacy, and route callbacks on message leads and inside Google Ads records. Dialing extensions slows down field techs, so capturing the caller's direct phone number lets clients call back with one tap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can passive call tracking replace dedicated LSA notifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google requires its own forwarding number on every Local Services Ad, so passive call tracking must sit behind Google's destination line. It records calls after the fact, but it cannot answer before Google's 20-second missed-call timer bills your client, verify LSA messages, or write notes into Performance Max."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does Google keep LSA call recordings after moving to Performance Max?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Local Services Ads accounts migrated into Google Ads Performance Max, Google retains call recordings and sensitive conversation history inside Lead Manager for only up to 30 days under its data privacy policies. Agencies that need recordings longer for reporting, coaching, or compliance audits must archive them externally."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do agencies stop MCC lead notification floods after Performance Max migration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When a client migrates into Google Ads Performance Max under an agency Manager Account, Google's default notification settings can email every MCC user on every client lead. Audit notification preferences immediately after each account migrates so client staff and account managers receive only the leads they own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes a white-label Google LSA lead notification work for agency clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Send both a text and a separate per-lead email under your agency's own logo, custom domain, and SMTP email sender, never a third-party vendor address. Put the caller's name in the subject line and include their direct phone number, service address, AI summary, transcript, call recording, High-value label, and takeover link."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google LSA Lead Notifications by Text for Agencies (2026)",
+          "item": "https://lsacommand.com/blog/lsa-lead-notifications/"
+        }
+      ]
+    }
+  ]
+}</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <meta property="og:title" content="Google LSA Lead Notifications by Text for Agencies (2026)">
+  <meta property="og:description" content="Google retired the LSA app, leaving bare phone-lead emails. See how agencies send white-label Google LSA lead notifications by text with call recordings.">
+  <meta property="og:image" content="https://lsacommand.com/images/og/blog-lsa-lead-notifications.png">
+  <meta property="og:image:secure_url" content="https://lsacommand.com/images/og/blog-lsa-lead-notifications.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Share image: Get LSA lead notifications by text. The app is gone. Here is how to get texts with notes. Button: Show me how.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google LSA Lead Notifications by Text for Agencies (2026)">
+  <meta name="twitter:description" content="Google retired the LSA app, leaving bare phone-lead emails. See how agencies send white-label Google LSA lead notifications by text with call recordings.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/blog-lsa-lead-notifications.png">
+  <meta name="twitter:image:alt" content="Share image: Get LSA lead notifications by text. The app is gone. Here is how to get texts with notes. Button: Show me how.">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Google LSA Lead Notifications by Text for Agencies (2026)</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">Contractor guides</p>
+        <h1>Google LSA Lead Notifications by Text for Agencies (2026)</h1>
+        <p class="lede">Since Google retired the Local Services Ads mobile app on January 6, 2025, default phone-lead Google LSA lead notifications arrive by email only, with no text message, call recording, summary, or transcript. Agencies deliver reliable white-label text and email notifications by connecting client accounts through the Google Ads API with instant caller details and recordings.</p>
+        <p class="article-meta"><span>By <a href="/author/lsa-command-team/" rel="author">the LSA Command Team</a></span> <span aria-hidden="true">·</span> Published <time datetime="2026-03-26">March 26, 2026</time> <span aria-hidden="true">·</span> Updated <time datetime="2026-12-16">December 16, 2026</time></p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#what-does-google-send-for-google-lsa-lead-notifications-now-that-the-a">What Does Google Send for Google LSA Lead Notifications Now That the App Is Gone?</a></li><li><a href="#why-do-carrier-email-to-sms-hacks-and-mobile-bookmarks-break-at-agency">Why Do Carrier Email-to-SMS Hacks and Mobile Bookmarks Break at Agency Scale?</a></li><li><a href="#why-do-google-forwarding-extensions-and-passive-call-tracking-slow-dow">Why Do Google Forwarding Extensions and Passive Call Tracking Slow Down Callbacks?</a></li><li><a href="#how-do-different-google-lsa-lead-notifications-compare">How Do Different Google LSA Lead Notifications Compare?</a></li><li><a href="#what-does-a-missed-notification-actually-cost-an-agency-client">What Does a Missed Notification Actually Cost an Agency Client?</a></li><li><a href="#what-should-every-white-label-agency-lsa-notification-include">What Should Every White-Label Agency LSA Notification Include?</a></li><li><a href="#how-do-fast-notifications-pair-with-30-second-answering-to-protect-ret">How Do Fast Notifications Pair With 30-Second Answering to Protect Retention?</a></li><li><a href="#faq">Frequently asked questions</a></li></ol></nav></aside>
+        <div class="article-body">
+          <div class="approved-copy">
+<aside class="note-box key-takeaways" aria-label="Key takeaways"><p class="eyebrow">Key takeaways</p><ul><li>Google retired the standalone Local Services Ads mobile app on January 6, 2025, leaving bare emails for phone leads and US text options for message leads only.</li><li>In accounts LSA Command audits, 10 to 15% of paid leads show no owner response because busy contractors miss bare emails on job sites.</li><li>Carrier email-to-SMS hacks and passive call tracking fail at scale: they cannot beat Google's 20-second missed-call billing timer or write notes into Performance Max.</li><li>Strong agency workflows send one white-label text and email per lead under the agency's domain, with caller name in the subject line, direct number, summary, transcript, and recording.</li></ul></aside>
+<h2 id="what-does-google-send-for-google-lsa-lead-notifications-now-that-the-a">What Does Google Send for Google LSA Lead Notifications Now That the App Is Gone?</h2>
+<p>On January 6, 2025, Google permanently shut down the standalone Local Services Ads iOS and Android mobile app. Legacy accounts now run in the browser (<code>ads.google.com/localservices</code>), while migrated accounts run inside Google Ads Lead Manager per Google's <a href="https://support.google.com/localservices/answer/6224859">manage Local Services Ads leads and jobs</a> and <a href="https://support.google.com/google-ads/answer/17213585">Local Services Ads transition to Performance Max</a> guides.</p>
+<p>Here is Google's default setup today:</p>
+<ul>
+<li><strong>Phone leads:</strong> Bare emails only. No text message, no recording, no summary, and no transcript. Clients must log in to see who called.</li>
+<li><strong>Message leads:</strong> Basic US SMS notifications exist in settings, and migrated Performance Max accounts can route messages to email, text, or both.</li>
+</ul>
+<p>Two late-2026 migration traps complicate default notifications further:</p>
+<ol>
+<li><strong>MCC inbox floods:</strong> After a client migrates into Performance Max inside an agency Manager Account (MCC), Google's default opt-in can email every MCC user on every client lead until you trim preferences.</li>
+<li><strong>30-day call recording deletion:</strong> Per <a href="https://support.google.com/google-ads/answer/17325352">call recording retention after Local Services migration</a>, Google deletes Lead Manager call recordings and sensitive conversation history after <strong>up to 30 days</strong> for data privacy. Agencies relying solely on Google lose recordings needed for coaching and reporting.</li>
+</ol>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per client.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-lead-notifications&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+<h2 id="why-do-carrier-email-to-sms-hacks-and-mobile-bookmarks-break-at-agency">Why Do Carrier Email-to-SMS Hacks and Mobile Bookmarks Break at Agency Scale?</h2>
+<p>Outdated guides still suggest carrier email-to-SMS gateways (<code>@vtext.com</code>, <code>@txt.att.net</code>) or mobile browser bookmarks. Both break across an agency roster.</p>
+<p>Carriers aggressively throttle, delay, or sunset email-to-SMS gateways, leaving truncated texts 10 minutes late with zero job context. Meanwhile, contractors on ladders or under sinks will not clear two-factor logins to scrub a Google Ads table. As one plumber wrote online: <em>"You're under a sink, phone rings, goes to voicemail, and by the time you've wiped your hands the customer's already rung someone else."</em></p>
+<p>In accounts LSA Command audits, <strong>10 to 15% of paid leads routinely show no owner response at all</strong>, usually because the only notification was an unread email. When that continues, clients do not blame their inbox. They blame your agency.</p>
+<h2 id="why-do-google-forwarding-extensions-and-passive-call-tracking-slow-dow">Why Do Google Forwarding Extensions and Passive Call Tracking Slow Down Callbacks?</h2>
+<p>Google routes Local Services Ads through Google Forwarding Numbers and attaches unique extensions on message callbacks and Google Ads lead records. Dialing extensions on a job site slows callbacks, whereas capturing the caller's direct number through call tracking enables one-tap dialing.</p>
+<p>Agencies often try passive call tracking behind Google's destination line (Google requires its own forwarding number on the ad itself). Passive tracking hits three 2026 ceilings:</p>
+<ol>
+<li><strong>It cannot stop 20-second missed-call charges.</strong> Since October 1, 2026, under <a href="https://support.google.com/localservices/answer/7195435">how Local Services Ads leads and missed-call charges work</a>, Google can charge a missed call during business hours when the caller stays on the line over 20 seconds, including voicemail (see <a href="/blog/lsa-missed-call-charges/">Google LSA missed-call charges guide</a>). Passive tracking only records the loss afterward.</li>
+<li><strong>It cannot verify LSA message leads.</strong> Call tracking does not check or re-send dropped SMS message replies through the LSA API.</li>
+<li><strong>It does not write notes or 1-to-5 surveys into Performance Max.</strong> Teams still log in by hand to clear blank "Potential customer" rows.</li>
+</ol>
+<p>One API accuracy detail: per the <a href="https://developers.google.com/google-ads/api/docs/release-notes">Google Ads API release notes</a> and <a href="https://developers.google.com/google-ads/api/docs/campaigns/local-service-campaigns">Local Services campaigns in the Google Ads API</a> docs, <strong>API v25 removed <code>LocalServicesLead.ContactDetails.email</code></strong> (adding a phone extension field instead). Caller email is captured only when given during intake, not pulled automatically from Google.</p>
+<h2 id="how-do-different-google-lsa-lead-notifications-compare">How Do Different Google LSA Lead Notifications Compare?</h2>
+<p>Use this matrix when auditing a client stack or pitching a prospect:</p>
+<div class="table-wrap"><table class="compare">
+<thead>
+<tr>
+<th style="text-align: left;">Capability</th>
+<th style="text-align: left;">Google Email</th>
+<th style="text-align: left;">Carrier Email-to-SMS</th>
+<th style="text-align: left;">Passive Call Tracking</th>
+<th style="text-align: left;">White-Label LSA Command</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Text + Email on Calls</strong></td>
+<td style="text-align: left;">Email only</td>
+<td style="text-align: left;">Truncated, throttled</td>
+<td style="text-align: left;">Basic summary</td>
+<td style="text-align: left;">Instant text + per-lead email</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Recording + Summary + Transcript</strong></td>
+<td style="text-align: left;">Must log in</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Recording after call</td>
+<td style="text-align: left;">Inside every notification</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>White-Label Agency Sender</strong></td>
+<td style="text-align: left;">Google sender</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Limited</td>
+<td style="text-align: left;">Agency logo, domain, SMTP</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Direct Number (No Extension)</strong></td>
+<td style="text-align: left;">Often extension</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Via destination line</td>
+<td style="text-align: left;">One-tap direct number</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Answers Calls Within 30s</strong></td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes (100% within 30s, 24/7)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>PMax Notes + 1-to-5 Survey</strong></td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes (plus Booked status)</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Archives Past 30 Days</strong></td>
+<td style="text-align: left;">Deleted at 30d</td>
+<td style="text-align: left;">No</td>
+<td style="text-align: left;">Yes</td>
+<td style="text-align: left;">Yes (client dashboard)</td>
+</tr>
+</tbody>
+</table></div>
+<!-- LSA-BOOK-CTA mid START -->
+<aside class="book-cta book-cta-mid" data-lsa-cta="mid" aria-label="Run a free Competitor Audit, middle of article"><p class="book-cta-title">Put this on every client's Google LSA account: 24/7 AI answering, with notes and notifications on every lead.</p><p>Run a free Competitor Audit on one client: results on screen in about 2 minutes, plus an email copy.</p><p><a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-lead-notifications&amp;cta_position=mid" data-cta="post-mid-audit" data-cta-position="mid">Run a free Competitor Audit</a> <span class="book-cta-alt">Rather talk to the team? <a href="https://lsacommand.com/book/?post_slug=lsa-lead-notifications&amp;cta_position=mid" data-cta="post-mid-book" data-cta-position="mid">Book a walkthrough</a>, <a href="tel:+19897124370" data-cta="post-mid-call">call 989-712-4370</a> or <a href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-mid-text">text us</a>.</span></p></aside>
+<!-- LSA-BOOK-CTA mid END -->
+<h2 id="what-does-a-missed-notification-actually-cost-an-agency-client">What Does a Missed Notification Actually Cost an Agency Client?</h2>
+<p>Show clients real math built from verified 2026 datasets:</p>
+<ul>
+<li><strong>SearchLight Digital's</strong> <a href="https://searchlightdigital.io/google-local-service-ads-cost-per-lead-by-trade-2026/">2026 home service LSA cost per lead benchmark</a> ($6.72M spend, 888 contractors, 126,650 leads) reports <strong>$57 average plumbing CPL</strong>, <strong>$51 HVAC</strong>, <strong>$39 electrical</strong>, and <strong>$53 blended home services</strong> (~43% to 44.5% book rate, <strong>$121 average cost per booked job</strong>).</li>
+<li>A 2026 industry <a href="https://www.servicetitan.com/blog/google-lsa-change-contractors-stay-ahead">abandoned Local Services Ads call duration analysis</a> found <strong>65.9%</strong> of abandoned LSA calls lasted 20+ seconds, while <strong>Invoca's</strong> <a href="https://www.invoca.com/blog/see-how-much-missed-sales-calls-cost-home-services-businesses">home services missed call and voicemail rates</a> study found shops miss <strong>27%</strong> of calls with under <strong>3%</strong> leaving voicemail.</li>
+<li>In accounts LSA Command audits, <strong>10 to 15% of paid leads show no owner response</strong>.</li>
+</ul>
+<p><strong>Worked benchmark example (100 paid plumbing leads per month):</strong></p>
+<p>At $57 average CPL and 10 to 15% unreturned leads, <strong>10 to 15 paid leads go cold every month</strong>, burning <strong>$570 to $855 per month</strong> ($6,840 to $10,260 per year) in direct ad spend before counting lost jobs or ranking drops. <em>(Illustrative benchmark math from published 2026 datasets; actual account numbers vary.)</em></p>
+<p>When agencies pair fast coverage with clear visibility, results move fast. Across three anonymized pool contractor accounts (December 2025 to April 23, 2026), taking calls answered within 30 seconds from <strong>28% to 100%</strong> lifted combined monthly leads from <strong>38 to 147</strong> (<strong>3.9x</strong> from December; <strong>2.8x</strong> from November for seasonality) and raised lead quality from <strong>2.43 to 3.87 out of 5 (+59%)</strong> (<a href="/case-studies/">LSA Command case studies</a>; one account also ran a separate rapid lead-engagement tool).</p>
+<blockquote>
+<p>** (verify <code>/audit/</code> cutover before publish): How many paid leads are sitting unread in your client's inbox?**
+Run a free <a href="/audit/">Missed Lead Audit or competitor audit</a> to see 30-second answer rate, response time, or pull a zero-login competitor check (name and email only, delivered on screen).</p>
+</blockquote>
+<h2 id="what-should-every-white-label-agency-lsa-notification-include">What Should Every White-Label Agency LSA Notification Include?</h2>
+<p>Agencies lose retainers around month 3 to 6 from vendor branding leaks and unclear proof. One agency owner shared on Reddit: <em>"Our clients get reports with our logo, but the moment they log in they see the vendor's name. Last month a client asked why they shouldn't just sign up with the vendor themselves."</em> Another noted why owners quit: <em>"Reports were full of numbers that didn't map to 'did the phone ring?'"</em></p>
+<p>Hold every client notification to seven agency standards:</p>
+<ol>
+<li><strong>Text and email right after the lead:</strong> Send to the client, agency, or both.</li>
+<li><strong>One email per lead with caller name in the subject:</strong> Never bury callbacks inside one grouped thread.</li>
+<li><strong>White-label SMTP hygiene:</strong> Send under your agency's logo, custom domain, and SMTP mailbox with zero vendor branding.</li>
+<li><strong>Direct callback number and service address:</strong> Strip forwarding extensions so dispatch taps once to call back.</li>
+<li><strong>AI summary, full transcript, and recording:</strong> Archive recordings past Google's 30-day Lead Manager cutoff.</li>
+<li><strong>Priority triage and takeover links:</strong> Flag top jobs with <strong>"High-value leads identified"</strong>, add a one-tap message takeover link, and flag early call drop-offs.</li>
+<li><strong>Google and CRM sync:</strong> Write lead notes and <code>Booked</code> status into Google LSA and Performance Max (marking <code>Booked</code> shows appointments beside charges without changing Google ranking or billing), send a <strong>weekly lead summary</strong>, and integrate natively with <strong>GoHighLevel</strong> (see <a href="/blog/lsa-leads-to-gohighlevel/">how to send LSA leads to GoHighLevel</a>).</li>
+</ol>
+<h2 id="how-do-fast-notifications-pair-with-30-second-answering-to-protect-ret">How Do Fast Notifications Pair With 30-Second Answering to Protect Retention?</h2>
+<p>Notifications alone cannot rescue a call that went to voicemail 25 seconds ago. Pair <a href="/lsa-notes-and-notifications/">LSA lead notes and notifications</a> with <a href="/lsa-ai-call-answering/">Google LSA AI call answering</a> (97.7% of calls answered within 30 seconds when AI answers first*, 24/7) and instant API-verified messaging (see <a href="/blog/respond-to-google-lsa-message-leads/">how to respond to Google LSA message leads</a>). Most automated calls are filtered, Google's 1-to-5 lead survey is submitted automatically, and clients see branded proof on every job. Preview sample screens on <a href="/what-you-get/">what you get with LSA Command</a>.</p>
+<p>LSA Command is built for marketing agencies only ($200 per month per client, voice AI included, no setup fee, 14-day money-back promise; GoHighLevel is the only native CRM integration). Own a local service business? Ask your marketing agency about LSA Command.</p>
+<blockquote>
+<p>** (verify <code>/audit/</code> cutover before publish): Put branded text and email notifications on every client account.**
+Start with a free <a href="/audit/">competitor audit or Missed Lead Audit</a>, explore <a href="/agencies/">white-label LSA software for agencies</a> and <a href="/pricing/">agency pricing</a>, or call or text <strong>989-712-4370</strong>.</p>
+</blockquote>
+<h2 id="faq">Frequently asked questions</h2>
+<div class="faq"><details><summary>What happened to the Google Local Services Ads mobile app?</summary><p>Google permanently shut down the standalone Local Services Ads iOS and Android mobile app on January 6, 2025. Advertisers manage legacy accounts in the mobile or desktop browser and migrated accounts inside Google Ads Lead Manager, where default phone-lead notifications arrive as bare emails with no recording or summary.</p></details><details><summary>Can you get Google LSA lead notifications by text message?</summary><p>Google offers basic US SMS notifications for message leads, and migrated Performance Max accounts allow email, text, or both for messages. However, Google does not send native text notifications for phone leads. Agencies send dependable text and email phone-lead notifications through the Google Ads API using white-label LSA software.</p></details><details><summary>Why do carrier email-to-SMS gateways fail for LSA lead notifications?</summary><p>Carrier gateways like @vtext.com and @txt.att.net throttle bulk traffic, delay delivery, truncate messages, and are being sunset by major carriers. Even when a text arrives, it carries only Google's bare email text with no recording, transcript, or job summary, leaving contractors guessing who called and what they needed.</p></details><details><summary>Why does a Google LSA lead show a forwarding number with an extension?</summary><p>Google assigns anonymized Google Forwarding Numbers and unique lead extensions to track response times, protect privacy, and route callbacks on message leads and inside Google Ads records. Dialing extensions slows down field techs, so capturing the caller's direct phone number lets clients call back with one tap.</p></details><details><summary>Can passive call tracking replace dedicated LSA notifications?</summary><p>No. Google requires its own forwarding number on every Local Services Ad, so passive call tracking must sit behind Google's destination line. It records calls after the fact, but it cannot answer before Google's 20-second missed-call timer bills your client, verify LSA messages, or write notes into Performance Max.</p></details><details><summary>How long does Google keep LSA call recordings after moving to Performance Max?</summary><p>On Local Services Ads accounts migrated into Google Ads Performance Max, Google retains call recordings and sensitive conversation history inside Lead Manager for only up to 30 days under its data privacy policies. Agencies that need recordings longer for reporting, coaching, or compliance audits must archive them externally.</p></details><details><summary>How do agencies stop MCC lead notification floods after Performance Max migration?</summary><p>When a client migrates into Google Ads Performance Max under an agency Manager Account, Google's default notification settings can email every MCC user on every client lead. Audit notification preferences immediately after each account migrates so client staff and account managers receive only the leads they own.</p></details><details><summary>What makes a white-label Google LSA lead notification work for agency clients?</summary><p>Send both a text and a separate per-lead email under your agency's own logo, custom domain, and SMTP email sender, never a third-party vendor address. Put the caller's name in the subject line and include their direct phone number, service address, AI summary, transcript, call recording, High-value label, and takeover link.</p></details></div>
+<!-- LSA-BOOK-CTA end START -->
+<section class="cta-box book-cta-end" data-lsa-cta="end" data-headline="See where your client stands on Google Local Services Ads."><h2>See where your client stands on Google Local Services Ads.</h2><p>97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly. Every lead gets notes and notifications, with High-value leads identified.</p><p>Run a free Competitor Audit on one client's Google LSA account: results on screen in about 2 minutes, plus an email copy, and you keep what it finds. Then add the Missed Lead Audit to see that client's calls and messages.</p><p class="book-cta-proof">From 28% to 100% of leads answered within 30 seconds, across three pool contractor accounts, December 2025 to April 2026 (<a href="/case-studies/">case studies</a>).</p>
+<p>Google Local Services Ads is all LSA Command does. Built for agencies only. $200 per month per client.</p>
+<a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-lead-notifications&amp;cta_position=end" data-cta="post-end-audit" data-cta-position="end">Run a free Competitor Audit</a> <a class="button button-ghost" href="https://lsacommand.com/book/?post_slug=lsa-lead-notifications&amp;cta_position=end" data-cta="post-end-book" data-cta-position="end">Book a walkthrough</a> <a class="button button-ghost" href="tel:+19897124370" data-cta="post-end-call">Call 989-712-4370</a> <a class="button button-ghost" href="sms:+19897124370?&amp;body=LSA%20Command%20walkthrough.%20My%20agency%20name%20and%20two%20times%20that%20work%3A%20" data-cta="post-end-text">Text 989-712-4370</a></section>
+<!-- LSA-BOOK-CTA end END -->
+<aside class="related" aria-label="Related pages"><p class="eyebrow">Keep exploring</p><ul><li><a href="/lsa-notes-and-notifications/">Notes and notifications</a></li><li><a href="/lsa-ai-call-answering/">AI call answering</a></li><li><a href="/lsa-message-leads/">Message lead response</a></li></ul></aside>
+          </div>
+          <!-- AUTO-RELATED START (scripts/seo_links.py) -->
+          <aside class="related" aria-label="More LSA guides"><p class="eyebrow">More LSA guides</p><ul><li><a href="/blog/google-lsa-message-leads-missing-phone-number/">Why Google LSA Message Lead Notifications Miss the Customer's Phone Number</a></li><li><a href="/blog/local-service-ads-lead-calls-nobody-answers/">What Happens When a Local Service Ads Lead Calls and Nobody Answers?</a></li><li><a href="/blog/local-services-ads-software-for-agencies/">Local Services Ads Software for Agencies: What to Look For in 2026</a></li><li><a href="/blog/google-lsa-phone-response-score/">Google LSA Phone Response Score: Does It Exist, and What Does Google Measure?</a></li></ul><p><a href="/blog/">All Google LSA guides</a></p></aside>
+          <!-- AUTO-RELATED END -->
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> 
+<span class="book-sticky-extra">Built for agencies only. $200 per month per client.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=lsa-lead-notifications&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>
