@@ -1,1 +1,427 @@
-$file:/workspace/dec21-kickoff-tracking-ctas/repo/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GBP Suspensions and Google LSA: Agency Recovery SOP</title>
+  <meta name="description" content="A suspended GBP, a rejected truck video, an EIN prompt, or an expired COI can pause client Google LSAs overnight. Follow this agency compliance SOP to get ads live.">
+  <link rel="canonical" href="https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/">
+  <meta name="robots" content="noindex,nofollow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="GBP Suspensions and Google LSA: Agency Recovery SOP">
+  <meta property="og:description" content="A suspended GBP, a rejected truck video, an EIN prompt, or an expired COI can pause client Google LSAs overnight. Follow this agency compliance SOP to get ads live.">
+  <meta property="og:url" content="https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/">
+  <meta property="og:image" content="https://lsacommand.com/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/gbp-suspensions-video-verification-google-lsa-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="GBP suspension and Google LSA recovery flowchart: LSA Command guide for agencies">
+  <meta property="article:published_time" content="2027-03-04T11:30:00-05:00">
+  <meta property="article:modified_time" content="2027-03-04T11:30:00-05:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GBP Suspensions and Google LSA: Agency Recovery SOP">
+  <meta name="twitter:description" content="A suspended GBP, a rejected truck video, an EIN prompt, or an expired COI can pause client Google LSAs overnight. Follow this agency compliance SOP to get ads live.">
+  <meta name="twitter:image" content="https://lsacommand.com/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/gbp-suspensions-video-verification-google-lsa-og.png">
+  <meta name="twitter:image:alt" content="GBP suspension and Google LSA recovery flowchart: LSA Command guide for agencies">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/#main",
+      "url": "https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/",
+      "name": "GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses",
+      "headline": "GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses",
+      "description": "A suspended GBP, a rejected truck video, an EIN prompt, or an expired COI can pause client Google LSAs overnight. Follow this agency compliance SOP to get ads live.",
+      "image": "https://lsacommand.com/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/gbp-suspensions-video-verification-google-lsa-og.png",
+      "datePublished": "2027-03-04T11:30:00-05:00",
+      "dateModified": "2027-03-04T11:30:00-05:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/",
+      "keywords": "gbp suspension google lsa, gbp video verification, evident background check google lsa"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "If both GBP and Google LSA are paused, which one do agencies have to fix first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Always fix and reinstate the Google Business Profile first through the Appeals Tool. Because LSA depends on a verified GBP for business identity, LSA reactivation will stay stuck until GBP is back online."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Google reject magnetic truck signs during SAB video verification?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because magnetic signs are easily removable, Google's checks often treat them as temporary proof when shown on their own. SABs do better with permanent vehicle lettering, or by backing up magnetic signs with street context, unlocking the vehicle, showing real trade tools, and displaying matching official documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What must appear in a continuous Service-Area Business GBP verification video?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Record one live, unedited video (at least 30 seconds; keep it concise, around 1 to 2 minutes) inside the mobile GBP flow showing: outside street signs or landmarks for location context, your work vehicle and proof of control (unlocking it), real tools or equipment, and official business documents or an active admin workspace with any sensitive tax, bank, or ID numbers covered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is Google Business Profile asking some contractors for an EIN?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In late 2026, Search Engine Roundtable coverage of Business Profile EIN prompts reported Google prompting select businesses for an EIN and a website privacy policy URL when setting up features like GBP messaging. A Google partner checks the details (typically taking 3 to 4 business days) to verify the business is a legitimate entity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do 1099 subcontractors have to pass Evident background checks for Google Local Services Ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In North America, all business owners must pass background checks, and depending on the service category, employees, independent contractors (1099), and fieldworkers who perform core services directly for customers must also pass. Administrative office staff typically do not."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does an expired Certificate of Insurance (COI) or business-name mismatch affect active LSAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An expired COI triggers an automatic ad pause and hides the verified badge until a renewed policy is uploaded and approved (Google requires submitted COIs to be valid for at least 14 days past submission). Even a small name mismatch (such as missing \"LLC\") between the COI and GBP/LSA can cause an automated rejection and extend downtime."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses",
+          "item": "https://lsacommand.com/blog/gbp-suspensions-video-verification-google-lsa/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+<aside class="preview-banner" role="status">
+<p>Preview: not published yet. Scheduled for Thursday, March 4, 2027 at 11:30 AM ET. Suggestions welcome.</p>
+</aside>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>GBP Suspensions, Video Verifications, and Evident Audits: The Agency SOP to Stop Silent Google LSA Pauses</h1>
+        <p class="lede">A suspended Google Business Profile, a rejected verification video, or an expired insurance certificate can quietly pause a client's Google Local Services Ads. Here is the agency SOP that finds each cause and fixes it in the right order.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-03-04">March 4, 2027</time> <span aria-hidden="true">·</span> 11 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#quick-answer">Quick Answer: What Happens to Google LSA When a Client's Google Business Profile Gets Suspended?</a></li>
+<li><a href="#triggers">The 5 Silent LSA Pause Triggers and Exact Recovery Order</a></li>
+<li><a href="#protocol">The "GBP First, LSA Second" Reinstatement Protocol</a></li>
+<li><a href="#video">Why SAB Video Verifications Fail (and the 60-Second Continuous Shot List)</a></li>
+<li><a href="#ein">Preparing for Google's EIN Verification Prompts During Client Onboarding</a></li>
+<li><a href="#evident">Evident Background Checks and Insurance COI Expiration Traps</a></li>
+<li><a href="#safe-edits">The Agency "Safe-Edit" Guardrail List</a></li>
+<li><a href="#cta">Protect Every Verified Client From Day One</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#book">See where your client stands</a></li></ol></nav></aside>
+        <div class="article-body">
+          <p id="answer">When a client's Google Business Profile is suspended, linked Google Local Services Ads frequently pause, because LSA depends on that profile for verification. Agencies fix and reinstate the Google Business Profile first through the Appeals Tool, clear any LSA policy banners, and only then request LSA reactivation. Video verification, Evident background checks, and insurance certificates need their own checks.</p>
+<!-- LSA-BOOK-CTA top START -->
+<aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Run a free Competitor Audit, top of article"><div class="book-cta-copy"><p class="book-cta-eyebrow">Built for agencies only: Google LSA for your clients</p><p><strong>24/7 AI answering, even when your team can't pick up.</strong> 97.7% of calls answered within 30 seconds when AI answers first*. AI messaging responds instantly.</p><p class="book-cta-proof">Across three pool contractor accounts, leads answered within 30 seconds went from 28% to 100% (December 2025 to April 2026, published case studies).</p><p>Run a free Competitor Audit on any client or prospect: results on screen in about 2 minutes, plus an email copy. No passwords needed. $200 per month per location.</p></div><a class="button" href="https://lsacommand.com/audit/?post_slug=gbp-suspensions-video-verification-google-lsa&amp;cta_position=top" data-cta="post-top-audit" data-cta-position="top">Run a free Competitor Audit</a></aside>
+<!-- LSA-BOOK-CTA top END -->
+          <p class="disclosure"><strong>Note:</strong> the flowchart is an illustration of the process, not a screenshot of the app or of Google Ads.</p>
+          <div class="video-with-infographic">
+          <figure class="infographic">
+            <a href="/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/gbp-suspension-lsa-recovery-flowchart.svg"><img src="/p/ZVaBZ06LDhkPA4jVvpsV1WJF/gbp-suspensions-video-verification-google-lsa/gbp-suspension-lsa-recovery-flowchart.svg" width="1200" height="1720" loading="lazy" decoding="async" alt="GBP suspension and Google LSA recovery flowchart: a silent compliance issue pauses a client Local Services Ads account, the agency finds the cause among GBP suspension, failed video verification, EIN prompt, unfinished Evident background check, or expired insurance certificate, reinstates the Google Business Profile first through the Appeals Tool, clears LSA policy banners, requests LSA reactivation, and sets 30-day advance renewal reminders." title="GBP suspension and Google LSA recovery flowchart"></a>
+            <figcaption>GBP suspension and Google LSA recovery flowchart: the five silent pause triggers and the order agencies use to bring a paused Google Local Services Ads account back. Illustrative process, not a screenshot.</figcaption>
+          </figure>
+          </div>
+
+<p>Keep your clients' Google Local Services Ads (LSA) live and booking jobs by fixing the five compliance traps that shut down campaigns overnight.</p>
+<p>Nothing triggers an angry client email faster than a dead LSA account that worked fine yesterday. In most cases, the ad budget did not run out and the campaign was not deleted. Instead, a silent compliance issue broke verification behind the scenes: a suspended Google Business Profile (GBP), a rejected Service-Area Business (SAB) video, a new EIN prompt, a technician who has not finished an Evident background check, or an expired Certificate of Insurance (COI).</p>
+<p>Local SEO blogs usually cover GBP verification in one article and LSA compliance in another. In reality, they are tied together. This SOP gives your agency operations team one complete playbook to prevent outages, clear verifications on the first try, and recover paused accounts in the exact order Google requires.</p>
+<h2 id="quick-answer">Quick Answer: What Happens to Google LSA When a Client's Google Business Profile Gets Suspended?</h2>
+<p>Because Google Local Services Ads rely on an active, verified Google Business Profile for business identity and address matching, a GBP suspension frequently triggers an automatic pause of linked LSA campaigns. Agencies must diagnose, fix, and reinstate the Google Business Profile first through the <a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Business Profile Appeals Tool</a> before requesting LSA reactivation.</p>
+<h2 id="triggers">The 5 Silent LSA Pause Triggers and Exact Recovery Order</h2>
+<p>Bookmark this table for your onboarding and account-management team.</p>
+<table class="data-table">
+<thead>
+<tr>
+<th style="text-align: left;">Silent Pause Trigger</th>
+<th style="text-align: left;">What Happens to Active LSA</th>
+<th style="text-align: left;">Mandatory Fix Order</th>
+<th style="text-align: left;">Agency Prevention Habit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>GBP Suspension</strong></td>
+<td style="text-align: left;">Verification breaks; linked LSA frequently pauses automatically</td>
+<td style="text-align: left;"><strong>1. Fix and reinstate GBP first</strong> via the Appeals Tool, <strong>2. Clear LSA Policy Manager</strong>, <strong>3. Request LSA reactivation</strong></td>
+<td style="text-align: left;">Freeze risky GBP name and address edits; keep LLC, license, and utility docs ready for one clean appeal.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Failed SAB Video Verification</strong></td>
+<td style="text-align: left;">New GBP stays unverified; linked LSA cannot launch</td>
+<td style="text-align: left;">Re-film one live, continuous video inside the mobile GBP flow (street context, branded truck, tools, and access, then official docs with sensitive numbers covered)</td>
+<td style="text-align: left;">Avoid relying solely on removable magnetic door signs or tight driveway shots with no street context.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>EIN Verification Prompt</strong></td>
+<td style="text-align: left;">Specific GBP feature setup (such as messaging) stalls while a partner checks the details</td>
+<td style="text-align: left;">Submit matching IRS EIN and a valid website privacy policy URL (partner checks typically take 3 to 4 business days)</td>
+<td style="text-align: left;">Collect EIN documentation and verify the client's live privacy policy URL on Day 0 of onboarding.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Unfinished Evident Background Check</strong></td>
+<td style="text-align: left;">Account can pause or lose Google Verified status (<a href="https://evidentidsupport.zendesk.com/hc/en-us/articles/4403458122263-Using-the-Roster-for-Roster-Management-Local-Services-Ads-Home-Services-Only" rel="noopener" target="_blank">Evident roster help</a>; <a href="https://support.google.com/localservices/answer/6226575?hl=en" rel="noopener" target="_blank">Google Local Services Ads background checks</a>)</td>
+<td style="text-align: left;">Complete the Evident background check flow OR remove inactive or departed workers from the active roster</td>
+<td style="text-align: left;">Audit active field-worker rosters monthly and remove departed 1099 contractors promptly.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Expired Insurance COI / Name Mismatch</strong></td>
+<td style="text-align: left;">Ads auto-pause and the verified badge drops once the policy expires</td>
+<td style="text-align: left;">Upload a renewed COI matching the exact legal name and address on GBP/LSA (including "LLC" or "Inc.")</td>
+<td style="text-align: left;">Run a 30-day advance COI and trade-license renewal reminder calendar for every client.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="protocol">The "GBP First, LSA Second" Reinstatement Protocol</h2>
+<p>When both a client's GBP and LSA show suspended or paused at the same time, <strong>never start by submitting an LSA support ticket</strong>. Until the underlying Google Business Profile is active again, LSA reactivation requests will stall.</p>
+<p>Follow this sequence from <a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Google Business Profile Help</a>:</p>
+<ol class="howto-steps">
+<li><strong>Do not create a duplicate profile.</strong> Spinning up a brand-new GBP to "get ads back up faster" violates Google's rules and risks permanent denial.</li>
+<li><strong>Check for manager-account restrictions first.</strong> If the Google Account managing the profile has a restriction, every profile tied to it can be affected. Resolve the Google Account restriction before touching the business profile.</li>
+<li><strong>Audit and fix the profile against Google's rules.</strong> Check <a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google's guidelines for representing your business</a>. Remove keyword stuffing from the business name (for example, change "Summit Plumbing 24/7 Best Drain Repair" back to "Summit Plumbing"), confirm the client is not using a P.O. Box or unstaffed virtual office, and make sure service-area businesses hide their residential address.</li>
+<li><strong>Assemble one complete evidence bundle.</strong> Google notes that an appeal can only be submitted once, so submit everything upfront:
+   - Official business registration or incorporation paperwork
+   - Active state or local trade license
+   - Tax certificate or utility bill (electric, water, or internet) showing the exact matching business name and address
+   - Clear photos of permanent exterior signage (for storefronts) or branded company vehicles (for SABs)</li>
+<li><strong>Submit via the official GBP Appeals Tool.</strong> Sign in to the associated Google Account, open the <a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Business Profile Appeals Tool</a>, select the suspended profile, explain why the business complies, and upload your entire evidence bundle.</li>
+<li><strong>Only then reactivate LSA.</strong> Once GBP shows verified and active, log in to <a href="https://ads.google.com/localservices" rel="noopener" target="_blank">ads.google.com/localservices</a>, clear any red Policy Manager banners, verify billing is active, and contact LSA Support if the account does not automatically resume syncing.</li>
+</ol>
+<h2 id="video">Why SAB Video Verifications Fail (and the 60-Second Continuous Shot List)</h2>
+<p>Google requires video verification to be <strong>recorded live inside the Business Profile flow on a mobile device</strong> (<a href="https://support.google.com/business/answer/14271705" rel="noopener" target="_blank">verify your business with a video recording</a>). You cannot upload a pre-recorded or edited file from your camera roll. The clip must be <strong>one continuous, unbroken take</strong> of at least <strong>30 seconds</strong>.</p>
+<p>Why do Service-Area Businesses (HVAC, plumbing, electrical, mobile contractors) get rejected so often?</p>
+<ul>
+<li><strong>Removable magnetic door signs without context:</strong> Because magnetic decals can be slapped onto any personal car in five seconds, Google's checks frequently reject videos that rely only on a magnetic sign or taped paper logo without permanent branding, tools, or official paperwork.</li>
+<li><strong>Tight driveway shots with no street context:</strong> Starting the camera inches from a garage door gives Google zero proof of where the business is actually located.</li>
+<li><strong>Mismatched names or shaky footage:</strong> If the truck says "Apex Plumbing LLC" while GBP says "Apex Plumbing &amp; Drains," or if the camera pans too fast in dim lighting, automated checks fail.</li>
+<li><strong>Sensitive info or faces in the frame:</strong> Google explicitly warns <strong>not</strong> to show bank account numbers, sensitive ID numbers, tax numbers, or other people's faces (<a href="https://support.google.com/business/answer/14271705" rel="noopener" target="_blank">Google Business Profile video verification help</a>).</li>
+</ul>
+<p>Send this <strong>60-Second Continuous SAB Shot List</strong> to your client before they tap <strong>Record</strong>:</p>
+<ol class="howto-steps">
+<li><strong>Seconds 0 to 15 (Location context):</strong> Start outside in bright daylight. Film the nearest street sign, cross-street, or recognizable landmark, plus the house or building number (keep neighbors' faces out of frame).</li>
+<li><strong>Seconds 15 to 35 (Vehicle and ownership):</strong> Walk smoothly to the work vehicle without pausing. Film permanently lettered or wrapped signage (or if the client only has magnets, make sure they are clean and match the GBP name word for word), then <strong>unlock the door or start the vehicle</strong> to prove control.</li>
+<li><strong>Seconds 35 to 45 (Tools of the trade):</strong> Open the back door, toolbox, or garage storage and show real trade equipment, ladders, inventory bins, or uniforms.</li>
+<li><strong>Seconds 45 to 60 (Business proof and management access):</strong> Show official paperwork matching the exact GBP business name and address (such as a state registration, trade license, or utility bill) while <strong>covering any sensitive account, tax, or personal ID numbers with your thumb or a sticky note</strong>. Finish by unlocking the work office door or showing a logged-in business computer or dispatch app.</li>
+</ol>
+<p><em>If an SAB video fails repeatedly, check the GBP dashboard for an alternative verification method, such as a live video call with a Google support agent.</em></p>
+<h2 id="ein">Preparing for Google's EIN Verification Prompts During Client Onboarding</h2>
+<p>In late October 2026, local SEO coverage from <a href="https://www.seroundtable.com/google-business-profiles-ein-request-42382.html" rel="noopener" target="_blank">Search Engine Roundtable reporting on Google Business Profile EIN requests</a> documented Google prompting select business owners to submit their <strong>Employer Identification Number (EIN)</strong> along with a <strong>website privacy policy URL</strong> when configuring certain GBP features, most notably turning on the <strong>messaging button</strong>.</p>
+<p>According to those reports, Google notifies the business that a partner will check the details before enabling the feature, a check that typically takes <strong>3 to 4 business days</strong>. While Google has not announced this as a blanket requirement for every listing, the direction is clear: stricter verification of legal business entities.</p>
+<p>Add these two items to your agency's <strong>Day 0 Client Onboarding Checklist</strong> so launches never wait on an accountant:</p>
+<ul>
+<li>A copy of the client's IRS EIN confirmation letter (such as Form CP 575), kept securely in your onboarding vault (never filmed openly in a GBP verification video).</li>
+<li>A live link to the client's website <strong>privacy policy</strong> page (especially important before enabling messaging features).</li>
+</ul>
+<h2 id="evident">Evident Background Checks and Insurance COI Expiration Traps</h2>
+<p>To earn and keep the Google Verified badge in North America, contractors must complete ongoing background checks and verification managed by third-party partners such as <strong>Evident</strong> (<a href="https://support.google.com/localservices/" rel="noopener" target="_blank">Google Local Services Help Center</a>, <a href="https://www.evidentid.com" rel="noopener" target="_blank">Evident</a>). Full initial processing often takes roughly 3 to 4 weeks once documents are submitted, and background checks typically carry a strict completion window from initiation.</p>
+<p>Keep these rules front and center for your operations team:</p>
+<ul>
+<li><strong>Who must be checked:</strong> All <strong>business owners</strong> must complete a background check. Depending on the service category, <strong>employees, independent contractors (1099), and other fieldworkers</strong> who perform core services directly for customers must also pass. Administrative or office staff who do not visit customer properties typically do not need one.</li>
+<li><strong>No credit pulls:</strong> Google's background checks cover identity verification, criminal history, and public records (plus company-level civil checks like judgments and liens). Credit checks are <strong>not</strong> part of the process.</li>
+<li><strong>The inactive 1099 trap:</strong> Because Google continuously re-evaluates accounts, leaving a departed or unresponsive 1099 subcontractor sitting on an active roster can stall compliance and jeopardize the entire ad account. Audit every client's technician roster once a month and remove former workers promptly.</li>
+<li><strong>The expired COI shutdown:</strong> When a client's general liability insurance policy expires without a renewed Certificate of Insurance (COI) uploaded, Google automatically pauses the ads and hides the verified badge. Uploading a renewal starts a verification check before ads resume, and Google requires submitted insurance documents to remain valid for at least 14 days past submission.</li>
+<li><strong>The "LLC" mismatch trap:</strong> Verify that the insured business name and address on the COI match GBP and LSA <strong>letter for letter</strong> (including "LLC" or "Inc."). A tiny mismatch can cause an automated rejection and keep ads dark for extra days.</li>
+</ul>
+<p>Set a recurring <strong>30-day advance renewal reminder</strong> in your agency project tracker for every client's COI, workers' compensation policy (where required), and state trade license.</p>
+<h2 id="safe-edits">The Agency "Safe-Edit" Guardrail List</h2>
+<p>Never let an account manager casually tweak a live client's GBP right before a busy weekend or peak season. The edits below are the most common triggers for automated re-verification or suspension under <a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Google's representation guidelines</a>:</p>
+<ul>
+<li><strong>High risk (stage docs before editing):</strong> Changing the legal or display business name, swapping the physical street address, switching a storefront to a service-area business (or vice versa), or changing the primary business category.</li>
+<li><strong>Medium risk (verify consistency first):</strong> Changing the primary phone number (ensure it matches the website and LSA) or bulk-editing multiple core fields in a single afternoon.</li>
+<li><strong>Low risk (safe for routine updates):</strong> Adding real job-site photos, updating holiday hours, and publishing compliant GBP posts (never include raw phone numbers or emails inside post text, per <a href="https://support.google.com/business/answer/7213077" rel="noopener" target="_blank">Google's GBP content policy</a>).</li>
+</ul>
+<h2 id="cta">Protect Every Verified Client From Day One</h2>
+<p>Getting a client verified takes weeks of careful paperwork. Once their Google Verified badge is live, protect that investment by answering paid leads quickly so missed calls never drag down their ranking.</p>
+<p><strong>LSA Command</strong> gives marketing agencies white-label Google LSA software for <strong>$200 per month per location</strong>, with no setup fee and every feature included (<a href="/pricing/">LSA Command pricing</a>). 24/7 AI answering, even when your team can't pick up: <strong>97.7% of calls answered within 30 seconds when AI answers first*</strong>. AI messaging responds instantly to message leads, every lead gets notes (AI summary, transcript and recording) added to Performance Max, booked calls are marked Booked in Google LSA, Google's 1 to 5 lead survey is filled out after every lead, and your client gets text and email notifications under your agency's logo.</p>
+<p>Grab our free agency templates and checklists at <a href="/resources/">LSA Command resources</a> to tighten your onboarding workflow today.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>If both GBP and Google LSA are paused, which one do agencies have to fix first?</summary><p>Always fix and reinstate the Google Business Profile first through the <a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Appeals Tool</a>. Because LSA depends on a verified GBP for business identity, LSA reactivation will stay stuck until GBP is back online.</p></details>
+            <details><summary>Why does Google reject magnetic truck signs during SAB video verification?</summary><p>Because magnetic signs are easily removable, Google's checks often treat them as temporary proof when shown on their own. SABs do better with permanent vehicle lettering, or by backing up magnetic signs with street context, unlocking the vehicle, showing real trade tools, and displaying matching official documents.</p></details>
+            <details><summary>What must appear in a continuous Service-Area Business GBP verification video?</summary><p>Record one live, unedited video (at least 30 seconds; keep it concise, around 1 to 2 minutes) inside the mobile GBP flow showing: outside street signs or landmarks for location context, your work vehicle and proof of control (unlocking it), real tools or equipment, and official business documents or an active admin workspace with any sensitive tax, bank, or ID numbers covered.</p></details>
+            <details><summary>Why is Google Business Profile asking some contractors for an EIN?</summary><p>In late 2026, <a href="https://www.seroundtable.com/google-business-profiles-ein-request-42382.html" rel="noopener" target="_blank">Search Engine Roundtable coverage of Business Profile EIN prompts</a> reported Google prompting select businesses for an EIN and a website privacy policy URL when setting up features like GBP messaging. A Google partner checks the details (typically taking 3 to 4 business days) to verify the business is a legitimate entity.</p></details>
+            <details><summary>Do 1099 subcontractors have to pass Evident background checks for Google Local Services Ads?</summary><p>In North America, all business owners must pass background checks, and depending on the service category, employees, independent contractors (1099), and fieldworkers who perform core services directly for customers must also pass. Administrative office staff typically do not.</p></details>
+            <details><summary>How does an expired Certificate of Insurance (COI) or business-name mismatch affect active LSAs?</summary><p>An expired COI triggers an automatic ad pause and hides the verified badge until a renewed policy is uploaded and approved (Google requires submitted COIs to be valid for at least 14 days past submission). Even a small name mismatch (such as missing "LLC") between the COI and GBP/LSA can cause an automated rejection and extend downtime.</p></details>
+          </div>
+
+          <h2 id="sources">Sources</h2>
+          <ul class="sources">
+          <li><a href="https://support.google.com/business/answer/4569145" rel="noopener" target="_blank">Fix suspended or disabled Business Profiles (Appeals Tool)</a></li>
+          <li><a href="https://support.google.com/business/answer/14271705" rel="noopener" target="_blank">Verify your business with a video recording</a></li>
+          <li><a href="https://support.google.com/business/answer/3038177" rel="noopener" target="_blank">Guidelines for representing your business on Google</a></li>
+          <li><a href="https://support.google.com/business/answer/7213077" rel="noopener" target="_blank">Business Profile photos, videos and posts content policy</a></li>
+          <li><a href="https://support.google.com/localservices/" rel="noopener" target="_blank">Google Local Services Help Center</a></li>
+          <li><a href="https://evidentidsupport.zendesk.com/hc/en-us/articles/4403458122263-Using-the-Roster-for-Roster-Management-Local-Services-Ads-Home-Services-Only" rel="noopener" target="_blank">Evident roster management for Local Services Ads</a></li>
+          <li><a href="https://www.seroundtable.com/google-business-profiles-ein-request-42382.html" rel="noopener" target="_blank">Google Business Profile EIN request reporting (Search Engine Roundtable)</a></li>
+          </ul>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team has almost two decades of agency experience helping local businesses with Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul>
+<li><a href="/blog/local-services-ads-background-check-verification/">Local Services Ads background check verification</a></li>
+<li><a href="/blog/google-verified-badge/">Google Verified badge</a></li>
+<li><a href="/blog/local-services-ads-not-eligible-verification/">Local Services Ads not eligible verification</a></li>
+<li><a href="/blog/business-registration-check-google-lsa-migration/">Business registration check for Google LSA migration</a></li>
+</ul></aside>
+
+          <div class="cta-box" id="book">
+<h2 id="price-and-next-step">See where your client stands on Google Local Services Ads.</h2>
+<p><strong>LSA Command works only with agency owners, not business owners.</strong> It does Google Local Services Ads and nothing else.</p>
+
+<p>Run a free Competitor Audit on one client: rank and competitors on screen in about 2 minutes, plus an email copy. No passwords needed. Then add the Missed Lead Audit to see that client's calls and messages.</p><p><a class="button" data-cta="article-footer-audit" data-cta-position="end" href="https://lsacommand.com/audit/?post_slug=gbp-suspensions-video-verification-google-lsa&amp;cta_position=end">Run a free Competitor Audit</a> <a class="button button-ghost" data-cta="article-footer-book" data-cta-position="end" href="https://lsacommand.com/book/?post_slug=gbp-suspensions-video-verification-google-lsa&amp;cta_position=end">Book a walkthrough</a></p>
+</div>
+        </div>
+      </div>
+    </article>
+<!-- LSA-BOOK-CTA sticky START -->
+<div class="book-sticky" data-lsa-sticky hidden role="region" aria-label="Run a free Competitor Audit, sticky bar"><p class="book-sticky-text"><strong>24/7 AI answering, even when your team can't pick up.</strong> <span class="book-sticky-extra">Built for agencies only. $200 per month per location, voice AI included.</span></p><a class="button" href="https://lsacommand.com/audit/?post_slug=gbp-suspensions-video-verification-google-lsa&amp;cta_position=sticky" data-cta="post-sticky-audit" data-cta-position="sticky">Run a free Competitor Audit</a><button type="button" class="book-sticky-close" data-lsa-sticky-close aria-label="Dismiss booking bar">&times;</button></div>
+<!-- LSA-BOOK-CTA sticky END -->
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>
