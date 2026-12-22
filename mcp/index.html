@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LSA Command AI guides for Claude, ChatGPT, Grok and Gemini</title>
+  <meta name="description" content="Choose an AI app to review Google Local Services Ads leads, bookings and spend. Get setup steps, example questions and help for agencies.">
+  <link rel="canonical" href="https://lsacommand.com/mcp/">
+  <meta property="og:url" content="https://lsacommand.com/mcp/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LSA Command AI guides for Claude, ChatGPT, Grok and Gemini">
+  <meta property="og:description" content="Choose an AI app to review Google Local Services Ads leads, bookings and spend. Get setup steps, example questions and help for agencies.">
+  <link rel="stylesheet" href="/mcp/guide.css">
+  <script defer src="/mcp/guide.js"></script>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container mcp">
+<div class="trail"><nav aria-label="Breadcrumb"><a href="/resources/">Resources</a> / AI guides</nav>
+<button hidden type="button" data-url="https://lsacommand.com/mcp/">Copy guide link</button></div>
+<div class="intro"><div><p class="kicker">AI setup guides</p><h1>Ask about your<br><em>LSA results</em></h1>
+<p>Choose your AI app to see how to check leads, bookings and ad spend for your business or agency.</p></div>
+<div class="sample"><small>Example conversation</small><p>How many leads did we book last week?</p>
+<b>12 of 30 leads turned into bookings.</b><div class="bar"></div><small>40% booked · Sample data</small></div></div>
+<h2>Choose your app</h2><div class="choices"><a href="/mcp/claude/"><small>MCP connection</small>
+<h2>Claude</h2><p>Read client reports in Claude.</p><strong>View guide →</strong></a><a href="/mcp/chatgpt/"><small>MCP connection</small>
+<h2>ChatGPT</h2><p>Explore your leads in ChatGPT.</p><strong>View guide →</strong></a><a href="/mcp/grok/"><small>Manual report</small>
+<h2>Grok</h2><p>Draft a weekly client update.</p><strong>View guide →</strong></a><a href="/mcp/gemini/"><small>Manual report</small>
+<h2>Gemini</h2><p>Compare two weeks of results.</p><strong>View guide →</strong></a></div>
+<div class="split"><div><section class="faq"><h2>Common questions</h2><details><summary>What is MCP?</summary><p>MCP is a way for an AI app to ask LSA Command for reports after you sign in and give permission. Claude and ChatGPT can use this connection on supported accounts.</p></details><details><summary>Which link should I share?</summary><p>Use “Copy guide link” to share these instructions. The server URL inside a guide goes in the app’s setup box. A link alone can’t sign you in.</p></details><details><summary>Can I connect an agency?</summary><p>Yes. Use the agency login and check the list before you approve. Get written permission from each client before you share their reports.</p></details></section></div><aside><h2>Want help as you go?</h2>
+<p>Paste this into a new chat. If your app can’t open links, paste the steps from this page too.</p>
+<div class="clip"><span>Ask which AI app I use, then help me follow the matching LSA Command guide. Show me one step at a time. Let me sign in myself. Never ask for passwords or codes. Use this guide — https://lsacommand.com/mcp/</span><button hidden type="button" aria-label="Copy setup prompt">Copy</button></div>
+<p class="small">Sharing this guide gives no one access to your account.</p></aside></div>
+<p class="help">Still stuck? <a href="/support.html">Ask LSA Command for help</a>. Please leave passwords and sign-in codes out of your message.</p>
+</main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Run a free Competitor Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+</body>
+</html>
