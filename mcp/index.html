@@ -28,13 +28,14 @@
     <script src="/lsa-tracking.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LSA Command AI guides for Claude, ChatGPT, Grok and Gemini</title>
-  <meta name="description" content="Choose an AI app to review Google Local Services Ads leads, bookings and spend. Get setup steps, example questions and help for agencies.">
+  <title>LSA Command AI integrations and MCP setup guides</title>
+  <meta name="description" content="Set up LSA Command in Claude or ChatGPT. Explore example reports, MCP tools, OAuth and public API examples.">
   <link rel="canonical" href="https://lsacommand.com/mcp/">
   <meta property="og:url" content="https://lsacommand.com/mcp/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="LSA Command AI guides for Claude, ChatGPT, Grok and Gemini">
-  <meta property="og:description" content="Choose an AI app to review Google Local Services Ads leads, bookings and spend. Get setup steps, example questions and help for agencies.">
+  <meta property="og:title" content="LSA Command AI integrations and MCP setup guides">
+  <meta property="og:description" content="Set up LSA Command in Claude or ChatGPT. Explore example reports, MCP tools, OAuth and public API examples.">
+  <link rel="alternate" type="text/markdown" href="https://lsacommand.com/mcp/guide.md">
   <link rel="stylesheet" href="/mcp/guide.css">
   <script defer src="/mcp/guide.js"></script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -52,23 +53,197 @@
       <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="nav-audit" href="https://lsacommand.com/audit/">Run an audit</a></nav>
     </div>
   </header>
-  <main id="main" class="container mcp">
-<div class="trail"><nav aria-label="Breadcrumb"><a href="/resources/">Resources</a> / AI guides</nav>
-<button hidden type="button" data-url="https://lsacommand.com/mcp/">Copy guide link</button></div>
-<div class="intro"><div><p class="kicker">AI setup guides</p><h1>Ask about your<br><em>LSA results</em></h1>
-<p>Choose your AI app to see how to check leads, bookings and ad spend for your business or agency.</p></div>
-<div class="sample"><small>Example conversation</small><p>How many leads did we book last week?</p>
-<b>12 of 30 leads turned into bookings.</b><div class="bar"></div><small>40% booked · Sample data</small></div></div>
-<h2>Choose your app</h2><div class="choices"><a href="/mcp/claude/"><small>MCP connection</small>
-<h2>Claude</h2><p>Read client reports in Claude.</p><strong>View guide →</strong></a><a href="/mcp/chatgpt/"><small>MCP connection</small>
-<h2>ChatGPT</h2><p>Explore your leads in ChatGPT.</p><strong>View guide →</strong></a><a href="/mcp/grok/"><small>Manual report</small>
-<h2>Grok</h2><p>Draft a weekly client update.</p><strong>View guide →</strong></a><a href="/mcp/gemini/"><small>Manual report</small>
-<h2>Gemini</h2><p>Compare two weeks of results.</p><strong>View guide →</strong></a></div>
-<div class="split"><div><section class="faq"><h2>Common questions</h2><details><summary>What is MCP?</summary><p>MCP is a way for an AI app to ask LSA Command for reports after you sign in and give permission. Claude and ChatGPT can use this connection on supported accounts.</p></details><details><summary>Which link should I share?</summary><p>Use “Copy guide link” to share these instructions. The server URL inside a guide goes in the app’s setup box. A link alone can’t sign you in.</p></details><details><summary>Can I connect an agency?</summary><p>Yes. Use the agency login and check the list before you approve. Get written permission from each client before you share their reports.</p></details></section></div><aside><h2>Want help as you go?</h2>
-<p>Paste this into a new chat. If your app can’t open links, paste the steps from this page too.</p>
-<div class="clip"><span>Ask which AI app I use, then help me follow the matching LSA Command guide. Show me one step at a time. Let me sign in myself. Never ask for passwords or codes. Use this guide — https://lsacommand.com/mcp/</span><button hidden type="button" aria-label="Copy setup prompt">Copy</button></div>
-<p class="small">Sharing this guide gives no one access to your account.</p></aside></div>
-<p class="help">Still stuck? <a href="/support.html">Ask LSA Command for help</a>. Please leave passwords and sign-in codes out of your message.</p>
+
+<main id="main" class="guide">
+<nav aria-label="Integration guides" class="wrap apps"><a href="/mcp/" aria-current="page">All guides</a><a href="/mcp/claude/"><img src="/mcp/icons/claude.svg" alt="" width="34" height="34">Claude</a><a href="/mcp/chatgpt/"><img src="/mcp/icons/chatgpt.svg" alt="" width="34" height="34">ChatGPT</a><a href="/mcp/grok/"><img src="/mcp/icons/grok.svg" alt="" width="34" height="34">Grok</a><a href="/mcp/gemini/"><img src="/mcp/icons/gemini.svg" alt="" width="34" height="34">Gemini</a></nav>
+<div class="mast"><div class="wrap">
+    <div><div class="marks" aria-hidden="true"><span><img src="/favicon.svg" alt="" width="34" height="34"></span><div>+</div><span><img src="/mcp/icons/claude.svg" alt="" width="34" height="34"></span><span><img src="/mcp/icons/chatgpt.svg" alt="" width="34" height="34"></span><span><img src="/mcp/icons/grok.svg" alt="" width="34" height="34"></span><span><img src="/mcp/icons/gemini.svg" alt="" width="34" height="34"></span></div>
+    <h1>LSA Command <em>AI integrations</em></h1><p>Choose your AI app. Ask about leads and bookings, check ad spend or draft a client report from your weekly totals.</p>
+    <div class="actions"><a class="primary" href="#start">Choose your app ↓</a>
+    <button hidden class="copy" data-copy="https://lsacommand.com/mcp/"><i aria-hidden="true"></i><span>Copy guide link</span></button></div><a href="#code" class="shortcut">View code examples →</a>
+    </div><div class="report">
+    <div class="report-top"><span><i></i> Sample report</span><span>Mon – Sun</span></div>
+    <div class="bubble">How did my leads do last week?</div>
+    <div class="response"><img src="/favicon.svg" alt="" width="34" height="34"><span>You booked <b>1 in 3</b> leads at <b>$60</b> per booking.</span></div>
+    <div class="metrics"><div>Leads<b>36</b></div><div>Booked<b>12</b></div><div>Ad spend<b>$720</b></div></div>
+    <div class="chart" role="img" aria-label="Daily leads from Monday through Sunday: 3, 6, 4, 8, 7, 5, 3"><div><b>3</b><span style="height:27px"></span>Mon</div><div><b>6</b><span style="height:54px"></span>Tue</div><div><b>4</b><span style="height:36px"></span>Wed</div><div><b>8</b><span style="height:72px"></span>Thu</div><div><b>7</b><span style="height:63px"></span>Fri</div><div><b>5</b><span style="height:45px"></span>Sat</div><div><b>3</b><span style="height:27px"></span>Sun</div></div></div></div></div>
+<div class="wrap columns">
+<aside><nav aria-label="On this page"><b>On this page</b><a href="#start">Choose your app</a><a href="#server">How MCP works</a><a href="#help">Get help in your chat</a><a href="#examples">Questions to try</a><a href="#access">What you share</a><a href="#tools">MCP tool reference</a><a href="#code">Developer quickstart</a><a href="#faq">Troubleshooting</a></nav>
+<a href="/mcp/guide.md" download>↓ Download Markdown</a></aside>
+<div><section id="start"><h2>Choose your app</h2><p>Claude and ChatGPT use MCP, a link that lets your AI app read reports after you sign in. For Grok and Gemini, use the prompt builder to share only the totals you choose.</p><div class="picker"><a href="/mcp/claude/"><img src="/mcp/icons/claude.svg" alt="" width="34" height="34"><span><b>Claude</b> Ask about results with read-only access.</span><small class="live">Direct MCP</small><strong aria-hidden="true">→</strong></a><a href="/mcp/chatgpt/"><img src="/mcp/icons/chatgpt.svg" alt="" width="34" height="34"><span><b>ChatGPT</b> Open an interactive performance report.</span><small class="live">Direct MCP</small><strong aria-hidden="true">→</strong></a><a href="/mcp/grok/"><img src="/mcp/icons/grok.svg" alt="" width="34" height="34"><span><b>Grok</b> Turn your numbers into a client update.</span><small class="">Manual</small><strong aria-hidden="true">→</strong></a><a href="/mcp/gemini/"><img src="/mcp/icons/gemini.svg" alt="" width="34" height="34"><span><b>Gemini</b> Compare two weeks of totals you enter.</span><small class="">Manual</small><strong aria-hidden="true">→</strong></a></div></section><section id="server"><h2>How MCP works</h2><p>Think of MCP (Model Context Protocol) as the common language between your chat and LSA Command. When you ask about bookings, your AI app requests a report from this server.</p>
+        <div class="snippet"><span>https://app.lsacommand.com/mcp</span><button type="button" class="copy" data-copy="https://app.lsacommand.com/mcp" hidden aria-label="Copy MCP server URL"><i aria-hidden="true"></i><span>Copy</span></button></div>
+        <p><b>1. You sign in.</b> Use the server URL above in the app’s connection settings. LSA Command shows which businesses the app can see.</p>
+        <p><b>2. You choose access.</b> Approve reports to let the app read totals. Your password stays on the sign-in page.</p>
+        <p><b>3. The app asks for a report.</b> For a weekly recap it can call <code>get_lead_summary</code> with your dates. You can compare the answer with the same week in your dashboard.</p></section><section id="help"><h2>Get help in your chat</h2><p>Paste this into your AI app. If it can’t read links, copy the steps too. Sharing the guide alone doesn’t connect your account.</p><div class="snippet"><span>Ask which AI app I use. Follow its setup guide, including any limits on direct sign-in. Guide me one step at a time. Let me sign in myself. Never ask for passwords or codes. Read this guide first — https://lsacommand.com/mcp/</span><button type="button" class="copy" data-copy="Ask which AI app I use. Follow its setup guide, including any limits on direct sign-in. Guide me one step at a time. Let me sign in myself. Never ask for passwords or codes. Read this guide first — https://lsacommand.com/mcp/" hidden aria-label="Copy guided setup prompt"><i aria-hidden="true"></i><span>Copy</span></button></div></section><section id="examples"><h2>Questions to try</h2><h3>Weekly recap</h3><div class="snippet"><span>Use LSA Command to show leads, bookings, missed calls and spend for last week by business. Mark missing values as unavailable.</span><button type="button" class="copy" data-copy="Use LSA Command to show leads, bookings, missed calls and spend for last week by business. Mark missing values as unavailable." hidden aria-label="Copy Weekly recap"><i aria-hidden="true"></i><span>Copy</span></button></div><h3>Budget review</h3><div class="snippet"><span>Compare last month with the month before in LSA Command. Calculate spend per booking for each business with bookings. Keep currencies separate.</span><button type="button" class="copy" data-copy="Compare last month with the month before in LSA Command. Calculate spend per booking for each business with bookings. Keep currencies separate." hidden aria-label="Copy Budget review"><i aria-hidden="true"></i><span>Copy</span></button></div><h3>Saved audit</h3><div class="snippet"><span>Show the latest saved LSA Command audit for my business. Tell me the date, which calls need attention and one thing to check next. Ask which business first if needed.</span><button type="button" class="copy" data-copy="Show the latest saved LSA Command audit for my business. Tell me the date, which calls need attention and one thing to check next. Ask which business first if needed." hidden aria-label="Copy Saved audit"><i aria-hidden="true"></i><span>Copy</span></button></div></section><section id="access"><h2>What you share</h2><p>Start with reports. Claude has read-only access. ChatGPT can show individual leads or let you change settings only when you grant the matching permissions. People who can see your shared chat may see its results.</p><p><b>For agencies</b> · Get written permission from every client before connecting. Access follows eligible businesses added later, so check permission before adding each new client.</p></section><section id="tools"><h2>MCP tool reference</h2><p>These are the four actions your chat can request. Open a row to see the JSON your app sends. Only the walkthrough link works without a signed-in account.</p><details><summary><span>List connected businesses <code>list_businesses</code></span></summary><p>Returns the names and IDs your login can see. Start here to find a business ID.</p><div class="terminal"><div><b>JSON-RPC</b><button type="button" class="copy" data-copy="{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;list_businesses&quot;,
+    &quot;arguments&quot;: {}
+  }
+}" hidden aria-label="Copy JSON-RPC"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;list_businesses&quot;,
+    &quot;arguments&quot;: {}
+  }
+}</code></pre></div></details><details><summary><span>Read performance totals <code>get_lead_summary</code></span></summary><p>Use date_from and date_to in YYYY-MM-DD format. Set by_business to true for a breakdown, or pass a numeric business_id to focus on one client.</p><div class="terminal"><div><b>JSON-RPC</b><button type="button" class="copy" data-copy="{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_lead_summary&quot;,
+    &quot;arguments&quot;: {
+      &quot;date_from&quot;: &quot;2026-12-07&quot;,
+      &quot;date_to&quot;: &quot;2026-12-13&quot;,
+      &quot;by_business&quot;: true
+    }
+  }
+}" hidden aria-label="Copy JSON-RPC"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_lead_summary&quot;,
+    &quot;arguments&quot;: {
+      &quot;date_from&quot;: &quot;2026-12-07&quot;,
+      &quot;date_to&quot;: &quot;2026-12-13&quot;,
+      &quot;by_business&quot;: true
+    }
+  }
+}</code></pre></div></details><details><summary><span>Read a saved audit <code>get_opportunity_audit</code></span></summary><p>Use a business ID from list_businesses. This reads saved results and does not start a new audit. Replace the sample ID below.</p><div class="terminal"><div><b>JSON-RPC</b><button type="button" class="copy" data-copy="{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_opportunity_audit&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_id&quot;: 123
+    }
+  }
+}" hidden aria-label="Copy JSON-RPC"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_opportunity_audit&quot;,
+    &quot;arguments&quot;: {
+      &quot;business_id&quot;: 123
+    }
+  }
+}</code></pre></div></details><details><summary><span>Get the walkthrough link <code>get_booking_link</code></span></summary><p>Returns the public booking page. No sign-in is required and this does not schedule an appointment.</p><div class="terminal"><div><b>JSON-RPC</b><button type="button" class="copy" data-copy="{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_booking_link&quot;,
+    &quot;arguments&quot;: {}
+  }
+}" hidden aria-label="Copy JSON-RPC"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>{
+  &quot;jsonrpc&quot;: &quot;2.0&quot;,
+  &quot;id&quot;: 1,
+  &quot;method&quot;: &quot;tools/call&quot;,
+  &quot;params&quot;: {
+    &quot;name&quot;: &quot;get_booking_link&quot;,
+    &quot;arguments&quot;: {}
+  }
+}</code></pre></div></details><p class="note">The dashboard also uses <code>read_dashboard_leads</code>, <code>read_workspace</code> and <code>update_workspace</code>. These are app-only actions with separate permission checks.</p></section><section id="code"><h2>Developer quickstart</h2><p>Optional for developers. The server uses Streamable HTTP and JSON-RPC 2.0. Try a public request to check that the server responds. It reads no client data and books nothing.</p>
+    <div class="switch languages"><div class="options" hidden><button type="button" aria-pressed="true">cURL</button><button type="button" aria-pressed="false">Node.js</button><button type="button" aria-pressed="false">Python</button></div><div class="panel"><h3>cURL</h3><div class="terminal"><div><b>Shell</b><button type="button" class="copy" data-copy="curl -fsS https://app.lsacommand.com/mcp \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -H &#x27;Accept: application/json, text/event-stream&#x27; \
+  --data &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;get_booking_link&quot;,&quot;arguments&quot;:{}}}&#x27;" hidden aria-label="Copy Shell"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>curl -fsS https://app.lsacommand.com/mcp \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -H &#x27;Accept: application/json, text/event-stream&#x27; \
+  --data &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/call&quot;,&quot;params&quot;:{&quot;name&quot;:&quot;get_booking_link&quot;,&quot;arguments&quot;:{}}}&#x27;</code></pre></div></div><div class="panel"><h3>Node.js</h3><div class="terminal"><div><b>JavaScript</b><button type="button" class="copy" data-copy="// Save as check.mjs and run with Node.js 20+
+const response = await fetch(&quot;https://app.lsacommand.com/mcp&quot;, {
+  method: &quot;POST&quot;,
+  headers: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Accept&quot;: &quot;application/json, text/event-stream&quot;
+  },
+  body: JSON.stringify({
+    &quot;jsonrpc&quot;: &quot;2.0&quot;,
+    &quot;id&quot;: 1,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;get_booking_link&quot;,
+      &quot;arguments&quot;: {}
+    }
+  })
+});
+if (!response.ok) throw Error(response.statusText);
+const data = await response.json();
+if (data.error || data.result?.isError) throw Error(&quot;Tool failed&quot;);
+console.log(data.result.structuredContent.booking_url);" hidden aria-label="Copy JavaScript"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>// Save as check.mjs and run with Node.js 20+
+const response = await fetch(&quot;https://app.lsacommand.com/mcp&quot;, {
+  method: &quot;POST&quot;,
+  headers: {
+    &quot;Content-Type&quot;: &quot;application/json&quot;,
+    &quot;Accept&quot;: &quot;application/json, text/event-stream&quot;
+  },
+  body: JSON.stringify({
+    &quot;jsonrpc&quot;: &quot;2.0&quot;,
+    &quot;id&quot;: 1,
+    &quot;method&quot;: &quot;tools/call&quot;,
+    &quot;params&quot;: {
+      &quot;name&quot;: &quot;get_booking_link&quot;,
+      &quot;arguments&quot;: {}
+    }
+  })
+});
+if (!response.ok) throw Error(response.statusText);
+const data = await response.json();
+if (data.error || data.result?.isError) throw Error(&quot;Tool failed&quot;);
+console.log(data.result.structuredContent.booking_url);</code></pre></div></div><div class="panel"><h3>Python</h3><div class="terminal"><div><b>Python 3</b><button type="button" class="copy" data-copy="import json
+from urllib.request import Request, urlopen
+
+request = Request(
+    &quot;https://app.lsacommand.com/mcp&quot;,
+    data=json.dumps({
+        &quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;id&quot;: 1, &quot;method&quot;: &quot;tools/call&quot;,
+        &quot;params&quot;: {&quot;name&quot;: &quot;get_booking_link&quot;, &quot;arguments&quot;: {}}
+    }).encode(),
+    headers={
+        &quot;Content-Type&quot;: &quot;application/json&quot;,
+        &quot;Accept&quot;: &quot;application/json, text/event-stream&quot;
+    }
+)
+with urlopen(request, timeout=15) as response:
+    data = json.load(response)
+print(data[&quot;result&quot;][&quot;structuredContent&quot;][&quot;booking_url&quot;])" hidden aria-label="Copy Python 3"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>import json
+from urllib.request import Request, urlopen
+
+request = Request(
+    &quot;https://app.lsacommand.com/mcp&quot;,
+    data=json.dumps({
+        &quot;jsonrpc&quot;: &quot;2.0&quot;, &quot;id&quot;: 1, &quot;method&quot;: &quot;tools/call&quot;,
+        &quot;params&quot;: {&quot;name&quot;: &quot;get_booking_link&quot;, &quot;arguments&quot;: {}}
+    }).encode(),
+    headers={
+        &quot;Content-Type&quot;: &quot;application/json&quot;,
+        &quot;Accept&quot;: &quot;application/json, text/event-stream&quot;
+    }
+)
+with urlopen(request, timeout=15) as response:
+    data = json.load(response)
+print(data[&quot;result&quot;][&quot;structuredContent&quot;][&quot;booking_url&quot;])</code></pre></div></div></div><p class="expected"><b>Expected result</b> <code>https://lsacommand.com/book/</code></p>
+    <p>The shell command returns a JSON object. Look for <code>result.structuredContent.booking_url</code>. The other examples print the URL. This checks the public tool only.</p>
+    <details><summary>List the tools the server advertises</summary><div class="terminal"><div><b>Shell</b><button type="button" class="copy" data-copy="curl -fsS https://app.lsacommand.com/mcp \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -H &#x27;Accept: application/json, text/event-stream&#x27; \
+  --data &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;,&quot;params&quot;:{}}&#x27;" hidden aria-label="Copy Shell"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>curl -fsS https://app.lsacommand.com/mcp \
+  -H &#x27;Content-Type: application/json&#x27; \
+  -H &#x27;Accept: application/json, text/event-stream&#x27; \
+  --data &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;tools/list&quot;,&quot;params&quot;:{}}&#x27;</code></pre></div><p>Read <code>result.tools</code> for names, input schemas and visibility. Some entries are reserved for the dashboard.</p></details>
+    <details><summary>Check OAuth discovery and scopes</summary><div class="terminal"><div><b>Shell</b><button type="button" class="copy" data-copy="curl -fsS https://app.lsacommand.com/.well-known/oauth-protected-resource/mcp
+curl -fsS https://app.lsacommand.com/.well-known/oauth-authorization-server" hidden aria-label="Copy Shell"><i aria-hidden="true"></i><span>Copy</span></button></div><pre tabindex="0"><code>curl -fsS https://app.lsacommand.com/.well-known/oauth-protected-resource/mcp
+curl -fsS https://app.lsacommand.com/.well-known/oauth-authorization-server</code></pre></div><p>The first response identifies the protected resource. The second lists the registration, authorization and token endpoints. The supported flows use an authorization code with PKCE (S256). Reports use <code>lsa:read</code>. Management also requires <code>lsa:manage</code> and approval.</p></details>
+    <p class="note">These examples target this server’s public endpoint. A full MCP client should initialize a session and handle authentication through a supported app. Only the approved Claude and ChatGPT sign-in callbacks are accepted. Don’t paste tokens into chat.</p></section><section id="faq"><h2>Troubleshooting</h2><details><summary>Why do I see only one business?</summary><p>A business login shows just that business. Disconnect, then sign in with your agency login. Check that the client is active and eligible.</p></details><details><summary>What if my report is empty?</summary><p>Pick a business by name and a date range with known leads. Check that the app is enabled in your chat. A missing value does not mean zero.</p></details><details><summary>Why do I see an access error?</summary><p>If your sign-in expired, reconnect from the app. If you get a permission error, check the selected business and approved access. A successful public server test does not grant report access.</p></details><details><summary>How do I disconnect?</summary><p>Open <a href="https://claude.ai/settings/connectors">Claude connectors</a> or <a href="https://chatgpt.com/plugins">ChatGPT plugins</a>. Find LSA Command and select Disconnect. Contact support if you also need to revoke access on our side.</p></details><p class="note"><a href="/support.html">Contact support</a> with the app name and error message. Remove client details, passwords and sign-in codes first.</p></section></div>
+</div>
+<div role="status" aria-live="polite"></div>
 </main>
   <footer class="site-footer"><div class="container">
     <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
