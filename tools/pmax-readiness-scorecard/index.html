@@ -76,7 +76,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "publisher": { "@id": "https://lsacommand.com/#organization" },
       "datePublished": "2026-12-20T16:30:00-05:00",
-      "dateModified": "2026-12-20T16:30:00-05:00"
+      "dateModified": "2026-12-22T15:00:00-05:00"
     },
     {
       "@type": "BreadcrumbList",
@@ -322,7 +322,11 @@
       background: var(--white);
       border: 1.5px solid var(--border);
       border-radius: 9px;
-      padding: 6px 11px;
+      min-height: 44px;
+      padding: 10px 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       cursor: pointer;
       transition: all 0.15s ease;
     }
@@ -533,6 +537,12 @@
       gap: 16px;
     }
 
+    @media (max-width: 767px) {
+      .results-col {
+        position: static;
+      }
+    }
+
     .score-panel {
       background: var(--navy);
       color: var(--white);
@@ -700,7 +710,11 @@
       background: #E8F9FB;
       border: 1px solid #BFEBF1;
       border-radius: 8px;
-      padding: 5px 10px;
+      min-height: 44px;
+      padding: 10px 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       cursor: pointer;
     }
 
@@ -963,7 +977,7 @@
           <div class="proof-stat">97.7% of calls answered within 30 seconds when AI answers first*</div>
                 <div class="proof-foot">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</div>
               </div>
-              <a class="cta-btn" id="pmax-audit-cta" data-cta="pmax-scorecard-audit" href="/audit/?source=pmax-scorecard&score=50&grade=C">Get Your Free LSA Audit &rarr;</a>
+              <a class="cta-btn" id="pmax-audit-cta" data-cta="pmax-scorecard-audit" href="/audit/?source=pmax-scorecard">Get Your Free LSA Audit &rarr;</a>
               <div class="cta-sub">
                 $200 per month per client | Questions? Call <a href="tel:+19897124370">989-712-4370</a>
               </div>
@@ -993,7 +1007,7 @@
       </details>
       <details>
         <summary>What should agencies do next after scoring an account?</summary>
-        <p>Tackle the top three priority fixes shown on your scorecard, model the revenue impact of missed calls in our <a href="/tools/lsa-roi-calculator/">LSA ROI Calculator</a>, and click <a href="/audit/">Get Your Free LSA Audit</a> to inspect live competitor visibility.</p>
+        <p>Tackle the top three priority fixes shown on your scorecard, model the revenue impact of missed calls in our <a href="/tools/lsa-roi-calculator/">LSA ROI Calculator</a>, download our <a href="/resources/lead-magnets/">free LSA agency guides and playbooks</a>, and click <a href="/audit/">Get Your Free LSA Audit</a> to inspect live competitor visibility.</p>
       </details>
     </section>
 <!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
@@ -1265,7 +1279,9 @@
 
         renderFixes(answered);
         if (pmaxAuditCta) {
-          pmaxAuditCta.href = "/audit/?source=pmax-scorecard&score=" + encodeURIComponent(score) + "&grade=" + encodeURIComponent(grade.letter);
+          pmaxAuditCta.href = answered > 0
+            ? "/audit/?source=pmax-scorecard&score=" + encodeURIComponent(score) + "&grade=" + encodeURIComponent(grade.letter)
+            : "/audit/?source=pmax-scorecard";
         }
         notifyParentHeight();
       }
