@@ -46,6 +46,16 @@
       "permanent": true
     },
     {
+      "source": "/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap",
+      "destination": "/blog/google-lsa-performance-max-target-cpa-migration-trap/",
+      "permanent": true
+    },
+    {
+      "source": "/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap/",
+      "destination": "/blog/google-lsa-performance-max-target-cpa-migration-trap/",
+      "permanent": true
+    },
+    {
       "source": "/p/B3-QVtvAjOV-Lee28vzwqnSz/gbp-notifications-api-january-31-2027-deadline",
       "destination": "/blog/gbp-notifications-api-january-31-2027-deadline/",
       "permanent": true
