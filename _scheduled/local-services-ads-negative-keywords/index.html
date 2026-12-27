@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Services Ads Negative Keywords: What Changes in PMax?</title>
+  <meta name="description" content="Migrated Local Services Ads do not currently support negative keywords. Learn how to audit GBP job types, check ZIP codes and triage pay-per-lead PMax calls.">
+  <link rel="canonical" href="https://lsacommand.com/blog/local-services-ads-negative-keywords/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Local Services Ads Negative Keywords: What Changes in PMax?">
+  <meta property="og:description" content="Migrated Local Services Ads do not currently support negative keywords. Learn how to audit GBP job types, check ZIP codes and triage pay-per-lead PMax calls.">
+  <meta property="og:url" content="https://lsacommand.com/blog/local-services-ads-negative-keywords/">
+  <meta property="og:image" content="https://lsacommand.com/blog/local-services-ads-negative-keywords/local-services-ads-negative-keywords-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Local Services Ads negative keywords and GBP job types in pay-per-lead PMax">
+  <meta property="article:published_time" content="2027-03-22T11:30:00-04:00">
+  <meta property="article:modified_time" content="2027-03-22T11:30:00-04:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Services Ads Negative Keywords: What Changes in PMax?">
+  <meta name="twitter:description" content="Migrated Local Services Ads do not currently support negative keywords. Learn how to audit GBP job types, check ZIP codes and triage pay-per-lead PMax calls.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/local-services-ads-negative-keywords/local-services-ads-negative-keywords-og.png">
+  <meta name="twitter:image:alt" content="Local Services Ads negative keywords and GBP job types in pay-per-lead PMax">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/local-services-ads-negative-keywords/#main",
+      "url": "https://lsacommand.com/blog/local-services-ads-negative-keywords/",
+      "name": "Local Services Ads Negative Keywords: What Changes in PMax?",
+      "headline": "Local Services Ads Negative Keywords: What Changes in PMax?",
+      "description": "Migrated Local Services Ads do not currently support negative keywords. Learn how to audit GBP job types, check ZIP codes and triage pay-per-lead PMax calls.",
+      "image": "https://lsacommand.com/blog/local-services-ads-negative-keywords/local-services-ads-negative-keywords-og.png",
+      "datePublished": "2027-03-22T11:30:00-04:00",
+      "dateModified": "2027-03-22T11:30:00-04:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/local-services-ads-negative-keywords/",
+      "keywords": "Local Services Ads negative keywords, pay-per-lead Performance Max, Google Business Profile job types"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I add negative keywords after my LSA campaign migrates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Migrated Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Check the targeted job types in the connected Google Business Profile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does an existing account-level list cover migrated LSAs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google is exploring account-level negative keyword lists for pay-per-lead PMax. Treat existing lists as inactive for these campaigns until Google confirms support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can standard Performance Max campaigns use negative keywords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Standard PMax supports negative keywords on Search and Shopping inventory. Check the campaign goal before applying that guidance to a client account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a call transcript reveal the exact Google search?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A transcript records what the caller said. The caller may have searched for something different. Keep phrases in a draft log and check them against booked jobs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ZIP code should intake record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask where the work will take place. A caller arranging service for a relative may live outside the service area even when the job is inside it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does AI answering prevent a lead charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Answering happens after the call arrives. It helps the team qualify and route the inquiry, but it cannot exclude a search or guarantee a credit."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local Services Ads Negative Keywords: What Changes in PMax?",
+          "item": "https://lsacommand.com/blog/local-services-ads-negative-keywords/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="LSA Command" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Local Services Ads Negative Keywords: What Changes in PMax?</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>Local Services Ads Negative Keywords: What Changes in PMax?</h1>
+        <p class="lede" id="answer">Google Local Services Ads that migrate to Performance Max (PMax) with pay-per-lead goals do not currently support negative keywords. Google uses keywordless targeting based on the job types selected in the connected Google Business Profile (GBP). Google is exploring account-level negative keyword lists for these campaigns.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-02-11">February 11, 2027</time> <span aria-hidden="true">·</span> 5 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page">
+          <p class="contents-label">On this page</p>
+          <nav aria-label="Table of contents"><ol>
+            <li><a href="#campaigns">Search vs. pay-per-lead PMax</a></li>
+            <li><a href="#workflow">Four steps for agencies</a></li>
+            <li><a href="#measure">Measure lead quality</a></li>
+            <li><a href="#faq">Frequently asked questions</a></li>
+            <li><a href="#related">Related reading</a></li>
+          </ol></nav>
+        </aside>
+        <div class="article-body">
+          <aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Free LSA audit">
+            <div class="book-cta-copy"><p>Check where your client's Local Services Ads rank against nearby competitors before you change targeting.</p></div>
+            <a class="button" data-cta="top-audit" data-cta-position="top" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </aside>
+
+          <h2 id="campaigns">Which Google Ads campaigns support negative keywords?</h2>
+          <p>Traditional Search campaigns let advertisers exclude unwanted queries. Standard Performance Max supports negative keywords on Search and Shopping inventory. Migrated Local Services Ads run with a pay-per-lead goal and do not currently support negative keywords. Check the goal before you follow instructions for a standard PMax campaign.</p>
+          <p>On December 21, 2026, <a href="https://x.com/adsliaison/status/2135099815717675430">Google Ads Liaison Ginny Marvin explained how pay-per-lead PMax matches local searches</a>. Google uses the job types targeted in the connected Business Profile. In his <a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html">December 22 report for Search Engine Roundtable</a>, Barry Schwartz reproduced Marvin's reply in full. She described account-level lists as an option Google is exploring and gave no launch date.</p>
+          <table class="data-table">
+            <caption>How to handle repeated calls for furnace parts from people who want to do their own repairs</caption>
+            <thead><tr><th scope="col">Campaign</th><th scope="col">Agency action</th></tr></thead>
+            <tbody>
+              <tr><td>Legacy Search</td><td>Review search terms. If the shop never sells parts, consider excluding a narrow phrase such as "parts for sale" after checking booked work.</td></tr>
+              <tr><td>Standard PMax</td><td>Use <a href="https://support.google.com/google-ads/answer/15726455?hl=en">Google's Performance Max negative keyword guidance</a> for eligible Search and Shopping traffic.</td></tr>
+              <tr><td>Migrated LSA with a pay-per-lead goal</td><td>Check repair job types. Keep furnace repair active if the client performs it. Ask whether the caller needs a technician or just a part.</td></tr>
+            </tbody>
+          </table>
+          <div class="video-with-infographic">
+            <div id="watch"></div>
+            <!-- YOUTUBE_EMBED -->
+            <figure class="infographic">
+              <a href="/blog/local-services-ads-negative-keywords/local-services-ads-negative-keywords-flowchart.svg"><img src="/blog/local-services-ads-negative-keywords/local-services-ads-negative-keywords-flowchart.svg" width="1200" height="760" loading="lazy" decoding="async" alt="Flowchart comparing Search negative keywords with keywordless GBP job-type targeting for migrated Local Services Ads in pay-per-lead Performance Max" title="Local Services Ads negative keywords and pay-per-lead PMax targeting"></a>
+              <figcaption>Local Services Ads negative keywords after migration. Follow the pay-per-lead PMax path to review GBP job types, ZIP codes, call transcripts and intake.</figcaption>
+            </figure>
+          </div>
+
+          <h2 id="workflow">How can agencies reduce unwanted LSA calls after migration?</h2>
+          <p>Audit the connected Business Profile's job types and trim coverage to the ZIP codes the client serves. Log recurring phrases from unwanted calls for future review. Use 24/7 AI answering to identify the job, confirm the service address and route qualified callers to the right team.</p>
+
+          <h3>1. Audit GBP job types with the person who books the work</h3>
+          <p>Start with the <a href="/tools/pmax-readiness-scorecard/">LSA to Performance Max readiness scorecard</a>. Confirm which profile the campaign uses. Save the current selections, then have the client mark each job type as accepted, declined or conditional. Remove confirmed mismatches and record the date.</p>
+          <p>For <a href="/industries/hvac/">HVAC Local Services Ads</a>, ask whether the crew repairs boilers as well as furnaces. If the client declines boiler jobs and boiler repair has its own selection, clear it. If a broader category covers both services, keep the profitable work eligible and ask about equipment during intake.</p>
+
+          <h3>2. Check the service area one ZIP code at a time</h3>
+          <p>Get the dispatcher's list of exact ZIP codes and compare it with the campaign's service area. Check whether a city or county selection includes ZIP codes the crew skips. Replace overly broad coverage with supported ZIP targets where available, then verify that every core ZIP remains covered.</p>
+          <p>For <a href="/industries/plumbers/">plumbing LSA campaigns</a>, separate places the crew never visits from places it serves only on weekdays. Keep a weekday-only ZIP on the dispatch schedule and offer the next available appointment when someone calls on Sunday.</p>
+
+          <h3>3. Stage future negative keyword lists from call transcripts</h3>
+          <p>Review the last 30 days of declined calls. Copy only the relevant phrase into a client-specific worksheet. Record the requested service, job ZIP, reason for declining, frequency and any overlap with booked jobs. Leave out names and phone numbers. A caller's words are evidence of intent, not a search query report.</p>
+          <table class="data-table">
+            <caption>Example transcript entries for a contractor that installs equipment but sells no parts separately</caption>
+            <thead><tr><th scope="col">Caller phrase</th><th scope="col">Decision</th></tr></thead>
+            <tbody>
+              <tr><td>"Can I buy the capacitor by itself?"</td><td>Tag as parts only. Save "buy the capacitor by itself" for review if it recurs.</td></tr>
+              <tr><td>"Can you replace my capacitor today?"</td><td>Route to service. Keep "capacitor" off the draft list because it also describes a repair.</td></tr>
+            </tbody>
+          </table>
+          <p>Keep the worksheet offline. If Google releases account-level support, check the scope and match rules first. Review each candidate against the services sold by every affected campaign before approving it.</p>
+
+          <h3>4. Use 24/7 AI answering to triage each inquiry</h3>
+          <p>Ask what the caller needs, where the work is and how soon they need help. Route urgent, in-area requests to the on-call team. Assign uncertain cases to a person for review. For <a href="/industries/lawyers/">law firm LSA intake</a>, ask for the practice area and jurisdiction before requesting sensitive case details.</p>
+          <div class="pull-quote">
+            <p>24/7 AI answering, even when your team can't pick up.</p>
+            <p>97.7% of calls answered within 30 seconds when AI answers first*</p>
+          </div>
+          <p>LSA Command costs $200 per month per client. AI messaging responds instantly. Use <a href="/lsa-notes-and-notifications/">LSA lead notes and notifications</a> to organize follow-up.</p>
+          <ul>
+            <li><strong>High-value leads identified</strong> by the intake team go to the person who can book the work.</li>
+            <li><strong>Declined requests</strong> go into the weekly job-type and ZIP review with a reason for each decision.</li>
+          </ul>
+
+          <h2 id="measure">How do you know whether targeting changes helped?</h2>
+          <p>Compare equal periods before and after each change. Divide wrong-service and out-of-area calls by total reviewed calls, counting each call once. Track booked jobs and cost per booking alongside that rate. A lower mismatch rate can hide lost business if qualified calls also fall.</p>
+          <p>Suppose 12 of 60 calls were a poor fit before the ZIP review and 5 of 50 afterward. The mismatch rate fell from 20% to 10%. If bookings also fell from 18 to 12, check which ZIP codes produced the lost bookings before narrowing coverage again. Use the <a href="/tools/lsa-roi-calculator/">Google LSA ROI calculator</a> to estimate the impact on return.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>Can I add negative keywords after my LSA campaign migrates?</summary><p>Migrated Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Check the targeted job types in the connected Google Business Profile.</p></details>
+            <details><summary>Does an existing account-level list cover migrated LSAs?</summary><p>Google is exploring account-level negative keyword lists for pay-per-lead PMax. Treat existing lists as inactive for these campaigns until Google confirms support.</p></details>
+            <details><summary>Can standard Performance Max campaigns use negative keywords?</summary><p>Yes. Standard PMax supports negative keywords on Search and Shopping inventory. Check the campaign goal before applying that guidance to a client account.</p></details>
+            <details><summary>Can a call transcript reveal the exact Google search?</summary><p>A transcript records what the caller said. The caller may have searched for something different. Keep phrases in a draft log and check them against booked jobs.</p></details>
+            <details><summary>Which ZIP code should intake record?</summary><p>Ask where the work will take place. A caller arranging service for a relative may live outside the service area even when the job is inside it.</p></details>
+            <details><summary>Does AI answering prevent a lead charge?</summary><p>Answering happens after the call arrives. It helps the team qualify and route the inquiry, but it cannot exclude a search or guarantee a credit.</p></details>
+          </div>
+          <aside class="related" aria-label="Related reading">
+            <h2 id="related">Related reading</h2>
+            <ul>
+              <li><a href="/blog/gbp-notifications-api-january-31-2027-deadline/">January 31, 2027 GBP Notifications API checklist</a> for agencies monitoring changes to connected profiles</li>
+              <li><a href="/resources/lead-magnets/">Free LSA agency guides and GBP verification and sync playbooks</a></li>
+              <li><a href="/industries/roofers/">Local Services Ads for roofing contractors</a></li>
+              <li><a href="/industries/electricians/">Local Services Ads for electricians</a></li>
+            </ul>
+          </aside>
+          <div class="cta-box" id="book">
+            <h2>Start with one client's service area</h2>
+            <p>Run a free competitor audit, then compare the results with the ZIP codes where the client wants more booked jobs.</p>
+            <a class="button" data-cta="end-audit" data-cta-position="end" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </div>
+        </div>
+      </div>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>

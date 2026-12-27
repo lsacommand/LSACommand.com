@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t1 d1">
+  <title id="t1">Performance Max Pay-Per-Lead Keywordless Routing vs Search Negative Keywords</title>
+  <desc id="d1">Comparison flowchart showing how migrated LSA pay-per-lead PMax campaigns route via Google Business Profile job types without negative keywords today, compared to legacy Search campaigns, plus a 4-step agency mitigation checklist.</desc>
+  
+  <defs>
+    <style>
+      .t-title { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; fill: #07243A; }
+      .t-sub { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #4A5E6D; }
+      .t-head { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #07243A; }
+      .t-head-w { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #FFFFFF; }
+      .t-body { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #1F3545; }
+      .t-muted { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #5B6B75; }
+      .t-badge { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; letter-spacing: 0.6px; }
+      .t-num { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00AFC6"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#07243A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C83737"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D8A5A"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#07243A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" rx="18" fill="#F8FBFD"/>
+  <rect x="0" y="0" width="1200" height="104" rx="0" fill="#07243A"/>
+  <rect x="36" y="22" width="215" height="24" rx="12" fill="#00AFC6"/>
+  <text x="143" y="38" text-anchor="middle" class="t-badge" font-size="11.5" fill="#07243A">DEC 21, 2026 UPDATE</text>
+  <text x="36" y="76" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">PMax Pay-Per-Lead vs. Legacy Search: How Lead Filtering Actually Works</text>
+  <text x="36" y="96" font-family="'Inter','DejaVu Sans',sans-serif" font-size="13.5" fill="#A9C3D6">Google Ads Liaison Ginny Marvin confirmed pay-per-lead PMax uses keywordless GBP job-type targeting and does not support negative keywords yet.</text>
+
+  <!-- LEFT COLUMN: LEGACY SEARCH -->
+  <rect x="36" y="128" width="545" height="330" rx="14" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="36" y="128" width="545" height="44" rx="14" fill="#EEF4F8"/>
+  <rect x="36" y="158" width="545" height="14" fill="#EEF4F8"/>
+  <text x="58" y="156" class="t-head" font-size="17">Legacy Search &amp; Standard PMax</text>
+  <rect x="408" y="139" width="154" height="22" rx="11" fill="#ECFDF5" stroke="#0D8A5A" stroke-width="1"/>
+  <text x="485" y="154" text-anchor="middle" class="t-badge" font-size="10.5" fill="#0D8A5A">SUPPORTS NEGATIVES</text>
+
+  <rect x="60" y="190" width="497" height="58" rx="10" fill="#F8FBFD" stroke="#D6E3EA"/>
+  <text x="78" y="214" class="t-head" font-size="14">1. Keyword &amp; Search-Theme Matching</text>
+  <text x="78" y="234" class="t-muted" font-size="12.5">Ads match explicit keywords or search themes inside Google Ads.</text>
+
+  <line x1="308" y1="248" x2="308" y2="274" stroke="#07243A" stroke-width="2" marker-end="url(#arrow-navy)"/>
+
+  <rect x="60" y="278" width="497" height="64" rx="10" fill="#ECFDF5" stroke="#0D8A5A" stroke-width="1.2"/>
+  <text x="78" y="302" class="t-head" font-size="14" fill="#0D8A5A">2. Campaign &amp; Account Negative Keywords</text>
+  <text x="78" y="322" class="t-body" font-size="12.5">Agencies exclude DIY, job-seeker, and wrong-service queries directly.</text>
+
+  <line x1="308" y1="342" x2="308" y2="368" stroke="#0D8A5A" stroke-width="2" marker-end="url(#arrow-green)"/>
+
+  <rect x="60" y="372" width="497" height="66" rx="10" fill="#F8FBFD" stroke="#D6E3EA"/>
+  <text x="78" y="396" class="t-head" font-size="14">3. Result: Query-Level Block Before Click</text>
+  <text x="78" y="416" class="t-muted" font-size="12.5">Works for standard pay-per-click Search and standard PMax campaigns.</text>
+
+  <!-- RIGHT COLUMN: PMAX PAY-PER-LEAD (MIGRATED LSA) -->
+  <rect x="619" y="128" width="545" height="330" rx="14" fill="#FFFFFF" stroke="#00AFC6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="619" y="128" width="545" height="44" rx="14" fill="#0E3552"/>
+  <rect x="619" y="158" width="545" height="14" fill="#0E3552"/>
+  <text x="641" y="156" class="t-head-w" font-size="17">Migrated LSA (PMax Pay-Per-Lead)</text>
+  <rect x="970" y="139" width="176" height="22" rx="11" fill="#F2A900"/>
+  <text x="1058" y="154" text-anchor="middle" class="t-badge" font-size="10.5" fill="#07243A">KEYWORDLESS ROUTING</text>
+
+  <rect x="643" y="190" width="497" height="58" rx="10" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="661" y="214" class="t-head" font-size="14">1. GBP Job-Type &amp; Service-Area Matching</text>
+  <text x="661" y="234" class="t-body" font-size="12.5">Google matches local-intent queries from connected GBP job types.</text>
+
+  <line x1="891" y1="248" x2="891" y2="274" stroke="#C83737" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="643" y="278" width="497" height="64" rx="10" fill="#FEF2F2" stroke="#C83737" stroke-width="1.2"/>
+  <text x="661" y="302" class="t-head" font-size="14" fill="#C83737">2. Negative Keywords Not Supported Yet</text>
+  <text x="661" y="322" class="t-body" font-size="12.5">Google confirmed it is exploring account-level lists, not live today.</text>
+
+  <line x1="891" y1="342" x2="891" y2="368" stroke="#00AFC6" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="643" y="372" width="497" height="66" rx="10" fill="#FFF8E6" stroke="#F2A900" stroke-width="1.2"/>
+  <text x="661" y="396" class="t-head" font-size="14">3. Result: Unfiltered Calls &amp; Messages Reach Client</text>
+  <text x="661" y="416" class="t-body" font-size="12.5">Control moves to GBP job types, tight service areas, and call triage.</text>
+
+  <!-- BOTTOM: 4-STEP AGENCY MITIGATION CHECKLIST -->
+  <rect x="36" y="484" width="1128" height="214" rx="14" fill="#FFFFFF" stroke="#07243A" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="36" y="484" width="1128" height="40" rx="14" fill="#F0FAFC"/>
+  <rect x="36" y="510" width="1128" height="14" fill="#F0FAFC"/>
+  <text x="58" y="510" class="t-head" font-size="16">4-Step Agency Mitigation Workflow Until Account-Level Negative Lists Ship</text>
+
+  <!-- Step 1 -->
+  <rect x="56" y="540" width="254" height="140" rx="10" fill="#F8FBFD" stroke="#D6E3EA"/>
+  <circle cx="82" cy="566" r="14" fill="#07243A"/>
+  <text x="82" y="571" text-anchor="middle" class="t-num" font-size="13" fill="#FFFFFF">1</text>
+  <text x="106" y="571" class="t-head" font-size="14">Audit GBP Job Types</text>
+  <text x="72" y="598" class="t-body" font-size="12.5">Turn off low-margin or unserviced</text>
+  <text x="72" y="616" class="t-body" font-size="12.5">job types and custom services in</text>
+  <text x="72" y="634" class="t-body" font-size="12.5">both GBP and LSA settings.</text>
+  <text x="72" y="662" class="t-badge" font-size="11" fill="#00AFC6">BLOCKS WRONG-JOB MATCHING</text>
+
+  <line x1="310" y1="610" x2="332" y2="610" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="336" y="540" width="254" height="140" rx="10" fill="#F8FBFD" stroke="#D6E3EA"/>
+  <circle cx="362" cy="566" r="14" fill="#07243A"/>
+  <text x="362" y="571" text-anchor="middle" class="t-num" font-size="13" fill="#FFFFFF">2</text>
+  <text x="386" y="571" class="t-head" font-size="14">Tighten Service Areas</text>
+  <text x="352" y="598" class="t-body" font-size="12.5">Replace broad counties with exact</text>
+  <text x="352" y="616" class="t-body" font-size="12.5">ZIP codes your client actually</text>
+  <text x="352" y="634" class="t-body" font-size="12.5">dispatches to every week.</text>
+  <text x="352" y="662" class="t-badge" font-size="11" fill="#00AFC6">CUTS OUT-OF-AREA WASTE</text>
+
+  <line x1="590" y1="610" x2="612" y2="610" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 -->
+  <rect x="616" y="540" width="254" height="140" rx="10" fill="#F8FBFD" stroke="#D6E3EA"/>
+  <circle cx="642" cy="566" r="14" fill="#07243A"/>
+  <text x="642" y="571" text-anchor="middle" class="t-num" font-size="13" fill="#FFFFFF">3</text>
+  <text x="666" y="571" class="t-head" font-size="14">Log Bad-Call Phrases</text>
+  <text x="632" y="598" class="t-body" font-size="12.5">Tag repeat junk calls from audio</text>
+  <text x="632" y="616" class="t-body" font-size="12.5">transcripts so your negative list is</text>
+  <text x="632" y="634" class="t-body" font-size="12.5">ready the day Google ships it.</text>
+  <text x="632" y="662" class="t-badge" font-size="11" fill="#00AFC6">STAGES FUTURE LIST</text>
+
+  <line x1="870" y1="610" x2="892" y2="610" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="896" y="540" width="248" height="140" rx="10" fill="#F0FAFC" stroke="#00AFC6" stroke-width="1.5"/>
+  <circle cx="922" cy="566" r="14" fill="#00AFC6"/>
+  <text x="922" y="571" text-anchor="middle" class="t-num" font-size="13" fill="#07243A">4</text>
+  <text x="946" y="571" class="t-head" font-size="14">Answer &amp; Triage Fast</text>
+  <text x="912" y="598" class="t-body" font-size="12.5">24/7 AI answers within 30 seconds,</text>
+  <text x="912" y="616" class="t-body" font-size="12.5">identifies high-value leads, and</text>
+  <text x="912" y="634" class="t-body" font-size="12.5">sends clean notes &amp; notifications.</text>
+  <text x="912" y="662" class="t-badge" font-size="11" fill="#0D8A5A">HIGH-VALUE LEADS IDENTIFIED</text>
+
+  
+  <rect x="0" y="718" width="1200" height="42" fill="#07243A"/>
+  <circle cx="32" cy="739" r="6" fill="#00AFC6"/>
+  <text x="48" y="744" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">LSA Command</text>
+  <text x="160" y="744" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#9BB5C7">Google Local Services Ads Operations for Agencies</text>
+  <text x="1170" y="744" text-anchor="end" font-family="'Inter','DejaVu Sans',sans-serif" font-weight="600" font-size="13" fill="#00AFC6">lsacommand.com  |  989-712-4370</text>
+
+</svg>

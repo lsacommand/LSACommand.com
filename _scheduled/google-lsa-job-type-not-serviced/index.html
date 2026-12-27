@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google LSA Job Type Not Serviced Leads: How to Stop Them</title>
+  <meta name="description" content="Google stopped crediting job type not serviced and out-of-area leads in 2024. Review GBP job types, tighten ZIP targeting and qualify LSA calls 24/7.">
+  <link rel="canonical" href="https://lsacommand.com/blog/google-lsa-job-type-not-serviced/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Google LSA Job Type Not Serviced Leads: How to Stop Them">
+  <meta property="og:description" content="Google stopped crediting job type not serviced and out-of-area leads in 2024. Review GBP job types, tighten ZIP targeting and qualify LSA calls 24/7.">
+  <meta property="og:url" content="https://lsacommand.com/blog/google-lsa-job-type-not-serviced/">
+  <meta property="og:image" content="https://lsacommand.com/blog/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Google LSA job type not serviced and ZIP code checks">
+  <meta property="article:published_time" content="2027-03-25T11:30:00-04:00">
+  <meta property="article:modified_time" content="2027-03-25T11:30:00-04:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Google LSA Job Type Not Serviced Leads: How to Stop Them">
+  <meta name="twitter:description" content="Google stopped crediting job type not serviced and out-of-area leads in 2024. Review GBP job types, tighten ZIP targeting and qualify LSA calls 24/7.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-og.png">
+  <meta name="twitter:image:alt" content="Google LSA job type not serviced and ZIP code checks">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/google-lsa-job-type-not-serviced/#main",
+      "url": "https://lsacommand.com/blog/google-lsa-job-type-not-serviced/",
+      "name": "Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit",
+      "headline": "Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit",
+      "description": "Google stopped crediting job type not serviced and out-of-area leads in 2024. Review GBP job types, tighten ZIP targeting and qualify LSA calls 24/7.",
+      "image": "https://lsacommand.com/blog/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-og.png",
+      "datePublished": "2027-03-25T11:30:00-04:00",
+      "dateModified": "2027-03-25T11:30:00-04:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/google-lsa-job-type-not-serviced/",
+      "keywords": "job type not serviced, out of area leads"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Google credit a lead if the business declines the job?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Declining a job because the service or ZIP code is outside the business's coverage does not qualify the lead for a credit. Google decides each credit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I block search terms after my LSA migrates to PMax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Check the targeted job types in the connected Google Business Profile first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which ZIP code should intake record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Record the ZIP code where the customer needs the work done. A landlord may call from home about a rental property in another city."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I remove a job type after one bad call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Remove it if the client never accepts that work. If the team was fully booked that day, record a capacity issue and keep the service eligible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI qualification reverse a lead charge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. AI can collect the service request and job address immediately, then send notes to the team. Those details help the agency prevent repeat mismatches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I review lead quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Read declined lead notes weekly. Review job types and ZIP coverage with the client monthly and whenever staffing, services or dispatch boundaries change."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won't Credit",
+          "item": "https://lsacommand.com/blog/google-lsa-job-type-not-serviced/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="Google LSA flowchart for preventing job type not serviced leads by checking GBP job types, ZIP codes and customer requests." title="Google LSA job type not serviced and ZIP code checks" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won&#x27;t Credit</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>Google LSA Job Type Not Serviced: Stop Paying for Leads Google Won&#x27;t Credit</h1>
+        <p class="lede" id="answer">Google stopped crediting job type not serviced and out-of-area leads in 2024. To reduce wasted spend on Local Services Ads, remove job types the client never accepts, match ZIP targeting to actual dispatch routes and use 24/7 AI to qualify each inquiry while the customer is still available.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-02-25">February 25, 2027</time> <span aria-hidden="true">·</span> 5 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol>
+          <li><a href="#what">Lead credits and mismatches</a></li>
+          <li><a href="#pmax">How PMax matches jobs</a></li>
+          <li><a href="#prevent">Job type review</a></li>
+          <li><a href="#area">ZIP boundaries</a></li>
+          <li><a href="#how">24/7 qualification</a></li>
+          <li><a href="#routine">Monthly results</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#related">Related reading</a></li>
+          <li><a href="#book">Free LSA audit</a></li>
+        </ol></nav></aside>
+        <div class="article-body">
+          <aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Free LSA audit">
+            <div class="book-cta-copy">
+              <p><strong>24/7 AI answering, even when your team can't pick up.</strong></p>
+              <p class="book-cta-proof">97.7% of calls answered within 30 seconds when AI answers first*</p>
+            </div>
+            <a class="button" data-cta="top-audit" data-cta-position="top" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </aside>
+
+          <h2 id="what">What does job type not serviced mean in Google LSA?</h2>
+          <p>Job type not serviced means a customer requested work the business doesn't offer. A septic repair call to a drain cleaning company is one example. If that same caller needs a drain cleared beyond the crew's service boundary, the reason is geographic. Google calls it geo not serviced.</p>
+          <p id="credited">Google's <a href="https://support.google.com/localservices/answer/15100654?hl=en">automated lead credit policy</a> excludes both reasons. LSA Command does not offer dispute help because Google decides every credit. Keep the reason in your lead notes so the next person reviewing the account knows which setting to check.</p>
+
+          <h2 id="pmax">Can negative keywords prevent wrong-job leads after migration?</h2>
+          <p>Performance Max (PMax) campaigns with pay-per-lead goals, including migrated Google LSAs, do not currently support negative keywords. They use keywordless targeting to match local searches to the targeted job types in the connected Google Business Profile (GBP). Google is exploring account-level negative keyword lists.</p>
+          <p>Google Ads Liaison <a href="https://x.com/adsliaison/status/2135099815717675430">Ginny Marvin confirmed how pay-per-lead targeting works on December 21, 2026</a>. <a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html">Barry Schwartz's December 22 coverage in Search Engine Roundtable</a> reproduces her reply. Use the <a href="/tools/pmax-readiness-scorecard/">LSA to PMax readiness scorecard</a> to review the account before migration.</p>
+
+          <div class="video-with-infographic">
+          <div id="watch"></div>
+<!-- YOUTUBE_EMBED -->
+<!-- VIDEO_ID_PENDING: the video facade and VideoObject go here once the video is live -->
+          <figure class="infographic">
+            <a href="/blog/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-flowchart.svg"><img src="/blog/google-lsa-job-type-not-serviced/google-lsa-job-type-not-serviced-flowchart.svg" width="1200" height="760" loading="lazy" decoding="async" alt="Google LSA flowchart for preventing job type not serviced leads by checking GBP job types, ZIP codes and customer requests." title="Google LSA job type not serviced and ZIP code checks"></a>
+            <figcaption>To reduce Google LSA job type not serviced leads, review GBP job types before ads run. At intake, confirm the requested work and the job address.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="prevent">How do you choose which GBP job types to keep?</h2>
+          <p>Compare the targeted job types in the connected Business Profile with the work the client accepts. Ask the dispatcher to review the last month of declined inquiries. Remove services the team always turns down and separate temporary scheduling problems from permanent gaps in coverage.</p>
+          <table class="data-table">
+            <caption>Examples of how to turn intake notes into targeting decisions</caption>
+            <thead><tr><th scope="col">Account</th><th scope="col">Lead notes</th><th scope="col">Action</th></tr></thead>
+            <tbody>
+              <tr><td><a href="/industries/plumbers/">Plumbing LSAs</a></td><td>Septic pumping requested. Crew only clears drains.</td><td>Deselect septic pumping if enabled. Keep drain cleaning.</td></tr>
+              <tr><td><a href="/industries/roofers/">Roofing LSAs</a></td><td>Repair declined because the crew was booked until Friday.</td><td>Keep repair work eligible. Ask whether the customer can wait.</td></tr>
+              <tr><td><a href="/industries/lawyers/">Law firm LSAs</a></td><td>Divorce inquiry for a firm that handles only injury cases.</td><td>Review selected practice areas with the intake lead and remove family law if selected.</td></tr>
+            </tbody>
+          </table>
+          <p>If your agency monitors profile edits through Pub/Sub, use the <a href="/blog/gbp-notifications-api-january-31-2027-deadline/">January 31, 2027 GBP Notifications API checklist</a> to verify delivery. After a service change, check the connected profile against the client's approved list.</p>
+
+          <h2 id="area">How do you reduce out-of-area leads?</h2>
+          <p>Ask dispatch for the exact ZIP codes crews will serve. Compare that list with the campaign's service area and remove broad city or county selections that extend beyond it. Confirm the job site's ZIP code at intake, especially when a caller owns several properties.</p>
+          <p>For example, if a roofing crew serves only three ZIP codes in a county, check whether the whole county is still selected. If a ZIP straddles the crew's boundary, ask for the street address before promising a visit. Review the <a href="/lsa-service-area/">LSA service area setup guide</a> with dispatch.</p>
+
+          <h2 id="how">How does 24/7 AI qualification help after a lead arrives?</h2>
+          <p>AI can ask what work the customer needs, where the job is and how soon they need help, even after closing time. The answers help staff prioritize callbacks. Qualification cannot undo a charge, but the notes show which job types or ZIP codes need another look.</p>
+          <p><strong>AI messaging responds instantly.</strong> For a message that says "My water heater is leaking," start with "What ZIP code is the property in, and are you looking for a repair or a replacement?" A crew that only installs new units needs both answers before scheduling.</p>
+          <p><strong>High-value leads identified</strong> in <a href="/lsa-notes-and-notifications/">LSA lead notes and notifications</a> give the morning team a starting point for callbacks. LSA Command costs $200 per month per client, including voice AI.</p>
+
+          <h2 id="routine">How can you tell whether tighter targeting worked?</h2>
+          <p>Compare the 30 days before and after each change. Divide the number of paid leads declined for service or geography by all paid leads in that period. Count each lead once, then compare booked jobs and cost per booking to catch any loss of profitable work.</p>
+          <p>Suppose 12 of 60 paid leads were mismatches last month. This month, 5 of 50 were mismatches. The share fell from 20% to 10%. If bookings also fell, check which ZIP codes produced jobs before you cut coverage again. Use the <a href="/tools/lsa-roi-calculator/">Google LSA ROI calculator</a> to compare the return on ad spend.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>Does Google credit a lead if the business declines the job?</summary><p>Declining a job because the service or ZIP code is outside the business's coverage does not qualify the lead for a credit. Google decides each credit.</p></details>
+            <details><summary>Can I block search terms after my LSA migrates to PMax?</summary><p>Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Check the targeted job types in the connected Google Business Profile first.</p></details>
+            <details><summary>Which ZIP code should intake record?</summary><p>Record the ZIP code where the customer needs the work done. A landlord may call from home about a rental property in another city.</p></details>
+            <details><summary>Should I remove a job type after one bad call?</summary><p>Remove it if the client never accepts that work. If the team was fully booked that day, record a capacity issue and keep the service eligible.</p></details>
+            <details><summary>Can AI qualification reverse a lead charge?</summary><p>No. AI can collect the service request and job address immediately, then send notes to the team. Those details help the agency prevent repeat mismatches.</p></details>
+            <details><summary>How often should I review lead quality?</summary><p>Read declined lead notes weekly. Review job types and ZIP coverage with the client monthly and whenever staffing, services or dispatch boundaries change.</p></details>
+          </div>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team brings almost two decades of local marketing agency experience and now focuses exclusively on Google Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+
+            <ul>
+              <li><a href="/resources/lead-magnets/">Free agency playbooks for LSA management and GBP sync</a></li>
+              <li><a href="/industries/hvac/">HVAC lead intake and after-hours call answering</a></li>
+              <li><a href="/industries/electricians/">Local Services Ads lead management for electricians</a></li>
+              <li><a href="/blog/google-local-services-ads-billing/">How to read Google Local Services Ads billing and credits</a></li>
+            </ul>
+          </aside>
+          <div class="cta-box" id="book">
+            <h2>Review one client's local competition</h2>
+            <p>Run a free audit to see where the client ranks and which businesses compete for local leads. You'll get the results on screen and a copy by email.</p>
+            <a class="button" data-cta="end-audit" data-cta-position="end" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </div>
+        </div>
+      </div>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>

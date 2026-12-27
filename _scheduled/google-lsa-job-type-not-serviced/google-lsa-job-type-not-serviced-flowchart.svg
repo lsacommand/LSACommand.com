@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-labelledby="t5 d5">
+  <title id="t5">Preventing Non-Credited Google LSA Job Type Not Serviced Leads</title>
+  <desc id="d5">Prevention flowchart showing how agencies stop paying for non-credited wrong-job LSA leads before the call or message arrives using GBP job-type audits, tight ZIP service areas, and instant AI qualification.</desc>
+  
+  <defs>
+    <style>
+      .t-title { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; fill: #07243A; }
+      .t-sub { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #4A5E6D; }
+      .t-head { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #07243A; }
+      .t-head-w { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #FFFFFF; }
+      .t-body { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #1F3545; }
+      .t-muted { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #5B6B75; }
+      .t-badge { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; letter-spacing: 0.6px; }
+      .t-num { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00AFC6"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#07243A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C83737"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D8A5A"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#07243A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" rx="18" fill="#F8FBFD"/>
+  <rect x="0" y="0" width="1200" height="102" fill="#07243A"/>
+  <rect x="36" y="20" width="248" height="24" rx="12" fill="#F2A900"/>
+  <text x="160" y="36" text-anchor="middle" class="t-badge" font-size="11" fill="#07243A">PREVENTION OVER DISPUTES</text>
+  <text x="36" y="75" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">Stop "Job Type Not Serviced" Leads Before Google Bills Your Client</text>
+
+  <!-- TOP: WHY CREDITS FAIL -->
+  <rect x="36" y="126" width="1128" height="104" rx="14" fill="#FEF2F2" stroke="#C83737" stroke-width="1.5"/>
+  <text x="60" y="156" class="t-head" font-size="16" fill="#C83737">Why Waiting for Google Credits Fails Agencies</text>
+  <text x="60" y="182" class="t-body" font-size="13.5">Google stopped crediting "job type not serviced" and "location not serviced" leads in 2024 (automated reviews only credit spam or wrong numbers).</text>
+  <text x="60" y="206" class="t-body" font-size="13.5">With PMax pay-per-lead campaigns using keywordless GBP job-type targeting (confirmed Dec 21, 2026), upstream prevention is the only reliable lever.</text>
+
+  <!-- 4-STAGE PREVENTION PIPELINE -->
+  <!-- Stage 1 -->
+  <rect x="36" y="262" width="254" height="310" rx="14" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="36" y="262" width="254" height="46" rx="14" fill="#07243A"/>
+  <rect x="36" y="294" width="254" height="14" fill="#07243A"/>
+  <text x="163" y="291" text-anchor="middle" class="t-head-w" font-size="14.5">Stage 1: GBP &amp; LSA Sync</text>
+  <text x="54" y="336" class="t-head" font-size="13">Prune Unserviced Jobs</text>
+  <text x="54" y="360" class="t-body" font-size="12.5">- Uncheck low-ticket &amp;</text>
+  <text x="54" y="378" class="t-body" font-size="12.5">  unserviced job types</text>
+  <text x="54" y="400" class="t-body" font-size="12.5">- Remove stray custom</text>
+  <text x="54" y="418" class="t-body" font-size="12.5">  services in GBP</text>
+  <text x="54" y="440" class="t-body" font-size="12.5">- Audit secondary GBP</text>
+  <text x="54" y="458" class="t-body" font-size="12.5">  categories monthly</text>
+  <rect x="52" y="492" width="222" height="60" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="64" y="514" class="t-badge" font-size="10.5" fill="#07243A">IMPACT</text>
+  <text x="64" y="534" class="t-body" font-size="12">Stops keywordless matching</text>
+
+  <line x1="290" y1="417" x2="322" y2="417" stroke="#00AFC6" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="328" y="262" width="254" height="310" rx="14" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="328" y="262" width="254" height="46" rx="14" fill="#07243A"/>
+  <rect x="328" y="294" width="254" height="14" fill="#07243A"/>
+  <text x="455" y="291" text-anchor="middle" class="t-head-w" font-size="14.5">Stage 2: ZIP Hygiene</text>
+  <text x="346" y="336" class="t-head" font-size="13">Lock Service Borders</text>
+  <text x="346" y="360" class="t-body" font-size="12.5">- Swap whole counties</text>
+  <text x="346" y="378" class="t-body" font-size="12.5">  for exact ZIP codes</text>
+  <text x="346" y="400" class="t-body" font-size="12.5">- Remove rural fringes</text>
+  <text x="346" y="418" class="t-body" font-size="12.5">  with low close rates</text>
+  <text x="346" y="440" class="t-body" font-size="12.5">- Match LSA service area</text>
+  <text x="346" y="458" class="t-body" font-size="12.5">  to GBP service area</text>
+  <rect x="344" y="492" width="222" height="60" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="356" y="514" class="t-badge" font-size="10.5" fill="#07243A">IMPACT</text>
+  <text x="356" y="534" class="t-body" font-size="12">Cuts out-of-area billing</text>
+
+  <line x1="582" y1="417" x2="614" y2="417" stroke="#00AFC6" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="620" y="262" width="254" height="310" rx="14" fill="#FFFFFF" stroke="#00AFC6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="620" y="262" width="254" height="46" rx="14" fill="#00AFC6"/>
+  <rect x="620" y="294" width="254" height="14" fill="#00AFC6"/>
+  <text x="747" y="291" text-anchor="middle" class="t-head" font-size="14.5">Stage 3: AI Qualification</text>
+  <text x="638" y="336" class="t-head" font-size="13">Screen Within 30 Seconds</text>
+  <text x="638" y="360" class="t-body" font-size="12.5">- 24/7 AI answers calls</text>
+  <text x="638" y="378" class="t-body" font-size="12.5">  and messages instantly</text>
+  <text x="638" y="400" class="t-body" font-size="12.5">- Confirms job type &amp;</text>
+  <text x="638" y="418" class="t-body" font-size="12.5">  ZIP before dispatching</text>
+  <text x="638" y="440" class="t-body" font-size="12.5">- Flags wrong-job calls</text>
+  <text x="638" y="458" class="t-body" font-size="12.5">  so staff stays focused</text>
+  <rect x="636" y="492" width="222" height="60" rx="8" fill="#ECFDF5" stroke="#0D8A5A"/>
+  <text x="648" y="514" class="t-badge" font-size="10.5" fill="#0D8A5A">IMPACT</text>
+  <text x="648" y="534" class="t-body" font-size="12">High-value leads identified</text>
+
+  <line x1="874" y1="417" x2="906" y2="417" stroke="#0D8A5A" stroke-width="3" marker-end="url(#arrow-green)"/>
+
+  <!-- Stage 4 -->
+  <rect x="912" y="262" width="252" height="310" rx="14" fill="#07243A" filter="url(#shadow)"/>
+  <rect x="912" y="262" width="252" height="46" rx="14" fill="#0D8A5A"/>
+  <rect x="912" y="294" width="252" height="14" fill="#0D8A5A"/>
+  <text x="1038" y="291" text-anchor="middle" class="t-head-w" font-size="14.5">Stage 4: Monthly Loop</text>
+  <text x="930" y="336" class="t-head-w" font-size="13">Agency Feedback Audit</text>
+  <text x="930" y="362" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">- Review AI lead notes</text>
+  <text x="930" y="382" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">  and weekly summaries</text>
+  <text x="930" y="406" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">- Tag repeat mismatch</text>
+  <text x="930" y="426" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">  job types for removal</text>
+  <text x="930" y="450" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">- Rate booked leads so</text>
+  <text x="930" y="470" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#CFE3F0">  Google learns intent</text>
+  <rect x="928" y="492" width="220" height="60" rx="8" fill="#103957" stroke="#00AFC6"/>
+  <text x="940" y="514" class="t-badge" font-size="10.5" fill="#00AFC6">OUTCOME</text>
+  <text x="940" y="534" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12" fill="#FFFFFF">Lower cost per booked job</text>
+
+  <!-- Bottom note -->
+  <rect x="36" y="598" width="1128" height="94" rx="14" fill="#FFFFFF" stroke="#D6E3EA"/>
+  <text x="60" y="630" class="t-head" font-size="15.5">Bottom Line for Agencies Managing Multiple LSA Accounts</text>
+  <text x="60" y="656" class="t-body" font-size="13.5">LSA Command does not offer dispute help (Google decides every credit). Instead, it prevents wasted follow-up and protects ad rank with</text>
+  <text x="60" y="676" class="t-body" font-size="13.5">24/7 AI answering (97.7% of calls answered within 30 seconds when AI answers first*), clean notes, and instant notifications at $200/mo per client.</text>
+
+  
+  <rect x="0" y="718" width="1200" height="42" fill="#07243A"/>
+  <circle cx="32" cy="739" r="6" fill="#00AFC6"/>
+  <text x="48" y="744" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">LSA Command</text>
+  <text x="160" y="744" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#9BB5C7">Google Local Services Ads Operations for Agencies</text>
+  <text x="1170" y="744" text-anchor="end" font-family="'Inter','DejaVu Sans',sans-serif" font-weight="600" font-size="13" fill="#00AFC6">lsacommand.com  |  989-712-4370</text>
+
+</svg>
