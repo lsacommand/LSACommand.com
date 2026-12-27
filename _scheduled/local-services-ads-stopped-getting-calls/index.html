@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Services Ads Stopped Getting Calls? 15-Minute Checklist</title>
+  <meta name="description" content="Local Services Ads stopped getting calls? Check GBP verification, Target CPA, ad hours, job types and phone response in 15 minutes with this agency decision tree.">
+  <link rel="canonical" href="https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Local Services Ads Stopped Getting Calls? 15-Minute Checklist">
+  <meta property="og:description" content="Local Services Ads stopped getting calls? Check GBP verification, Target CPA, ad hours, job types and phone response in 15 minutes with this agency decision tree.">
+  <meta property="og:url" content="https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/">
+  <meta property="og:image" content="https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Why Local Services Ads stopped getting calls">
+  <meta property="article:published_time" content="2027-04-01T11:30:00-04:00">
+  <meta property="article:modified_time" content="2027-04-01T11:30:00-04:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Local Services Ads Stopped Getting Calls? 15-Minute Checklist">
+  <meta name="twitter:description" content="Local Services Ads stopped getting calls? Check GBP verification, Target CPA, ad hours, job types and phone response in 15 minutes with this agency decision tree.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-og.png">
+  <meta name="twitter:image:alt" content="Why Local Services Ads stopped getting calls">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/#main",
+      "url": "https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/",
+      "name": "Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist",
+      "headline": "Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist",
+      "description": "Local Services Ads stopped getting calls? Check GBP verification, Target CPA, ad hours, job types and phone response in 15 minutes with this agency decision tree.",
+      "image": "https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-og.png",
+      "datePublished": "2027-04-01T11:30:00-04:00",
+      "dateModified": "2027-04-01T11:30:00-04:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/",
+      "keywords": "local services ads stopped getting calls, lsa calls dropped"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why does Google show calls the client never received?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A forwarding rule, phone menu or voicemail greeting may have intercepted the calls. Match timestamps against the phone system log and test the destination number during the affected shift."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I raise the budget if calls stopped after migration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Check spend first. If the campaign spends well below budget, compare Target CPA with the cost per lead before migration and review eligibility before requesting more money."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Google charge for a missed LSA call?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. An unanswered call that rings for more than 20 seconds during both the active ad schedule and GBP business hours can be billable. Check Charge Status on the Leads page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I exclude search terms in a migrated pay-per-lead campaign?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Review targeted job types in the connected Business Profile and confirm the service area with the client."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 30 seconds a Google ranking cutoff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google lists responsiveness as a ranking factor. The 30-second measure here tracks how quickly calls are answered. It does not predict a specific ad position or determine missed-call billing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know whether the fix worked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Compare impressions, call leads and answered calls over equivalent weekdays and hours. If impressions recover but answered calls stay flat, review the call log before changing bids again."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist",
+          "item": "https://lsacommand.com/blog/local-services-ads-stopped-getting-calls/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="Decision tree for a drop in Local Services Ads calls, covering verification, budget, schedules, targeting and phone response." title="Why Local Services Ads stopped getting calls" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>Local Services Ads Stopped Getting Calls? A 15-Minute Agency Checklist</h1>
+        <p class="lede" id="answer">If Local Services Ads stopped getting calls, compare Google's call leads with the client's phone log for the same dates. If both fell, check verification, budget, ad hours and targeting. If Google still shows calls, trace the phone route and check who picked up before changing bids.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-02-15">February 15, 2027</time> <span aria-hidden="true">·</span> 7 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol><li><a href="#status">Verification and GBP sync</a></li>
+<li><a href="#budget">Budget and Target CPA</a></li>
+<li><a href="#hours">Ad hours and missed-call billing</a></li>
+<li><a href="#targeting">Job types and service area</a></li>
+<li><a href="#missed">Phone response score</a></li>
+<li><a href="#support">Google support</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+<li><a href="#sources">Sources</a></li>
+<li><a href="#related">Related reading</a></li></ol></nav></aside>
+        <div class="article-body">
+          <aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Free LSA audit">
+            <div class="book-cta-copy">
+              <p><strong>24/7 AI answering, even when your team can't pick up.</strong></p>
+              <p class="book-cta-proof">97.7% of calls answered within 30 seconds when AI answers first*</p>
+            </div>
+            <a class="button" data-cta="top-audit" data-cta-position="top" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </aside>
+          <h2 id="checklist">The 15-minute agency checklist</h2>
+          <p>Mark the first day calls dropped. Compare the last seven complete days with the previous seven, using the client's time zone. Record impressions, call leads and answered calls separately. Spend three minutes on each branch. When you find a discrepancy, save the evidence and test one change at a time.</p>
+          <div class="video-with-infographic">
+          <div id="watch"></div>
+<!-- YOUTUBE_EMBED -->
+<!-- VIDEO_ID_PENDING: the video facade and VideoObject go here once the video is live -->
+          <figure class="infographic">
+            <a href="/blog/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-tree.svg"><img src="/blog/local-services-ads-stopped-getting-calls/local-services-ads-stopped-getting-calls-tree.svg" width="1200" height="780" loading="lazy" decoding="async" alt="Decision tree for a drop in Local Services Ads calls, covering verification, budget, schedules, targeting and phone response." title="Why Local Services Ads stopped getting calls"></a>
+            <figcaption>If Local Services Ads stopped getting calls, use this decision tree to separate a drop in ad delivery from missed calls at dispatch.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="status">Branch 1 (minutes 0-3): Is verification current, and is the correct GBP connected?</h2>
+          <p>Open the client's Local Services Ads dashboard and check for a pause, suspension, billing hold or pending verification. Confirm that the linked Google Business Profile (GBP) is verified and belongs to the correct branch. Compare the business name, primary category and phone number with the live listing.</p>
+          <p><strong>If impressions stopped overnight,</strong> check for expired insurance, a license renewal or a request to accept updated terms. Resolve the notice and confirm the account is eligible again. If the profile and dashboard agree and delivery is active, move to budget.</p>
+          <p>If your monitoring tool missed a profile edit, check the live profile directly. The <a href="/blog/gbp-notifications-api-january-31-2027-deadline/">January 31, 2027 GBP Notifications API checklist</a> explains how to restore missing notifications. A gap in notifications alone does not establish that ads stopped running.</p>
+
+          <h2 id="budget">Branch 2 (minutes 3-6): Did migration change the budget or Target CPA?</h2>
+          <p>Compare the old weekly LSA budget with seven times the average daily budget in Google Ads. Then compare Target CPA (target cost per acquisition) with the actual cost per lead before migration. A target well below recent lead costs can restrict delivery even when money remains available.</p>
+          <ul>
+            <li><strong>Spend reaches the budget regularly.</strong> Check for a weekly-to-daily conversion error. Use the <a href="/tools/lsa-roi-calculator/">LSA ROI calculator</a> to estimate what the client can afford per booked job before increasing spend.</li>
+            <li><strong>Spend fell below budget after migration.</strong> Check the bid strategy and change history. If the target tightened, test a target closer to historical lead costs within the client's approved limits. Keep the budget steady.</li>
+          </ul>
+          <p>If neither setting explains the drop, use the <a href="/tools/pmax-readiness-scorecard/">LSA to Performance Max readiness scorecard</a> to review the transition, then check when calls disappeared.</p>
+
+          <h2 id="hours">Branch 3 (minutes 6-9): Do ad schedules and GBP hours explain missed-call charges?</h2>
+          <p>Compare the ad schedule, GBP business hours and staffing calendar day by day. A shortened schedule can eliminate evening leads. When ads run and the profile lists the business as open, an unanswered call that rings for more than 20 seconds can still cost the client money.</p>
+          <p><strong>Check the overlap.</strong> Suppose dispatch leaves at 5 p.m. but ads and GBP hours run until 7 p.m. Filter the Leads page to those two hours and review Charge Status. Under <a href="https://support.google.com/localservices/answer/7195435?hl=en">Google's missed-call billing rules</a>, callers who stay on a voicemail greeting for more than 20 seconds can count even without leaving a message.</p>
+          <p>Correct inaccurate public hours. If the business stays open after dispatch leaves, arrange overflow coverage or narrow the ad schedule. If the decline spans every shift, inspect targeting.</p>
+
+          <h2 id="targeting">Branch 4 (minutes 9-12): Did job types or service areas shrink?</h2>
+          <p>Compare the current job types and service area with the services and ZIP codes that produced booked jobs last month. Look for a missing high-volume service or an excluded neighborhood. Restore a removed selection only after the client confirms the team still accepts that work.</p>
+          <p>On December 21, 2026, <a href="https://x.com/adsliaison/status/2135099815717675430">Google Ads Liaison Ginny Marvin confirmed</a> that Performance Max (PMax) campaigns with pay-per-lead goals, including migrated LSAs, use keywordless targeting based on targeted job types in the connected Google Business Profile. They do not currently support negative keywords. As <a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html">Barry Schwartz reported in Search Engine Roundtable on December 22</a>, Google is exploring account-level negative keyword lists.</p>
+          <p>Removing too many job types directly reduces the searches the campaign can match. For example, a plumber who removes drain cleaning to avoid a few poor leads also loses opportunities for profitable drain jobs. If the missing work is still targeted, trace the calls themselves.</p>
+
+          <h2 id="missed">Branch 5 (minutes 12-15): What does the phone response score tell you?</h2>
+          <p>Calculate an agency phone response score by dividing answered LSA calls by total inbound LSA calls for the same period. Compare shifts and count calls answered within 30 seconds separately. Google considers responsiveness in ad ranking, but this calculation measures your team's coverage and does not reproduce Google's ranking formula.</p>
+          <p><strong>Match each missed call to the phone log.</strong> If Google shows a call that never reached dispatch, test forwarding and the phone menu. If it rang unanswered, assign a backup and retest during the problem shift. For <a href="/industries/lawyers/">law firm LSA intake</a>, check the handoff from reception to the on-call attorney. For <a href="/industries/plumbers/">plumbing lead response</a>, test the weekend dispatch number.</p>
+
+          <h2 id="support">When should an agency contact Google support?</h2>
+          <p>Contact Google support if all five checks pass and call volume remains unusually low. Send the account ID, the date of the drop, before-and-after impressions and call counts, and screenshots of the settings you checked. Ask which eligibility or delivery issue, if any, is limiting the campaign.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>Why does Google show calls the client never received?</summary><p>A forwarding rule, phone menu or voicemail greeting may have intercepted the calls. Match timestamps against the phone system log and test the destination number during the affected shift.</p></details>
+            <details><summary>Should I raise the budget if calls stopped after migration?</summary><p>Check spend first. If the campaign spends well below budget, compare Target CPA with the cost per lead before migration and review eligibility before requesting more money.</p></details>
+            <details><summary>Can Google charge for a missed LSA call?</summary><p>Yes. An unanswered call that rings for more than 20 seconds during both the active ad schedule and GBP business hours can be billable. Check Charge Status on the Leads page.</p></details>
+            <details><summary>Can I exclude search terms in a migrated pay-per-lead campaign?</summary><p>Performance Max campaigns with pay-per-lead goals do not currently support negative keywords. Review targeted job types in the connected Business Profile and confirm the service area with the client.</p></details>
+            <details><summary>Is 30 seconds a Google ranking cutoff?</summary><p>Google lists responsiveness as a ranking factor. The 30-second measure here tracks how quickly calls are answered. It does not predict a specific ad position or determine missed-call billing.</p></details>
+            <details><summary>How do I know whether the fix worked?</summary><p>Compare impressions, call leads and answered calls over equivalent weekdays and hours. If impressions recover but answered calls stay flat, review the call log before changing bids again.</p></details>
+          </div>
+
+          <h2 id="sources">Sources</h2>
+          <ul class="sources">
+            <li><a href="https://support.google.com/localservices/answer/12491365?hl=en" rel="noopener" target="_blank">why Local Services Ads stop running</a></li>
+            <li><a href="https://support.google.com/localservices/answer/13361214?hl=en" rel="noopener" target="_blank">Local Services Ads account suspensions</a></li>
+            <li><a href="https://support.google.com/localservices/answer/6226575?hl=en" rel="noopener" target="_blank">Local Services Ads screening and verification process</a></li>
+            <li><a href="https://support.google.com/google-ads/answer/17326057?hl=en" rel="noopener" target="_blank">lead quality and budgets for campaigns with pay-per-lead goals</a></li>
+            <li><a href="https://support.google.com/localservices/answer/7527305?hl=en" rel="noopener" target="_blank">how Local Services Ads ad ranking works</a></li>
+          </ul>
+          <aside class="author-box" aria-label="About the author"><p class="eyebrow">About the author</p><p>The LSA Command Team brings almost two decades of local marketing agency experience and now focuses exclusively on Google Local Services Ads. After watching too many LSA calls go unanswered, we built LSA Command to answer every call and reply to message leads. <a href="/author/lsa-command-team/">More about the LSA Command Team</a></p></aside>
+
+          <aside class="related" aria-label="Related reading"><h2 id="related">Related reading</h2>
+<ul><li><a href="/blog/local-services-ads-not-showing/">Local Services Ads not showing? A fix-it checklist</a></li><li><a href="/blog/local-services-ads-budget-bidding/">Local Services Ads budget and bidding</a></li><li><a href="/blog/local-service-ads-lead-calls-nobody-answers/">Local Service Ads: what if nobody answers the call?</a></li><li><a href="/blog/how-to-rank-higher-google-local-services-ads/">How to rank higher on Google Local Services Ads</a></li><li><a href="/resources/lead-magnets/">Free LSA agency guides and verification playbooks</a></li>
+<li><a href="/industries/roofers/">LSA call handling for roofing contractors</a></li>
+<li><a href="/industries/hvac/">HVAC lead response and after-hours coverage</a></li>
+<li><a href="/industries/electricians/">LSA call answering for electricians</a></li>
+</ul></aside>
+
+          <div class="cta-box" id="book">
+            <h2>Check where your client is losing calls</h2>
+            <p>Run a free audit to compare the client's visibility with local competitors. If calls are coming in, use the Missed Lead Audit to review unanswered calls and messages.</p>
+            <p>LSA Command provides agency teams with 24/7 call answering, lead notes and notifications for $200 per month per client. AI messaging responds instantly.</p>
+            <ul><li>High-value leads identified for follow-up</li><li>Weekly lead summaries for each client</li></ul>
+            <a class="button" data-cta="end-audit" data-cta-position="end" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </div>
+        </div>
+      </div>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>

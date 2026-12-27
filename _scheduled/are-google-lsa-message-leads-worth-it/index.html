@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Are Google LSA Message Leads Worth It?</title>
+  <meta name="description" content="Learn why Google LSA message leads arrive without phone numbers, how instant replies capture callback details and how to measure cost per booked job.">
+  <link rel="canonical" href="https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="Are Google LSA Message Leads Worth It?">
+  <meta property="og:description" content="Learn why Google LSA message leads arrive without phone numbers, how instant replies capture callback details and how to measure cost per booked job.">
+  <meta property="og:url" content="https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/">
+  <meta property="og:image" content="https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Google LSA message leads and callback timing">
+  <meta property="article:published_time" content="2027-03-29T11:30:00-04:00">
+  <meta property="article:modified_time" content="2027-03-29T11:30:00-04:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Are Google LSA Message Leads Worth It?">
+  <meta name="twitter:description" content="Learn why Google LSA message leads arrive without phone numbers, how instant replies capture callback details and how to measure cost per booked job.">
+  <meta name="twitter:image" content="https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-og.png">
+  <meta name="twitter:image:alt" content="Google LSA message leads and callback timing">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <style>
+    .cta-box .button{display:inline-block;margin:12px 12px 0 0}
+    .video-with-infographic{margin:0 0 32px}
+    .video{margin:0 0 16px}
+    .video figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .yt-facade{position:relative;width:100%;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#07243A}
+    .yt-facade img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+    .yt-facade iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+    .yt-play{position:absolute;inset:0;width:100%;height:100%;border:0;background:transparent;cursor:pointer;display:flex;align-items:flex-end;justify-content:flex-end;padding:0 2.2% 1.8% 0}
+    .yt-play svg{width:clamp(46px,12%,84px);height:auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4));transition:transform .15s}
+    .yt-play:hover svg{transform:scale(1.08)}
+    .video-placeholder{margin:0 0 16px}
+    .video-placeholder img{display:block;width:100%;height:auto;border-radius:16px;border:1px dashed #F2A900;background:#07243A}
+    .video-placeholder figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    .infographic{margin:0}
+    .infographic img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 42px rgba(7,36,58,.06)}
+    .infographic figcaption{font-size:.8rem;color:var(--muted);margin-top:8px}
+    figure.shot{margin:1.5rem auto;max-width:560px}
+    figure.shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+    figure.shot figcaption{font-size:.8rem;color:var(--muted);margin-top:6px}
+    ol.howto-steps{margin:0 0 1.5rem 1.2rem}
+    ol.howto-steps li{margin:.8rem 0}
+    .pull-quote{margin:1.5rem 0;padding:22px 24px;border-left:6px solid #00AFC6;border-radius:16px;background:#F4FBFC}
+    .pull-quote p{margin:0;font-family:Outfit,Inter,sans-serif;font-weight:800;font-size:1.35rem;line-height:1.35;color:#07243A}
+    .button.button-secondary{background:#fff;color:#07243A;border:2px solid #07243A}
+    .button.button-secondary:hover{background:#eaf6fa}
+    .faq{margin:0 0 1.5rem}
+    .data-table{width:100%;border-collapse:collapse;margin:1rem 0 1.5rem;font-size:.95rem}
+    .data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}
+    .data-table th,.data-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    .data-table th{background:#F4FBFC}
+    .related h2{margin-top:0}
+    .disclosure{font-size:.95rem}
+    .sources li{margin:.4rem 0;font-size:.95rem}
+    .preview-banner{background:#07243A;color:#fff;text-align:center;padding:12px 20px;font-weight:600;font-size:.95rem;line-height:1.45}
+    .preview-banner p{margin:0}
+    @media (max-width:760px){.breadcrumbs li[aria-current]{display:none}.breadcrumbs li:nth-last-child(2)::after{content:""}.article-header .lede{font-size:1.05rem;line-height:1.6}.article-header{padding-bottom:20px;margin-bottom:22px}.article-meta{margin-top:14px}.book-cta-top{display:flex;flex-direction:column;align-items:stretch}.book-cta-top .button{order:-1;width:100%;margin-bottom:12px}}
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/#main",
+      "url": "https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/",
+      "name": "Are Google LSA Message Leads Worth It?",
+      "headline": "Are Google LSA Message Leads Worth It?",
+      "description": "Learn why Google LSA message leads arrive without phone numbers, how instant replies capture callback details and how to measure cost per booked job.",
+      "image": "https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-og.png",
+      "datePublished": "2027-03-29T11:30:00-04:00",
+      "dateModified": "2027-03-29T11:30:00-04:00",
+      "inLanguage": "en-US",
+      "author": {
+        "@type": "Organization",
+        "name": "LSA Command Team",
+        "url": "https://lsacommand.com/author/lsa-command-team/"
+      },
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      },
+      "mainEntityOfPage": "https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/",
+      "keywords": "Google LSA message leads, phone number capture, AI messaging, lead notifications"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a Google LSA message lead arrive without a phone number?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The first notification can go out as soon as the homeowner describes the problem. A number shared later in the conversation will be missing from that first notification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should the first reply ask for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Acknowledge the job and ask for the best callback number and time. If the customer already supplied those details, ask only for information the team still needs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the homeowner wait three minutes for a reply?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. AI messaging responds instantly, 24/7. The three-minute timer controls when LSA Command sends the team its summary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if another message arrives after two minutes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The timer restarts. After three quiet minutes, the team gets one SMS and one email covering the conversation, including any new contact details."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I check that a reply reached Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the lead in the Local Services Ads inbox and look for the outgoing reply in the conversation. Its presence confirms that Google recorded it, but cannot tell you whether the customer read it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should an agency reconsider message leads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review the channel if callbacks routinely go unassigned or the cost per booked job exceeds the client’s target. Check reply delivery and follow-up before deciding to pause messages."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://lsacommand.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Are Google LSA Message Leads Worth It?",
+          "item": "https://lsacommand.com/blog/are-google-lsa-message-leads-worth-it/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- FirstPromoter click tracking; referrals and sales are tracked by the Laravel API. -->
+<script>(function(w){w.fpr=w.fpr||function(){w.fpr.q = w.fpr.q||[];w.fpr.q[arguments[0]=='set'?'unshift':'push'](arguments);};})(window);
+fpr("init", {cid:"n3qq3oq1"});
+fpr("click");
+</script>
+<script src="https://cdn.firstpromoter.com/fpr.js" async></script>
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/" aria-label="LSA Command home"><img src="/lsa-command-logo.svg" alt="Google LSA message lead timeline comparing manual follow-up with an instant AI reply and a combined team notification." title="Google LSA message leads and callback timing" width="720" height="240"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a></nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Are Google LSA Message Leads Worth It?</li></ol></nav>
+    <article>
+      <header class="article-header">
+        <p class="eyebrow">LSA for agencies</p>
+        <h1>Are Google LSA Message Leads Worth It?</h1>
+        <p class="lede" id="answer">Yes, Google LSA message leads are worth it when your team replies quickly and books jobs at a profitable cost. The first message often lacks a phone number. An instant reply can capture the homeowner's callback number before they call a competitor, even when the office is closed.</p>
+        <p class="article-meta"><span><a href="/author/lsa-command-team/" rel="author">By the LSA Command Team</a></span> <span aria-hidden="true">·</span> <time datetime="2027-02-18">February 18, 2027</time> <span aria-hidden="true">·</span> 4 min read</p>
+      </header>
+      <div class="article-layout">
+        <aside class="contents" aria-label="On this page"><p class="contents-label">On this page</p><nav aria-label="Table of contents"><ol>
+          <li><a href="#phone">Missing phone numbers</a></li>
+          <li><a href="#how">The first reply</a></li>
+          <li><a href="#timer">The 3-minute timer</a></li>
+          <li><a href="#delivered">Reply delivery</a></li>
+          <li><a href="#worth">Cost per booked job</a></li>
+          <li><a href="#pmax">Migrated PMax campaigns</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#related">Related reading</a></li>
+        </ol></nav></aside>
+        <div class="article-body">
+          <aside class="book-cta book-cta-top" data-lsa-cta="top" aria-label="Free LSA audit">
+            <div class="book-cta-copy">
+              <p class="book-cta-eyebrow">For agencies managing Google Local Services Ads</p>
+              <p><strong>24/7 AI answering, even when your team can't pick up.</strong></p>
+              <p class="book-cta-proof">97.7% of calls answered within 30 seconds when AI answers first*</p>
+            </div>
+            <a class="button" data-cta="top-audit" data-cta-position="top" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </aside>
+
+          <h2 id="phone">Why do Google LSA message leads often arrive without a phone number?</h2>
+          <p>The first notification often goes out as soon as a homeowner sends a question through Google Local Services Ads. They may describe the problem first and share a phone number a minute later. The original notification only contains what was available when the conversation started.</p>
+          <p>Before marking a lead unreachable, open the <a href="/blog/local-services-ads-lead-inbox/">Local Services Ads lead inbox</a> and read the latest messages. If the number is still missing, ask for it in the thread.</p>
+
+          <h2 id="how">How does 24/7 AI messaging capture a callback number?</h2>
+          <p>LSA Command's AI messaging responds instantly, even on nights and weekends. It acknowledges the homeowner's request and asks for the best phone number while the homeowner is still in the conversation. When they share it, the team has a way to reach them before they call a competitor.</p>
+          <p>For example, a homeowner writes, “Our furnace stopped working. Can someone come tonight?” A useful first reply asks for what dispatch needs without promising an appointment.</p>
+          <div class="pull-quote"><p>“I'm sorry you're without heat. What ZIP code are you in, and what's the best number for our team to call about availability tonight?”</p></div>
+          <p>If the homeowner prefers messaging, keep the conversation in the thread. The team can use the takeover link in the <a href="/lsa-notes-and-notifications/">LSA lead notes and notifications</a> to discuss scheduling.</p>
+
+          <h2 id="timer">How does the 3-minute multi-ping consolidation timer work?</h2>
+          <p>LSA Command groups rapid messages from the same customer. Each new message restarts the 3-minute timer. After three minutes of silence, the team receives one complete SMS and one email with clean notes. This prevents notification fatigue while the homeowner continues to get instant replies.</p>
+          <table class="data-table">
+            <caption>Example of one after-hours furnace inquiry</caption>
+            <thead><tr><th scope="col">Time</th><th scope="col">What happens</th></tr></thead>
+            <tbody>
+              <tr><td>8:00 p.m.</td><td>The homeowner reports a furnace outage. AI messaging asks for a ZIP code and callback number immediately.</td></tr>
+              <tr><td>8:01 p.m.</td><td>The homeowner sends a ZIP code, then a phone number in a separate message.</td></tr>
+              <tr><td>8:02 p.m.</td><td>“Please call before nine.” The timer restarts.</td></tr>
+              <tr><td>8:05 p.m.</td><td>Dispatch gets one SMS and one email with the furnace issue, ZIP code, phone number and callback deadline.</td></tr>
+            </tbody>
+          </table>
+          <div class="video-with-infographic">
+          <div id="watch"></div>
+<!-- YOUTUBE_EMBED -->
+<!-- VIDEO_ID_PENDING: the video facade and VideoObject go here once the video is live -->
+          <figure class="infographic">
+            <a href="/blog/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-chart.svg"><img src="/blog/are-google-lsa-message-leads-worth-it/are-google-lsa-message-leads-worth-it-chart.svg" width="1200" height="760" loading="lazy" decoding="async" alt="Google LSA message lead timeline comparing manual follow-up with an instant AI reply and a combined team notification." title="Google LSA message leads and callback timing"></a>
+            <figcaption>For this Google LSA message lead, AI requests a callback number at 8 p.m. Dispatch receives the combined notes three minutes after the last message.</figcaption>
+          </figure>
+          </div>
+
+          <h2 id="delivered">Why can a delivered SMS be missing from the LSA thread?</h2>
+          <p>Google routes messages between the business and the customer. A delivery receipt on a phone only confirms the SMS step. To check that Google recorded the reply, open the lead and look for the outgoing message in the thread the customer can see.</p>
+          <p>LSA Command checks replies through the LSA API and resends any that failed to appear. Google lists responsiveness among its <a href="https://support.google.com/localservices/answer/7527305?hl=en">Local Services Ads ranking factors</a>. Review unanswered threads weekly, including those that came in after closing.</p>
+
+          <h2 id="worth">How do you know if message leads are worth the cost?</h2>
+          <p>Divide the client's message lead spend by the number of jobs booked from those conversations over the same period. Compare that cost with the client's target and the cost per booking from calls. Count a message that turns into a callback as one opportunity.</p>
+          <p>For example, if 20 paid messages produce five bookings, each booking costs four times the average message lead price. Use the <a href="/tools/lsa-roi-calculator/">Google LSA ROI calculator</a> to see how a change in booking rate affects returns.</p>
+          <ul>
+            <li>For <a href="/industries/hvac/">HVAC service leads</a> and <a href="/industries/plumbers/">plumbing repair leads</a>, check whether dispatch called back while the customer still needed help.</li>
+            <li>For <a href="/industries/roofers/">roofing estimates</a> and <a href="/industries/electricians/">electrical project inquiries</a>, track which estimates become paid jobs.</li>
+            <li>For <a href="/industries/lawyers/">law firm LSA intake</a>, track booked consultations and signed clients separately.</li>
+          </ul>
+
+          <h2 id="pmax">A targeting check for migrated Performance Max campaigns</h2>
+          <p>On December 21, 2026, <a href="https://x.com/adsliaison/status/2135099815717675430">Google Ads Liaison Ginny Marvin confirmed</a> that Performance Max campaigns with pay-per-lead goals migrated from Google LSAs use keywordless targeting based on targeted job types in the connected Google Business Profile. These campaigns do not currently support negative keywords. Google is exploring negative keyword lists applied at the account level, as <a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html">Barry Schwartz reported in Search Engine Roundtable on December 22, 2026</a>.</p>
+          <p>If messages describe work the client doesn't offer, review the targeted job types with the <a href="/tools/pmax-readiness-scorecard/">LSA to PMax readiness scorecard</a>. Agencies monitoring profile changes through Pub/Sub can also check the <a href="/blog/gbp-notifications-api-january-31-2027-deadline/">January 31, 2027 GBP Notifications API deadline guide</a>.</p>
+
+          <h2 id="faq">Frequently asked questions</h2>
+          <div class="faq">
+            <details><summary>Can a Google LSA message lead arrive without a phone number?</summary><p>Yes. The first notification can go out as soon as the homeowner describes the problem. A number shared later in the conversation will be missing from that first notification.</p></details>
+            <details><summary>What should the first reply ask for?</summary><p>Acknowledge the job and ask for the best callback number and time. If the customer already supplied those details, ask only for information the team still needs.</p></details>
+            <details><summary>Does the homeowner wait three minutes for a reply?</summary><p>No. AI messaging responds instantly, 24/7. The three-minute timer controls when LSA Command sends the team its summary.</p></details>
+            <details><summary>What happens if another message arrives after two minutes?</summary><p>The timer restarts. After three quiet minutes, the team gets one SMS and one email covering the conversation, including any new contact details.</p></details>
+            <details><summary>How can I check that a reply reached Google?</summary><p>Open the lead in the Local Services Ads inbox and look for the outgoing reply in the conversation. Its presence confirms that Google recorded it, but cannot tell you whether the customer read it.</p></details>
+            <details><summary>When should an agency reconsider message leads?</summary><p>Review the channel if callbacks routinely go unassigned or the cost per booked job exceeds the client’s target. Check reply delivery and follow-up before deciding to pause messages.</p></details>
+          </div>
+          <aside class="related" aria-label="Related reading">
+            <h2 id="related">Related reading</h2>
+            <ul>
+              <li><a href="/blog/google-lsa-message-leads-missing-phone-number/">Why the first LSA notification can miss the customer's phone number</a></li>
+              <li><a href="/blog/respond-to-google-lsa-message-leads/">How to write a first reply to an LSA message lead</a></li>
+              <li><a href="/resources/lead-magnets/">Free LSA agency guides and playbooks</a></li>
+            </ul>
+          </aside>
+          <div class="cta-box" id="book">
+            <h2>Check where your client loses leads</h2>
+            <p>Start with a free competitor audit, then add the Missed Lead Audit to review the client's calls and messages.</p>
+            <p><strong>High-value leads identified</strong> in the notes help your team prioritize callbacks. LSA Command costs $200 per month per client, including AI messaging and voice answering.</p>
+            <a class="button" data-cta="end-audit" data-cta-position="end" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a>
+          </div>
+        </div>
+      </div>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p>© 2026 LSA Command. All rights reserved. Google and Google Local Services Ads are trademarks of Google LLC. We are not affiliated with Google.</p>
+  </div></footer>
+
+
+</body>
+</html>

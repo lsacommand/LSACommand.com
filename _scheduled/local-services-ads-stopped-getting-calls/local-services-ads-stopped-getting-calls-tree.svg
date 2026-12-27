@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-labelledby="t2 d2">
+  <title id="t2">5-Branch Diagnostic Decision Tree When Local Services Ads Stop Getting Calls</title>
+  <desc id="d2">A 15-minute agency diagnostic tree checking 5 root causes when Google LSA calls drop: verification and GBP sync, budget and Target CPA, ad schedule and missed-call billing, job-type filters, and phone response score.</desc>
+  
+  <defs>
+    <style>
+      .t-title { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; fill: #07243A; }
+      .t-sub { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #4A5E6D; }
+      .t-head { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #07243A; }
+      .t-head-w { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; fill: #FFFFFF; }
+      .t-body { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #1F3545; }
+      .t-muted { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 500; fill: #5B6B75; }
+      .t-badge { font-family: 'Inter', 'DejaVu Sans', sans-serif; font-weight: 700; letter-spacing: 0.6px; }
+      .t-num { font-family: 'Outfit', 'Inter', 'DejaVu Sans', sans-serif; font-weight: 800; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#00AFC6"/>
+    </marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#07243A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C83737"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0D8A5A"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#07243A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="780" rx="18" fill="#F8FBFD"/>
+  <rect x="0" y="0" width="1200" height="100" fill="#07243A"/>
+  <rect x="36" y="20" width="210" height="24" rx="12" fill="#F2A900"/>
+  <text x="141" y="36" text-anchor="middle" class="t-badge" font-size="11" fill="#07243A">15-MINUTE DIAGNOSTIC</text>
+  <text x="36" y="74" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">Local Services Ads Stopped Getting Calls? 5-Branch Decision Tree</text>
+
+  <!-- ROOT NODE -->
+  <rect x="350" y="122" width="500" height="68" rx="14" fill="#FEF2F2" stroke="#C83737" stroke-width="2" filter="url(#shadow)"/>
+  <text x="600" y="150" text-anchor="middle" class="t-head" font-size="17" fill="#C83737">SYMPTOM: Client LSA Call Volume Dropped Suddenly</text>
+  <text x="600" y="172" text-anchor="middle" class="t-body" font-size="13">Check these 5 branches in order before opening a Google Support ticket</text>
+
+  <!-- Connector trunk -->
+  <line x1="600" y1="190" x2="600" y2="218" stroke="#07243A" stroke-width="2.5"/>
+  <line x1="130" y1="218" x2="1070" y2="218" stroke="#07243A" stroke-width="2.5"/>
+  <line x1="130" y1="218" x2="130" y2="246" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="365" y1="218" x2="365" y2="246" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="600" y1="218" x2="600" y2="246" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="835" y1="218" x2="835" y2="246" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="1070" y1="218" x2="1070" y2="246" stroke="#00AFC6" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- 5 BRANCH CARDS -->
+  <!-- Branch 1 -->
+  <rect x="26" y="250" width="208" height="330" rx="12" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="26" y="250" width="208" height="54" rx="12" fill="#07243A"/>
+  <rect x="26" y="290" width="208" height="14" fill="#07243A"/>
+  <text x="130" y="273" text-anchor="middle" class="t-badge" font-size="10.5" fill="#00AFC6">BRANCH 1 (MIN 0-3)</text>
+  <text x="130" y="294" text-anchor="middle" class="t-head-w" font-size="14.5">Verification &amp; GBP</text>
+  <text x="42" y="328" class="t-head" font-size="12.5">What to check:</text>
+  <text x="42" y="348" class="t-body" font-size="12">- Expired license or COI</text>
+  <text x="42" y="366" class="t-body" font-size="12">- Suspended GBP link</text>
+  <text x="42" y="384" class="t-body" font-size="12">- Missing Google Verified</text>
+  <text x="42" y="402" class="t-body" font-size="12">  badge or billing hold</text>
+  <rect x="38" y="432" width="184" height="132" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="50" y="454" class="t-badge" font-size="10.5" fill="#07243A">FIX ACTION</text>
+  <text x="50" y="474" class="t-body" font-size="12">Upload renewed docs,</text>
+  <text x="50" y="492" class="t-body" font-size="12">confirm GBP primary</text>
+  <text x="50" y="510" class="t-body" font-size="12">category, and clear</text>
+  <text x="50" y="528" class="t-body" font-size="12">billing holds first.</text>
+
+  <!-- Branch 2 -->
+  <rect x="261" y="250" width="208" height="330" rx="12" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="261" y="250" width="208" height="54" rx="12" fill="#07243A"/>
+  <rect x="261" y="290" width="208" height="14" fill="#07243A"/>
+  <text x="365" y="273" text-anchor="middle" class="t-badge" font-size="10.5" fill="#00AFC6">BRANCH 2 (MIN 3-6)</text>
+  <text x="365" y="294" text-anchor="middle" class="t-head-w" font-size="14.5">Budget &amp; Target CPA</text>
+  <text x="277" y="328" class="t-head" font-size="12.5">What to check:</text>
+  <text x="277" y="348" class="t-body" font-size="12">- Target CPA set below</text>
+  <text x="277" y="366" class="t-body" font-size="12">  market clearing price</text>
+  <text x="277" y="384" class="t-body" font-size="12">- Daily PMax budget cap</text>
+  <text x="277" y="402" class="t-body" font-size="12">  choking impressions</text>
+  <rect x="273" y="432" width="184" height="132" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="285" y="454" class="t-badge" font-size="10.5" fill="#07243A">FIX ACTION</text>
+  <text x="285" y="474" class="t-body" font-size="12">Switch back to Maximize</text>
+  <text x="285" y="492" class="t-body" font-size="12">Leads or raise Target</text>
+  <text x="285" y="510" class="t-body" font-size="12">CPA 15-20% to restore</text>
+  <text x="285" y="528" class="t-body" font-size="12">auction eligibility.</text>
+
+  <!-- Branch 3 -->
+  <rect x="496" y="250" width="208" height="330" rx="12" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="496" y="250" width="208" height="54" rx="12" fill="#07243A"/>
+  <rect x="496" y="290" width="208" height="14" fill="#07243A"/>
+  <text x="600" y="273" text-anchor="middle" class="t-badge" font-size="10.5" fill="#00AFC6">BRANCH 3 (MIN 6-9)</text>
+  <text x="600" y="294" text-anchor="middle" class="t-head-w" font-size="14.5">Schedule &amp; Billing</text>
+  <text x="512" y="328" class="t-head" font-size="12.5">What to check:</text>
+  <text x="512" y="348" class="t-body" font-size="12">- Ad schedule hours vs</text>
+  <text x="512" y="366" class="t-body" font-size="12">  GBP call hours drift</text>
+  <text x="512" y="384" class="t-body" font-size="12">- Missed-call charges</text>
+  <text x="512" y="402" class="t-body" font-size="12">  draining daily budget</text>
+  <rect x="508" y="432" width="184" height="132" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="520" y="454" class="t-badge" font-size="10.5" fill="#07243A">FIX ACTION</text>
+  <text x="520" y="474" class="t-body" font-size="12">Align open hours, enable</text>
+  <text x="520" y="492" class="t-body" font-size="12">24/7 AI answering, and</text>
+  <text x="520" y="510" class="t-body" font-size="12">stop paying for calls</text>
+  <text x="520" y="528" class="t-body" font-size="12">that ring to voicemail.</text>
+
+  <!-- Branch 4 -->
+  <rect x="731" y="250" width="208" height="330" rx="12" fill="#FFFFFF" stroke="#D6E3EA" stroke-width="1.5" filter="url(#shadow)"/>
+  <rect x="731" y="250" width="208" height="54" rx="12" fill="#07243A"/>
+  <rect x="731" y="290" width="208" height="14" fill="#07243A"/>
+  <text x="835" y="273" text-anchor="middle" class="t-badge" font-size="10.5" fill="#00AFC6">BRANCH 4 (MIN 9-12)</text>
+  <text x="835" y="294" text-anchor="middle" class="t-head-w" font-size="14.5">Job Types &amp; Area</text>
+  <text x="747" y="328" class="t-head" font-size="12.5">What to check:</text>
+  <text x="747" y="348" class="t-body" font-size="12">- High-volume job types</text>
+  <text x="747" y="366" class="t-body" font-size="12">  unchecked by mistake</text>
+  <text x="747" y="384" class="t-body" font-size="12">- Over-trimmed ZIP list</text>
+  <text x="747" y="402" class="t-body" font-size="12">- GBP edit reverted list</text>
+  <rect x="743" y="432" width="184" height="132" rx="8" fill="#F0FAFC" stroke="#8AD8E3"/>
+  <text x="755" y="454" class="t-badge" font-size="10.5" fill="#07243A">FIX ACTION</text>
+  <text x="755" y="474" class="t-body" font-size="12">Re-enable core revenue</text>
+  <text x="755" y="492" class="t-body" font-size="12">job types and verify</text>
+  <text x="755" y="510" class="t-body" font-size="12">service radius covers</text>
+  <text x="755" y="528" class="t-body" font-size="12">top metro ZIP codes.</text>
+
+  <!-- Branch 5 -->
+  <rect x="966" y="250" width="208" height="330" rx="12" fill="#FFFFFF" stroke="#00AFC6" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="966" y="250" width="208" height="54" rx="12" fill="#00AFC6"/>
+  <rect x="966" y="290" width="208" height="14" fill="#00AFC6"/>
+  <text x="1070" y="273" text-anchor="middle" class="t-badge" font-size="10.5" fill="#07243A">BRANCH 5 (MIN 12-15)</text>
+  <text x="1070" y="294" text-anchor="middle" class="t-head" font-size="14.5">Phone Response Score</text>
+  <text x="982" y="328" class="t-head" font-size="12.5">What to check:</text>
+  <text x="982" y="348" class="t-body" font-size="12">- Unanswered calls tank</text>
+  <text x="982" y="366" class="t-body" font-size="12">  LSA ad rank quietly</text>
+  <text x="982" y="384" class="t-body" font-size="12">- Slow pickup (&gt;30s)</text>
+  <text x="982" y="402" class="t-body" font-size="12">- Unrated leads pile up</text>
+  <rect x="978" y="432" width="184" height="132" rx="8" fill="#ECFDF5" stroke="#0D8A5A"/>
+  <text x="990" y="454" class="t-badge" font-size="10.5" fill="#0D8A5A">FASTEST RECOVERY</text>
+  <text x="990" y="474" class="t-body" font-size="12">Answer calls within 30s</text>
+  <text x="990" y="492" class="t-body" font-size="12">24/7 with AI answering</text>
+  <text x="990" y="510" class="t-body" font-size="12">and track every client</text>
+  <text x="990" y="528" class="t-body" font-size="12">in one agency view.</text>
+
+  <!-- Bottom Recovery Bar -->
+  <rect x="26" y="606" width="1148" height="106" rx="14" fill="#0E3552" filter="url(#shadow)"/>
+  <text x="52" y="638" class="t-badge" font-size="11.5" fill="#00AFC6">PROVEN AGENCY BENCHMARK</text>
+  <text x="52" y="666" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="800" font-size="22" fill="#FFFFFF">24/7 AI answering, even when your team can't pick up.</text>
+  <text x="52" y="692" font-family="'Inter','DejaVu Sans',sans-serif" font-size="13.5" fill="#CFE3F0">97.7% of calls answered within 30 seconds when AI answers first* (3,418 of 3,497 connected calls across 48 agency accounts).</text>
+
+  
+  <rect x="0" y="738" width="1200" height="42" fill="#07243A"/>
+  <circle cx="32" cy="759" r="6" fill="#00AFC6"/>
+  <text x="48" y="764" font-family="'Outfit','DejaVu Sans',sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">LSA Command</text>
+  <text x="160" y="764" font-family="'Inter','DejaVu Sans',sans-serif" font-size="12.5" fill="#9BB5C7">Google Local Services Ads Operations for Agencies</text>
+  <text x="1170" y="764" text-anchor="end" font-family="'Inter','DejaVu Sans',sans-serif" font-weight="600" font-size="13" fill="#00AFC6">lsacommand.com  |  989-712-4370</text>
+
+</svg>
