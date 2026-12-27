@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Inter, Arial, sans-serif">
+  <rect width="1200" height="620" fill="#ffffff" rx="18"/>
+  <rect x="0" y="0" width="1200" height="94" fill="#052536" rx="18"/>
+  <rect x="0" y="74" width="1200" height="20" fill="#052536"/>
+  <text x="48" y="40" font-size="13" font-weight="700" fill="#04bdce" letter-spacing="1.5">AGENCY WORKFLOW COMPARISON</text>
+  <text x="48" y="72" font-size="25" font-weight="800" fill="#ffffff">LSA Command vs AgentZap for Google Local Services Ads</text>
+
+  <!-- Left: LSA Command -->
+  <rect x="36" y="122" width="544" height="440" rx="16" fill="#f3fbfd" stroke="#04bdce" stroke-width="2.5"/>
+  <rect x="36" y="122" width="544" height="48" rx="14" fill="#052536"/>
+  <text x="60" y="152" font-size="17" font-weight="800" fill="#ffffff">LSA Command</text>
+  <text x="556" y="152" text-anchor="end" font-size="13.5" font-weight="700" fill="#04bdce">$200/mo flat per client</text>
+
+  <rect x="60" y="190" width="496" height="86" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="80" y="218" font-size="14.5" font-weight="800" fill="#052536">1. Live 24/7 AI Answering + Instant LSA Messaging</text>
+  <text x="80" y="240" font-size="12.5" fill="#334155">97.7% of calls answered within 30 seconds when AI answers first*</text>
+  <text x="80" y="259" font-size="12" fill="#007c89" font-weight="600">Zero setup fees, zero minute caps, zero per-lead overages</text>
+
+  <rect x="60" y="294" width="496" height="86" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="80" y="322" font-size="14.5" font-weight="800" fill="#052536">2. High-Value Leads Identified + Agency Roll-Up</text>
+  <text x="80" y="344" font-size="12.5" fill="#334155">Writes lead notes, sends SMS/email notifications and syncs GoHighLevel</text>
+  <text x="80" y="363" font-size="12" fill="#007c89" font-weight="600">Weekly lead summary + white-label agency view across all clients</text>
+
+  <rect x="60" y="400" width="496" height="136" rx="10" fill="#052536"/>
+  <text x="80" y="432" font-size="13" font-weight="800" fill="#04bdce">BUILT FOR MULTI-CLIENT LSA AGENCIES</text>
+  <text x="80" y="460" font-size="15" font-weight="700" fill="#ffffff">One flat $200/mo per client price as you scale to 50+ accounts.</text>
+  <text x="80" y="486" font-size="13" fill="#cbd5e1">Ready for Google LSA to Performance Max transition.</text>
+  <text x="80" y="514" font-size="13" font-weight="700" fill="#04bdce">lsacommand.com  |  989-712-4370</text>
+
+  <!-- Right: Competitor -->
+  <rect x="620" y="122" width="544" height="440" rx="16" fill="#fffafa" stroke="#fda4af" stroke-width="2"/>
+  <rect x="620" y="122" width="544" height="48" rx="14" fill="#334155"/>
+  <text x="644" y="152" font-size="17" font-weight="800" fill="#ffffff">AgentZap</text>
+  <text x="1140" y="152" text-anchor="end" font-size="13" font-weight="700" fill="#fde047">$399/mo + $799 setup (Growth)</text>
+
+  <rect x="644" y="190" width="496" height="86" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <text x="664" y="218" font-size="14.5" font-weight="800" fill="#052536">1. Per-Minute Receptionist + Separate LSA Agent</text>
+  <text x="664" y="240" font-size="12.5" fill="#334155">Starter $109/mo (150m) or Pro $295/mo + $149/mo Speed-to-Lead</text>
+  <text x="664" y="259" font-size="12" fill="#be123c" font-weight="600">Overages: $0.70-$0.85/min and $4/lead past 50 leads</text>
+
+  <rect x="644" y="294" width="496" height="86" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <text x="664" y="322" font-size="14.5" font-weight="800" fill="#052536">2. Retail Per-Client Setup + Separate Reseller Tier</text>
+  <text x="664" y="344" font-size="12.5" fill="#334155">Retail plans carry $499-$799 build fees; reseller discounts custom</text>
+  <text x="664" y="363" font-size="12" fill="#64748b" font-weight="600">General receptionist rather than LSA-native weekly lead summary</text>
+
+  <rect x="644" y="400" width="496" height="136" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="664" y="432" font-size="13" font-weight="800" fill="#be123c">AGENCY SCALING TRADE-OFF</text>
+  <text x="664" y="460" font-size="14.5" font-weight="700" fill="#052536">Retail Growth pricing doubles monthly cost at scale.</text>
+  <text x="664" y="486" font-size="13" fill="#475569">10 clients at retail = $3,990/mo + $7,990 setup (before annual/reseller).</text>
+  <text x="664" y="512" font-size="13" fill="#475569">LSA Command = $2,000/mo flat with $0 setup fees.</text>
+
+  <text x="38" y="594" font-size="11.5" fill="#64748b">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, Sep 18 to Dec 16, 2026.</text>
+</svg>

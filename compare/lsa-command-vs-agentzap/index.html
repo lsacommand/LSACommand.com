@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LSA Command vs AgentZap (2026): Agency LSA Pricing | LSA Command</title>
+  <meta name="description" content="Compare LSA Command ($200/mo flat, $0 setup) vs AgentZap ($399/mo Growth Bundle + $799 setup) for Google Local Services Ads agencies. Verified Dec 2026 pricing.">
+  <link rel="canonical" href="https://lsacommand.com/compare/lsa-command-vs-agentzap/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="LSA Command vs AgentZap (2026): Agency LSA Pricing | LSA Command">
+  <meta property="og:description" content="Compare LSA Command ($200/mo flat, $0 setup) vs AgentZap ($399/mo Growth Bundle + $799 setup) for Google Local Services Ads agencies. Verified Dec 2026 pricing.">
+  <meta property="og:url" content="https://lsacommand.com/compare/lsa-command-vs-agentzap/">
+  <meta property="og:image" content="https://lsacommand.com/images/og/agencies.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LSA Command vs AgentZap (2026): Agency LSA Pricing | LSA Command">
+  <meta name="twitter:description" content="Compare LSA Command ($200/mo flat, $0 setup) vs AgentZap ($399/mo Growth Bundle + $799 setup) for Google Local Services Ads agencies. Verified Dec 2026 pricing.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/agencies.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+  <style>
+    .table-wrap{overflow-x:auto;margin:0 0 1.75rem;border:1px solid var(--line);border-radius:16px;background:#fff}
+    .table-wrap table.compare{width:100%;min-width:620px;border-collapse:collapse;margin:0;font-size:.94rem}
+    .table-wrap table.compare th,.table-wrap table.compare td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .table-wrap table.compare thead th{background:#052536;color:#fff;font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:.95rem}
+    .table-wrap table.compare thead th.col-lsa{background:#04bdce;color:#052536}
+    .table-wrap table.compare tbody tr:nth-child(even){background:#f8fbfd}
+    .table-wrap table.compare td.col-lsa{background:#f0fbfd;font-weight:600;color:#052536}
+    .flow{margin:1.75rem 0 2rem}
+    .flow img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 8px 24px rgba(5,37,54,.06)}
+    .flow figcaption{font-size:.84rem;color:var(--muted);margin-top:10px;line-height:1.5}
+    .proof-banner{border:1px solid #b8eaf0;border-left:5px solid #04bdce;border-radius:0 16px 16px 0;background:#f3fbfd;padding:20px 22px;margin:1.5rem 0 2rem}
+    .proof-banner .proof-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#007c89;margin:0 0 6px}
+    .proof-banner h2{margin:0 0 8px;font-size:1.25rem;color:#052536}
+    .proof-banner p{margin:0;color:#1e293b}
+    .pmax-box{border:1px solid #cbd5e1;border-left:5px solid #052536;border-radius:0 16px 16px 0;background:#f8fafc;padding:20px 22px;margin:1.75rem 0}
+    .pmax-box h3{margin:0 0 8px;font-size:1.15rem;color:#052536}
+    .fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:1.5rem 0 2rem}
+    .fit-card{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:#fff}
+    .fit-card.lsa{border-color:#04bdce;background:#f3fbfd}
+    .fit-card h3{margin:0 0 10px;font-size:1.15rem;color:#052536}
+    .fit-card ul{margin:0;padding-left:20px}
+    .fit-card li{margin-bottom:8px}
+    .cmp-cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:1.5rem 0 2.25rem}
+    .cmp-cards li{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fbfeff;display:flex;flex-direction:column;justify-content:space-between}
+    .cmp-cards li.top-pick{border:2px solid #04bdce;background:#f0fbfd}
+    .cmp-cards .badge{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#052536;color:#04bdce;margin-bottom:10px;width:fit-content}
+    .cmp-cards h3{margin:0 0 8px;font-size:1.25rem}
+    .cmp-cards p{font-size:.94rem;margin:0 0 14px}
+    .cta-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+    .button-ghost{background:#fff;color:#052536;border:2px solid #052536}
+    .button-ghost:hover{background:#052536;color:#fff}
+    .byline{color:var(--muted);font-size:.88rem;margin:14px 0 0}
+    .link-pills{display:flex;flex-wrap:wrap;gap:10px;margin:1rem 0 1.5rem;padding:0;list-style:none}
+    .link-pills a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#052536;font-size:.9rem;font-weight:600;text-decoration:none}
+    .link-pills a:hover{border-color:#04bdce;background:#f3fbfd}
+    @media(max-width:860px){.cmp-cards{grid-template-columns:1fr}.fit-grid{grid-template-columns:1fr}}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg",
+      "telephone": "+1-989-712-4370"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lsacommand.com/compare/lsa-command-vs-agentzap/#main",
+      "url": "https://lsacommand.com/compare/lsa-command-vs-agentzap/",
+      "name": "LSA Command vs AgentZap: The AgentZap Alternative Built for Google LSA Agencies",
+      "description": "Compare LSA Command ($200/mo flat, $0 setup) vs AgentZap ($399/mo Growth Bundle + $799 setup) for Google Local Services Ads agencies. Verified Dec 2026 pricing.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-23T15:15:00-05:00",
+      "primaryImageOfPage": "https://lsacommand.com/images/og/agencies.png",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Compare LSA software",
+          "item": "https://lsacommand.com/compare/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LSA Command vs AgentZap",
+          "item": "https://lsacommand.com/compare/lsa-command-vs-agentzap/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How much does AgentZap cost for Google Local Services Ads in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "According to AgentZap's public pricing page, AI Receptionist plans run $109 per month (150 minutes, $0.85/min overage), $295 per month (450 minutes, $0.75/min overage) or $899 per month (1,500 minutes, $0.70/min overage), each with a $499 one-time training and setup fee. Handling LSA message leads requires AgentZap's separate Speed-to-Lead agent at $149 per month (50 leads included, $4 per additional lead) plus a $499 build fee, or the Growth Bundle at $399 per month plus $799 one-time setup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does LSA Command pricing compare to AgentZap for a 10-client agency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For 10 clients, LSA Command costs $2,000 per month flat with $0 in setup fees and zero minute or lead overages. Ten clients on AgentZap's Growth Bundle cost $3,990 per month plus $7,990 in one-time setup fees (unless waived on annual contracts), before any minute or over-50-lead overages."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LSA Command handle both LSA phone calls and LSA message leads in one plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Every $200 per month per client LSA Command account includes 24/7 AI call answering (97.7% of calls answered within 30 seconds when AI answers first), instant AI messaging for LSA message leads, structured notes and notifications, GoHighLevel sync and a weekly lead summary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is AgentZap built for multi-client marketing agencies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AgentZap offers published retail plans for individual businesses alongside a separate white-label reseller program with custom wholesale pricing. LSA Command is built exclusively for marketing agencies managing Google Local Services Ads across multiple clients, with white-label options and a unified agency roll-up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is AgentZap the better fit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AgentZap can be a strong fit for a single direct-to-consumer business outside of an agency roster that wants a general multi-channel AI receptionist with HIPAA compliance across non-LSA phone lines and outbound callback sequences."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><img src="/lsa-command-logo.svg" alt="LSA Command" width="168" height="32"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="compare-header-audit" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a></nav>
+    </div>
+  </header>
+  <main class="container article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/compare/">Compare</a></li><li aria-current="page">LSA Command vs AgentZap</li></ol></nav>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">Agency AI Answering Comparison | AgentZap Alternative</p>
+        <h1>LSA Command vs AgentZap: Flat Agency Pricing vs Per-Minute Receptionist Tiers</h1>
+        <p class="lede">AgentZap offers individual business AI receptionist plans (plus a separate agency reseller program) using per-minute tiers, one-time build fees and a separate Speed-to-Lead callback agent for Google LSA messages. LSA Command gives marketing agencies live 24/7 AI answering, instant LSA messaging, lead notes, notifications and GoHighLevel sync in one flat $200 per month per client plan with $0 setup fees.</p>
+        <div class="cta-actions">
+          <a class="button button-lg" href="https://lsacommand.com/audit/?post_slug=compare-agentzap&amp;cta_position=hero" data-cta="compare-agentzap-hero-audit">Get Your Free LSA Audit</a>
+          <a class="button button-lg button-ghost" href="https://lsacommand.com/book/?post_slug=compare-agentzap&amp;cta_position=hero" data-cta="compare-agentzap-hero-book">Book a walkthrough</a>
+        </div>
+        <p class="byline">By the LSA Command Team | Verified December 23, 2026 | Call or text <a href="tel:+19897124370">989-712-4370</a></p>
+      </header>
+
+      <section class="proof-banner">
+        <p class="proof-eyebrow">Zero setup fees, zero minute caps</p>
+        <h2>24/7 AI answering, even when your team can't pick up.</h2>
+        <p><strong>97.7% of calls answered within 30 seconds when AI answers first*</strong>. AI messaging responds instantly, and every client account stays predictable at $200 per month per client even during storm spikes or seasonal surges.</p>
+      </section>
+
+      <h2 id="workflow-comparison">Agency workflow &amp; pricing structure compared</h2>
+      <figure class="flow">
+        <img src="/compare/lsa-command-vs-agentzap/agentzap-alternative-google-lsa-flowchart.svg" alt="Agency workflow comparison between LSA Command flat $200 per month per client and AgentZap Growth Bundle $399 per month plus $799 setup fee" width="1200" height="620" loading="eager">
+        <figcaption>Why agencies managing 5 to 50 Google LSA locations outgrow per-minute receptionist billing and per-client setup fees.</figcaption>
+      </figure>
+
+      <h2 id="feature-table">LSA Command vs AgentZap: verified December 2026 comparison</h2>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th>Comparison Factor</th>
+              <th class="col-lsa">LSA Command</th>
+              <th>AgentZap</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Monthly Pricing</strong></td>
+              <td class="col-lsa">Flat $200 per month per client</td>
+              <td>Starter $109/mo (150 min), Pro $295/mo (450 min), Business $899/mo (1,500 min); Growth Bundle $399/mo (<a href="https://agentzap.ai/pricing" rel="noopener">AgentZap AI receptionist pricing</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>One-Time Setup Fees</strong></td>
+              <td class="col-lsa">$0 setup fee</td>
+              <td>$499 per receptionist build + $499 per Speed-to-Lead build ($799 Growth Bundle setup, waived on annual)</td>
+            </tr>
+            <tr>
+              <td><strong>LSA Message Lead Handling</strong></td>
+              <td class="col-lsa">Included: AI messaging responds instantly with zero per-lead fees</td>
+              <td>Separate $149/mo Speed-to-Lead outbound callback agent (calls message leads back; 50 leads included, then $4/lead; <a href="https://agentzap.ai/integrations/google-local-services-ads" rel="noopener">AgentZap Google Local Services Ads agent pricing</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>Voice Overage Exposure</strong></td>
+              <td class="col-lsa">None (flat monthly client rate)</td>
+              <td>$0.70 to $0.85 per minute over plan allowance</td>
+            </tr>
+            <tr>
+              <td><strong>Agency Multi-Client Roll-Up</strong></td>
+              <td class="col-lsa">Native multi-client dashboard, white-label options, weekly lead summary</td>
+              <td>Retail individual builds; separate <a href="https://agentzap.ai/partners/reseller-program" rel="noopener">AgentZap white-label reseller program</a> with centralized client management and wholesale pricing</td>
+            </tr>
+            <tr>
+              <td><strong>Lead Notes, Notifications &amp; CRM</strong></td>
+              <td class="col-lsa">High-value leads identified with structured notes, SMS/email notifications &amp; GoHighLevel sync</td>
+              <td>Call transcripts, appointment scheduling and webhook/Zapier sync</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="when-each-fits">Honest fit check: when each platform wins</h2>
+      <div class="fit-grid">
+        <div class="fit-card lsa">
+          <h3>Choose LSA Command when...</h3>
+          <ul>
+            <li>You manage Google Local Services Ads for multiple clients and need clean, repeatable agency margins at $200 per month per client.</li>
+            <li>You refuse to pay $499 to $799 in setup fees every time you onboard a new client location.</li>
+            <li>You want calls, instant LSA message replies, lead notes, notifications and GoHighLevel sync in one LSA-native platform.</li>
+          </ul>
+        </div>
+        <div class="fit-card">
+          <h3>Choose AgentZap when...</h3>
+          <ul>
+            <li>You are a direct business or reseller looking for a customizable white-label receptionist across multiple non-LSA phone channels.</li>
+            <li>Your call volume stays predictably under 150 minutes per month and you do not need agency-wide LSA reporting.</li>
+            <li>You want custom outbound callback sequences across non-LSA web form sources.</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="pmax-box">
+        <h3>Why seasonal call spikes and PMax favor flat per-client pricing</h3>
+        <p>When an HVAC heatwave, roof storm or plumbing freeze hits, minute-metered plans surge right when clients need every call answered. Add Google's December 21, 2026 update from Ginny Marvin (<a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html" rel="noopener">coverage of Google Ads Performance Max pay-per-lead job-type targeting</a>) confirming that pay-per-lead Performance Max relies on keywordless Google Business Profile job-type targeting and does not currently support negative keywords, and call volume fluctuations become even harder to cap. Use our <a href="/tools/lsa-roi-calculator/">LSA ROI calculator</a> and <a href="/tools/pmax-readiness-scorecard/">PMax readiness scorecard</a> to stress-test client economics across <a href="/industries/hvac/">HVAC</a>, <a href="/industries/roofers/">roofers</a>, <a href="/industries/electricians/">electricians</a> and <a href="/industries/pool-contractors/">pool contractors</a>.</p>
+      </section>
+
+      <h2 id="purchasing-options">Three AgentZap purchasing structures vs LSA Command flat pricing</h2>
+      <ul>
+        <li><strong>Monthly retail:</strong> Growth Bundle at $399 per month plus $799 one-time setup per client ($0 setup and $200 per month per client on LSA Command).</li>
+        <li><strong>Annual retail:</strong> Annual commitments waive the $799 Growth Bundle setup fee, while per-minute voice and over-50-lead overages still apply.</li>
+        <li><strong>Reseller program:</strong> AgentZap offers custom wholesale pricing and centralized management for approved resellers; confirm Growth Bundle eligibility directly with AgentZap.</li>
+      </ul>
+
+      <h2 id="cost-curve">1-to-50 client public retail cost comparison</h2>
+      <figure class="flow">
+        <img src="/compare/compare-hub-cost-curve.svg" alt="Monthly cost comparison from 1 to 50 clients showing LSA Command flat $200 per client saving nearly 50 percent versus AgentZap Growth Bundle" width="1200" height="680" loading="lazy">
+        <figcaption>At published monthly retail rates, 10 Growth Bundle subscriptions cost $1,990 more per month plus $7,990 in one-time setup fees before annual setup waivers or negotiated reseller discounts. Review verified client outcomes in our <a href="/case-studies/">case studies</a>.</figcaption>
+      </figure>
+
+      <h2 id="related-comparisons">More agency comparisons &amp; tools</h2>
+      <ul class="link-pills">
+        <li><a href="/compare/">Compare All LSA Tools</a></li>
+        <li><a href="/compare/lsa-command-vs-lsarespond/">LSA Command vs LSArespond</a></li>
+        <li><a href="/compare/lsa-command-vs-callrail/">LSA Command vs CallRail</a></li>
+        <li><a href="/resources/lead-magnets/">Free Agency Lead Magnets</a></li>
+        <li><a href="/industries/lawyers/">Lawyers LSA Playbook</a></li>
+        <li><a href="/industries/plumbers/">Plumbers LSA Playbook</a></li>
+      </ul>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq"><details><summary>How much does AgentZap cost for Google Local Services Ads in 2026?</summary><p>According to AgentZap's public pricing page, AI Receptionist plans run $109 per month (150 minutes, $0.85/min overage), $295 per month (450 minutes, $0.75/min overage) or $899 per month (1,500 minutes, $0.70/min overage), each with a $499 one-time training and setup fee. Handling LSA message leads requires AgentZap's separate Speed-to-Lead agent at $149 per month (50 leads included, $4 per additional lead) plus a $499 build fee, or the Growth Bundle at $399 per month plus $799 one-time setup.</p></details><details><summary>How does LSA Command pricing compare to AgentZap for a 10-client agency?</summary><p>For 10 clients, LSA Command costs $2,000 per month flat with $0 in setup fees and zero minute or lead overages. Ten clients on AgentZap's Growth Bundle cost $3,990 per month plus $7,990 in one-time setup fees (unless waived on annual contracts), before any minute or over-50-lead overages.</p></details><details><summary>Does LSA Command handle both LSA phone calls and LSA message leads in one plan?</summary><p>Yes. Every $200 per month per client LSA Command account includes 24/7 AI call answering (97.7% of calls answered within 30 seconds when AI answers first), instant AI messaging for LSA message leads, structured notes and notifications, GoHighLevel sync and a weekly lead summary.</p></details><details><summary>Is AgentZap built for multi-client marketing agencies?</summary><p>AgentZap offers published retail plans for individual businesses alongside a separate white-label reseller program with custom wholesale pricing. LSA Command is built exclusively for marketing agencies managing Google Local Services Ads across multiple clients, with white-label options and a unified agency roll-up.</p></details><details><summary>When is AgentZap the better fit?</summary><p>AgentZap can be a strong fit for a single direct-to-consumer business outside of an agency roster that wants a general multi-channel AI receptionist with HIPAA compliance across non-LSA phone lines and outbound callback sequences.</p></details></div>
+
+      <section class="cta-box">
+        <h2>Audit one client before paying another setup fee.</h2>
+        <p>Run a free LSA Audit on any client or prospect in about 2 minutes, then see how LSA Command covers live 24/7 AI answering and instant message leads for $200 per month per client flat. <a href="https://lsacommand.com/book/?post_slug=compare-agentzap&amp;cta_position=bottom" data-cta="compare-agentzap-bottom-book">Book a walkthrough</a> or call/text <a href="tel:+19897124370">989-712-4370</a>.</p>
+        <a class="button button-lg" href="https://lsacommand.com/audit/?post_slug=compare-agentzap&amp;cta_position=bottom" data-cta="compare-agentzap-bottom-audit">Get Your Free LSA Audit</a>
+      </section>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/compare/">Compare LSA software</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/lawyers/">Lawyers</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p class="footer-copy">&copy; 2026 LSA Command. All rights reserved.</p>
+  </div></footer>
+</body>
+</html>

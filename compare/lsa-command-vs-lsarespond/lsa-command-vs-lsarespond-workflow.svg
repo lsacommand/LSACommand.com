@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Inter, Arial, sans-serif">
+  <rect width="1200" height="700" fill="#ffffff" rx="18"/>
+  <rect x="0" y="0" width="1200" height="98" fill="#052536" rx="18"/>
+  <rect x="0" y="78" width="1200" height="20" fill="#052536"/>
+  <text x="48" y="42" font-size="13" font-weight="700" fill="#04bdce" letter-spacing="1.5">SIDE-BY-SIDE GOOGLE LSA LEAD WORKFLOW</text>
+  <text x="48" y="74" font-size="25" font-weight="800" fill="#ffffff">LSA Command vs LSArespond: What Happens When a Call Arrives</text>
+
+  <!-- Shared Trigger -->
+  <rect x="330" y="116" width="540" height="58" rx="12" fill="#f3fbfd" stroke="#04bdce" stroke-width="2"/>
+  <text x="600" y="141" text-anchor="middle" font-size="14" font-weight="800" fill="#052536">NEW GOOGLE LSA PHONE CALL OR MESSAGE LEAD</text>
+  <text x="600" y="162" text-anchor="middle" font-size="12.5" fill="#475569">Homeowner clicks your client listing and calls or sends a message</text>
+
+  <!-- Connector arrows -->
+  <path d="M460 174 L300 208" stroke="#04bdce" stroke-width="3" fill="none"/>
+  <path d="M740 174 L900 208" stroke="#e11d48" stroke-width="3" fill="none"/>
+
+  <!-- LEFT COLUMN: LSA COMMAND -->
+  <rect x="36" y="210" width="544" height="432" rx="16" fill="#f3fbfd" stroke="#04bdce" stroke-width="2.5"/>
+  <rect x="36" y="210" width="544" height="50" rx="14" fill="#052536"/>
+  <text x="60" y="241" font-size="17" font-weight="800" fill="#ffffff">LSA Command</text>
+  <text x="556" y="241" text-anchor="end" font-size="13.5" font-weight="700" fill="#04bdce">$200/mo flat per client</text>
+
+  <!-- Step 1 Left -->
+  <rect x="60" y="278" width="496" height="72" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="88" cy="314" r="16" fill="#04bdce"/>
+  <text x="88" y="319" text-anchor="middle" font-size="14" font-weight="900" fill="#052536">1</text>
+  <text x="118" y="305" font-size="14.5" font-weight="800" fill="#052536">24/7 AI Answering Picks Up Live</text>
+  <text x="118" y="326" font-size="12.5" fill="#334155">97.7% of calls answered within 30 seconds when AI answers first*</text>
+  <text x="118" y="342" font-size="12" fill="#007c89" font-weight="600">AI messaging responds instantly to every LSA message lead</text>
+
+  <!-- Step 2 Left -->
+  <rect x="60" y="366" width="496" height="72" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="88" cy="402" r="16" fill="#04bdce"/>
+  <text x="88" y="407" text-anchor="middle" font-size="14" font-weight="900" fill="#052536">2</text>
+  <text x="118" y="393" font-size="14.5" font-weight="800" fill="#052536">High-Value Leads Identified &amp; Qualified</text>
+  <text x="118" y="414" font-size="12.5" fill="#334155">Captures job type, urgency, address and callback details live</text>
+  <text x="118" y="430" font-size="12" fill="#007c89" font-weight="600">Writes structured notes directly on the lead record</text>
+
+  <!-- Step 3 Left -->
+  <rect x="60" y="454" width="496" height="72" rx="10" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <circle cx="88" cy="490" r="16" fill="#04bdce"/>
+  <text x="88" y="495" text-anchor="middle" font-size="14" font-weight="900" fill="#052536">3</text>
+  <text x="118" y="481" font-size="14.5" font-weight="800" fill="#052536">Instant Notifications + GoHighLevel Sync</text>
+  <text x="118" y="502" font-size="12.5" fill="#334155">Sends SMS and email notifications to client and agency team</text>
+  <text x="118" y="518" font-size="12" fill="#007c89" font-weight="600">Logs into multi-client agency roll-up and weekly lead summary</text>
+
+  <!-- Outcome Left -->
+  <rect x="60" y="544" width="496" height="78" rx="10" fill="#052536"/>
+  <text x="80" y="572" font-size="13" font-weight="800" fill="#04bdce">OUTCOME FOR YOUR AGENCY</text>
+  <text x="80" y="594" font-size="14" font-weight="700" fill="#ffffff">Caller is captured live before dialing a competitor.</text>
+  <text x="80" y="612" font-size="12.5" fill="#cbd5e1">Predictable $200/mo per client with zero per-call or per-message fees.</text>
+
+  <!-- RIGHT COLUMN: LSARESPOND -->
+  <rect x="620" y="210" width="544" height="432" rx="16" fill="#fffafa" stroke="#fda4af" stroke-width="2"/>
+  <rect x="620" y="210" width="544" height="50" rx="14" fill="#334155"/>
+  <text x="644" y="241" font-size="17" font-weight="800" fill="#ffffff">LSArespond</text>
+  <text x="1140" y="241" text-anchor="end" font-size="13.5" font-weight="700" fill="#fde047">$19/mo + $0.50/msg + $0.20/call</text>
+
+  <!-- Step 1 Right -->
+  <rect x="644" y="278" width="496" height="72" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <circle cx="672" cy="314" r="16" fill="#e11d48"/>
+  <text x="672" y="319" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff">1</text>
+  <text x="702" y="305" font-size="14.5" font-weight="800" fill="#052536">No Live AI Call Answering</text>
+  <text x="702" y="326" font-size="12.5" fill="#334155">Phone rings unanswered if client front desk is busy or closed</text>
+  <text x="702" y="342" font-size="12" fill="#be123c" font-weight="600">Google can bill missed calls over 20s during listed business hours</text>
+
+  <!-- Step 2 Right -->
+  <rect x="644" y="366" width="496" height="72" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <circle cx="672" cy="402" r="16" fill="#f59e0b"/>
+  <text x="672" y="407" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff">2</text>
+  <text x="702" y="393" font-size="14.5" font-weight="800" fill="#052536">Missed-Call Auto-Text Sent After Hangup</text>
+  <text x="702" y="414" font-size="12.5" fill="#334155">Sends an SMS after the call is missed (and auto-replies to messages)</text>
+  <text x="702" y="430" font-size="12" fill="#64748b" font-weight="600">Urgent callers often dial the next Google LSA listing immediately</text>
+
+  <!-- Step 3 Right -->
+  <rect x="644" y="454" width="496" height="72" rx="10" fill="#ffffff" stroke="#fecdd3" stroke-width="1.5"/>
+  <circle cx="672" cy="490" r="16" fill="#64748b"/>
+  <text x="672" y="495" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff">3</text>
+  <text x="702" y="481" font-size="14.5" font-weight="800" fill="#052536">Daily Recap Email + Auto-Rating Sync</text>
+  <text x="702" y="502" font-size="12.5" fill="#334155">Summarizes answered calls in daily recap and syncs CRM records</text>
+  <text x="702" y="518" font-size="12" fill="#64748b" font-weight="600">Usage meters add $0.50 per response and $0.20 per answered call</text>
+
+  <!-- Outcome Right -->
+  <rect x="644" y="544" width="496" height="78" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="664" y="572" font-size="13" font-weight="800" fill="#be123c">THE RISK FOR AGENCIES</text>
+  <text x="664" y="594" font-size="14" font-weight="700" fill="#052536">Reactive texting cannot replace answering the live phone call.</text>
+  <text x="664" y="612" font-size="12.5" fill="#475569">Clients still pay for missed calls and blame the agency for low ROI.</text>
+
+  <text x="38" y="672" font-size="11.5" fill="#64748b">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, Sep 18 to Dec 16, 2026. lsacommand.com</text>
+</svg>

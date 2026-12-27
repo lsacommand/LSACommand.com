@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+    // Start QA with ?lsa_test=1. Keep GA off through same-tab navigation until ?lsa_test=0.
+    (function () {
+        var flag = new URLSearchParams(location.search).get('lsa_test');
+        try {
+            if (flag === '0') sessionStorage.removeItem('lsa_test');
+            if (flag === '1') sessionStorage.setItem('lsa_test', '1');
+            if (flag === null) flag = sessionStorage.getItem('lsa_test');
+        } catch (_) {}
+        if (flag === '1') window['ga-disable-G-CSQW3SMTL4'] = true;
+    })();
+    </script>
+    <!-- Google tag (gtag.js): LSA Command -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CSQW3SMTL4"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){if (!window['ga-disable-G-CSQW3SMTL4']) dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-CSQW3SMTL4', {
+            // Keep campaign + ad-click params (UTMs, gclid) so GA4 can attribute traffic; drop everything else.
+            page_location: (function () { var u = new URL(window.location.href), keep = new URLSearchParams(); ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'utm_id', 'gclid', 'gbraid', 'wbraid'].forEach(function (k) { var v = u.searchParams.get(k); if (v) keep.set(k, v); }); var q = keep.toString(); return u.origin + u.pathname + (q ? '?' + q : ''); })(),
+            page_referrer: document.referrer.split(/[?#]/)[0]
+        });
+    </script>
+    <script src="/lsa-tracking.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LSA Command vs LSArespond (2026) | AI Call Answering</title>
+  <meta name="description" content="Compare LSA Command vs LSArespond for Google LSA agencies. Review live AI answering, message automation, setup fees and costs across 10 to 50 clients.">
+  <link rel="canonical" href="https://lsacommand.com/compare/lsa-command-vs-lsarespond/">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LSA Command">
+  <meta property="og:title" content="LSA Command vs LSArespond (2026) | AI Call Answering">
+  <meta property="og:description" content="Compare LSA Command vs LSArespond for Google LSA agencies. Review live AI answering, message automation, setup fees and costs across 10 to 50 clients.">
+  <meta property="og:url" content="https://lsacommand.com/compare/lsa-command-vs-lsarespond/">
+  <meta property="og:image" content="https://lsacommand.com/images/og/agencies.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LSA Command vs LSArespond (2026) | AI Call Answering">
+  <meta name="twitter:description" content="Compare LSA Command vs LSArespond for Google LSA agencies. Review live AI answering, message automation, setup fees and costs across 10 to 50 clients.">
+  <meta name="twitter:image" content="https://lsacommand.com/images/og/agencies.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/blog/blog.css">
+  <link rel="stylesheet" href="/mobile-nav.css?v=2">
+  <script src="/mobile-nav.js?v=2"></script>
+  <style>
+    .table-wrap{overflow-x:auto;margin:0 0 1.75rem;border:1px solid var(--line);border-radius:16px;background:#fff}
+    .table-wrap table.compare{width:100%;min-width:620px;border-collapse:collapse;margin:0;font-size:.94rem}
+    .table-wrap table.compare th,.table-wrap table.compare td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+    .table-wrap table.compare thead th{background:#052536;color:#fff;font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:.95rem}
+    .table-wrap table.compare thead th.col-lsa{background:#04bdce;color:#052536}
+    .table-wrap table.compare tbody tr:nth-child(even){background:#f8fbfd}
+    .table-wrap table.compare td.col-lsa{background:#f0fbfd;font-weight:600;color:#052536}
+    .flow{margin:1.75rem 0 2rem}
+    .flow img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 8px 24px rgba(5,37,54,.06)}
+    .flow figcaption{font-size:.84rem;color:var(--muted);margin-top:10px;line-height:1.5}
+    .proof-banner{border:1px solid #b8eaf0;border-left:5px solid #04bdce;border-radius:0 16px 16px 0;background:#f3fbfd;padding:20px 22px;margin:1.5rem 0 2rem}
+    .proof-banner .proof-eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#007c89;margin:0 0 6px}
+    .proof-banner h2{margin:0 0 8px;font-size:1.25rem;color:#052536}
+    .proof-banner p{margin:0;color:#1e293b}
+    .pmax-box{border:1px solid #cbd5e1;border-left:5px solid #052536;border-radius:0 16px 16px 0;background:#f8fafc;padding:20px 22px;margin:1.75rem 0}
+    .pmax-box h3{margin:0 0 8px;font-size:1.15rem;color:#052536}
+    .fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:1.5rem 0 2rem}
+    .fit-card{border:1px solid var(--line);border-radius:16px;padding:20px 22px;background:#fff}
+    .fit-card.lsa{border-color:#04bdce;background:#f3fbfd}
+    .fit-card h3{margin:0 0 10px;font-size:1.15rem;color:#052536}
+    .fit-card ul{margin:0;padding-left:20px}
+    .fit-card li{margin-bottom:8px}
+    .cmp-cards{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:1.5rem 0 2.25rem}
+    .cmp-cards li{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fbfeff;display:flex;flex-direction:column;justify-content:space-between}
+    .cmp-cards li.top-pick{border:2px solid #04bdce;background:#f0fbfd}
+    .cmp-cards .badge{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:#052536;color:#04bdce;margin-bottom:10px;width:fit-content}
+    .cmp-cards h3{margin:0 0 8px;font-size:1.25rem}
+    .cmp-cards p{font-size:.94rem;margin:0 0 14px}
+    .cta-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:14px}
+    .button-ghost{background:#fff;color:#052536;border:2px solid #052536}
+    .button-ghost:hover{background:#052536;color:#fff}
+    .byline{color:var(--muted);font-size:.88rem;margin:14px 0 0}
+    .link-pills{display:flex;flex-wrap:wrap;gap:10px;margin:1rem 0 1.5rem;padding:0;list-style:none}
+    .link-pills a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#052536;font-size:.9rem;font-weight:600;text-decoration:none}
+    .link-pills a:hover{border-color:#04bdce;background:#f3fbfd}
+    @media(max-width:860px){.cmp-cards{grid-template-columns:1fr}.fit-grid{grid-template-columns:1fr}}
+  </style>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lsacommand.com/#organization",
+      "name": "LSA Command",
+      "url": "https://lsacommand.com/",
+      "logo": "https://lsacommand.com/lsa-command-logo.svg",
+      "telephone": "+1-989-712-4370"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://lsacommand.com/compare/lsa-command-vs-lsarespond/#main",
+      "url": "https://lsacommand.com/compare/lsa-command-vs-lsarespond/",
+      "name": "LSA Command vs LSArespond: The LSArespond Alternative With Live AI Answering",
+      "description": "Compare LSA Command vs LSArespond for Google LSA agencies. See why 24/7 live AI call answering (97.7% within 30 seconds) beats missed-call auto-texting and usage fees.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-23T15:15:00-05:00",
+      "primaryImageOfPage": "https://lsacommand.com/images/og/agencies.png",
+      "publisher": {
+        "@id": "https://lsacommand.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://lsacommand.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Compare LSA software",
+          "item": "https://lsacommand.com/compare/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "LSA Command vs LSArespond",
+          "item": "https://lsacommand.com/compare/lsa-command-vs-lsarespond/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does LSArespond answer live Google LSA phone calls?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. According to LSArespond's website and demo FAQ, LSArespond sends a customizable missed-call auto-text after a phone call goes unanswered, and sends daily recap emails with AI summaries for calls your client already answered. LSA Command answers live calls 24/7 with AI, achieving 97.7% of calls answered within 30 seconds when AI answers first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does LSArespond cost compared to LSA Command?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSArespond lists a 30-day free trial followed by $19 per month plus $0.50 per auto-response sent and $0.20 per answered call, with custom agency plans upon request. LSA Command is a flat $200 per month per client with zero setup fees and zero per-call or per-message usage charges, including live 24/7 AI call answering."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does live call answering matter under Google's missed-call billing rule?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Google can charge for missed Local Services Ads calls during listed business hours when the caller stays on the line for more than 20 seconds. A missed-call text arrives after the caller has hung up and started calling the next contractor or law firm on Google. Answering live within 30 seconds captures the homeowner while they are still on the line."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does LSA Command sync with GoHighLevel and send lead notes and notifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. LSA Command identifies high-value leads, writes structured notes on every lead, sends instant SMS and email notifications to both the client and your agency team, syncs directly with GoHighLevel, and delivers an automated weekly lead summary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When is LSArespond still a reasonable fit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "LSArespond can fit a single-location contractor that already has dedicated 24/7 human phone reception, needs direct native connectors for Jobber, Workiz or Service Fusion, and only wants low-cost message auto-responders and missed-call follow-up texts."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><img src="/lsa-command-logo.svg" alt="LSA Command" width="168" height="32"></a>
+      <nav aria-label="Main navigation"><a href="/agencies/">Agencies</a><a class="nav-extra" href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/pricing/">Pricing</a><a href="/case-studies/">Case studies</a><a class="nav-extra" href="/industries/">Industries</a><a class="nav-extra" href="/blog/">Blog</a><a class="button" data-cta="compare-header-audit" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a></nav>
+    </div>
+  </header>
+  <main class="container article-shell">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/compare/">Compare</a></li><li aria-current="page">LSA Command vs LSArespond</li></ol></nav>
+    <article class="article">
+      <header class="article-header">
+        <p class="eyebrow">#1 Agency LSA Comparison | LSArespond Alternative</p>
+        <h1>LSA Command vs LSArespond: Live 24/7 AI Answering vs Missed-Call Texting</h1>
+        <p class="lede">Both LSA Command and LSArespond are built around Google Local Services Ads, but they solve different halves of the lead problem. LSArespond sends auto-responders to messages and texts callers after a call is missed, while LSA Command provides 24/7 AI answering (97.7% of calls answered within 30 seconds when AI answers first*), responds instantly to messages, and delivers full agency visibility for a flat $200 per month per client.</p>
+        <div class="cta-actions">
+          <a class="button button-lg" href="https://lsacommand.com/audit/?post_slug=compare-lsarespond&amp;cta_position=hero" data-cta="compare-lsarespond-hero-audit">Get Your Free LSA Audit</a>
+          <a class="button button-lg button-ghost" href="https://lsacommand.com/book/?post_slug=compare-lsarespond&amp;cta_position=hero" data-cta="compare-lsarespond-hero-book">Book a walkthrough</a>
+        </div>
+        <p class="byline">By the LSA Command Team | Verified December 23, 2026 | Call or text <a href="tel:+19897124370">989-712-4370</a></p>
+      </header>
+
+      <section class="proof-banner">
+        <p class="proof-eyebrow">The deciding difference for agencies</p>
+        <h2>24/7 AI answering, even when your team can't pick up.</h2>
+        <p><strong>97.7% of calls answered within 30 seconds when AI answers first*</strong>. Instead of letting an urgent HVAC, plumbing or legal caller hang up and dial the next Google LSA listing, LSA Command answers live, qualifies the job, and logs High-value leads identified with notes and notifications immediately.</p>
+      </section>
+
+      <h2 id="workflow-comparison">What happens when a Google LSA call arrives</h2>
+      <p>The workflow gap between LSA Command and LSArespond shows up the moment a client's office line is busy, at lunch, or closed after 5 PM. Under <a href="https://support.google.com/localservices/answer/7195435?hl=en" rel="noopener">Google Local Services Ads missed-call billing rules</a>, Google can charge for missed calls during listed business hours when the caller stays on the line for more than 20 seconds, so reacting after hangup leaves paid leads exposed.</p>
+      <figure class="flow">
+        <img src="/compare/lsa-command-vs-lsarespond/lsa-command-vs-lsarespond-workflow.svg" alt="Side-by-side workflow comparing LSA Command 24/7 live AI call answering within 30 seconds against LSArespond missed-call auto-texting after hangup" width="1200" height="700" loading="eager">
+        <figcaption>Side-by-side Google LSA lead path: LSA Command answers calls live within 30 seconds and responds instantly to messages, while LSArespond sends an SMS only after a call is missed.</figcaption>
+      </figure>
+
+      <h2 id="feature-table">LSA Command vs LSArespond: verified December 2026 comparison</h2>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead>
+            <tr>
+              <th>Comparison Factor</th>
+              <th class="col-lsa">LSA Command</th>
+              <th>LSArespond</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Public Pricing</strong></td>
+              <td class="col-lsa">Flat $200 per month per client ($0 setup, no usage meter)</td>
+              <td>30-day trial, then $19/mo + $0.50/auto-response + $0.20/answered call; agency plans custom (<a href="https://www.lsarespond.com/demo" rel="noopener">LSArespond auto-responder pricing and FAQ</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>Live Phone Call Answering</strong></td>
+              <td class="col-lsa">24/7 AI answering (97.7% of calls answered within 30 seconds when AI answers first*)</td>
+              <td>No live call answering; sends missed-call auto-text after hangup</td>
+            </tr>
+            <tr>
+              <td><strong>LSA Message Response</strong></td>
+              <td class="col-lsa">AI messaging responds instantly inside the LSA workflow</td>
+              <td>Customizable auto-responder within under a minute + up to 4 follow-ups</td>
+            </tr>
+            <tr>
+              <td><strong>Lead Qualification &amp; Notes</strong></td>
+              <td class="col-lsa">High-value leads identified, structured notes on every lead, SMS &amp; email notifications</td>
+              <td>Daily recap email with AI call summaries, Lost Lead List, auto-rating Booked/Archived</td>
+            </tr>
+            <tr>
+              <td><strong>CRM &amp; Agency Integrations</strong></td>
+              <td class="col-lsa">Direct GoHighLevel sync, white-label agency view, weekly lead summary</td>
+              <td>Official Jobber, Workiz, Service Fusion partners; Zapier and GoHighLevel (<a href="https://www.lsarespond.com" rel="noopener">LSArespond Google LSA automation platform</a>)</td>
+            </tr>
+            <tr>
+              <td><strong>Best Agency Use Case</strong></td>
+              <td class="col-lsa">Agencies eliminating missed calls across 5 to 50+ client accounts on predictable margin</td>
+              <td>Clients with 24/7 live human reception who only need message auto-replies and field-service CRM sync</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 id="when-each-fits">Honest fit check: when each platform wins</h2>
+      <div class="fit-grid">
+        <div class="fit-card lsa">
+          <h3>Choose LSA Command when...</h3>
+          <ul>
+            <li>Your clients miss LSA calls during peak dispatch, lunch breaks, evenings or weekends.</li>
+            <li>You want flat $200 per month per client agency pricing with zero per-call or per-message overages.</li>
+            <li>You need High-value leads identified with instant SMS and email notifications, GoHighLevel sync and a weekly lead summary across your whole client book.</li>
+          </ul>
+        </div>
+        <div class="fit-card">
+          <h3>Choose LSArespond when...</h3>
+          <ul>
+            <li>Your client already has reliable phone coverage and primarily needs automated message replies, missed-call follow-up and CRM integrations.</li>
+            <li>You specifically need native Jobber, Workiz or Service Fusion connectors without Zapier.</li>
+            <li>You only want low-cost message auto-responders and daily call summary recaps for a small single-location account.</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="pmax-box">
+        <h3>Preparing for Google LSA's Performance Max transition</h3>
+        <p>As reported in <a href="https://ppc.land/lsarespond-tops-2-000-users-as-google-moves-local-services-ads-into-pmax/" rel="noopener">coverage of Google moving Local Services Ads into Performance Max</a>, missed-call billing and PMax migration raise the stakes on every single phone ring. Google Ads Liaison Ginny Marvin confirmed on December 21, 2026 (<a href="https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html" rel="noopener">coverage of Google Ads Performance Max pay-per-lead job-type targeting</a>) that pay-per-lead Performance Max uses keywordless Google Business Profile job-type targeting and does not currently support negative keywords. When agencies cannot filter out wasted clicks with negative keywords, answering every qualified call live within 30 seconds is the fastest lever to protect client cost per booked job. Test any client account with our <a href="/tools/pmax-readiness-scorecard/">PMax readiness scorecard</a> and <a href="/tools/lsa-roi-calculator/">LSA ROI calculator</a>.</p>
+      </section>
+
+      <h2 id="purchasing-options">Three AgentZap purchasing structures vs LSA Command flat pricing</h2>
+      <ul>
+        <li><strong>Monthly retail:</strong> Growth Bundle at $399 per month plus $799 one-time setup per client ($0 setup and $200 per month per client on LSA Command).</li>
+        <li><strong>Annual retail:</strong> Annual commitments waive the $799 Growth Bundle setup fee, while per-minute voice and over-50-lead overages still apply.</li>
+        <li><strong>Reseller program:</strong> AgentZap offers custom wholesale pricing and centralized management for approved resellers; confirm Growth Bundle eligibility directly with AgentZap.</li>
+      </ul>
+
+      <h2 id="cost-curve">1-to-50 client public retail cost comparison</h2>
+      <p>At 60 message responses and 75 answered calls, LSArespond costs approximately $64 per month before any separate live answering service, leaving $136 per client before reaching LSA Command's flat $200 per month per client price. Compare your existing phone coverage cost against LSA Command's all-in bundle of 24/7 live AI answering, instant AI messaging, lead notes, notifications and agency reporting.</p>
+      <figure class="flow">
+        <img src="/compare/compare-hub-cost-curve.svg" alt="Agency cost curve from 1 to 50 clients showing LSA Command flat $200 per month per client versus competitor pricing tiers" width="1200" height="680" loading="lazy">
+        <figcaption>Compare monthly software spend across 1 to 50 clients. See how agencies present ROI in our <a href="/case-studies/">LSA agency case studies</a> and <a href="/resources/lead-magnets/">free agency lead magnets</a>.</figcaption>
+      </figure>
+
+      <h2 id="related-comparisons">Explore more comparisons &amp; vertical playbooks</h2>
+      <ul class="link-pills">
+        <li><a href="/compare/">All Google LSA Comparisons</a></li>
+        <li><a href="/compare/lsa-command-vs-agentzap/">LSA Command vs AgentZap</a></li>
+        <li><a href="/compare/lsa-command-vs-callrail/">LSA Command vs CallRail</a></li>
+        <li><a href="/industries/hvac/">HVAC LSA Playbook</a></li>
+        <li><a href="/industries/plumbers/">Plumbers LSA Playbook</a></li>
+        <li><a href="/industries/lawyers/">Lawyers LSA Playbook</a></li>
+        <li><a href="/industries/roofers/">Roofers LSA Playbook</a></li>
+      </ul>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq"><details><summary>Does LSArespond answer live Google LSA phone calls?</summary><p>No. According to LSArespond's website and demo FAQ, LSArespond sends a customizable missed-call auto-text after a phone call goes unanswered, and sends daily recap emails with AI summaries for calls your client already answered. LSA Command answers live calls 24/7 with AI, achieving 97.7% of calls answered within 30 seconds when AI answers first.</p></details><details><summary>How much does LSArespond cost compared to LSA Command?</summary><p>LSArespond lists a 30-day free trial followed by $19 per month plus $0.50 per auto-response sent and $0.20 per answered call, with custom agency plans upon request. LSA Command is a flat $200 per month per client with zero setup fees and zero per-call or per-message usage charges, including live 24/7 AI call answering.</p></details><details><summary>Why does live call answering matter under Google's missed-call billing rule?</summary><p>Google can charge for missed Local Services Ads calls during listed business hours when the caller stays on the line for more than 20 seconds. A missed-call text arrives after the caller has hung up and started calling the next contractor or law firm on Google. Answering live within 30 seconds captures the homeowner while they are still on the line.</p></details><details><summary>Does LSA Command sync with GoHighLevel and send lead notes and notifications?</summary><p>Yes. LSA Command identifies high-value leads, writes structured notes on every lead, sends instant SMS and email notifications to both the client and your agency team, syncs directly with GoHighLevel, and delivers an automated weekly lead summary.</p></details><details><summary>When is LSArespond still a reasonable fit?</summary><p>LSArespond can fit a single-location contractor that already has dedicated 24/7 human phone reception, needs direct native connectors for Jobber, Workiz or Service Fusion, and only wants low-cost message auto-responders and missed-call follow-up texts.</p></details></div>
+
+      <section class="cta-box">
+        <h2>See how many LSA calls your client is missing right now.</h2>
+        <p>Run a free LSA Audit on one client account to benchmark rank, competitors and response gaps in about 2 minutes. Ready to test LSA Command on one account at $200 per month per client? <a href="https://lsacommand.com/book/?post_slug=compare-lsarespond&amp;cta_position=bottom" data-cta="compare-lsarespond-bottom-book">Book a walkthrough</a> or call/text <a href="tel:+19897124370">989-712-4370</a>.</p>
+        <a class="button button-lg" href="https://lsacommand.com/audit/?post_slug=compare-lsarespond&amp;cta_position=bottom" data-cta="compare-lsarespond-bottom-audit">Get Your Free LSA Audit</a>
+      </section>
+    </article>
+<!-- CLAIM-FOOTNOTE START --><p data-claim-footnote style="font-size:0.78rem;line-height:1.5;color:#5b6b75;max-width:1100px;margin:28px auto 8px;padding:0 20px">*3,418 of 3,497 connected calls answered within 30 seconds across 48 LSA Command accounts at outside agencies, September 18 to December 16, 2026.</p><!-- CLAIM-FOOTNOTE END -->
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav aria-label="Product"><a href="/agencies/">For agencies</a><a href="/pricing/">Pricing</a><a href="/what-you-get/">What you get</a><a href="/lsa-notes-and-notifications/">Notes and notifications</a><a href="/lsa-ai-call-answering/">AI call answering</a><a href="/lsa-message-leads/">Message lead response</a><a href="/compare/">Compare LSA software</a></nav>
+    <nav aria-label="Industries"><a href="/industries/">Industries</a><a href="/industries/lawyers/">Lawyers</a><a href="/industries/hvac/">HVAC</a><a href="/industries/plumbers/">Plumbers</a><a href="/industries/roofers/">Roofers</a><a href="/industries/electricians/">Electricians</a><a href="/industries/pool-contractors/">Pool contractors</a></nav>
+    <nav aria-label="Footer navigation"><a href="/">Home</a><a href="/case-studies/">Case studies</a><a href="/blog/">Blog</a><a href="/tools/">Free tools</a><a href="/resources/">Resources</a><a href="/setup/">Setup guide</a><a href="/support.html">Support</a><a data-cta="footer-audit" href="https://lsacommand.com/audit/">Get Your Free LSA Audit</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-service.html">Terms of Service</a><a href="/cookie-policy.html">Cookie Policy</a><a href="/gdpr.html">GDPR</a><a href="/hipaa-compliance.html">HIPAA Compliance</a></nav>
+    <p class="footer-contact">Call or text <a href="tel:+19897124370" data-cta="footer-call">989-712-4370</a></p>
+    <p class="footer-copy">&copy; 2026 LSA Command. All rights reserved.</p>
+  </div></footer>
+</body>
+</html>

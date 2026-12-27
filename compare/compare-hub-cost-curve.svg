@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Inter, Arial, sans-serif">
+  <rect width="1200" height="680" fill="#ffffff" rx="18"/>
+  <rect x="0" y="0" width="1200" height="96" fill="#052536" rx="18"/>
+  <rect x="0" y="76" width="1200" height="20" fill="#052536"/>
+  <text x="48" y="42" font-size="13" font-weight="700" fill="#04bdce" letter-spacing="1.5">AGENCY COST SCALING (1 TO 50 CLIENTS)</text>
+  <text x="48" y="74" font-size="26" font-weight="800" fill="#ffffff">Monthly Google LSA Software Cost: Flat Per-Client vs Metered Tiers</text>
+
+  <line x1="110" y1="530.0" x2="920" y2="530.0" stroke="#e2e8f0" stroke-width="1"/><text x="98" y="535.0" text-anchor="end" font-size="13" fill="#475569" font-weight="600">$0</text><line x1="110" y1="430.0" x2="920" y2="430.0" stroke="#e2e8f0" stroke-width="1"/><text x="98" y="435.0" text-anchor="end" font-size="13" fill="#475569" font-weight="600">$5,000</text><line x1="110" y1="330.0" x2="920" y2="330.0" stroke="#e2e8f0" stroke-width="1"/><text x="98" y="335.0" text-anchor="end" font-size="13" fill="#475569" font-weight="600">$10,000</text><line x1="110" y1="230.0" x2="920" y2="230.0" stroke="#e2e8f0" stroke-width="1"/><text x="98" y="235.0" text-anchor="end" font-size="13" fill="#475569" font-weight="600">$15,000</text><line x1="110" y1="130.0" x2="920" y2="130.0" stroke="#e2e8f0" stroke-width="1"/><text x="98" y="135.0" text-anchor="end" font-size="13" fill="#475569" font-weight="600">$20,000</text>
+  <line x1="140" y1="130" x2="140" y2="530" stroke="#f1f5f9" stroke-width="1"/><text x="140" y="556" text-anchor="middle" font-size="13" fill="#052536" font-weight="700">1 client</text><line x1="250" y1="130" x2="250" y2="530" stroke="#f1f5f9" stroke-width="1"/><text x="250" y="556" text-anchor="middle" font-size="13" fill="#052536" font-weight="700">5 clients</text><line x1="380" y1="130" x2="380" y2="530" stroke="#f1f5f9" stroke-width="1"/><text x="380" y="556" text-anchor="middle" font-size="13" fill="#052536" font-weight="700">10 clients</text><line x1="650" y1="130" x2="650" y2="530" stroke="#f1f5f9" stroke-width="1"/><text x="650" y="556" text-anchor="middle" font-size="13" fill="#052536" font-weight="700">25 clients</text><line x1="910" y1="130" x2="910" y2="530" stroke="#f1f5f9" stroke-width="1"/><text x="910" y="556" text-anchor="middle" font-size="13" fill="#052536" font-weight="700">50 clients</text>
+  <line x1="110" y1="530" x2="920" y2="530" stroke="#052536" stroke-width="2"/>
+  <line x1="110" y1="130" x2="110" y2="530" stroke="#052536" stroke-width="2"/>
+
+  <polyline fill="none" stroke="#e11d48" stroke-width="3" points="140,522.0 250,490.1 380,450.2 650,330.5 910,131.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="522.0" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/><circle cx="250" cy="490.1" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/><circle cx="380" cy="450.2" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/><circle cx="650" cy="330.5" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/><circle cx="910" cy="131.0" r="4.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/><text x="932" y="135.0" font-size="14" font-weight="800" fill="#e11d48">$19,950/mo</text><polyline fill="none" stroke="#04bdce" stroke-width="4.5" points="140,526.0 250,510.0 380,490.0 650,430.0 910,330.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="526.0" r="6" fill="#04bdce" stroke="#ffffff" stroke-width="2"/><circle cx="250" cy="510.0" r="6" fill="#04bdce" stroke="#ffffff" stroke-width="2"/><circle cx="380" cy="490.0" r="6" fill="#04bdce" stroke="#ffffff" stroke-width="2"/><circle cx="650" cy="430.0" r="6" fill="#04bdce" stroke="#ffffff" stroke-width="2"/><circle cx="910" cy="330.0" r="6" fill="#04bdce" stroke="#ffffff" stroke-width="2"/><text x="932" y="328.0" font-size="14" font-weight="800" fill="#04bdce">$10,000/mo</text><polyline fill="none" stroke="#64748b" stroke-width="3" stroke-dasharray="7,5" points="140,526.4 250,512.0 380,494.0 650,440.0 910,350.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="526.4" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/><circle cx="250" cy="512.0" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/><circle cx="380" cy="494.0" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/><circle cx="650" cy="440.0" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/><circle cx="910" cy="350.0" r="4.5" fill="#64748b" stroke="#ffffff" stroke-width="2"/><text x="932" y="370.0" font-size="14" font-weight="800" fill="#64748b">$9,000/mo</text><polyline fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7,5" points="140,528.7 250,523.6 380,517.2 650,498.0 910,466.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="528.7" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/><circle cx="250" cy="523.6" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/><circle cx="380" cy="517.2" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/><circle cx="650" cy="498.0" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/><circle cx="910" cy="466.0" r="4.5" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/><text x="932" y="470.0" font-size="14" font-weight="800" fill="#f59e0b">$3,200/mo</text>
+
+  <!-- Highlight callout card on right -->
+  <rect x="932" y="138" width="236" height="140" rx="12" fill="#f3fbfd" stroke="#04bdce" stroke-width="2"/>
+  <text x="948" y="164" font-size="12" font-weight="800" fill="#007c89" letter-spacing="0.8">WHY AGENCIES SWITCH</text>
+  <text x="948" y="190" font-size="22" font-weight="900" fill="#052536">$200/mo</text>
+  <text x="948" y="210" font-size="13" font-weight="700" fill="#052536">flat per client, $0 setup</text>
+  <text x="948" y="232" font-size="12" fill="#334155">Includes 24/7 AI answering,</text>
+  <text x="948" y="248" font-size="12" fill="#334155">instant AI messaging, notes,</text>
+  <text x="948" y="264" font-size="12" fill="#334155">notifications &amp; GHL sync.</text>
+
+  <!-- Legend bar -->
+  <rect x="48" y="582" width="1104" height="58" rx="10" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+  <circle cx="72" cy="603" r="6" fill="#04bdce"/>
+  <text x="86" y="608" font-size="13" font-weight="700" fill="#052536">LSA Command: $200/mo flat</text>
+  <circle cx="310" cy="603" r="6" fill="#e11d48"/>
+  <text x="324" y="608" font-size="13" font-weight="700" fill="#052536">AgentZap Growth: $399/mo + $799 setup</text>
+  <circle cx="640" cy="603" r="6" fill="#64748b"/>
+  <text x="654" y="608" font-size="13" font-weight="700" fill="#052536">CallRail Voice Assist: $150+ base + overages</text>
+  <circle cx="72" cy="627" r="6" fill="#f59e0b"/>
+  <text x="86" y="632" font-size="13" font-weight="700" fill="#052536">LSArespond: $19 + $0.50/msg + $0.20/call (no live AI answering; agency plans custom)</text>
+
+  <text x="48" y="664" font-size="11.5" fill="#64748b">*Verified Dec 2026 public pricing. CallRail modeled at 80 Voice Assist calls/mo ($150 base + $30 overage); LSArespond at 60 responses + 75 answered calls/mo. lsacommand.com</text>
+</svg>
