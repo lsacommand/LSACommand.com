@@ -165,13 +165,6 @@
     ]
   },
   {
-    "publish_at": "2026-12-28T11:30:00-05:00",
-    "from": "_scheduled/local-service-ads-examples",
-    "to": "blog/local-service-ads-examples",
-    "sitemap": "/blog/local-service-ads-examples/",
-    "card": "<article class=\"post-card\" data-cat=\"Agency guides\"><p class=\"tag\">Agency guides</p><h3><a href=\"/blog/local-service-ads-examples/\">Local Service Ads Examples: 5 Annotated Local Services Ads Examples for 2026</a></h3><p>Local service ads examples for a plumber, HVAC, roofer, lawyer and real estate agent. Annotated local services ads examples show what top ads share in 2026.</p><p class=\"card-meta\"><time datetime=\"2026-12-28\">December 28, 2026</time> \u00b7 9 min read</p></article>"
-  },
-  {
     "publish_at": "2026-12-31T11:30:00-05:00",
     "from": "_scheduled/google-lsa-login",
     "to": "blog/google-lsa-login",
