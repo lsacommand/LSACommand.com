@@ -46,6 +46,16 @@
       "permanent": true
     },
     {
+      "source": "/calculator",
+      "destination": "/roi-calculator/",
+      "permanent": false
+    },
+    {
+      "source": "/calculator/",
+      "destination": "/roi-calculator/",
+      "permanent": false
+    },
+    {
       "source": "/crm",
       "destination": "https://crm.lsacommand.com",
       "permanent": false
