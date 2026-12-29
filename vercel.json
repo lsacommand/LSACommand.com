@@ -46,6 +46,26 @@
       "permanent": true
     },
     {
+      "source": "/crm",
+      "destination": "https://crm.lsacommand.com",
+      "permanent": false
+    },
+    {
+      "source": "/crm/",
+      "destination": "https://crm.lsacommand.com",
+      "permanent": false
+    },
+    {
+      "source": "/crm/:path*",
+      "destination": "https://crm.lsacommand.com",
+      "permanent": false
+    },
+    {
+      "source": "/crm/:path*/",
+      "destination": "https://crm.lsacommand.com",
+      "permanent": false
+    },
+    {
       "source": "/p/a-gJVxCPdVMDo-aUuYf3tzZr/google-lsa-performance-max-target-cpa-migration-trap",
       "destination": "/blog/google-lsa-performance-max-target-cpa-migration-trap/",
       "permanent": true
