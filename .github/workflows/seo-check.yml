@@ -22,6 +22,8 @@ jobs:
         run: pip install --quiet rapidocr-onnxruntime pillow numpy
       - name: Repo checks
         run: python3 scripts/check_seo.py
+      - name: Check calls-answered claim footnotes
+        run: python3 scripts/claim_footnote.py --check
       - name: Fail if a scheduled post is past publish_at and still unpublished
         run: python3 scripts/check_overdue_scheduled.py
       - name: Fail if a live page embeds a private or unavailable YouTube video

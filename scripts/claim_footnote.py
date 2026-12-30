@@ -21,7 +21,7 @@ def proof_number():
     m = re.match(r"\s*([\d.]+%)", claim("proof")); return m.group(1) if m else claim("proof")[:6]
 
 def visible_text(t):
-    t = re.sub(r"(?is)<head\b.*?</head>|<script\b.*?<\/script>|<style\b.*?</style>|<!--.*?-->", " ", t)
+    t = re.sub(r"(?is)<head\b.*?</head>|<script\b.*?</script>|<style\b.*?</style>|<!--.*?-->", " ", t)
     return html.unescape(re.sub(r"<[^>]+>", " ", t))
 
 def block():
@@ -42,6 +42,40 @@ def fix(t, want):
     if pre.strip() == "": return t2[:ls] + block() + t2[ls:]
     return t2[:i] + "\n" + block() + t2[i:]
 
+# The prerendered ROI calculator already renders the footnote directly under its proof line.
+# Keep that single footnote: inserting another element inside its React root breaks hydration.
+INLINE_PAGES = {"roi-calculator/index.html"}
+INLINE_CLASS = "mt-2 border-t border-white/10 pt-2 text-xs text-brand-edge"
+
+def inline_pair(marked=True):
+    attr = " data-claim-footnote" if marked else ""
+    return ('<p class="mt-2 text-sm font-semibold leading-snug text-white sm:text-base">' +
+            html.escape(claim("proof"), quote=False) + f'</p><p{attr} class="{INLINE_CLASS}">' +
+            html.escape(claim("footnote"), quote=False) + "</p>")
+
+def fix_page(rel, t, want):
+    if rel in INLINE_PAGES and want and not BLOCK.search(t):
+        for marked in (True, False):
+            pair = inline_pair(marked)
+            i = t.find(pair)
+            if i >= 0 and t.count(pair) == 1:
+                visible = re.sub(r"(?is)<head\b.*?</head>|<script\b.*?</script>|<style\b.*?</style>|<!--.*?-->",
+                                 lambda m: " " * len(m.group()), t)
+                if visible[i:i+len(pair)] != pair: continue
+                low = visible.lower()
+                main = low.rfind("<main", 0, i)
+                end = low.find("</main>", i)
+                footer = low.find("<footer", i)
+                if main >= 0 and "</main>" not in low[main:i] and end > i and i < footer < end:
+                    return t[:i] + inline_pair(True) + t[i+len(pair):]
+    if rel in INLINE_PAGES and want:
+        cleaned = BLOCK.sub("", t)
+        low = cleaned.lower()
+        i = low.find('<footer class="border-t border-slate-200 bg-white py-10">')
+        if i >= 0:
+            return cleaned[:i] + block() + cleaned[i:]
+    return fix(t, want)
+
 def pages():
     for p in sorted(ROOT.rglob("*.html")):
         if {".git", "node_modules"} & set(p.parts): continue
@@ -50,7 +84,7 @@ def pages():
 if __name__ == "__main__":
     check = "--check" in sys.argv; off = 0; n = 0
     for rel, p in pages():
-        t = p.read_text(errors="replace"); new = fix(t, needs(rel, t))
+        t = p.read_text(errors="replace"); new = fix_page(rel, t, needs(rel, t))
         if new != t:
             off += 1
             if check: print(f"claim_footnote: {rel} needs the footnote updated")
