@@ -1,6 +1,12 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "rewrites": [
+    {
+      "source": "/book",
+      "destination": "/book/index.html"
+    }
+  ],
   "buildCommand": "node decode-b64.mjs",
   "outputDirectory": ".",
   "ignoreCommand": "bash -c 'git log -1 --pretty=%B | grep -q \"\\[skip-deploy\\]\"'",
