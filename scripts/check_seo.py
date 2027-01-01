@@ -171,16 +171,16 @@ RETIRED_CLAIMS = [
     (r"\bno\s+answer\?\s*(?:the\s+)?AI\b|\bno\s+pick-?up,\s*(?:the\s+)?AI\b|\bif\s+(?:no\s+one|nobody|the\s+team)\s+answers(?:\s+in\s+time)?,?\s+(?:the\s+call\s+)?(?:goes\s+(?:straight\s+)?to\s+the\s+)?AI\b", "no answer, then the AI picks up"),
     (r"\b(?:calls?|phones?)\s+rings?\s+(?:the\s+|your\s+|their\s+|its\s+)?(?:client|team|office|business|owner|staff)(?:'s|’s)?\b", "call rings the client's team"),
     (r"\b(?:forward|transfer|overflow|ring|rings|ringing|redirect)\w*\b[^.<>\n]{0,60}\b(?:after|at|for|in)\s+(?:about\s+|around\s+|roughly\s+)?(?!20\s*(?:s|sec|secs|seconds?)\b[^.<>\n]{0,40}(?:charg|bill))\d+\s*(?:s|sec|secs|seconds?)\b|\b\d+[\s-]*(?:s|sec|secs|seconds?)[\s-]+(?:call\s+)?timeout\b|\btimeout\s+of\s+\d+\s*(?:s|sec|seconds?)\b", "made-up timeout in seconds before forwarding or the AI"),
-    # Retired Nov 21, 2026: daily and monthly summaries, review request after the job. Weekly lead summary and "24/7" are approved (Ryan, Dec 4, 2026, 11:42 AM ET).
+    # Retired Nov 21, 2026: daily and monthly summaries. Weekly lead summary and "24/7" are approved (Ryan, Dec 4, 2026, 11:42 AM ET).
+    # Ryan, Dec 31, 2026, 4:30 PM ET: "I can get reviews with LSA. Well, what does that mean? The business is going to rank higher in the LSA platform... Robo calls are blocked. Spam calls are blocked. What does that mean? The business owner spends less time on bad leads."
+    # This reverses the Dec 9 robocall/spam retirement and allows review-request benefit copy.
     (r"\bdaily\s+(?:lead\s+)?summar(?:y|ies)\b", "daily summary (retired Nov 21)"),
     (r"\bmonthly\s+(?:lead\s+)?summar(?:y|ies)\b", "monthly summary (retired Nov 21)"),
-    (r"\breview\s+requests?\s+after\s+(?:the\s+)?job", "review request after the job (retired Nov 21)"),
     # Approved wording is "AI messaging responds instantly" (Dec 3, 2026).
     (r"\bmessaging\s+repl(?:y|ies)\b", "AI messaging replies (use: AI messaging responds instantly)"),
     # Ryan, Dec 9, 2026, 12:15 PM ET: "Allow voice AI included everywhere, keep ryan@lsacommand.com off the website, remove
-    # robocall blocking." Robocall blocking is no longer a claim; say "spam" or "automated call" for Google's credit categories.
+    # robocall blocking." The robocall retirement was reversed by Ryan on Dec 31, 2026 (quoted above).
     # "voice AI included", "weekly lead summary" and "24/7" are APPROVED and must never be listed here.
-    (r"robo[\s-]*calls?", "robocall (retired Dec 9, 2026)"),
     (r"ryan@lsacommand\.com", "private email on a public page (use 989-712-4370 or lsacommand.com)"),
     # Dec 9, 2026 (Neon site review): wording that was removed from live pages and must not come back.
     (r"\bterminal\s+bot\b", "terminal bot"),
@@ -278,9 +278,10 @@ IMAGE_SQUASHED_BANS = [  # OCR often joins words, so these match text lowercased
     (r"firstchance(?:to)?(?:pickup|answer)|teamgets?(?:the)?first(?:chance|opportunity|shot)|teamfirst(?:chance|opportunity)", "first chance to pick up"),
     (r"(?:then|andthen)(?:the)?ai(?:answers|takesover|stepsin)|aianswersnext", "then the AI answers"),
 ]
-# Retired Dec 9, 2026 (robocall blocking). Every image with this text was regenerated on Dec 9, 2026, so it fails everywhere:
-# live pages, _scheduled/ posts and /p/ previews, whatever IMAGE_SCHEDULED_BLOCKS says.
-IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
+# These image rules fail everywhere: live pages, _scheduled/ posts and /p/ previews, whatever IMAGE_SCHEDULED_BLOCKS says.
+# Ryan, Dec 31, 2026, 4:30 PM ET: "I can get reviews with LSA. Well, what does that mean? The business is going to rank higher in the LSA platform... Robo calls are blocked. Spam calls are blocked. What does that mean? The business owner spends less time on bad leads."
+# This reverses the Dec 9 robocall/spam retirement and allows review-request benefit copy.
+IMAGE_SQUASHED_ALWAYS_BLOCK = [
     # Dec 15, 2026 (Ryan): the software costs $200 per month per client. A $175 attempt the same day was reversed; $175 and "per location"
     # pricing must not appear in any image. Text is squashed (letters and digits only), so "$175 per month per client" reads 175permonthperclient;
     # the (?<!\d) guard keeps $1,175 or $2,175 from matching.
@@ -303,7 +304,7 @@ IMAGE_SQUASHED_ALWAYS_BLOCK = [(r"robocal", "robocall (retired Dec 9, 2026)"),
     (r"(?:under|sub|lessthan|answered|responserate|rate)30s", "under 30 seconds (write within 30 seconds)"),
     (r"thebot(?!tom|tle|h)|commandbot|botreads|botwrote|botfills|bythebot", "bot wording (say LSA Command)"),
     (r"monthlyperfor|monthly(?:lead)?(?:summary|report)|daily(?:ai)?(?:lead)?(?:report|summary)", "daily or monthly summary or report (retired)"),
-    (r"autorequestreviews|requestreviewsauto|reviewrequests?after|localwritereview|pastethisreview", "review requests (retired)"),
+    (r"localwritereview|pastethisreview", "review requests (retired)"),
     (r"disputehelper|disputesfiled|filedispute", "dispute help (retired)"),
     # Added Dec 9, 2026, 3:05 PM ET (Ryan, "Yes to all"). Google's credit wording "spamorduplicatecontacts" stays allowed.
     (r"reviewrepl|repliesto(?:the)?(?:clients)?reviews|reviewswithaigenerated|aigeneratedreviewrespons", "review replies (not a feature)"),
@@ -894,11 +895,11 @@ def image_selftest():
              ("Call Timeout", "call timeout / redirect to AI settings wording"), ("Redirect to AI", "call timeout / redirect to AI settings wording"),
              ("No pickup, AI answers", "call timeout / redirect to AI settings wording"),
              ("Call rings client's team", "team rings first wording"), ("Forward after 10 seconds", "forward or overflow after N seconds"), ("Overflow after 30 seconds", "forward or overflow after N seconds"), ("Call forwarded to the voicemail after 20 seconds", None), ("10 second timeout", "made-up timeout in seconds"), ("Timeout of 10", "made-up timeout in seconds"),
-             ("0 s 10 s 15 s 20 s 30 s AI answers", "answer-time axis with a 15 second marker"), ("Robocalls blocked", "robocall (retired Dec 9, 2026)"),
+             ("0 s 10 s 15 s 20 s 30 s AI answers", "answer-time axis with a 15 second marker"), ("Robocalls blocked", None),
              ("Answered < 30 s", "under 30 seconds (write within 30 seconds)"), ("Under 30 seconds", "under 30 seconds (write within 30 seconds)"), ("Sub-30s response", "under 30 seconds (write within 30 seconds)"),
              ("Set by the bot", "bot wording (say LSA Command)"), ("The bot reads the transcript", "bot wording (say LSA Command)"), ("Booked call? The bot fills out the lead", "bot wording (say LSA Command)"),
              ("Monthly Perforn Report", "daily or monthly summary or report (retired)"), ("Monthly Performance Summary", "daily or monthly summary or report (retired)"), ("Daily AI Report", "daily or monthly summary or report (retired)"),
-             ("Auto Request Reviews", "review requests (retired)"), ("https://search.google.com/local/writereview? Click the link above and copy/paste this review:", "review requests (retired)"), ("Lead dispute helper", "dispute help (retired)"), ("3 disputes filed with transcript evidence", "dispute help (retired)"),
+             ("Auto Request Reviews", None), ("Review requests after the job help the business rank higher in LSA", None), ("https://search.google.com/local/writereview? Click the link above and copy/paste this review:", "review requests (retired)"), ("Lead dispute helper", "dispute help (retired)"), ("3 disputes filed with transcript evidence", "dispute help (retired)"),
              ("The client's team gets the first 10 to 15 seconds", "team rings first wording"), ("Their team has the first chance to pick up.", "team rings first wording"),
              ("Team answers? YES NO", "team rings first wording"), ("If no one answers, the AI answers", "team rings first wording"),
              ("The call is answered by the client's team or by the AI.", None), ("No LSA lead call goes unanswered", None),

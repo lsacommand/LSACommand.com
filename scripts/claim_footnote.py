@@ -44,7 +44,7 @@ def fix(t, want):
 
 # The prerendered ROI calculator already renders the footnote directly under its proof line.
 # Keep that single footnote: inserting another element inside its React root breaks hydration.
-INLINE_PAGES = {"roi/index.html", "roi-calculator/index.html"}
+INLINE_PAGES = {"roi/index.html"}
 INLINE_CLASS = "mt-2 border-t border-white/10 pt-2 text-xs text-brand-edge"
 
 def inline_pair(marked=True):
