@@ -139,6 +139,7 @@
   <meta name="twitter:image:alt" content="Share image: Grade any LSA account out of 100. 16 questions, a grade and your top three fixes. Button: Grade my account.">
   <link rel="stylesheet" href="/mobile-nav.css?v=2">
   <script src="/mobile-nav.js?v=2"></script>
+  <link rel="stylesheet" href="/tools/lsa-account-health-grader/plan.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -151,47 +152,62 @@
   <main id="main" class="container">
     <nav class="breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/tools/">Free tools</a></li><li aria-current="page">LSA account health grader</li></ol></nav>
     <header class="article-header">
-      <p class="eyebrow">Free tool for agencies</p>
-      <h1>LSA account health grader</h1>
-      <p class="lede">Answer 16 questions about one client’s Local Services Ads account. You get a score out of 100, a letter grade, a breakdown by area, and the three fixes worth the most points, with the Google rule behind each one.</p>
+      <p class="eyebrow">Free agency tool</p>
+      <h1>LSA Account Health Grader</h1>
+      <p class="lede">Grade a client’s account to find the three fixes worth the most points. Turn the results or a completed free audit into a plan with clear deadlines for days 7, 14 and 30.</p>
+      <p class="positioning">LSA Command is built for marketing agencies managing Google Local Services Ads (LSA), also known as PMax, for home-service and legal clients.</p>
     </header>
-    <div class="tool-layout">
+    <div class="tool-switch" role="group" aria-label="Choose a workflow">
+      <button type="button" id="show-grader" aria-controls="grader" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18a10 10 0 1 1 18 0H3ZM12 15l5-6"/><circle cx="12" cy="15" r="1"/></svg>
+        <span>Grade an account<small>Answer 16 questions to see your score</small></span>
+      </button>
+      <button type="button" id="show-plan" aria-controls="builder" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7 9 1 1 2-3m-3 8 1 1 2-3m3-4h4m-4 6h4"/></svg>
+        <span>Free Audit Action Plan Builder<small id="switch-hint">Enter completed audit findings or reopen a plan</small></span>
+      </button>
+    </div>
+    <div class="tool-layout" id="grader">
       <form class="calc" id="calc" novalidate aria-label="LSA account health grader inputs">
-          <p class="form-intro">One client, one account. Answer from the last 30 days. The starting answers are an example, not a benchmark.</p>
+          <p class="form-intro">Use the last 30 days for one account. Replace the example answers to see your client’s score. <button type="button" class="text-button" id="skip-results">View results</button></p>
 <fieldset><legend>1. Responsiveness <small>30 points</small></legend><div class="fields">
-<div class="field"><label for="answerRate">LSA calls answered live <span class="sr-only">(percent)</span></label><div class="input-wrap"><input id="answerRate" name="answerRate" type="number" inputmode="decimal" min="0" max="100" step="any" value="75" aria-describedby="answerRate-hint"><span class="unit post" aria-hidden="true">%</span></div><p class="hint" id="answerRate-hint">From the client’s own call log. Calls that reach voicemail don’t count as answered.</p></div>
-<div class="field wide"><p class="q-label" id="missedCalls-label">When nobody picks up, the call…</p><div class="choices" role="radiogroup" aria-labelledby="missedCalls-label"><label><input type="radio" name="missedCalls" value="answered"> Goes to an answering service or AI that picks up within 20 seconds</label><label><input type="radio" name="missedCalls" value="voicemail" checked> Goes to voicemail</label><label><input type="radio" name="missedCalls" value="rings"> Rings out</label></div></div>
-<div class="field wide"><p class="q-label" id="messageReply-label">Typical first reply to a message lead</p><div class="choices" role="radiogroup" aria-labelledby="messageReply-label"><label><input type="radio" name="messageReply" value="under5"> Under 5 minutes</label><label><input type="radio" name="messageReply" value="under30" checked> 5 to 30 minutes</label><label><input type="radio" name="messageReply" value="under2h"> 30 minutes to 2 hours</label><label><input type="radio" name="messageReply" value="slower"> Slower, or not sure</label></div></div>
-<div class="field wide"><p class="q-label" id="contactOptions-label">Message and booking leads</p><div class="choices" role="radiogroup" aria-labelledby="contactOptions-label" aria-describedby="contactOptions-hint"><label><input type="radio" name="contactOptions" value="both"> Both on</label><label><input type="radio" name="contactOptions" value="one" checked> Only one of them on</label><label><input type="radio" name="contactOptions" value="none"> Neither: phone calls only</label></div><p class="hint" id="contactOptions-hint">If booking isn’t offered in the client’s category, pick “Both on” when message leads are on.</p></div>
+<div class="field"><label for="answerRate">LSA calls answered live <span class="sr-only">(percent)</span></label><div class="input-wrap"><input id="answerRate" name="answerRate" type="number" inputmode="decimal" min="0" max="100" step="any" value="75" aria-describedby="answerRate-hint"><span class="unit post" aria-hidden="true">%</span></div><p class="hint" id="answerRate-hint">Live answers give callers a chance to book right away. Use the client’s call log. Calls that reach voicemail don’t count as answered.</p></div>
+<div class="field wide"><p class="q-label" id="missedCalls-label">When nobody picks up, the call…</p><div class="choices" role="radiogroup" aria-labelledby="missedCalls-label"><label><input type="radio" name="missedCalls" value="answered"> Reaches an answering service or AI within 20 seconds so the caller can get help</label><label><input type="radio" name="missedCalls" value="voicemail" checked> Goes to voicemail</label><label><input type="radio" name="missedCalls" value="rings"> Rings out</label></div></div>
+<div class="field wide"><p class="q-label" id="messageReply-label">Typical first reply to a message lead <span class="question-why">Fast replies can win more bookings.</span></p><div class="choices" role="radiogroup" aria-labelledby="messageReply-label"><label><input type="radio" name="messageReply" value="under5"> Under 5 minutes</label><label><input type="radio" name="messageReply" value="under30" checked> 5 to 30 minutes</label><label><input type="radio" name="messageReply" value="under2h"> 30 minutes to 2 hours</label><label><input type="radio" name="messageReply" value="slower"> Slower, or not sure</label></div></div>
+<div class="field wide"><p class="q-label" id="contactOptions-label">Message and booking leads <span class="question-why">These options let people reach the business after hours.</span></p><div class="choices" role="radiogroup" aria-labelledby="contactOptions-label" aria-describedby="contactOptions-hint"><label><input type="radio" name="contactOptions" value="both"> Both on</label><label><input type="radio" name="contactOptions" value="one" checked> Only one of them on</label><label><input type="radio" name="contactOptions" value="none"> Neither: phone calls only</label></div><p class="hint" id="contactOptions-hint">If booking isn’t offered in the client’s category, pick “Both on” when message leads are on.</p></div>
 </div></fieldset>
 <fieldset><legend>2. Lead management <small>20 points</small></legend><div class="fields">
-<div class="field"><label for="ratedShare">Last month’s leads rated <span class="sr-only">(percent)</span></label><div class="input-wrap"><input id="ratedShare" name="ratedShare" type="number" inputmode="decimal" min="0" max="100" step="any" value="40" aria-describedby="ratedShare-hint"><span class="unit post" aria-hidden="true">%</span></div><p class="hint" id="ratedShare-hint">Share of leads with the “Rate this lead” feedback filled in.</p></div>
-<div class="field wide"><p class="q-label" id="disputes-label">Charged leads reviewed and flagged</p><div class="choices" role="radiogroup" aria-labelledby="disputes-label" aria-describedby="disputes-hint"><label><input type="radio" name="disputes" value="weekly"> Every week</label><label><input type="radio" name="disputes" value="sometimes" checked> Now and then, or once a month</label><label><input type="radio" name="disputes" value="never"> Never, or not sure</label></div><p class="hint" id="disputes-hint">Account already moved into Google Ads? Google says manual lead disputes are no longer supported there, so answer for how often bad charged leads get flagged with “Rate this lead”.</p></div>
-<div class="field wide"><p class="q-label" id="outcomes-label">Leads tracked to booked jobs</p><div class="choices" role="radiogroup" aria-labelledby="outcomes-label"><label><input type="radio" name="outcomes" value="all"> Every lead marked booked or not</label><label><input type="radio" name="outcomes" value="some" checked> Some of them</label><label><input type="radio" name="outcomes" value="none"> Not tracked</label></div></div>
+<div class="field"><label for="ratedShare">Last month’s leads rated <span class="sr-only">(percent)</span></label><div class="input-wrap"><input id="ratedShare" name="ratedShare" type="number" inputmode="decimal" min="0" max="100" step="any" value="40" aria-describedby="ratedShare-hint"><span class="unit post" aria-hidden="true">%</span></div><p class="hint" id="ratedShare-hint">Count completed “Rate this lead” surveys. Feedback can help Google identify bad leads for possible credits. Google decides credits.</p></div>
+<div class="field wide"><p class="q-label" id="disputes-label">Charged leads reviewed and flagged <span class="question-why">Regular checks help catch poor matches.</span></p><div class="choices" role="radiogroup" aria-labelledby="disputes-label" aria-describedby="disputes-hint"><label><input type="radio" name="disputes" value="weekly"> Every week</label><label><input type="radio" name="disputes" value="sometimes" checked> Now and then, or once a month</label><label><input type="radio" name="disputes" value="never"> Never, or not sure</label></div><p class="hint" id="disputes-hint">Account already moved into Google Ads? Google says manual lead disputes are no longer supported there, so answer for how often bad charged leads get flagged with “Rate this lead”.</p></div>
+<div class="field wide"><p class="q-label" id="outcomes-label">Leads tracked to booked jobs or booked consultations <span class="question-why">Tracking shows which inquiries became bookings.</span></p><div class="choices" role="radiogroup" aria-labelledby="outcomes-label"><label><input type="radio" name="outcomes" value="all"> Every lead marked booked or not</label><label><input type="radio" name="outcomes" value="some" checked> Some of them</label><label><input type="radio" name="outcomes" value="none"> Not tracked</label></div></div>
 </div></fieldset>
 <fieldset><legend>3. Reviews and profile <small>25 points</small></legend><div class="fields">
 <div class="field wide"><p class="q-label" id="ratingVsComp-label">Star rating vs. the LSA competitors around it</p><div class="choices" role="radiogroup" aria-labelledby="ratingVsComp-label" aria-describedby="ratingVsComp-hint"><label><input type="radio" name="ratingVsComp" value="higher"> Higher than most</label><label><input type="radio" name="ratingVsComp" value="same" checked> About the same</label><label><input type="radio" name="ratingVsComp" value="lower"> Lower than most</label></div><p class="hint" id="ratingVsComp-hint">Search the client’s main service and city on Google and compare with the other Local Services Ads that show.</p></div>
 <div class="field wide"><p class="q-label" id="reviewsVsComp-label">Review count vs. those competitors</p><div class="choices" role="radiogroup" aria-labelledby="reviewsVsComp-label"><label><input type="radio" name="reviewsVsComp" value="more"> More than most</label><label><input type="radio" name="reviewsVsComp" value="same"> About the same</label><label><input type="radio" name="reviewsVsComp" value="fewer" checked> Fewer than most</label></div></div>
-<div class="field wide"><p class="q-label" id="reviewAsks-label">Review requests</p><div class="choices" role="radiogroup" aria-labelledby="reviewAsks-label"><label><input type="radio" name="reviewAsks" value="every"> After every completed job, with the review link</label><label><input type="radio" name="reviewAsks" value="sometimes" checked> Sometimes</label><label><input type="radio" name="reviewAsks" value="never"> Rarely or never</label></div></div>
-<div class="field wide"><p class="q-label" id="profile-label">Business bio and photos</p><div class="choices" role="radiogroup" aria-labelledby="profile-label"><label><input type="radio" name="profile" value="complete"> Bio written and several good photos</label><label><input type="radio" name="profile" value="partial" checked> One of the two</label><label><input type="radio" name="profile" value="bare"> Neither</label></div></div>
+<div class="field wide"><p class="q-label" id="reviewAsks-label">Review requests <span class="question-why">Asking after a job or closed matter can earn reviews that help the client rank higher in LSA.</span></p><div class="choices" role="radiogroup" aria-labelledby="reviewAsks-label"><label><input type="radio" name="reviewAsks" value="every"> After each completed job or closed matter, with the review link</label><label><input type="radio" name="reviewAsks" value="sometimes" checked> Sometimes</label><label><input type="radio" name="reviewAsks" value="never"> Rarely or never</label></div></div>
+<div class="field wide"><p class="q-label" id="profile-label">Business bio and photos <span class="question-why">A complete profile helps people judge fit.</span></p><div class="choices" role="radiogroup" aria-labelledby="profile-label"><label><input type="radio" name="profile" value="complete"> Bio written and several good photos</label><label><input type="radio" name="profile" value="partial" checked> One of the two</label><label><input type="radio" name="profile" value="bare"> Neither</label></div></div>
 </div></fieldset>
 <fieldset><legend>4. Setup and coverage <small>15 points</small></legend><div class="fields">
 <div class="field wide"><p class="q-label" id="verification-label">Verification checks the category requires</p><div class="choices" role="radiogroup" aria-labelledby="verification-label" aria-describedby="verification-hint"><label><input type="radio" name="verification" value="current" checked> All current</label><label><input type="radio" name="verification" value="pending"> Something pending or about to expire</label><label><input type="radio" name="verification" value="lapsed"> Something lapsed or failed</label></div><p class="hint" id="verification-hint">Account already moved into Google Ads? Google says insurance and license reverification are no longer required there, so answer for any business check Google still shows.</p></div>
 <div class="field wide"><p class="q-label" id="hours-label">Business Profile hours vs. hours someone answers the phone</p><div class="choices" role="radiogroup" aria-labelledby="hours-label"><label><input type="radio" name="hours" value="match"> They match</label><label><input type="radio" name="hours" value="close" checked> Within an hour or two</label><label><input type="radio" name="hours" value="nomatch"> Profile hours are much wider</label></div></div>
-<div class="field wide"><p class="q-label" id="coverage-label">Job types and service areas switched on</p><div class="choices" role="radiogroup" aria-labelledby="coverage-label"><label><input type="radio" name="coverage" value="exact"> Exactly what the client wants</label><label><input type="radio" name="coverage" value="mostly" checked> Mostly right</label><label><input type="radio" name="coverage" value="off"> Wrong, or not checked in months</label></div></div>
+<div class="field wide"><p class="q-label" id="coverage-label">Active services and service areas <span class="question-why">Accurate job types, practice areas and locations help filter out unwanted leads.</span></p><div class="choices" role="radiogroup" aria-labelledby="coverage-label"><label><input type="radio" name="coverage" value="exact"> Exactly what the client wants</label><label><input type="radio" name="coverage" value="mostly" checked> Mostly right</label><label><input type="radio" name="coverage" value="off"> Wrong, or not checked in months</label></div></div>
 </div></fieldset>
 <fieldset><legend>5. Budget and bids <small>10 points</small></legend><div class="fields">
 <div class="field"><label for="weeklyLeads">Leads per week <span class="sr-only">(leads)</span></label><div class="input-wrap"><input id="weeklyLeads" name="weeklyLeads" type="number" inputmode="decimal" min="0" max="1000" step="any" value="8" aria-describedby="weeklyLeads-hint"><span class="unit post" aria-hidden="true">leads</span></div><p class="hint" id="weeklyLeads-hint">Average of the last 4 weeks, calls and messages together.</p></div>
-<div class="field wide"><p class="q-label" id="bidMode-label">Bid mode</p><div class="choices" role="radiogroup" aria-labelledby="bidMode-label" aria-describedby="bidMode-hint"><label><input type="radio" name="bidMode" value="maximize" checked> Maximize leads</label><label><input type="radio" name="bidMode" value="manualReviewed"> Manual bids, reviewed in the last month</label><label><input type="radio" name="bidMode" value="manualStale"> Manual bids, not reviewed in months</label></div><p class="hint" id="bidMode-hint">Account already moved into Google Ads? Manual bids aren’t available there, so pick “Maximize leads” (it’s called Maximize conversions in Google Ads).</p></div>
+<div class="field wide"><p class="q-label" id="bidMode-label">Bid mode <span class="question-why">Reviewing bids helps keep spending aligned with lead goals.</span></p><div class="choices" role="radiogroup" aria-labelledby="bidMode-label" aria-describedby="bidMode-hint"><label><input type="radio" name="bidMode" value="maximize" checked> Maximize leads</label><label><input type="radio" name="bidMode" value="manualReviewed"> Manual bids, reviewed in the last month</label><label><input type="radio" name="bidMode" value="manualStale"> Manual bids, not reviewed in months</label></div><p class="hint" id="bidMode-hint">Account already moved into Google Ads? Manual bids aren’t available there, so pick “Maximize leads” (it’s called Maximize conversions in Google Ads).</p></div>
 </div></fieldset>
           <p class="error-note" role="alert">Check the highlighted box: it needs a number in range.</p>
           <div class="calc-actions"><button type="button" class="button" data-share>Copy link with these numbers</button><button type="reset" class="button ghost" data-reset>Reset to example</button><p data-status aria-live="polite"></p></div>
       </form>
-      <section class="results" aria-labelledby="results-title" aria-live="polite">
-        <h2 id="results-title">Account health</h2>
+      <section class="results" tabindex="-1" aria-labelledby="results-title" aria-live="polite">
+        <div class="plan-row score-heading">
+          <h2 id="results-title">Account health</h2><span id="grade-origin">Example answers</span>
+        </div>
         <p class="headline-label">Score out of 100</p>
         <p class="headline"><span id="g-score">50</span> <span class="grade-letter" id="g-grade" aria-label="Grade F">F</span></p>
         <p class="headline-sub" id="g-summary">Real gaps. The fixes below are worth the most points.</p>
+        <button type="button" class="button" id="use-grader" aria-describedby="transfer-hint">Build action plan from results</button>
+        <p id="transfer-hint">Turn these example findings into a plan with owners and deadlines.</p>
         <dl class="cat-bars">
           <div><dt>Responsiveness</dt><dd id="g-cat-response">14 / 30</dd><span class="bar" aria-hidden="true"><i id="g-bar-response" style="width:47%"></i></span></div>
           <div><dt>Lead management</dt><dd id="g-cat-leads">8.2 / 20</dd><span class="bar" aria-hidden="true"><i id="g-bar-leads" style="width:41%"></i></span></div>
@@ -204,7 +220,97 @@
         <p class="results-cta">Want to see where a real client ranks on Google Local Services Ads? <a href="https://lsacommand.com/audit/" data-cta="results_panel-audit">Run a free Competitor Audit</a> (results on screen in about 2 minutes, plus an email copy) or <a href="https://lsacommand.com/book/" data-cta="results_panel">book a walkthrough</a></p>
       </section>
     </div>
-    <div class="tool-notes">
+    <section id="builder" aria-labelledby="builder-title" hidden>
+      <div class="plan-tools">
+        <div class="plan-row">
+          <h2 id="builder-title" tabindex="-1">Free Audit Action Plan Builder</h2>
+          <div class="plan-buttons">
+            <button type="button" class="text-button" id="open-plan">Open JSON plan</button>
+            <button type="button" class="text-button" id="clear-plan">Clear plan</button>
+            <input type="file" id="plan-file" accept=".json,application/json" aria-label="Saved plan file" hidden>
+          </div>
+        </div>
+        <p class="plan-hint">Enter findings from a completed audit to give each fix an owner and a due date. Save a JSON file to add follow-up results later. Your data stays in this tab until you download or print it. Reloading clears the plan.</p>
+        <div id="plan-notice" role="status" tabindex="-1"></div>
+        <div class="plan-example" id="example-banner" hidden>Example plan with sample findings. Clear the plan before starting a client audit.</div>
+        <div class="plan-settings">
+          <label>Agency name<input id="agency" maxlength="90" autocomplete="off" placeholder="Shown on the plan"></label>
+          <label>Client name<input id="client" maxlength="90" autocomplete="off" placeholder="Business or firm"></label>
+          <label>Client type<select id="sector"><option>Home services</option><option>Legal</option></select></label>
+          <label>Plan start date<input id="plan-start" type="date" min="1000-01-01" max="9999-12-01" required></label>
+        </div>
+        <div class="plan-row plan-commands">
+          <button type="button" id="add-finding" class="button"><span aria-hidden="true">+</span> <span id="add-label">Add audit finding</span></button>
+          <div class="plan-buttons">
+            <button type="button" id="save-plan" class="button ghost">Save JSON</button>
+            <button type="button" id="print-plan" class="button dark-button">Print / Save PDF</button>
+          </div>
+        </div>
+        <p class="plan-hint" id="plan-rule">Urgent response and routing failures come first. Edit a finding to change its priority, owner or measurements.</p>
+        <details class="plan-hint"><summary>How are deadlines assigned?</summary>
+          Low, medium and high count as 1, 2 and 3. Double the urgency and add the business impact. Scores of 8 or 9 are due by day 7, scores of 5 to 7 by day 14, and lower scores by day 30. Urgent response and routing failures always go first, by day 7. This order is separate from the grader score.
+        </details>
+      </div>
+      <div id="empty-plan" class="plan-empty">
+        <h3 id="empty-title">Start with one finding</h3>
+        <p id="empty-copy">Use your Competitor Audit to record rank, nearby competitors and profile gaps. Add response times or missed calls from the optional Missed Lead Audit to prioritize lost opportunities.</p>
+        <div class="plan-buttons">
+          <button type="button" class="button ghost" id="home-example">Try home-service example</button>
+          <button type="button" class="button ghost" id="law-example">Try legal example</button>
+        </div>
+      </div>
+      <article id="plan-report" aria-labelledby="report-title" hidden>
+        <header class="report-head">
+          <div>
+            <p class="eyebrow" id="report-agency"></p>
+            <h2 id="report-title">LSA action plan</h2>
+            <p id="report-meta"></p>
+          </div>
+          <img src="/lsa-command-logo.svg" width="720" height="240" alt="LSA Command">
+        </header>
+        <div id="milestones" aria-label="Action counts by deadline" role="group"></div>
+        <div id="plan-actions"></div>
+        <footer class="report-footer">
+          <p>Compare the same time periods at baseline and follow-up. Unknown means no measurement was supplied. Google decides credits. Manual disputes are unavailable for accounts moved into Google Ads.</p>
+          <a href="https://lsacommand.com/audit/" data-cta="plan-audit">Get a free audit of your client's LSA page</a>
+          <span>https://lsacommand.com/audit/</span>
+        </footer>
+      </article>
+      <button type="button" id="plan-top" class="text-button" hidden>Back to plan controls</button>
+    </section>
+    <dialog id="finding-dialog" aria-labelledby="finding-title">
+      <form id="finding-form" method="dialog" autocomplete="off">
+        <div class="plan-row">
+          <h2 id="finding-title">Add audit finding</h2>
+          <button type="button" id="cancel-finding" class="text-button">Cancel</button>
+        </div>
+        <label>Audit topic<select id="topic" required autofocus></select></label>
+        <label>What did the audit find?
+          <textarea id="observation" required rows="3" maxlength="400" aria-describedby="note-hint"></textarea>
+        </label>
+        <p id="note-hint" class="plan-hint">Describe one gap in up to 400 characters. Leave out personal lead details.</p>
+        <div id="suggestion"></div>
+        <div class="finding-options">
+          <label>Owner<select id="owner"><option>Agency</option><option>Client</option></select></label>
+          <label>Urgency<select id="urgency"></select></label>
+          <label>Business impact<select id="impact"></select></label>
+        </div>
+        <fieldset class="plan-measures">
+          <legend id="metric"></legend>
+          <div>
+            <label>Baseline<input type="number" id="baseline" placeholder="Unknown" aria-describedby="measure-help"></label>
+            <label>Follow-up<input type="number" id="follow-up" placeholder="Unknown" aria-describedby="measure-help"></label>
+          </div>
+          <p class="plan-hint" id="measure-help">Use comparable periods. Leave missing measurements blank for Unknown.</p>
+        </fieldset>
+        <p id="finding-error" role="status"></p>
+        <div class="plan-row">
+          <button type="submit" id="apply-finding" class="button">Add to plan</button>
+          <button type="button" id="remove-finding" class="text-button">Remove finding</button>
+        </div>
+      </form>
+    </dialog>
+    <div class="tool-notes" id="grader-notes">
       <div class="article-body">
 <h2 id="how-it-works">How the score works</h2>
 <p>Sixteen questions, 100 points, five areas. <strong>The weights are LSA Command’s own judgment</strong> of what usually moves a Local Services Ads account, not a formula from Google. Google doesn’t publish an account score. Where a question rests on a Google rule, the rule and its help page are listed below.</p>
@@ -230,14 +336,14 @@
 <li><strong>Missed calls.</strong> An unanswered call can be a charged lead when it comes in during the Business Profile hours (and ad schedule, if one is set) and the caller stays on for more than 20 seconds. Voicemail and automated greetings count as connected. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7195435?hl=en">How leads work</a>.</span></li>
 <li><strong>Message reply time.</strong> Google averages message response time over the last 90 days inside business hours (7 AM to 9 PM if none are set), weighted to recent leads, and says a consistently fast response time could improve ranking. <span class="source">Source: <a href="https://support.google.com/localservices/answer/6224859?hl=en">Manage leads and jobs</a>.</span></li>
 <li><strong>Reviews.</strong> Star rating and number of reviews affect ranking, and customers are more likely to leave a review when the request comes from the business directly. Google gives each business a review link to share. <span class="source">Source: <a href="https://support.google.com/localservices/answer/7496631?hl=en">Reviews and ratings</a>.</span></li>
-<li><strong>Credits and disputes.</strong> Google re-checks charged leads and credits some automatically, usually within 30 days. Leaving feedback can earn a bonus credit. Leads for job types or areas the business doesn’t serve are no longer credited. Credits aren’t available in health care, for tax specialists, or in EMEA. <span class="source">Source: <a href="https://support.google.com/localservices/answer/15100654?hl=en">About automated lead credits</a>.</span> A lead can only be disputed within 30 days. <span class="source">Source: <a href="https://support.google.com/localservices/answer/11444751?hl=en">Dispute a lead</a>.</span> For accounts already in Google Ads, manual lead disputes are no longer supported; Google points to the “Rate this lead” survey on the Leads page. <span class="source">Source: <a href="https://support.google.com/google-ads/answer/17326057?hl=en">Lead quality and budgets</a>.</span></li>
+<li><strong>Credits and disputes.</strong> Google re-checks charged leads and credits some automatically, usually within 30 days. Lead surveys can help eligible bad leads receive a credit. Google decides credits. Leads for job types or areas the business doesn’t serve are no longer credited. Credits aren’t available in health care, for tax specialists, or in EMEA. <span class="source">Source: <a href="https://support.google.com/localservices/answer/15100654?hl=en">About automated lead credits</a>.</span> Where manual disputes are still available, the window is 30 days. <span class="source">Source: <a href="https://support.google.com/localservices/answer/11444751?hl=en">Dispute a lead</a>.</span> For accounts already in Google Ads, manual lead disputes are no longer supported. Google points to the “Rate this lead” survey on the Leads page. <span class="source">Source: <a href="https://support.google.com/google-ads/answer/17326057?hl=en">Lead quality and budgets</a>.</span></li>
 <li><strong>Lead volume.</strong> Google recommends budgeting for at least 10 leads a week. <span class="source">Source: <a href="https://support.google.com/localservices/answer/10125017?hl=en">How bidding works</a>.</span></li>
 </ul>
 <h2 id="limits">What this grader can’t see</h2>
 <ul>
 <li>It only knows what you tell it. It doesn’t connect to the account, so a wrong answer gives a wrong grade.</li>
 <li>Competitor comparisons are by eye, from a search in the client’s area. Results change by location and time of day.</li>
-<li>It doesn’t check lead prices, invoices or individual charged calls. The <a href="/tools/lsa-missed-call-calculator/">missed-call cost calculator</a> and <a href="/tools/lsa-budget-calculator/">budget calculator</a> cover the money side.</li>
+<li>It doesn’t check lead prices, invoices or individual charged calls. Use the <a href="/tools/lsa-missed-call-calculator/">missed-call cost calculator</a> to estimate lost revenue or the <a href="/tools/lsa-budget-calculator/">budget calculator</a> to plan spend.</li>
 <li>Nothing you answer leaves your browser. “Copy link” puts the answers in the part of the link after the #, which isn’t sent to any server.</li>
 </ul>
 <h2 id="faq">Frequently asked questions</h2>
@@ -255,6 +361,8 @@
   </div></footer>
   <script src="/tools/grader.js"></script>
   <script src="/tools/tools.js"></script>
+  <script src="/tools/lsa-account-health-grader/plan.js"></script>
+  <script src="/tools/lsa-account-health-grader/builder.js"></script>
   <script>
 (function () {
   var T = window.LSATools, G = window.LSAGrader;
@@ -262,7 +370,7 @@
   var summaries = {
     A: 'In good shape. Anything below is fine-tuning.',
     B: 'Solid, with a few points left on the table.',
-    C: 'Workable, but the fixes below are costing leads or money.',
+    C: 'Review the fixes below for possible gaps in lead handling.',
     D: 'Several gaps. Start with the first fix below.',
     F: 'Real gaps. The fixes below are worth the most points.'
   };
@@ -274,6 +382,7 @@
     compute: function (v) {
       var list = document.getElementById('g-fixes'), gradeEl = document.getElementById('g-grade');
       var r = v ? G.grade(v) : null;
+      if (window.LSAPlanUI) window.LSAPlanUI.setGrade(r, v);
       list.textContent = '';
       if (!r) {
         T.set('g-score', '-'); T.set('g-grade', ''); gradeEl.removeAttribute('aria-label');
@@ -296,8 +405,18 @@
       }
       r.fixes.forEach(function (f) {
         var li = document.createElement('li'), head = document.createElement('strong'), why = document.createElement('span');
-        head.textContent = f.fix + ' (+' + pts(f.lost) + ' pts)';
-        why.textContent = ' ' + f.why;
+        var suggestion = window.LSAPlan && window.LSAPlan.catalog('Home services')[f.key];
+        var fix = f.fix;
+        if (suggestion && f.key === 'disputes') fix = suggestion.action;
+        if (f.key === 'outcomes') fix = 'Track which leads became booked jobs or booked consultations.';
+        if (f.key === 'reviewAsks') fix = 'Ask for a review after each job or closed matter when appropriate.';
+        head.textContent = fix + ' (+' + pts(f.lost) + ' pts)';
+        var benefit = suggestion ? suggestion.benefit : f.why;
+        if (f.key === 'outcomes') benefit = 'The client can see cost per booking when spend is known.';
+        if (f.key === 'answerRate') benefit = 'More callers can reach staff while they are ready to book.';
+        if (f.key === 'messageReply') benefit = 'Faster replies can turn more inquiries into bookings.';
+        var keepRule = suggestion && ['ratedShare', 'disputes', 'outcomes'].indexOf(f.key) === -1;
+        why.textContent = ' ' + benefit + (keepRule ? ' ' + f.why : '');
         li.appendChild(head); li.appendChild(why);
         if (f.source) {
           var a = document.createElement('a');
