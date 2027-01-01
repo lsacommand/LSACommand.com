@@ -72,6 +72,21 @@
       "statusCode": 301
     },
     {
+      "source": "/tools/lsa-roi-calculator/",
+      "destination": "/roi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/lsa-roi-calculator",
+      "destination": "/roi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/lsa-roi-calculator/index.html",
+      "destination": "/roi/",
+      "statusCode": 301
+    },
+    {
       "source": "/crm",
       "destination": "https://crm.lsacommand.com",
       "permanent": false
