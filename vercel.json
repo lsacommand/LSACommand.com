@@ -53,13 +53,23 @@
     },
     {
       "source": "/calculator",
-      "destination": "/roi-calculator/",
+      "destination": "/roi/",
       "permanent": false
     },
     {
       "source": "/calculator/",
-      "destination": "/roi-calculator/",
+      "destination": "/roi/",
       "permanent": false
+    },
+    {
+      "source": "/roi-calculator",
+      "destination": "/roi/",
+      "statusCode": 301
+    },
+    {
+      "source": "/roi-calculator/",
+      "destination": "/roi/",
+      "statusCode": 301
     },
     {
       "source": "/crm",
